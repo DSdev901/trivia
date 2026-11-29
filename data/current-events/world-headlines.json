@@ -1,11 +1,11 @@
 {
   "source": "Google News World",
-  "generatedAt": "2026-11-29T03:37:08.784Z",
+  "generatedAt": "2026-11-29T06:42:19.876Z",
   "retentionDays": 21,
   "windowStart": "2026-11-08",
   "windowEnd": "2026-11-29",
   "snapshotIntervalHours": 3,
-  "count": 2007,
+  "count": 2016,
   "items": [
     {
       "headline": "Netanyahu proposes Israeli unity government where rival Eisenkot becomes PM first",
@@ -18,14 +18,42 @@
       "bestRank": 1
     },
     {
+      "headline": "Spain’s Far Right Could Break Through in Elections on Sunday: What to Know",
+      "date": "2026-11-29",
+      "bucket": "World",
+      "summary": "Reported by The Guardian.",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcU5kRGlfQ2dKRlBjZWdLUXFrSHJRR2Faa05ZbG1JSUZvTEdwOFFPNWphSnllN0p6Qk1hUnFqOS03OWtFT1BRS3ZLOFFQVzcwWm5EWW12S3Y5eWtMVmFzd2JyMFdmVmxsQ2pkM1RBZXNtWE1rSjZHOVNTUnVqOUZ4NnNGYkd1RDBPNWxrenhsMHVpaWs4TzhNNTdZZUF5LUsySXJjMw?oc=5",
+      "top": true,
+      "bestRank": 2,
+      "firstSeen": "2026-11-29T06:42:19.876Z"
+    },
+    {
+      "headline": "Rodrigo Duterte’s ICC trial to begin with former Philippine president facing crimes against humanity charges",
+      "date": "2026-11-29",
+      "bucket": "World",
+      "summary": "Reported by The Guardian.",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNb1JLX01wTmN4RUtqN01Zb0FnLV9hdUJnOGJEeFktTWNjX2NHRHpyVTV6WUVWbjFCRU5OSUI3M2NFNXF3OWU0bHF1UGRFTlF1UnczdjZ0YXYxUTV1UWxFNmdOb3JFVThUb1FNTmt2T2tqWklPN1NTLWtKWUUxNGdyLTdBRU1lRmp6YTR5UFNHNjJCclFrQnV6UjRTZlR3SXBlQXV0Y0VzbkRoSVJtSmIteWFVRVdBZEFQdS1qRnUzNlg0UlNkbGZuWUdsZi1YZw?oc=5",
+      "top": true,
+      "bestRank": 18,
+      "firstSeen": "2026-11-29T06:42:19.876Z"
+    },
+    {
       "headline": "Famous Adult Film Star Announces Bid for Mayor... Pledges to Protect Wild Boars",
       "date": "2026-11-29",
       "bucket": "World",
       "summary": "Reported by New York Post.",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTkRSX3pSWXVCY1Nmcktnd0lQTEw3REV2UnFiLTV4LTJZcy1tbEpGZmFsM1ZBY2dRQ0trSlNyUEVWcXlsMEtrbURUVkp3aTdud3BodTdHWlV3ajE4ek80SjF6d0dVUklFMVVhbklKVTFMcXdZLU14WXdiTEZBQ18yT2lScnA1TENUOGdfWlNXaDdQRFJzOFZfV2tJRjI?oc=5",
       "top": true,
-      "bestRank": 25,
+      "bestRank": 23,
       "firstSeen": "2026-11-29T03:37:08.784Z"
+    },
+    {
+      "headline": "Israeli leadership rivals to hold critical talks to break election deadlock",
+      "date": "2026-11-29",
+      "bucket": "Politics",
+      "summary": "Caretaker Prime Minister Benjamin Netanyahu will meet Gadi Eisenkot, who has a week to form an administration.",
+      "url": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss",
+      "firstSeen": "2026-11-29T06:42:19.876Z"
     },
     {
       "headline": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
@@ -33,7 +61,9 @@
       "bucket": "World",
       "summary": "But the ruling DPP, a party which Beijing views as separatists, won in other areas considered strongholds for the opposition.",
       "url": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss",
-      "firstSeen": "2026-11-29T03:37:08.784Z"
+      "firstSeen": "2026-11-29T03:37:08.784Z",
+      "top": false,
+      "bestRank": null
     },
     {
       "headline": "Google halts 'illegal construction' of Belgian AI data centre",
@@ -41,7 +71,9 @@
       "bucket": "World",
       "summary": "The legal row comes as global backlash against data centres grows over environmental concerns.",
       "url": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo?at_medium=RSS&at_campaign=rss",
-      "firstSeen": "2026-11-29T03:37:08.784Z"
+      "firstSeen": "2026-11-29T03:37:08.784Z",
+      "top": false,
+      "bestRank": null
     },
     {
       "headline": "Watch: Flight aborts landing at LAX due to earthquake",
@@ -49,7 +81,9 @@
       "bucket": "Disaster",
       "summary": "Video captures the moment a magnitude 5.0 earthquake forced a Delta Air Lines flight to abort its landing.",
       "url": "https://www.bbc.co.uk/news/videos/cm3eg7ddxqyvo?at_medium=RSS&at_campaign=rss",
-      "firstSeen": "2026-11-29T03:37:08.784Z"
+      "firstSeen": "2026-11-29T03:37:08.784Z",
+      "top": false,
+      "bestRank": null
     },
     {
       "headline": "'Poison seller' Kenneth Law apologises in court to the families of his victims",
@@ -90,6 +124,16 @@
       "top": true,
       "bestRank": 1,
       "firstSeen": "2026-11-28T21:33:58.516Z"
+    },
+    {
+      "headline": "NZ Prime Minister Luxon Meets Kingmaker in Bid for Second Term",
+      "date": "2026-11-28",
+      "bucket": "Politics",
+      "summary": "Reported by The Washington Post.",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTUQ1YzJiOVpUQWczN2lmR3E0aGRNSXFuMWtkVUY2c2NrQWo5ai1XX3B4M2hLazYyaWJhLUl0V1pqRTNHaW5JUm9vU3YtMjJwdjNlV1pGZURab0ZsRjlfbUhMOV9kemw4eVBFUkxuNjNBcjczQWE0X3N3Y3JSbDUteEx6djZWUWhGalNXOENKRmdwN3RxSkNmdngtUFhaRzk2STNPV2NNYlZReVc5Y0M2X19ONmd1dw?oc=5",
+      "top": true,
+      "bestRank": 1,
+      "firstSeen": "2026-11-27T06:41:15.666Z"
     },
     {
       "headline": "At least six students killed in blast beside school in Afghanistan’s Kunar",
@@ -262,6 +306,16 @@
       "firstSeen": "2026-11-28T00:45:43.585Z"
     },
     {
+      "headline": "Argentina loses bid to halt UK-backed oil exploration near contested Falkland Islands",
+      "date": "2026-11-28",
+      "bucket": "World",
+      "summary": "Reported by BBC.",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9pbDVaMF8tMXpUaVJOTjZqLXFxbmkzNnVsM19uc1ZyTFRrdTdXMTIwVXUzRVp3Mlpod3V2NDhtbHlpTm5vTXhGcDBWemFpeTNValVKaXV1Q0FoeVU?oc=5",
+      "top": true,
+      "bestRank": 7,
+      "firstSeen": "2026-11-28T18:38:28.970Z"
+    },
+    {
       "headline": "Ukraine’s Deep Strikes Grow in Scale and Scope Across Russia and Beyond",
       "date": "2026-11-28",
       "bucket": "World",
@@ -302,14 +356,14 @@
       "firstSeen": "2026-11-28T15:33:57.400Z"
     },
     {
-      "headline": "Argentina loses bid to halt UK-backed oil exploration near contested Falkland Islands",
+      "headline": "VICTORIAN ELECTION: One Nation to hold balance of power in upper house",
       "date": "2026-11-28",
-      "bucket": "World",
-      "summary": "Reported by BBC.",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9pbDVaMF8tMXpUaVJOTjZqLXFxbmkzNnVsM19uc1ZyTFRrdTdXMTIwVXUzRVp3Mlpod3V2NDhtbHlpTm5vTXhGcDBWemFpeTNValVKaXV1Q0FoeVU?oc=5",
+      "bucket": "Politics",
+      "summary": "Reported by Politico.",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVG5fb3d4aWt1UWxmOGtMWjFKYmVQSXktUW9Hc2p1YmdEY0VNTVBJaVM1T2hYc2lVWVJTUDhwRzJobm1GUjNGVVowSlhjemRhbmNQekpHOERBcC1KeUprZzdmWFdNWkZSbkltTVJGaTQzcFFETFlwaU5mVG1wY2dRc0ljLW03RDB4OVAxUm5UMmNUVmMtdC1QRjNfS0xNSFVmMjREc0VPOHJCalpRVjk0a0FjSnNxem9OR0otZ0VaelprNHVKVWhYUThSNE9rOGFPVEZ5ZW9R?oc=5",
       "top": true,
-      "bestRank": 10,
-      "firstSeen": "2026-11-28T18:38:28.970Z"
+      "bestRank": 9,
+      "firstSeen": "2026-11-29T06:42:19.876Z"
     },
     {
       "headline": "Costa Rica bars UN Special Rapporteur from entering country for award",
@@ -342,6 +396,16 @@
       "firstSeen": "2026-11-29T00:50:16.377Z"
     },
     {
+      "headline": "An explosion at a school in eastern Afghanistan kills 10, wounds 110",
+      "date": "2026-11-28",
+      "bucket": "World",
+      "summary": "Local officials said the blast appeared to have originated in a neighboring depot for mining explosives.",
+      "url": "https://www.npr.org/2026/11/28/nx-s1-6056284/explosion-school-eastern-afghanistan",
+      "firstSeen": "2026-11-28T15:33:57.400Z",
+      "top": true,
+      "bestRank": 11
+    },
+    {
       "headline": "Iran's Revolutionary Guards say two oil tankers hit sea mines near Oman’s Khasab",
       "date": "2026-11-28",
       "bucket": "World",
@@ -370,6 +434,16 @@
       "top": true,
       "bestRank": 12,
       "firstSeen": "2026-11-29T00:50:16.377Z"
+    },
+    {
+      "headline": "Student-led protest against government turns violent in Albania",
+      "date": "2026-11-28",
+      "bucket": "World",
+      "summary": "Reported by Reuters.",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbWR1RkhnZFQ4bkwtc0RrcGR1aE9Vbjd4LW1DMFNYN2RDbk81a3lkZ3lLWnl3d05BV2RLQjAtc1JwOTBoS09iVTA2RG1RR1RFczZVOFcyOFdHaTZsTkhCSW94SnNuQkFpcC1TbEhJMzFma2k0X2dad3FQZ1NaT3BRNkF3Q296Tm96SVU0?oc=5",
+      "top": true,
+      "bestRank": 12,
+      "firstSeen": "2026-11-29T06:42:19.876Z"
     },
     {
       "headline": "Eisenkot Edging Closer to Leading Israel With Talks Progressing",
@@ -422,6 +496,16 @@
       "firstSeen": "2026-11-28T18:38:28.970Z"
     },
     {
+      "headline": "Fujimori Tours Flooded Piura by Boat, Offers Unquantified Cash Aid to Displaced Families",
+      "date": "2026-11-28",
+      "bucket": "World",
+      "summary": "Reported by Euronews.com.",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMGxPZk8xN0w1dnFLbjJrdFE0ZlpxamYwQmw3ekFXbEs3SVdLMmotVko3UXY4cUNGb29UNVJVc2UzY0VIQ0YzZHV5M2lPOG1rSEtjR2kySFo1WFJhVXVqZkpZbWFPNDJJMGlMNkc3RlE0NXFnXzE0eVA4NnFKZk1kVFlhSlk1NWtIdl9fc2VLdGdhS3pQUTFBT29Pd2FDbVloLVp1NFhjbXQ1Zw?oc=5",
+      "top": true,
+      "bestRank": 19,
+      "firstSeen": "2026-11-29T06:42:19.876Z"
+    },
+    {
       "headline": "America keeps forgetting what the Holodomor taught us about Russia",
       "date": "2026-11-28",
       "bucket": "World",
@@ -442,6 +526,16 @@
       "firstSeen": "2026-11-28T21:33:58.516Z"
     },
     {
+      "headline": "Ukrainians mark Famine Memorial Day with ceremony in Kyiv",
+      "date": "2026-11-28",
+      "bucket": "Disaster",
+      "summary": "Reported by The Kyiv Independent.",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQX3l1c3VlNXp4d2pCUEFWdGtiaUxHYlo2eEpBT3J4MUVYZi1fcDRwc2ZxX1RsMjVYNzFWXzVTUDRMcFJETWl5MmliNTV1Z1lqX0JqY2gwdTFIbFhIc0xqZWh6YWV4QXJzM1JRWGZ6RkV4Wlg2cjdVUUtIcFJCcktpbUFGNkcxUEFmUUlmem0zYzM1S0M0alMyTURtZw?oc=5",
+      "top": true,
+      "bestRank": 20,
+      "firstSeen": "2026-11-29T06:42:19.876Z"
+    },
+    {
       "headline": "Iran War Updates: Saudi and Houthi forces continue to trade strikes",
       "date": "2026-11-28",
       "bucket": "Conflict",
@@ -450,16 +544,6 @@
       "top": true,
       "bestRank": 21,
       "firstSeen": "2026-11-29T00:50:16.377Z"
-    },
-    {
-      "headline": "Russia Ukraine War Great Famine",
-      "date": "2026-11-28",
-      "bucket": "Conflict",
-      "summary": "Reported by The Kyiv Independent.",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQX3l1c3VlNXp4d2pCUEFWdGtiaUxHYlo2eEpBT3J4MUVYZi1fcDRwc2ZxX1RsMjVYNzFWXzVTUDRMcFJETWl5MmliNTV1Z1lqX0JqY2gwdTFIbFhIc0xqZWh6YWV4QXJzM1JRWGZ6RkV4Wlg2cjdVUUtIcFJCcktpbUFGNkcxUEFmUUlmem0zYzM1S0M0alMyTURtZw?oc=5",
-      "top": true,
-      "bestRank": 21,
-      "firstSeen": "2026-11-29T03:37:08.784Z"
     },
     {
       "headline": "New Zealand Election Ends in Deadlock, Turns Outsider Into Kingmaker",
@@ -522,6 +606,16 @@
       "firstSeen": "2026-11-29T00:50:16.377Z"
     },
     {
+      "headline": "Taiwan Voters Back Nuclear Revival in Referendum to End Phaseout",
+      "date": "2026-11-28",
+      "bucket": "Politics",
+      "summary": "Reported by Bloomberg.com.",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMEZMeG4zeE9HMzJHaG4yNnpQYWlwQTJ6VHRmN2RwcnVmRnJkNDczZ0RiZXIyM2tjbTdRakR2aS1MX1ZfLS1PcmJ2UmNDMVFtSDNyNG5ZTFYyXzNtZUdPUHNXWmVybzhyOTJWd1hhTnBNYUlPbll1UnBlQXBQZ0t5NzlWS0pvOEExelRDLVgycHBtNFd3RUhNdktxaTRMUExYSmtSN3JBV0dhc201UjAxejg3OExZUQ?oc=5",
+      "top": true,
+      "bestRank": 35,
+      "firstSeen": "2026-11-29T06:42:19.876Z"
+    },
+    {
       "headline": "Taliban Orders Removal Of Women's First Names From Medical Records In Afghanistan -",
       "date": "2026-11-28",
       "bucket": "World",
@@ -550,6 +644,16 @@
       "top": true,
       "bestRank": 39,
       "firstSeen": "2026-11-29T00:50:16.377Z"
+    },
+    {
+      "headline": "Dozens killed in Myanmar military strikes on wedding venue and school",
+      "date": "2026-11-28",
+      "bucket": "World",
+      "summary": "Air strikes by Myanmar's military government have killed dozens of civilians across the South East Asian nation in recent days.",
+      "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
+      "firstSeen": "2026-11-28T18:38:28.970Z",
+      "top": true,
+      "bestRank": 40
     },
     {
       "headline": "Nigeria's 'ultimate hard man' who become an online meme",
@@ -597,7 +701,9 @@
       "bucket": "Conflict",
       "summary": "It offers thousands of victims of Rodrigo Duterte's anti-drug campaign the accountability denied since the killings began.",
       "url": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss",
-      "firstSeen": "2026-11-29T03:37:08.784Z"
+      "firstSeen": "2026-11-29T03:37:08.784Z",
+      "top": false,
+      "bestRank": null
     },
     {
       "headline": "Macy's Thanksgiving Day Parade returns for 100th year after historic postponement",
@@ -605,7 +711,9 @@
       "bucket": "World",
       "summary": "After being delayed because of the weather, the parade made its way through New York City with giant balloons, marching bands and celebrity performers.",
       "url": "https://www.bbc.co.uk/news/articles/cm62pnnv5q4po?at_medium=RSS&at_campaign=rss",
-      "firstSeen": "2026-11-29T03:37:08.784Z"
+      "firstSeen": "2026-11-29T03:37:08.784Z",
+      "top": false,
+      "bestRank": null
     },
     {
       "headline": "Why Spain's upcoming election matters to the world",
@@ -624,26 +732,6 @@
       "summary": "While bread-and-butter issues dominated Taiwan's mid-term elections, the results will test the disputed island's political landscape ahead of its crucial presidential race in 2028.",
       "url": "https://www.npr.org/2026/11/28/nx-s1-6055631/taiwans-local-elections-could-have-big-impact-on-geopolitics-across-the-region",
       "firstSeen": "2026-11-29T00:50:16.377Z",
-      "top": false,
-      "bestRank": null
-    },
-    {
-      "headline": "Dozens killed in Myanmar military strikes on wedding venue and school",
-      "date": "2026-11-28",
-      "bucket": "World",
-      "summary": "Air strikes by Myanmar's military government have killed dozens of civilians across the South East Asian nation in recent days.",
-      "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
-      "firstSeen": "2026-11-28T18:38:28.970Z",
-      "top": false,
-      "bestRank": null
-    },
-    {
-      "headline": "An explosion at a school in eastern Afghanistan kills 10, wounds 110",
-      "date": "2026-11-28",
-      "bucket": "World",
-      "summary": "Local officials said the blast appeared to have originated in a neighboring depot for mining explosives.",
-      "url": "https://www.npr.org/2026/11/28/nx-s1-6056284/explosion-school-eastern-afghanistan",
-      "firstSeen": "2026-11-28T15:33:57.400Z",
       "top": false,
       "bestRank": null
     },
@@ -696,16 +784,6 @@
       "firstSeen": "2026-11-28T00:45:43.585Z",
       "top": false,
       "bestRank": null
-    },
-    {
-      "headline": "Christopher Luxon favoured for second term as New Zealand Prime Minister",
-      "date": "2026-11-27",
-      "bucket": "Politics",
-      "summary": "Reported by AP News.",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNaUYyNjdXYjlOWm12Ukd3XzJLSUQwM1JtSlV3REh2bmIyWHdzelNCajRoNU4zYllONWRVLXRZY0pDVm16MVNtdWZzTlFmS0xMUHpzVFRIQnlVR2J1TlY2WE1zZVNZVmczeDA0cG50Y0VlSUk0SE1XRnBkOHgxU2hBdlJFMkpZdzZDWDFyUEo0alJ3QQ?oc=5",
-      "top": true,
-      "bestRank": 1,
-      "firstSeen": "2026-11-27T06:41:15.666Z"
     },
     {
       "headline": "Canada's top court largely upholds Quebec ban on religious symbols for public servants",
@@ -848,6 +926,16 @@
       "firstSeen": "2026-11-28T03:39:51.168Z"
     },
     {
+      "headline": "Puma Shen Emerges as DPP Star Despite Defeat in Taipei Election",
+      "date": "2026-11-27",
+      "bucket": "Politics",
+      "summary": "Reported by The Guardian.",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdmpMbTBibDY1WlNqR0Y0Y0hwVWczVDdHWVl4YU9WTTBUMDRTNHVXLUdHTWJLcEdveW8yNm5nZmMwSVhjMkdaX2V5U1NVc3NjMXduRzA3V0txbjlmWjFhcktSTG9KUldVb0tuX0IxdWlpQVhra01LQWIzSGVqS3B1S1VvSEIwa2gyM1pQYjF4VElDMjNLa21SOFpFbkFxRTV2cWV3T3VR?oc=5",
+      "top": true,
+      "bestRank": 5,
+      "firstSeen": "2026-11-28T15:33:57.400Z"
+    },
+    {
       "headline": "Trump backs Iraqi leader's efforts to assert more state authority",
       "date": "2026-11-27",
       "bucket": "World",
@@ -906,16 +994,6 @@
       "firstSeen": "2026-11-24T06:45:34.218Z",
       "top": true,
       "bestRank": 11
-    },
-    {
-      "headline": "Puma Shen Emerges as DPP Star Despite Defeat in Taipei Election",
-      "date": "2026-11-27",
-      "bucket": "Politics",
-      "summary": "Reported by The Guardian.",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdmpMbTBibDY1WlNqR0Y0Y0hwVWczVDdHWVl4YU9WTTBUMDRTNHVXLUdHTWJLcEdveW8yNm5nZmMwSVhjMkdaX2V5U1NVc3NjMXduRzA3V0txbjlmWjFhcktSTG9KUldVb0tuX0IxdWlpQVhra01LQWIzSGVqS3B1S1VvSEIwa2gyM1pQYjF4VElDMjNLa21SOFpFbkFxRTV2cWV3T3VR?oc=5",
-      "top": true,
-      "bestRank": 11,
-      "firstSeen": "2026-11-28T15:33:57.400Z"
     },
     {
       "headline": "St-Pierre Plamondon slams Manitoba premier's description of Bill 21 as 'legislative racism'",
@@ -1138,6 +1216,16 @@
       "firstSeen": "2026-11-28T12:37:52.999Z"
     },
     {
+      "headline": "U.S. Strikes Vessel Attempting Blockade Run Near Iran",
+      "date": "2026-11-27",
+      "bucket": "World",
+      "summary": "Reported by Reuters.",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbzhtZElCdnJJN0hCYkdsQ1lTWHc5UDRtNGE4cF9sWE14dlpacmk2blU5cXJMTHp0MGNaMElaQzdSem91dXNpNVRtd1k4ekZza09jVEpubTh3cjlpbE9CNWdMSU1seV9vNDFEeGQ1aDZBY1J1R0JoNVdlcjJaQnlWcU5Ib3ZISHVmNHA4eklQclI2WDIzR0VtNVp0NEJjaDZfcTlKNHRNbW54bGF2TExrR1NaSFJvLUxRcnc?oc=5",
+      "top": true,
+      "bestRank": 24,
+      "firstSeen": "2026-11-28T21:33:58.516Z"
+    },
+    {
       "headline": "Italy's former police chief rejected mafia inquiry allegations before death",
       "date": "2026-11-27",
       "bucket": "World",
@@ -1208,14 +1296,14 @@
       "bestRank": 27
     },
     {
-      "headline": "U.S. Strikes Vessel Attempting Blockade Run Near Iran",
+      "headline": "‘Thin-skinned’ Trump’s history of feuds shows how he reacts to insults",
       "date": "2026-11-27",
       "bucket": "World",
-      "summary": "Reported by Reuters.",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbzhtZElCdnJJN0hCYkdsQ1lTWHc5UDRtNGE4cF9sWE14dlpacmk2blU5cXJMTHp0MGNaMElaQzdSem91dXNpNVRtd1k4ekZza09jVEpubTh3cjlpbE9CNWdMSU1seV9vNDFEeGQ1aDZBY1J1R0JoNVdlcjJaQnlWcU5Ib3ZISHVmNHA4eklQclI2WDIzR0VtNVp0NEJjaDZfcTlKNHRNbW54bGF2TExrR1NaSFJvLUxRcnc?oc=5",
+      "summary": "Reported by The Independent.",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOb0laTGpMT0E5ZlNNb3FaTzA0dlQ5WThYVVBSOFo1MWhPblF1b1F4SmR0OGtmS2hSbVJoN3MwempMeUlOelRZRlIzcktpaVozenVOM21sRmJHbU1MYlhlQjU5TFJGWnBxRWxIalhKTmZQcE9fM2Y0LXRXOTdPQkRxeUY3Zm94ZWF0aDNOaDlBVi1JYUhtSlZOZnBzd2JuNlBxRjRJdS01Ui1TNnlIa29YalpFampuR3hzc0pyZFBhM1ctelU3YjdYS0hBb3NJQQ?oc=5",
       "top": true,
-      "bestRank": 27,
-      "firstSeen": "2026-11-28T21:33:58.516Z"
+      "bestRank": 28,
+      "firstSeen": "2026-11-29T06:42:19.876Z"
     },
     {
       "headline": "Pentagon committed $81 million to Guantanamo migrant mission that held just 849 people",
@@ -1278,6 +1366,16 @@
       "firstSeen": "2026-11-28T06:42:03.833Z"
     },
     {
+      "headline": "Democrats vow to restrain Trump’s foreign policy, but foresee limits",
+      "date": "2026-11-27",
+      "bucket": "World",
+      "summary": "Reported by The Washington Post.",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQS2pPOGI3eGpsamlSRzVfcUtiZWh2LUJqSWp1WVdyNmVfRzYwMWhKcXFaeUlQSEppUGNmOEMyOWJJRHQ3ZDY5Q0x4WnBnUHY2UWVCN0JwNHA5TVZPLXhSckhVQVh6cXhLcXJiSlZnQVc0VXRsWUVhTEw2dW5qdmd4Q3kyUHY1dlRCQjFZNHpySEtJZXJKRFZibEhxbnF5RmZJbTBCeW1KbXZqblhfTmQzN01fZ0NmdVZHMC1OWg?oc=5",
+      "top": true,
+      "bestRank": 32,
+      "firstSeen": "2026-11-28T18:38:28.970Z"
+    },
+    {
       "headline": "Russia Prioritizing Nuclear Weapons Infrastructure as NATO Tensions Spike",
       "date": "2026-11-27",
       "bucket": "World",
@@ -1328,6 +1426,16 @@
       "firstSeen": "2026-11-29T03:37:08.784Z"
     },
     {
+      "headline": "General Staff confirms strike on Tula factory producing fuel for Iskander missiles",
+      "date": "2026-11-27",
+      "bucket": "World",
+      "summary": "Reported by The Kyiv Independent.",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNV2xOLTBrY2RGTDJZRjBfVWlIemJMQmh5SzRKWkhIdXkyeEVRbUc0R1RWR2FLek9rYjgwR2FPcUJ2Qjd2LXV6eDVRd19VUjVpT2xWTVc5S1RtUjNhWUo4OUtKSkZTcGlWTTJscTlWeDdQMDNyT1ZaRFlDcW1vVHBST0ZTZGt5a0ZiU1psZVN4ZVFTMlh4dm9ZRlRMbUc5WW5uZDk2RjdBMjNjakYxSF9felcyV25udkdtSlhvcmNuaGRLU3ZldHN3ZW1n?oc=5",
+      "top": true,
+      "bestRank": 34,
+      "firstSeen": "2026-11-29T06:42:19.876Z"
+    },
+    {
       "headline": "'We are not living in a bubble' — Ukrainian Olympian challenges IOC over Russia's sporting return",
       "date": "2026-11-27",
       "bucket": "World",
@@ -1336,16 +1444,6 @@
       "top": true,
       "bestRank": 35,
       "firstSeen": "2026-11-28T12:37:52.999Z"
-    },
-    {
-      "headline": "Democrats vow to restrain Trump’s foreign policy, but foresee limits",
-      "date": "2026-11-27",
-      "bucket": "World",
-      "summary": "Reported by The Washington Post.",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQS2pPOGI3eGpsamlSRzVfcUtiZWh2LUJqSWp1WVdyNmVfRzYwMWhKcXFaeUlQSEppUGNmOEMyOWJJRHQ3ZDY5Q0x4WnBnUHY2UWVCN0JwNHA5TVZPLXhSckhVQVh6cXhLcXJiSlZnQVc0VXRsWUVhTEw2dW5qdmd4Q3kyUHY1dlRCQjFZNHpySEtJZXJKRFZibEhxbnF5RmZJbTBCeW1KbXZqblhfTmQzN01fZ0NmdVZHMC1OWg?oc=5",
-      "top": true,
-      "bestRank": 35,
-      "firstSeen": "2026-11-28T18:38:28.970Z"
     },
     {
       "headline": "Female police officers advised to dress modestly and consider cultural sensitivities around Muslim men; Nigel Farage and Chris Philp accuse police chiefs of promoting two-tier policing",
@@ -1366,6 +1464,16 @@
       "top": true,
       "bestRank": 36,
       "firstSeen": "2026-11-28T09:34:13.033Z"
+    },
+    {
+      "headline": "Bulgaria holding EU's 22nd Russia sanctions package hostage in bid to extract concessions",
+      "date": "2026-11-27",
+      "bucket": "World",
+      "summary": "Reported by The Kyiv Independent.",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRnlCU2lZWjJWYW1mSk91dHFObkFhX1FpekQzVkJHakRhVm5pamlJR2R1WlR0T2FsSEtFZXBNLW1hbWxlYU9SSy1NbG5WWHpESDF6MkhtUUdfdm95bWhNekIxU2hNSGZxSEZzZmRWV1VaZnpUaC0yZUQ3SFQtSnBnUXBiczUyS1Q0OGdZU3hEYlpoaWNhV2wzZWRPbmE1ODZWREhyLVZEUHVYWEx3azRoZm9RLUx0eGN6?oc=5",
+      "top": true,
+      "bestRank": 36,
+      "firstSeen": "2026-11-29T06:42:19.876Z"
     },
     {
       "headline": "Ukraine cajoles allies to keep Putin’s athletes out",
@@ -13464,16 +13572,6 @@
       "firstSeen": "2026-11-14T18:39:42.143Z"
     },
     {
-      "headline": "Netanyahu urges talks ‘without preconditions’ on unity government; Eisenkot rejects PM’s ‘spin’",
-      "date": "2026-11-14",
-      "bucket": "World",
-      "summary": "Reported by The Times of Israel.",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOalk5X0pscG9RYW5lUWJuTFdKTF9BaV9CMi15MGV1LS05YnZUaWFsVE9CLWNxMnpqZ1NHbG9VWk1vai1rV0xsU2xwVlVLZTdqOHR3NTN2cHhLRXVXTVk5U01FeGJhRGppQ2d0VWNXdm1vLWw3MHZuTXVGS0N0OEp1eE9zRXRobTJjblh4c205T0tCNmlvZGRYNEc0RXRSU1B3RUVsVWpiVFRwcmlvQThLVzNR0gG3AUFVX3lxTE9Bb29jYV9MdVpkV3JhUE42WnU4bi1wTmlCcjRmMUtsS3VvbFdWbGhaMTZwUjlzVHVCVnU1dzdEZkMxYkh4MUFNUXRxcUt6bjhvX04xMERMallQWVZ2R29ETm8zTmFyQVpZb2hhY1QzZG5ud3BlTGdWTG03U3FDek9FLXhlTVRVaUlrMUY1dDlaVDRMV253TnQzQmlwLVVuLWVZLVRWTGxTMmZ1MFZna3M1QmlITXNjaw?oc=5",
-      "top": true,
-      "bestRank": 3,
-      "firstSeen": "2026-11-15T03:36:59.248Z"
-    },
-    {
       "headline": "Europeans decide on thorny question of who will speak for bloc in Ukraine talks",
       "date": "2026-11-14",
       "bucket": "World",
@@ -14975,7 +15073,7 @@
       "bucket": "Conflict",
       "summary": "NPR's A Martinez asks Ukraine's former Foreign Minister Dmytro Kuleba for his proposals to close gaps in talks between Russia, Ukraine and Europe.",
       "url": "https://www.npr.org/2026/11/12/nx-s1-6037759/ukraines-ex-foreign-minister-kuleba-on-prospects-for-peace-in-russia-ukraine-war",
-      "firstSeen": "2026-11-28T21:33:58.516Z",
+      "firstSeen": "2026-11-29T03:37:08.784Z",
       "top": true,
       "bestRank": 1
     },
