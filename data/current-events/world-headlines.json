@@ -1,11 +1,11 @@
 {
   "source": "Google News World",
-  "generatedAt": "2026-11-30T12:42:53.191Z",
+  "generatedAt": "2026-11-30T15:35:08.326Z",
   "retentionDays": 21,
   "windowStart": "2026-11-09",
   "windowEnd": "2026-11-30",
   "snapshotIntervalHours": 3,
-  "count": 2048,
+  "count": 2061,
   "items": [
     {
       "headline": "Right-Wing Bloc Wins Spanish Election, Defeating Sánchez",
@@ -38,14 +38,24 @@
       "firstSeen": "2026-11-30T09:40:30.940Z"
     },
     {
-      "headline": "Spanish Prime Minister Sánchez resigns as leader of the Socialist Party after election loss",
+      "headline": "Spain's right wing heads for power as Sánchez resigns as Socialist Party leader",
       "date": "2026-11-30",
-      "bucket": "Politics",
+      "bucket": "World",
+      "summary": "Alberto Núñez Feijóo's People's Party can command a majority in Spain if it works with the anti-immigration Vox.",
+      "url": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss",
+      "firstSeen": "2026-11-30T12:42:53.191Z",
+      "top": true,
+      "bestRank": 1
+    },
+    {
+      "headline": "Vox Party Gains as Spain Swings Right, Sending Shocks Through Europe",
+      "date": "2026-11-30",
+      "bucket": "World",
       "summary": "Reported by AP News.",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSFRSempXeV9KVENsMDl0NUR0WkxYVktXbjVOaWk1RGthWVhrM0RHT0lrM2RNdWgtcFpUR29FZ0R3ZnNZUHRwMWs3SnBOYV9lNGJVQTVJa0dtay1NQ2VSOXN4UjFmWTBTd3pLRjBtandoX0FaUVFxYzR5YlN2bnphcF9uWXBWZWF2d3JnVGRjd1o1ODVuWUFrcFQzenlfem5DQ2c?oc=5",
       "top": true,
       "bestRank": 1,
-      "firstSeen": "2026-11-30T12:42:53.191Z"
+      "firstSeen": "2026-11-30T15:35:08.326Z"
     },
     {
       "headline": "What you need to know about Rodrigo Duterte’s historic ICC trial",
@@ -66,6 +76,16 @@
       "firstSeen": "2026-11-30T03:42:25.539Z",
       "top": true,
       "bestRank": 3
+    },
+    {
+      "headline": "US Media Faces Scrutiny Over World War Coverage",
+      "date": "2026-11-30",
+      "bucket": "Conflict",
+      "summary": "Reported by The New York Times.",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQW5MdWY4SEhiay1udzJuZUlQVW9PQlBmUE9tSGM2NWZDN1BsdHIyNmJqMUJGTXZHczlNbXNBU0dvMjRmXzJlTjlsRjAxcHpudnRzNzdlZ0tuXzVSd2tiS1kwaFdER2thYjg3Slc5YzVIOGk5bUJodUVMTHNoa3pWYldRYWxvRjBSLVBVOV9KWkFSMlZkQVE?oc=5",
+      "top": true,
+      "bestRank": 4,
+      "firstSeen": "2026-11-30T15:35:08.326Z"
     },
     {
       "headline": "Israel approves pilot entry of foreign forces into Gaza to disarm Hamas",
@@ -108,14 +128,44 @@
       "firstSeen": "2026-11-30T12:42:53.191Z"
     },
     {
+      "headline": "Russian tourist killed in South Africa hippo attack",
+      "date": "2026-11-30",
+      "bucket": "World",
+      "summary": "The woman's husband witnessed the attack but he was unharmed, an official tells the BBC.",
+      "url": "https://www.bbc.co.uk/news/articles/c6qj5wedydrzo?at_medium=RSS&at_campaign=rss",
+      "firstSeen": "2026-11-30T15:35:08.326Z",
+      "top": true,
+      "bestRank": 7
+    },
+    {
       "headline": "Estonia to shut border with Russia over alleged sabotage plot",
       "date": "2026-11-30",
       "bucket": "World",
       "summary": "Reported by France 24.",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTGZVd1pOZHdIUVM4T01TR3NZVW5oOGMtTGU1NlozVlN3RjJiODBOTEZub0pZZWdUUFdOcVB6WnI0ZUdTYXZXUXBNRzhqcW43VkVnUHFvQzF5dHR4bTZYb0p5T1VhQ2dnbV9PR3BMM19tcWFGa2k4OWJSbE9HS3dLLTJVSm5mMFRNYXYwbVBfc1Q?oc=5",
       "top": true,
-      "bestRank": 11,
+      "bestRank": 8,
       "firstSeen": "2026-11-30T12:42:53.191Z"
+    },
+    {
+      "headline": "Bessent vows US will keep severing Iran’s 'financial lifelines' as rial plunges to record low",
+      "date": "2026-11-30",
+      "bucket": "World",
+      "summary": "Reported by Fox Business.",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNaTNsQVpjT1ZGSkdLNURrODFPVWdpNWlwMV9mdEt0a2h4T25aa3gtaUNGNDJPUEd6TUQzVHh5OWQxOXdKWG9IejJYYmxTMWtLakJCbUVqX05yVjh1a0ZjTE45WkFRQlRtV09qbm9WNER2eUpDU3ROY2taTHoxaGVaVUF1Z2ZiekJ6Wlc0M1FPcnRJY0hYTEdYNm9MNjlud1RnYWlOcnJuWnozZzFPTjZ6aXFnaEltZTTSAbwBQVVfeXFMTmZuT2tDbWZ6S0ctVTRwMDZEaUJhX0VSLTRjMGI4UGxHdEx2cXFnM0ozSFAwczZrNDd0RXp6Zm44dHNWM1ZKQWZKZ0pTcVlRN2x5NXNtemFFMDVUN1daNFBleW5weTN1Um9icFVTOW5ySF9henIybks5b0k3VEpxWGV0QlJHQnhQSjJUbDBxa1BTZWVqNDlPc0NmTVBwUnVLRHFPVVVYa25YNWhHVXpGeFB6TEpsZFZ0eGU2ZnA?oc=5",
+      "top": true,
+      "bestRank": 9,
+      "firstSeen": "2026-11-30T15:35:08.326Z"
+    },
+    {
+      "headline": "International Criminal Court meets under cloud of US sanctions",
+      "date": "2026-11-30",
+      "bucket": "World",
+      "summary": "Reported by AP News.",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdjg5TnBEc1FrcXFTNG1ZX05Yc19RN3Z4OW04c2QtTENGNVFYWWh3Q1lGYVhpRFcxcllyVW1OUTBQdlJmeXQ1ZUEwdVRYRUpEODNnMXhoNzJCNS1jLWY3dDhDU0FwaUZfV0pETlVPNkZLalF1TDZQb0t0elA2YUJrWGdzU1YxeW5RWlpPbktYaTZ3Yl9tajkzTlYwUTA0WE5w?oc=5",
+      "top": true,
+      "bestRank": 11,
+      "firstSeen": "2026-11-30T15:35:08.326Z"
     },
     {
       "headline": "Iran’s Currency Weakens to Fresh Record as US Blockade Bites",
@@ -126,6 +176,16 @@
       "top": true,
       "bestRank": 12,
       "firstSeen": "2026-11-30T09:40:30.940Z"
+    },
+    {
+      "headline": "JPMorgan, Barclays Left Failed COP Eyeing ‘Significant’ Opportunities",
+      "date": "2026-11-30",
+      "bucket": "World",
+      "summary": "Reported by Bloomberg.com.",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVGp1RHA4aktFQ1psS3QtOXkxOGR0N3g3RmhmZS1teW5rcnR2RldQSmM4X3dtZ1J1TlFsYnFVMTRNU1VoUnFGQVNLY1FoMUpOY1h1bTVvZ0V1Uk5YZzdSTHVnZ09HR1RJeUJBZkFwRjlZRnpsQlFsWnY5V2VldlFYVjdmUzl1d3BFcXlIT1RBS01FdlJFaWdlYkxybWE0X2oxY08xYkppTDB5V0RMa0V3emJuM0ZSSVU2?oc=5",
+      "top": true,
+      "bestRank": 14,
+      "firstSeen": "2026-11-29T18:35:57.115Z"
     },
     {
       "headline": "'I'm not going back - I nearly lost my life': Survivors tell of deadly Canary Islands crossings",
@@ -168,6 +228,26 @@
       "firstSeen": "2026-11-30T06:56:29.185Z"
     },
     {
+      "headline": "Civilians reportedly killed in wave of covert UAE-US strikes in Somalia",
+      "date": "2026-11-30",
+      "bucket": "World",
+      "summary": "Reported by The Guardian.",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNUUZVcnlmLW1XLXJtV0VVQWRGbUhPbUM4WFVmVWJFQjJVckpYbVhQbGlUWkNteF9nOWI5eE13bFhwcUx5NGtyMjBtVWNmUlRaS0RGWE9VUXBaM0NYNW5YYWhHZFRsSF85NmR0NGw4Q0NMSnhDLTRSVXdtdWQxa0tZV25neldHZjk3YjJRbGc1S0ZRTUV3Z1BfWUgyZFRxZl8zbHNxWGQ1N3R0ZWtmRU85NUVEUkxZOWZzMk1QVWNXcE1uN08zNWJuenE1eURIM00?oc=5",
+      "top": true,
+      "bestRank": 28,
+      "firstSeen": "2026-11-30T15:35:08.326Z"
+    },
+    {
+      "headline": "‘No Gift for Putin’: Zelensky Rejects Ceding Ukrainian Land, Says Russia Does Not Want to End War",
+      "date": "2026-11-30",
+      "bucket": "Conflict",
+      "summary": "Reported by Kyiv Post.",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5BdlA0RW1qMGxGR1hyNWEtNzdpZHJSOTB1dDRWdGUwLVZuY2FrbnM5Rmo1S0RpVElfOEEyRUlScEVrbXZqMXBFTHQxRQ?oc=5",
+      "top": true,
+      "bestRank": 29,
+      "firstSeen": "2026-11-30T15:35:08.326Z"
+    },
+    {
       "headline": "The Strange Story of How Britain’s Greatest Living Explorer Disappeared",
       "date": "2026-11-30",
       "bucket": "World",
@@ -198,6 +278,16 @@
       "firstSeen": "2026-11-29T09:35:12.122Z"
     },
     {
+      "headline": "'There seemed to be no chance': Shackleton's 1914 Antarctic expedition that became 'an epic feat of survival'",
+      "date": "2026-11-30",
+      "bucket": "World",
+      "summary": "Reported by BBC.",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZmQ4M0xHcjlEN2wxX0FzUUZ3Q1RMVmVabnlURFgxV3o3U0F4VXVOeVJCb3N4ZGtDc3FoZ1FvNWhpUGhoYmtlbW51X3JvQkxIakxHUGRuVnJydnhyWDRlN3pyMFZteVM5VkhEaHJmQTBRVjkyV0JtaEhQcVZxUXNqTVlLdGY0VThzUFBVM2w3WU1IUTBQWndSb29kY2hYZktrTHpmYWs2OWhVZmdiRmpUbDloWDJHLVgyWFI0?oc=5",
+      "top": true,
+      "bestRank": 37,
+      "firstSeen": "2026-11-30T15:35:08.326Z"
+    },
+    {
       "headline": "Watch: Questions remain as People's Party claims victory in Spain's election",
       "date": "2026-11-30",
       "bucket": "Politics",
@@ -206,12 +296,48 @@
       "firstSeen": "2026-11-30T03:42:25.539Z"
     },
     {
+      "headline": "Blaze at Hong Kong warehouse triggers probe and inspections",
+      "date": "2026-11-30",
+      "bucket": "World",
+      "summary": "The blaze occured just days after the first anniversary of the Wang Fuk Court fire which killed 168 people.",
+      "url": "https://www.bbc.co.uk/news/articles/cwe9kdn0g3mro?at_medium=RSS&at_campaign=rss",
+      "firstSeen": "2026-11-30T09:40:30.940Z",
+      "top": false,
+      "bestRank": null
+    },
+    {
+      "headline": "Pregnant inmate who took police vehicle recaptured in New Mexico",
+      "date": "2026-11-30",
+      "bucket": "World",
+      "summary": "Rebecca Taylor made her escape last week while being taken back to prison from a prenatal appointment.",
+      "url": "https://www.bbc.co.uk/news/articles/c6wy9prq22jgo?at_medium=RSS&at_campaign=rss",
+      "firstSeen": "2026-11-30T15:35:08.326Z"
+    },
+    {
+      "headline": "Ghana limits bank withdrawals over cyber-attack targeting financial system",
+      "date": "2026-11-30",
+      "bucket": "World",
+      "summary": "The move follows days of disruption to digital payments through banks and payment platforms.",
+      "url": "https://www.bbc.co.uk/news/articles/ckj05e7gzq6go?at_medium=RSS&at_campaign=rss",
+      "firstSeen": "2026-11-30T15:35:08.326Z"
+    },
+    {
+      "headline": "Ukraine curbing of news reports on Russian strikes criticised by press freedom group",
+      "date": "2026-11-30",
+      "bucket": "World",
+      "summary": "Banning reports about the impact of attacks on critical infrastructure was unlikely to be effective, critics say.",
+      "url": "https://www.bbc.co.uk/news/articles/cmdx1rn4yypro?at_medium=RSS&at_campaign=rss",
+      "firstSeen": "2026-11-30T15:35:08.326Z"
+    },
+    {
       "headline": "Modi revives bill to dramatically redraw India's political map",
       "date": "2026-11-30",
       "bucket": "Politics",
       "summary": "The government has tabled a revised bill to increase the number of seats in parliament and redraw India's electoral map.",
       "url": "https://www.bbc.co.uk/news/articles/c3y0xk5488v9o?at_medium=RSS&at_campaign=rss",
-      "firstSeen": "2026-11-30T12:42:53.191Z"
+      "firstSeen": "2026-11-30T12:42:53.191Z",
+      "top": false,
+      "bestRank": null
     },
     {
       "headline": "Powerful Alaska earthquake prompts brief tsunami warning",
@@ -219,7 +345,9 @@
       "bucket": "Disaster",
       "summary": "The Bering Sea quake triggered a warning for the Aleutian Islands chain, where several thousand people live.",
       "url": "https://www.bbc.co.uk/news/articles/cq39g7dxl293o?at_medium=RSS&at_campaign=rss",
-      "firstSeen": "2026-11-30T12:42:53.191Z"
+      "firstSeen": "2026-11-30T12:42:53.191Z",
+      "top": false,
+      "bestRank": null
     },
     {
       "headline": "Why Senegal's president is threatening to dissolve parliament",
@@ -227,7 +355,9 @@
       "bucket": "Politics",
       "summary": "Senegal's proposed $2.2bn IMF loan remains pending amid disputes over its budget and debt plans",
       "url": "https://www.bbc.co.uk/news/articles/ckge3rzjv0wvo?at_medium=RSS&at_campaign=rss",
-      "firstSeen": "2026-11-30T12:42:53.191Z"
+      "firstSeen": "2026-11-30T12:42:53.191Z",
+      "top": false,
+      "bestRank": null
     },
     {
       "headline": "Can Duterte's 'drug war' trial restore faith in international justice?",
@@ -235,7 +365,9 @@
       "bucket": "Conflict",
       "summary": "Former Philippine President Rodrigo Duterte's trial at the International Criminal Court begins Monday. He is accused of crimes against humanity in connection with his years-long war on drugs.",
       "url": "https://www.npr.org/2026/11/30/nx-s1-6051040/duterte-drug-war-trial-international-justice",
-      "firstSeen": "2026-11-30T12:42:53.191Z"
+      "firstSeen": "2026-11-30T12:42:53.191Z",
+      "top": false,
+      "bestRank": null
     },
     {
       "headline": "Brazil legend Neymar passes 500 career goals",
@@ -243,16 +375,6 @@
       "bucket": "World",
       "summary": "Neymar says \"500 goals for a winger or a midfielder is no easy feat\" after scoring twice in a 3-2 win for Santos.",
       "url": "https://www.bbc.co.uk/sport/football/articles/ckge35g3945yo?at_medium=RSS&at_campaign=rss",
-      "firstSeen": "2026-11-30T09:40:30.940Z",
-      "top": false,
-      "bestRank": null
-    },
-    {
-      "headline": "Blaze at Hong Kong warehouse triggers probe and inspections",
-      "date": "2026-11-30",
-      "bucket": "World",
-      "summary": "The blaze occured just days after the first anniversary of the Wang Fuk Court fire which killed 168 people.",
-      "url": "https://www.bbc.co.uk/news/articles/cwe9kdn0g3mro?at_medium=RSS&at_campaign=rss",
       "firstSeen": "2026-11-30T09:40:30.940Z",
       "top": false,
       "bestRank": null
@@ -448,6 +570,16 @@
       "firstSeen": "2026-11-29T15:36:22.587Z"
     },
     {
+      "headline": "Jared Kushner Property Deal Protests Turn Violent",
+      "date": "2026-11-29",
+      "bucket": "World",
+      "summary": "Reported by POLITICO.eu.",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZDJNTG5XSmFmOHZ4YzZwOUpCV0o3bmxicUhURnNTeF9LcWZSNVEtYkxvRWh6WkRrRVFtSUtFNjdWSjBpZHZMbm1tZ0lIaGx4c3ZjWTVqNnhzdXNHR0oxaEQtQzV6SFlJandfaEo0bEZyMDdmVUVsTlJEbEVqWEE2WXI3dklaN1RyUUluajdlNUJqbXFqQ2ZyMlFidjdPVElOUThjR3ZDU3lqQlQ5UDdfVV9RampKeVV6Zmc?oc=5",
+      "top": true,
+      "bestRank": 5,
+      "firstSeen": "2026-11-29T00:50:16.377Z"
+    },
+    {
       "headline": "Amid Russian strikes, Ukraine restricts reporting on their impact",
       "date": "2026-11-29",
       "bucket": "World",
@@ -478,11 +610,11 @@
       "bestRank": 6
     },
     {
-      "headline": "Pakistani astronaut returns to Earth after historic stay aboard China's Tiangong space station (video)",
+      "headline": "Pakistani astronaut returns to Earth after historic trip to China's space station",
       "date": "2026-11-29",
       "bucket": "World",
-      "summary": "Reported by Space.",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNRTVrdTJEVGJLT2RWcXBOMk9qdnVfMTBoNHpPX3Y5THhEX2VPdDdnRjdPdE5EUmYxaWFGSmU0N042Zk40YUE4OHFRWThtdnRWcDl0LUJpdGs4MW51NXpzSElvRE9IaEJ1YUE0SVR3VEhBekJsclgwWGU0eXRqUkQ5WVFUcDJwZ3hiMUYtT2V4NEVYNUp3TGJMSXN0Zi1tR3pXZTBHb3FGTHVnX3NsTDhzbzhPNkNHM2hvNENDNFRrRk9oalYtTUhhNHZFampOQUliMExVZ1E5WmdybGlK?oc=5",
+      "summary": "Reported by Reuters.",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQazdOTy1xdWJWZ0hZVkUtc21uZG1YOFhQMVVNZ3c1VVgyRDJrWXNEWXR3R3gzYS1fOGk1RDNfeDZoMng5ODNuWG9fM1FPLUZuYmV4TVdlNkhpci16R2JwREdEMmhDcy1ZSWk5aEpkWGZYWVNMaTUxMmVza0JTU01ZN3JQT0RxTXotZVlSZmNKbUYwMzgybVJYQjI1V0U3YWd1eGdTQnFxOTh3YnlzbWlzZE5oZUFGQ3hNNzhGYjRTYw?oc=5",
       "top": true,
       "bestRank": 6,
       "firstSeen": "2026-11-30T03:42:25.539Z"
@@ -608,10 +740,10 @@
       "firstSeen": "2026-11-29T18:35:57.115Z"
     },
     {
-      "headline": "Tens of Thousands Rally in Georgia as EU Accession Freeze Hits 2-Year Mark",
+      "headline": "Tens of thousands rally in Georgia to demand return to EU path",
       "date": "2026-11-29",
       "bucket": "World",
-      "summary": "Reported by Euronews.",
+      "summary": "Reported by Euronews.com.",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQzVZajRGOUl5WTVSM0FwalBJYThMaGlYeDUzdU5pVjVwVDlJU2VQYkk1WUlzMGZhWEUwMGtMeTVoOGliMkswdGNyRDV0ZnBqREpmOGdLcENjaUZ6aV8yZkFCMDZKU041aTFyN0VyVUhlcWxDOFRqTEQ4NDZOZzZmNld0eWEyRjhrN0JEMk4ycmg4UlZSODkwUGVvcUxFTVE?oc=5",
       "top": true,
       "bestRank": 13,
@@ -628,16 +760,6 @@
       "bestRank": 14
     },
     {
-      "headline": "JPMorgan, Barclays Left Failed COP Eyeing ‘Significant’ Opportunities",
-      "date": "2026-11-29",
-      "bucket": "World",
-      "summary": "Reported by The Guardian.",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcUdhaWgyOUFEc2pKTmFtMkpMM0lSVHdIVjNiX0VEVndnMDJlRHI5dWdkUTJXdHdpVDdRU1Rlbjc2TlRLUVFJZG1xZ1pXUGpCUkx2WWlDYW1QcXJTeUxhYk9FblhyV0QzUVJXQWhkNlNtZk0wRnI3Nk5BaEs3ZEkyMDN4RTRKRnJNdExmelBBZUZXbmhpYjd3X0FiWHphVHFXdnFhMDZn?oc=5",
-      "top": true,
-      "bestRank": 14,
-      "firstSeen": "2026-11-29T18:35:57.115Z"
-    },
-    {
       "headline": "Pope Leo to young people: Help the Church recognize new forms of loneliness",
       "date": "2026-11-29",
       "bucket": "World",
@@ -646,6 +768,16 @@
       "top": true,
       "bestRank": 14,
       "firstSeen": "2026-11-30T09:40:30.940Z"
+    },
+    {
+      "headline": "Australia’s Labor suffers landslide defeat in Victoria state election",
+      "date": "2026-11-29",
+      "bucket": "Politics",
+      "summary": "Reported by Al Jazeera.",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNaFU2NVlDQ29JcUpHLUxrYzl4azVLdTdfekI1c0FydFpES25XYjAyTWkwSmY2TGtIS3JOMWdVbk4zYkhBUHJQRVEwYnZEWE00SURvbVlsQVRkTWhtNVVFQV9JRl8tZEVXNWtBbF9VS3ZaMFVHWWVTSFBOb0ZUUENnblQ0NEFmaVdUVG1RR19ybGpaeUlCTkNrWUdieTM2YlB4S3Fqb01ad2VWSzdKWmNB0gG0AUFVX3lxTE9hRFYyQkUzek56bFJRMGVhVU95c2p3TWlyWnBid3B4SjdSYmtGSU8tUWl4dWxlXzBCWjFZTlpoTkszUlB2N0J4aHZYVUhQcFEyb1ZnVVZzRHhvSEJyTEpIMm9FbThCQ195YmRYT0ZQd3ZQUlJEd01KMkFwR3hMNmVNYWQ2M0xMeXBjUzNkY0dlU1lZODZRZEhfVVdfOFFZTEYwaXNSM0F5Y3FiSGN5SVoyNmphVA?oc=5",
+      "top": true,
+      "bestRank": 14,
+      "firstSeen": "2026-11-30T15:35:08.326Z"
     },
     {
       "headline": "How a six-pack of beer landed an Alaska bush pilot before the Supreme Court",
@@ -676,6 +808,16 @@
       "top": true,
       "bestRank": 18,
       "firstSeen": "2026-11-29T18:35:57.115Z"
+    },
+    {
+      "headline": "Sweden’s Kristersson set for second term as PM with centrist, far-right backing",
+      "date": "2026-11-29",
+      "bucket": "World",
+      "summary": "Reported by POLITICO.eu.",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTDVacTgzVHduczJvQk5TNlJRRmNOM25qLVF6eXNVbU10enpvalY1bE14alV0dkpJRUt2eThuNV9LUzROVnl2Vm83djF2NEFkdmxLVWhwTnFNQ09JZGFRTTNGdkFCOUdHMm9YV1lQcDhpLW1ZSDkycmYxd0tiYmlTMGtCTHZhRzVmRXdqZGlnU1BteHdTVU00NFpUcGw2LWE5Zm45a1Zndw?oc=5",
+      "top": true,
+      "bestRank": 20,
+      "firstSeen": "2026-11-30T00:51:08.715Z"
     },
     {
       "headline": "Greece faces ‘most difficult’ migrant influx as 1,700 rescued or arrive near Crete",
@@ -716,16 +858,6 @@
       "top": true,
       "bestRank": 23,
       "firstSeen": "2026-11-29T21:33:20.698Z"
-    },
-    {
-      "headline": "Sweden’s Kristersson set for second term as PM with centrist, far-right backing",
-      "date": "2026-11-29",
-      "bucket": "World",
-      "summary": "Reported by POLITICO.eu.",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTDVacTgzVHduczJvQk5TNlJRRmNOM25qLVF6eXNVbU10enpvalY1bE14alV0dkpJRUt2eThuNV9LUzROVnl2Vm83djF2NEFkdmxLVWhwTnFNQ09JZGFRTTNGdkFCOUdHMm9YV1lQcDhpLW1ZSDkycmYxd0tiYmlTMGtCTHZhRzVmRXdqZGlnU1BteHdTVU00NFpUcGw2LWE5Zm45a1Zndw?oc=5",
-      "top": true,
-      "bestRank": 23,
-      "firstSeen": "2026-11-30T00:51:08.715Z"
     },
     {
       "headline": "Police shoot Albanian MP with rubber bullet during anti-government protest",
@@ -826,6 +958,16 @@
       "top": true,
       "bestRank": 34,
       "firstSeen": "2026-11-29T09:35:12.122Z"
+    },
+    {
+      "headline": "Czech President Calls Defense Minister’s Actions ‘Destructive’",
+      "date": "2026-11-29",
+      "bucket": "World",
+      "summary": "Reported by Bloomberg.com.",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQektOaFVPRmZkcTdrWXY3Z0VqMks3WXc4LWpTNVlGLWdsUEI1WTFhX1Z6RlZfU1dsTU5TWVI4eXhBVC0zSHNYSWJ4UUZPQ012WFI4SFhmX0lzVlhzYkJJMHpkYVRXeTBwSFlMU2tNdXc5TUFnV1pzRnVmWEZsRFZuUVBFTGZnWFM1RGtyaFl2RjJfUzlOSXJFT3l5VUtYS1U4UXpVcy0wTzFOakpRSDIycQ?oc=5",
+      "top": true,
+      "bestRank": 34,
+      "firstSeen": "2026-11-30T15:35:08.326Z"
     },
     {
       "headline": "Civil Service Pensions Taskforce update #21",
@@ -1026,6 +1168,36 @@
       "bestRank": null
     },
     {
+      "headline": "Harry Styles fan injured after falling from balcony at concert",
+      "date": "2026-11-29",
+      "bucket": "World",
+      "summary": "Audience members watched on in horror as the woman lost her balance while posing for a photo after the show in Melbourne.",
+      "url": "https://www.bbc.co.uk/news/articles/c6174pld80rko?at_medium=RSS&at_campaign=rss",
+      "firstSeen": "2026-11-29T21:33:20.698Z",
+      "top": false,
+      "bestRank": null
+    },
+    {
+      "headline": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
+      "date": "2026-11-29",
+      "bucket": "World",
+      "summary": "The attack comes as Saudi-led coalition forces say they targeted the Yemeni port of Ras Isa, controlled by the Houthis.",
+      "url": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss",
+      "firstSeen": "2026-11-29T21:33:20.698Z",
+      "top": false,
+      "bestRank": null
+    },
+    {
+      "headline": "Israeli leadership rivals discuss differences but no more talks planned, reports say",
+      "date": "2026-11-29",
+      "bucket": "World",
+      "summary": "Caretaker PM Benjamin Netanyahu and opposition leader Gadi Eisenkot had sought to bridge the \"substantial differences\" between them.",
+      "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
+      "firstSeen": "2026-11-29T06:42:19.876Z",
+      "top": false,
+      "bestRank": null
+    },
+    {
       "headline": "Los Angeles hit by magnitude 5.0 earthquake and multiple aftershocks",
       "date": "2026-11-29",
       "bucket": "Disaster",
@@ -1076,26 +1248,6 @@
       "bestRank": null
     },
     {
-      "headline": "Harry Styles fan injured after falling from balcony at concert",
-      "date": "2026-11-29",
-      "bucket": "World",
-      "summary": "Audience members watched on in horror as the woman lost her balance while posing for a photo after the show in Melbourne.",
-      "url": "https://www.bbc.co.uk/news/articles/c6174pld80rko?at_medium=RSS&at_campaign=rss",
-      "firstSeen": "2026-11-29T21:33:20.698Z",
-      "top": false,
-      "bestRank": null
-    },
-    {
-      "headline": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
-      "date": "2026-11-29",
-      "bucket": "World",
-      "summary": "The attack comes as Saudi-led coalition forces say they targeted the Yemeni port of Ras Isa, controlled by the Houthis.",
-      "url": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss",
-      "firstSeen": "2026-11-29T21:33:20.698Z",
-      "top": false,
-      "bestRank": null
-    },
-    {
       "headline": "Spaniards vote in contentious election that could see far-right gains",
       "date": "2026-11-29",
       "bucket": "Politics",
@@ -1112,16 +1264,6 @@
       "summary": "Millions of Spaniards are heading to the polls in an election that could see the far-right return to power.",
       "url": "https://www.bbc.co.uk/news/videos/cke8905v712no?at_medium=RSS&at_campaign=rss",
       "firstSeen": "2026-11-29T12:38:23.448Z",
-      "top": false,
-      "bestRank": null
-    },
-    {
-      "headline": "Israeli leadership rivals discuss differences but no more talks planned, reports say",
-      "date": "2026-11-29",
-      "bucket": "World",
-      "summary": "Caretaker PM Benjamin Netanyahu and opposition leader Gadi Eisenkot had sought to bridge the \"substantial differences\" between them.",
-      "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
-      "firstSeen": "2026-11-29T06:42:19.876Z",
       "top": false,
       "bestRank": null
     },
@@ -1354,16 +1496,6 @@
       "top": true,
       "bestRank": 5,
       "firstSeen": "2026-11-28T21:33:58.516Z"
-    },
-    {
-      "headline": "Jared Kushner Property Deal Protests Turn Violent",
-      "date": "2026-11-28",
-      "bucket": "World",
-      "summary": "Reported by Al Jazeera.",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTFVnVDFPZjM1V3AxZVg0dENfQU1YeDJtOS1ZT3luTFZmY0pNRGxvUEY1UFZHSGpCVG44NUVRRklFU25ITTBMY29aamo1QXk2Ulp4Y3ktelpMdVY3ZTVxaEo4LU9tMWdudUhfUmxhek8zMHRwY1RrcDdEYVVCOGNnYVBtRENIUnhYdF9LV2hZRmhrRFdFTUNoOXhYTGptaVRUR3BmZHc2NDctZ3ltMEpkSi1oaVJDUdIBuwFBVV95cUxNLTF4TW9BRjg2VnRQS3J4WHBTN2trNXU3SEw0bktuY2RNOWJZVGE4ME54S3FCZ2tFaDRwV1NHUHIyai1qZVpuOGx3amJIcWxlQ1FXWjQ2anp2bjYyemRMbk9vZTh2X0F5YnpmQTFydVVqNUkxbzQ1Vm9BazV6UXFMRDktVVhHbGFYbHJsWHpLb3VZVHVmc2UxeDdveTVCeURhMEIxOFhqVGYwd2ozbkJQMUtFc0E4M3VzVFBR?oc=5",
-      "top": true,
-      "bestRank": 5,
-      "firstSeen": "2026-11-29T00:50:16.377Z"
     },
     {
       "headline": "At least 10 reported killed across Ukraine as Russia downs near-record number of drones",
