@@ -1,17 +1,408 @@
 {
   "section": "sports",
   "source": "ESPN",
-  "generatedAt": "2026-11-29T21:21:19.118Z",
-  "windowStart": "2026-11-08",
-  "windowEnd": "2026-11-29",
+  "generatedAt": "2026-11-30T00:45:25.537Z",
+  "windowStart": "2026-11-09",
+  "windowEnd": "2026-11-30",
   "items": [
     {
-      "headline": "Bengals WR Tee Higgins inactive against Saints due to hamstring injury",
+      "headline": "Damn the record. Damn the chaos. Panthers coach Dave Canales isn't wavering",
+      "date": "2026-11-30",
+      "sport": "NFL",
+      "summary": "Ahead of the \"Monday Night Football\" game in Tampa, players and coaches tell ESPN how Carolina's coach has kept the team afloat.",
+      "url": "https://www.espn.com/nfl/story/_/id/50603706/carolina-panthers-dave-canales-coach-2026-doesnt-waver"
+    },
+    {
+      "headline": "Week 12 winners and losers: Taylor, Robinson deliver while Chase, Allen struggle",
+      "date": "2026-11-30",
+      "sport": "NFL",
+      "summary": "Jahmyr Gibbs, DeVonta Smith and Jonathan Taylor put fantasy teams on their backs in Week 12, while Ja'Marr Chase, Josh Allen and Derrick Henry disappointed.",
+      "url": "https://www.espn.com/fantasy/football/story/_/page/FFSundayHighLows-50636092/nfl-week-12-fantasy-football-winners-losers-injuries-rankings-more"
+    },
+    {
+      "headline": "Bailey hurts knee after setting Jets rookie sack record but optimistic on injury",
+      "date": "2026-11-30",
+      "sport": "NFL",
+      "summary": "The Jets' David Bailey set the franchise record for most sacks in a season by a rookie but later left the game with a knee injury.",
+      "url": "https://www.espn.com/nfl/story/_/id/50639481/david-bailey-hurts-knee-setting-jets-rookie-sack-record"
+    },
+    {
+      "headline": "Commanders shake off slow start, force 6 turnovers in 27-17 win over Cardinals",
+      "date": "2026-11-30",
+      "sport": "NFL",
+      "summary": "— Jacory Croskey-Merritt ran for two touchdowns, Washington took advantage of six turnovers by Arizona and the Commanders overcame a slow start for a 27-17 win on Sunday over the Cardinals, who lost a franchise-record 12th straight home game.",
+      "url": "http://www.espn.com/nfl/recap?gameId=401873092",
+      "top": true
+    },
+    {
+      "headline": "Keyonte George scores 33 points to help the struggling Jazz beat the Suns",
+      "date": "2026-11-30",
+      "sport": "NBA",
+      "summary": "— Keyonte George scored 33 points and the Utah Jazz beat the Phoenix Suns 112-105 on Sunday to end a four-game losing streak and improve to 4-17.",
+      "url": "http://www.espn.com/nba/recap?gameId=401910053",
+      "top": true
+    },
+    {
+      "headline": "Week 12 NFL highlights: Best plays, moments, touchdowns, more",
+      "date": "2026-11-30",
+      "sport": "NFL",
+      "summary": "Check here for all of the top moments, TDs and analysis from Sunday's games.",
+      "url": "https://www.espn.com/nfl/story/_/id/50633042/week-12-highlights-sunday-best-plays-touchdowns-2026",
+      "top": true
+    },
+    {
+      "headline": "Jaguars lose three more key players in win over Titans",
+      "date": "2026-11-30",
+      "sport": "NFL",
+      "summary": "Left tackle Walker Little, tight end Brenton Strange and cornerback Jarrian Jones went down Sunday against the Titans, adding to the Jaguars' growing list.",
+      "url": "https://www.espn.com/nfl/story/_/id/50639379/jaguars-lose-three-more-key-players-win-titans"
+    },
+    {
+      "headline": "Vikings' Kirk Cousins: Didn't play well enough vs. Falcons to deserve ovation",
+      "date": "2026-11-30",
+      "sport": "NFL",
+      "summary": "U.S. Bank Stadium threw a celebration Sunday for Kirk Cousins in his first home game since returning to the Vikings three weeks ago. But the QB was the first to say he didn't play well enough against the Falcons to deserve the ovation from fans.",
+      "url": "https://www.espn.com/nfl/story/_/id/50639412/vikings-fans-celebrate-kirk-cousins-return-qb-says-got-earn-right-get-applause"
+    },
+    {
+      "headline": "NFL Week 12 arrivals: Fernando Mendoza leads arrivals on his primetime debut",
+      "date": "2026-11-30",
+      "sport": "NFL",
+      "summary": "NFL stars continue to turn game-day arrivals into their own weekly fashion showcase.",
+      "url": "https://www.espn.com/nfl/story/_/id/50588078/nfl-week-12-fashionable-arrivals",
+      "top": true
+    },
+    {
+      "headline": "No. 10 UCLA beats Penn 67-56 as Sienna Betts scores a career-high 18",
+      "date": "2026-11-30",
+      "sport": "Women's college basketball",
+      "summary": "— Sienna Betts scored a career-high 18 points and Donovyn Hunter added 17 points to lead No. 10 UCLA to a 67-56 win over Penn on Sunday.",
+      "url": "http://www.espn.com/ncw/recap?gameId=401918899",
+      "top": true
+    },
+    {
+      "headline": "Konieczny scores 31, FGCU defeats New Orleans 95-86",
+      "date": "2026-11-30",
+      "sport": "College basketball",
+      "summary": "— Chase Konieczny’s 31 points led FGCU over New Orleans 95-86 on Sunday.",
+      "url": "http://www.espn.com/ncb/recap?gameId=401922213",
+      "top": true
+    },
+    {
+      "headline": "Rhamondre Stevenson scores 4 TDs, Tommy DeVito shines as Patriots pound Chargers 35-10",
+      "date": "2026-11-30",
+      "sport": "NFL",
+      "summary": "Rhamondre Stevenson scores 4 TDs, Tommy DeVito shines as Patriots pound Chargers 35-10.",
+      "url": "http://www.espn.com/nfl/recap?gameId=401873093"
+    },
+    {
+      "headline": "Texans All-Pro DE Will Anderson ruled out after being poked in eye",
+      "date": "2026-11-30",
+      "sport": "NFL",
+      "summary": "Texans All-Pro defensive end Will Anderson Jr. was ruled out of Sunday's game against the Ravens after getting poked in the eye in the first quarter.",
+      "url": "https://www.espn.com/nfl/story/_/id/50636193/texans-all-pro-de-anderson-ruled-being-poked-eye"
+    },
+    {
+      "headline": "Who are the candidates and roster priorities after Cal moves on from Tosh Lupoi?",
+      "date": "2026-11-30",
+      "sport": "College football",
+      "summary": "Cal is moving on after just one season. It sets up another big reset for the Golden Bears.",
+      "url": "https://www.espn.com/college-football/story/_/id/50535167/cal-lupoi-candidates-roster",
+      "top": true
+    },
+    {
+      "headline": "Anthony Richardson makes most of starting nod, ignites Colts' offense in loss",
+      "date": "2026-11-30",
+      "sport": "NFL",
+      "summary": "In his first start of the season, quarterback Anthony Richardson Sr., a former first-round pick, gave the Colts their largest offensive spark in weeks, leading Indianapolis to a tie for its season high in points during a 34-30 loss to the New York Giants.",
+      "url": "https://www.espn.com/nfl/story/_/id/50639599/despite-loss-anthony-richardson-sr-ignites-colts-offense"
+    },
+    {
+      "headline": "Wilson’s 23 points lead South Florida over Saint Louis 87-84 at A10/American Showcase",
+      "date": "2026-11-30",
+      "sport": "College basketball",
+      "summary": "— Sonny Wilson had 23 points and eight assists in South Florida’s 87-84 win against Saint Louis on Sunday at the A10/American Showcase.",
+      "url": "http://www.espn.com/ncb/recap?gameId=401911255",
+      "top": true
+    },
+    {
+      "headline": "A sweet reunion: Falcons gift Kirk Cousins his favorite pound cake",
+      "date": "2026-11-30",
+      "sport": "NFL",
+      "summary": "Cousins' reunion with his former team came with a sweet surprise from the Falcons' equipment staff.",
+      "url": "https://www.espn.com/nfl/story/_/id/50638833/vikings-qb-kirk-cousins-falcons-gift-pound-cake"
+    },
+    {
+      "headline": "Miami star WR Malachi Toney to return for ACC title game vs. Wake Forest",
+      "date": "2026-11-30",
+      "sport": "College football",
+      "summary": "Miami star receiver Malachi Toney \"is a go\" for next week's ACC championship game against Wake Forest after missing the past four games because of an ankle sprain.",
+      "url": "https://www.espn.com/college-football/story/_/id/50638173/miami-star-wr-malachi-toney-return-acc-title-game",
+      "top": true
+    },
+    {
+      "headline": "Who are the candidates and roster priorities after Cincinnati fires Satterfield?",
+      "date": "2026-11-30",
+      "sport": "College football",
+      "summary": "After navigating a new Power 4 league, the Bearcats never broke through with Scott Satterfield, who is out after four years.",
+      "url": "https://www.espn.com/college-football/story/_/id/50513232/cincinnati-satterfield-candidates-roster",
+      "top": true
+    },
+    {
+      "headline": "James Madison secures 90-86 victory over William & Mary",
+      "date": "2026-11-30",
+      "sport": "College basketball",
+      "summary": "— Brandon Lee’s 29 points helped James Madison defeat William & Mary 90-86 on Sunday.",
+      "url": "http://www.espn.com/ncb/recap?gameId=401918456",
+      "top": true
+    },
+    {
+      "headline": "Behar’s 21 help Bryant take down Iona 83-72",
+      "date": "2026-11-30",
+      "sport": "College basketball",
+      "summary": "— Roi Behar had 21 points in Bryant’s 83-72 victory over Iona on Sunday.",
+      "url": "http://www.espn.com/ncb/recap?gameId=401921192",
+      "top": true
+    },
+    {
+      "headline": "Xavier Gipson's up-and-down NFL journey hits high with 2-TD game in Giants' win",
+      "date": "2026-11-30",
+      "sport": "NFL",
+      "summary": "Xavier Gipson had a 49-yard rushing score in the first half, then had a winning 67-yard punt return for a TD in the fourth quarter vs. Indy.",
+      "url": "https://www.espn.com/nfl/story/_/id/50638924/xavier-gipson-sparks-giants-two-td-game-vs-colts"
+    },
+    {
+      "headline": "Marion puts up 18 in East Tennessee State’s 81-77 win over Morehead State",
+      "date": "2026-11-30",
+      "sport": "College basketball",
+      "summary": "— Marqus Marion’s 18 points helped East Tennessee State defeat Morehead State 81-77 on Sunday.",
+      "url": "http://www.espn.com/ncb/recap?gameId=401920965"
+    },
+    {
+      "headline": "Collins has 21, American beats Hampton 78-61",
+      "date": "2026-11-30",
+      "sport": "College basketball",
+      "summary": "— Madden Collins scored 21 points as American beat Hampton 78-61 on Sunday.",
+      "url": "http://www.espn.com/ncb/recap?gameId=401912215"
+    },
+    {
+      "headline": "Titans' Cam Ward on record 24th loss in 1st two seasons: 'It's a stat'",
+      "date": "2026-11-30",
+      "sport": "NFL",
+      "summary": "Titans quarterback Cam Ward set an NFL record Sunday with his 24th loss in first two seasons.",
+      "url": "https://www.espn.com/nfl/story/_/id/50638960/titans-qb-ward-sets-nfl-record-24th-loss-2nd-season"
+    },
+    {
+      "headline": "Texans OT Blake Fisher inactive due to assault accusation in video",
+      "date": "2026-11-30",
+      "sport": "NFL",
+      "summary": "Texans offensive tackle Blake Fisher is inactive against the Baltimore Ravens after being accused of assaulting multiple women, sources told ESPN.",
+      "url": "https://www.espn.com/nfl/story/_/id/50634255/sources-texans-fisher-inactive-assault-accusation",
+      "top": true
+    },
+    {
+      "headline": "Grambling defeats Southern Miss 70-59",
+      "date": "2026-11-29",
+      "sport": "College basketball",
+      "summary": "— Dwayne Pierce scored 19 points as Grambling beat Southern Miss 70-59 on Sunday.",
+      "url": "http://www.espn.com/ncb/recap?gameId=401928390"
+    },
+    {
+      "headline": "Saints QB Tyler Shough 'sore' but feeling OK after injuring shoulder",
       "date": "2026-11-29",
       "sport": "NFL",
-      "summary": "Bengals wide receiver Tee Higgins is inactive for Sunday's game against the Saints because of a hamstring injury.",
-      "url": "https://www.espn.com/nfl/story/_/id/50633582/bengals-wr-tee-higgins-inactive-due-hamstring-injury",
+      "summary": "Saints QB Tyler Shough said he's \"pretty sore\" but generally feels OK after injuring his throwing shoulder early in the third quarter of Sunday's loss.",
+      "url": "https://www.espn.com/nfl/story/_/id/50638978/saints-shough-sore-feeling-ok-injuring-shoulder"
+    },
+    {
+      "headline": "JaVar Daniel scores 16 as Tarleton State beats Texas Southern 76-55",
+      "date": "2026-11-29",
+      "sport": "College basketball",
+      "summary": "— JaVar Daniel had 16 points in Tarleton State’s 76-55 win against Texas Southern on Sunday.",
+      "url": "http://www.espn.com/ncb/recap?gameId=401929368"
+    },
+    {
+      "headline": "Sources: Free agent Luis Arraez, Yankees agree to 3-year, $45M deal",
+      "date": "2026-11-29",
+      "sport": "MLB",
+      "summary": "Free agent infielder Luis Arraez and the New York Yankees agreed to a three-year, $45 million contract, sources told ESPN's Jeff Passan on Sunday.",
+      "url": "https://www.espn.com/mlb/story/_/id/50637818/sources-free-agent-luis-arraez-yankees-reach-deal",
       "top": true
+    },
+    {
+      "headline": "Doncic scores 38 and keys fourth-quarter burst as Lakers hold off Grizzlies 103-95",
+      "date": "2026-11-29",
+      "sport": "NBA",
+      "summary": "— Luka Doncic scored 38 points, including 10 in the closing minutes to turn away a Memphis rally as the Los Angeles Lakers defeated the Grizzlies 103-95 on Sunday.",
+      "url": "http://www.espn.com/nba/recap?gameId=401910051",
+      "top": true
+    },
+    {
+      "headline": "Butka scores 21, Boise State beats North Dakota State 93-77 at Snake River Invitational",
+      "date": "2026-11-29",
+      "sport": "College basketball",
+      "summary": "— Dovydas Butka had 21 points and 10 rebounds in Boise State’s 97-73 win over North Dakota State on Sunday at the Snake River Invitational.",
+      "url": "http://www.espn.com/ncb/recap?gameId=401925831"
+    },
+    {
+      "headline": "Trail Blazers' Ja Morant returns after missing month with hamstring strain",
+      "date": "2026-11-29",
+      "sport": "NBA",
+      "summary": "Trail Blazers guard Ja Morant returned to the court against the Pelicans Sunday after missing nearly a month due to a hamstring strain.",
+      "url": "https://www.espn.com/nba/story/_/id/50637728/ja-morant-returns-missing-month-hamstring-strain",
+      "top": true
+    },
+    {
+      "headline": "Bengals' Joe Burrow downplays potential ankle injury after win over Saints",
+      "date": "2026-11-29",
+      "sport": "NFL",
+      "summary": "Quarterback Joe Burrow downplayed a potential ankle injury that he picked up in the closing minutes of the Bengals' 19-9 victory over the Saints.",
+      "url": "https://www.espn.com/nfl/story/_/id/50638023/bengals-joe-burrow-downplays-potential-ankle-injury-win"
+    },
+    {
+      "headline": "Jordan Pickett scores 26 as SIU-Edwardsville downs UTSA 81-65",
+      "date": "2026-11-29",
+      "sport": "College basketball",
+      "summary": "— Jordan Pickett scored 26 points as SIU-Edwardsville beat UTSA 81-65 on Sunday.",
+      "url": "http://www.espn.com/ncb/recap?gameId=401926145"
+    },
+    {
+      "headline": "Wembanyama has 40 points, 10 rebounds, seven blocks in powering Spurs past Celtics 126-105",
+      "date": "2026-11-29",
+      "sport": "NBA",
+      "summary": "— Victor Wembanyama had 40 points, 10 rebounds and seven blocks and the San Antonio Spurs rolled to a 126-105 victory over the Boston Celtics on Sunday.",
+      "url": "http://www.espn.com/nba/recap?gameId=401910052",
+      "top": true
+    },
+    {
+      "headline": "New York Giants jab Indianapolis Colts multiple times to lead NFL trolls",
+      "date": "2026-11-29",
+      "sport": "NFL",
+      "summary": "NFL teams around the league stayed petty during the holiday week, led by the New York Giants.",
+      "url": "https://www.espn.com/nfl/story/_/id/50638586/nfl-week-12-trolls"
+    },
+    {
+      "headline": "Proud of 'magical' season, Dickert mulls how to sustain success at Wake Forest",
+      "date": "2026-11-29",
+      "sport": "College football",
+      "summary": "With an eye on securing his program's first conference championship since 2006, Wake Forest coach Jake Dickert is also building toward a calculated future in the ACC in the NIL age, knowing \"you've got to spend wise money\" to keep contending for titles.",
+      "url": "https://www.espn.com/college-football/story/_/id/50638569/dickert-proud-wake-forest-right-culture-eyes-sustaining-it",
+      "top": true
+    },
+    {
+      "headline": "Vikings rattle Penix with 3 late turnovers in 28-14 victory vs. Falcons as Cousins beats former team",
+      "date": "2026-11-29",
+      "sport": "NFL",
+      "summary": "— Kirk Cousins had another bundle of emotions to process in his first home game with the Minnesota Vikings since",
+      "url": "http://www.espn.com/nfl/recap?gameId=401873084"
+    },
+    {
+      "headline": "Antetokounmpo scores 36 in rare reserve appearance, leads Heat to 124-119 win over Cavaliers",
+      "date": "2026-11-29",
+      "sport": "NBA",
+      "summary": "— Giannis Antetokounmpo scored 36 points after coming off the bench for the first time in 11 years and Bam Adebayo added 19, leading the Miami Heat to a 124-119 win over the Cleveland Cavaliers on Sunday.",
+      "url": "http://www.espn.com/nba/recap?gameId=401910054",
+      "top": true
+    },
+    {
+      "headline": "Alcaraz bid for first Davis Cup ends in doubles loss to champion Italy",
+      "date": "2026-11-29",
+      "sport": "Tennis",
+      "summary": "Carlos Alcaraz and partner Marcel Granollers were beaten by Lorenzo Musetti and Andrea Vavassori 6-2, 7-5 in a decisive doubles match in the final of the men's tennis team event as host Italy claimed its fourth-straight Davis title Sunday.",
+      "url": "https://www.espn.com/tennis/story/_/id/50638016/alcaraz-bid-first-davis-cup-ends-loss-champions-italy",
+      "top": true
+    },
+    {
+      "headline": "Xavier Gipson's 67-yard punt return for TD helps Giants rally in 4th quarter to beat Colts 34-30",
+      "date": "2026-11-29",
+      "sport": "NFL",
+      "summary": "— Two weeks ago, Xavier Gipson was just searching for a way to get on the football field.",
+      "url": "http://www.espn.com/nfl/recap?gameId=401873088"
+    },
+    {
+      "headline": "Ka'imi Fairbairn drills 57-yard OT winner as the Texans rally from 10 down to beat the Ravens 26-23",
+      "date": "2026-11-29",
+      "sport": "NFL",
+      "summary": "— It looked like the Houston Texans were headed for yet another heartbreaking loss on Sunday when Baltimore's Riley Patterson lined up for a 41-yard field goal with the game tied in the final seconds of regulation.",
+      "url": "http://www.espn.com/nfl/recap?gameId=401873085"
+    },
+    {
+      "headline": "Julius Price, Elias Obenyah power Stanford to 81-60 victory over Portland",
+      "date": "2026-11-29",
+      "sport": "College basketball",
+      "summary": "— Julius Price scored 22 points and freshman Elias Obenyah added a season-high 19 off the bench to lead Stanford to an 81-60 victory over Portland on Sunday.",
+      "url": "http://www.espn.com/ncb/recap?gameId=401917552"
+    },
+    {
+      "headline": "Queiroz, Harpring score 17 each and No. 24 North Carolina women rout Brown 88-54",
+      "date": "2026-11-29",
+      "sport": "Women's college basketball",
+      "summary": "— Taissa Queiroz and Kate Harpring scored 17 points each, Queiroz with 11 rebounds, and No. 24 North Carolina rolled past Brown 88-54 on Sunday.",
+      "url": "http://www.espn.com/ncw/recap?gameId=401906096"
+    },
+    {
+      "headline": "VAR review: No Man City penalty vs. Arsenal was a big error",
+      "date": "2026-11-29",
+      "sport": "Soccer",
+      "summary": "VAR often causes controversy, but how are decisions made? Our resident ref, Andy Davies, explains all.",
+      "url": "https://www.espn.com/soccer/story/_/id/49703019/premier-league-var-review-red-card-penalty-handball-goal-line-technology",
+      "top": true
+    },
+    {
+      "headline": "Taylor, Doumbia lead Arkansas State to 118-115 3-overtime win over Rice",
+      "date": "2026-11-29",
+      "sport": "College basketball",
+      "summary": "— Layne Taylor had 31 points and Amadou Doumbia scored six of his 16 in the third overtime as Arkansas State knocked off Rice 118-115 on Sunday for its sixth consecutive win.",
+      "url": "http://www.espn.com/ncb/recap?gameId=401921098"
+    },
+    {
+      "headline": "Willis scores 13, Kent State downs Malone 93-51",
+      "date": "2026-11-29",
+      "sport": "College basketball",
+      "summary": "— Chansey Willis Jr. and Cameron Williams each scored 13 points as Kent State beat Malone 93-51 on Sunday.",
+      "url": "http://www.espn.com/ncb/recap?gameId=401928842"
+    },
+    {
+      "headline": "Mercy Miller scores 21 points, No. 1 Houston beat Queens 95-60",
+      "date": "2026-11-29",
+      "sport": "College basketball",
+      "summary": "— Mercy Miller had 21 points and 10 rebounds, Corey Hadnot II scored 18 points and No. 1 Houston defeated Queens 95-60 on Sunday.",
+      "url": "http://www.espn.com/ncb/recap?gameId=401922232"
+    },
+    {
+      "headline": "South Carolina Upstate secures 82-72 victory against West Georgia",
+      "date": "2026-11-29",
+      "sport": "College basketball",
+      "summary": "— Ries Naugle scored 15 points as South Carolina Upstate beat West Georgia 82-72 on Sunday.",
+      "url": "http://www.espn.com/ncb/recap?gameId=401917905"
+    },
+    {
+      "headline": "Wucherpfennig’s 18 lead Fairfield over Central Connecticut 71-46",
+      "date": "2026-11-29",
+      "sport": "College basketball",
+      "summary": "— Declan Wucherpfennig scored 18 points as Fairfield beat Central Connecticut. 71-46 on Sunday.",
+      "url": "http://www.espn.com/ncb/recap?gameId=401924764"
+    },
+    {
+      "headline": "Wagner’s 14 lead North Dakota past Green Bay 75-67",
+      "date": "2026-11-29",
+      "sport": "College basketball",
+      "summary": "— Tyler Wagner had 14 points in North Dakota’s 75-67 win over Green Bay on Sunday.",
+      "url": "http://www.espn.com/ncb/recap?gameId=401928808"
+    },
+    {
+      "headline": "Tillery scores 31, Charlotte knocks off Western Carolina 84-77",
+      "date": "2026-11-29",
+      "sport": "College basketball",
+      "summary": "— Keyshuan Tillery’s 31 points led Charlotte over Western Carolina 84-77 on Sunday.",
+      "url": "http://www.espn.com/ncb/recap?gameId=401925821"
+    },
+    {
+      "headline": "Reserve Jojo Wallace scores 25 to rally Sacred Heart past NJIT 106-103 in OT",
+      "date": "2026-11-29",
+      "sport": "College basketball",
+      "summary": "— Jojo Wallace came off the bench to score 25 points and rally Sacred Heart past NJIT 106-103 in overtime on Sunday.",
+      "url": "http://www.espn.com/ncb/recap?gameId=401920869"
     },
     {
       "headline": "Joe Burrow and Boye Mafe help the Bengals knock off the Saints 19-9 in the rain",
@@ -22,6 +413,34 @@
       "top": true
     },
     {
+      "headline": "Alphonzo Billups III scores 31 to propel Longwood to 86-68 victory over Maryland Eastern Shore",
+      "date": "2026-11-29",
+      "sport": "College basketball",
+      "summary": "Alphonzo Billups III scored 31 points and Longwood beat Maryland Eastern Shore 86-68 on Sunday.",
+      "url": "http://www.espn.com/ncb/recap?gameId=401922049"
+    },
+    {
+      "headline": "Nasir Meyer’s 17 points lead Wyoming over Eastern Washington 88-45",
+      "date": "2026-11-29",
+      "sport": "College basketball",
+      "summary": "— Nasir Meyer had 17 points, eight rebounds and five assists in Wyoming’s 88-45 victory against Eastern Washington on Sunday.",
+      "url": "http://www.espn.com/ncb/recap?gameId=401920722"
+    },
+    {
+      "headline": "Kashie Natt scores 21 points and Oklahoma State defeats Tennessee State 85-71",
+      "date": "2026-11-29",
+      "sport": "College basketball",
+      "summary": "— Kashie Natt led with 21 points, all five Oklahoma State starters scored in double digits and the Cowboys defeated Tennessee State 85-71 on Sunday.",
+      "url": "http://www.espn.com/ncb/recap?gameId=401919043"
+    },
+    {
+      "headline": "Yale defeats Quinnipiac 63-56",
+      "date": "2026-11-29",
+      "sport": "College basketball",
+      "summary": "— Trevor Mullin scored 24 points as Yale beat Quinnipiac 63-56 on Sunday.",
+      "url": "http://www.espn.com/ncb/recap?gameId=401924745"
+    },
+    {
       "headline": "Chris Rodriguez scores 3 TDs, and Jaguars beat Titans 37-20 for 6th straight win in series",
       "date": "2026-11-29",
       "sport": "NFL",
@@ -30,19 +449,211 @@
       "top": true
     },
     {
+      "headline": "Josiah Lake, Xavion Staton help Oregon State remain unbeaten with 85-76 victory over Milwaukee in OT",
+      "date": "2026-11-29",
+      "sport": "College basketball",
+      "summary": "— Josiah Lake scored 22 points and Xavion Staton added five points in overtime to help Oregon State remain unbeaten with an 85-76 victory over Milwaukee on Sunday.",
+      "url": "http://www.espn.com/ncb/recap?gameId=401926869"
+    },
+    {
+      "headline": "Justin Moore scores 20, Hofstra defeats Vermont 82-64",
+      "date": "2026-11-29",
+      "sport": "College basketball",
+      "summary": "— Justin Moore scored 20 points as Hofstra beat Vermont 82-64 on Sunday.",
+      "url": "http://www.espn.com/ncb/recap?gameId=401924823"
+    },
+    {
+      "headline": "Sebastian Rancik scores 24 to lead Florida State over West Florida 93-72 in Battle at the Bay",
+      "date": "2026-11-29",
+      "sport": "College basketball",
+      "summary": "— Sebastian Rancik scored 24 points and Florida State breezed to a 93-72 victory over West Florida on Sunday in the Battle at the Bay.",
+      "url": "http://www.espn.com/ncb/recap?gameId=401922254"
+    },
+    {
+      "headline": "Jaylen Lawal’s 22 points help Tulsa beat IU Indianapolis 93-62",
+      "date": "2026-11-29",
+      "sport": "College basketball",
+      "summary": "— Jaylen Lawal had 22 points in Tulsa’s 93-62 win against IU Indianapolis on Sunday.",
+      "url": "http://www.espn.com/ncb/recap?gameId=401925866"
+    },
+    {
+      "headline": "Hall scores 40, New Mexico knocks off Utah State 77-71",
+      "date": "2026-11-29",
+      "sport": "College basketball",
+      "summary": "— Jake Hall scored 40 points as New Mexico beat Utah State 77-71 on Sunday.",
+      "url": "http://www.espn.com/ncb/recap?gameId=401924898"
+    },
+    {
+      "headline": "Lafayette defeats Le Moyne 75-64",
+      "date": "2026-11-29",
+      "sport": "College basketball",
+      "summary": "— Beckett Currie scored 20 points as Lafayette beat Le Moyne 75-64 on Sunday.",
+      "url": "http://www.espn.com/ncb/recap?gameId=401919788"
+    },
+    {
+      "headline": "Georgia Tech fires offensive coordinator George Godsey",
+      "date": "2026-11-29",
+      "sport": "College football",
+      "summary": "Georgia Tech fired first-year offensive coordinator George Godsey on Sunday, a day after the team ended a 3-9 season with a 63-0 loss at rival Georgia.",
+      "url": "https://www.espn.com/college-football/story/_/id/50637929/georgia-tech-fires-offensive-coordinator-george-godsey",
+      "top": true
+    },
+    {
+      "headline": "Tavari Johnson scores 23 to lead Charleston to an 86-78 victory over Howard",
+      "date": "2026-11-29",
+      "sport": "College basketball",
+      "summary": "— Tavari Johnson’s 23 points helped Charleston defeat Howard 86-78 on Sunday.",
+      "url": "http://www.espn.com/ncb/recap?gameId=401926815"
+    },
+    {
+      "headline": "Zan’s 22 lead New Hampshire past Holy Cross 70-64",
+      "date": "2026-11-29",
+      "sport": "College basketball",
+      "summary": "— Ryan Zan scored 22 points as New Hampshire beat Holy Cross 70-64 on Sunday.",
+      "url": "http://www.espn.com/ncb/recap?gameId=401921288"
+    },
+    {
+      "headline": "Richard scores 20, Civil has double-double for No. 21 Mississippi women in 72-65 win over Memphis",
+      "date": "2026-11-29",
+      "sport": "Women's college basketball",
+      "summary": "— Jada Richard scored 20 points, Jaida Civil contributed 13 points and 12 rebounds, setting the stage for No. 21 Mississippi in a 72-65 victory over Memphis on Sunday.",
+      "url": "http://www.espn.com/ncw/recap?gameId=401924635"
+    },
+    {
+      "headline": "Connelly: Who rose to the occasion on Rivalry Week, and who didn't?",
+      "date": "2026-11-29",
+      "sport": "College football",
+      "summary": "We break down what's next after flexes by the Big 12 and Georgia and faceplants by the Big Ten and Bama.",
+      "url": "https://www.espn.com/college-football/story/_/id/50635047/connelly-rivalry-week-georgia-alabama-michigan",
+      "top": true
+    },
+    {
+      "headline": "Jets get first win at Miami since 2014, top reeling Dolphins 23-12",
+      "date": "2026-11-29",
+      "sport": "NFL",
+      "summary": "— For the first time as coach of the New York Jets, Aaron Glenn walked off the field a winner against an AFC East opponent.",
+      "url": "http://www.espn.com/nfl/recap?gameId=401873089"
+    },
+    {
+      "headline": "Gealer scores 29 as UIC downs Canisius 83-66",
+      "date": "2026-11-29",
+      "sport": "College basketball",
+      "summary": "— Benny Gealer’s 29 points helped UIC defeat Canisius 83-66 on Sunday.",
+      "url": "http://www.espn.com/ncb/recap?gameId=401920280"
+    },
+    {
+      "headline": "Preston's double-double helps No. 6 Texas cruise past SEMO 112-40",
+      "date": "2026-11-29",
+      "sport": "Women's college basketball",
+      "summary": "— Bryanna Preston had a career-best 19 points and 10 assists for her second career double-double to help No. 6 Texas beat Southeast Missouri State 112-40 Sunday.",
+      "url": "http://www.espn.com/ncw/recap?gameId=401918846"
+    },
+    {
+      "headline": "Lewis has 26 as Tulane defeats UL Monroe 88-68",
+      "date": "2026-11-29",
+      "sport": "College basketball",
+      "summary": "— Krystian Lewis scored 26 points as Tulane beat UL Monroe 88-68 on Sunday.",
+      "url": "http://www.espn.com/ncb/recap?gameId=401917984"
+    },
+    {
+      "headline": "Davidson earns 78-72 win against Florida Atlantic",
+      "date": "2026-11-29",
+      "sport": "College basketball",
+      "summary": "— Nick Janowski scored 18 points as Davidson beat Florida Atlantic 78-72 on Sunday to spoil a 39-point performance by Kanaan Carlyle.",
+      "url": "http://www.espn.com/ncb/recap?gameId=401923263"
+    },
+    {
+      "headline": "Bengals WR Tee Higgins inactive against Saints due to hamstring injury",
+      "date": "2026-11-29",
+      "sport": "NFL",
+      "summary": "Bengals wide receiver Tee Higgins is inactive for Sunday's game against the Saints because of a hamstring injury.",
+      "url": "https://www.espn.com/nfl/story/_/id/50633582/bengals-wr-tee-higgins-inactive-due-hamstring-injury",
+      "top": true
+    },
+    {
+      "headline": "MLB free agency tracker: 2026-27 offseason trades, moves",
+      "date": "2026-11-29",
+      "sport": "MLB",
+      "summary": "Grades for every notable offseason move Notable offseason transactions Nov. 29 Infielder Luis Arraez and the New York Yankees are in agreement on a three-year, $45 million contract, sources tell ESPN. Starter Shota Imanaga is in agreement on a three-year, $51 million contract with the Texas Rangers , sources tell ESPN. We've got you covered on all the major MLB hot stove signings and trades.",
+      "url": "https://www.espn.com/mlb/story/_/id/50328768/free-agency-tracker-offseason-trades-moves-2026-2027",
+      "top": true
+    },
+    {
+      "headline": "Mercedes showcases team culture amid continued bad luck for Russell in Qatar GP",
+      "date": "2026-11-29",
+      "sport": "F1",
+      "summary": "Qatar briefly showed what Mercedes could look like in 2027, with Russell's bad luck hopefully behind him.",
+      "url": "https://www.espn.com/racing/f1/story/_/id/50637126/formula-1-2026-qatar-grand-prix",
+      "top": true
+    },
+    {
+      "headline": "Highlights, results from Sunday's Feast Week matchups",
+      "date": "2026-11-29",
+      "sport": "Women's college basketball",
+      "summary": "The top nonconference matchups over the next 11 days also include South Carolina-UConn and a trio of USC contests.",
+      "url": "https://www.espn.com/womens-college-basketball/story/_/id/50513465/2026-womens-feast-week-thanksgiving-tournament-schedule",
+      "top": true
+    },
+    {
+      "headline": "Kaiser's late goal lifts the Blackhawks past the Wild 3-2 for a fifth straight win",
+      "date": "2026-11-29",
+      "sport": "NHL",
+      "summary": "— Wyatt Kaiser scored the winning goal with less than four minutes to play, Teuvo Teravainen scored twice and added an assist, and the Chicago Blackhawks beat the Minnesota Wild 3-2 on Sunday.",
+      "url": "http://www.espn.com/nhl/recap?gameId=401892823",
+      "top": true
+    },
+    {
+      "headline": "Cignetti, Chesney appreciative of 'second chance' at CFP granted Indiana, UCLA",
+      "date": "2026-11-29",
+      "sport": "College football",
+      "summary": "Indiana's Curt Cignetti and UCLA's Bob Chesney said their eyes were glued to Saturday night's Washington-Oregon game, the result of which helped both teams to the Big Ten title game.",
+      "url": "https://www.espn.com/college-football/story/_/id/50637454/cignetti-chesney-glad-second-chance-ducks-loss"
+    },
+    {
+      "headline": "Mercedes explains why Kimi Antonelli offer to let George Russell win was rejected",
+      "date": "2026-11-29",
+      "sport": "F1",
+      "summary": "Toto Wolff explained why Mercedes rejected Kimi Antonelli's offer to slow down and gift victory to teammate George Russell at the Qatar Grand Prix.",
+      "url": "https://www.espn.com/f1/story/_/id/50603983/george-russell-kimi-antonelli-mercedes-qatar-grand-prix-formula-1",
+      "top": true
+    },
+    {
+      "headline": "Kimi Antonelli takes Qatar Grand Prix victory as George Russell suffers damage",
+      "date": "2026-11-29",
+      "sport": "F1",
+      "summary": "George Russell's misery continued as a block of polystyrene stuck under his Mercedes handed victory at the Qatar Grand Prix to world champion Kimi Antonelli.",
+      "url": "https://www.espn.com/f1/story/_/id/50603982/kimi-antonelli-george-russell-mercedes-qatar-grand-prix-formula-1",
+      "top": true
+    },
+    {
+      "headline": "2026 college football coaching carousel: Tracking every open job",
+      "date": "2026-11-29",
+      "sport": "College football",
+      "summary": "As the carousel spins, we'll keep you updated with all the comings and goings.",
+      "url": "https://www.espn.com/college-football/story/_/id/50358611/2026-cfb-coaching-carousel-firings-hirings",
+      "top": true
+    },
+    {
+      "headline": "Alabama drops to No. 13 in AP poll after costly loss; BYU, Indiana rejoin top 10",
+      "date": "2026-11-29",
+      "sport": "College football",
+      "summary": "BYU and Indiana moved back into the top 10 of the AP Top 25, Wake Forest earned its highest ranking in program history at No. 7, and Alabama plunged seven spots to No. 13 following its loss to Auburn.",
+      "url": "https://www.espn.com/college-football/story/_/id/50635506/alabama-drops-no-13-ap-poll-costly-loss",
+      "top": true
+    },
+    {
+      "headline": "Robinson, Kitts power No. 1 South Carolina to 109-41 win over Alabama A&M for PowerHER",
+      "date": "2026-11-29",
+      "sport": "Women's college basketball",
+      "summary": "— Freshman Jerzy Robinson tied her career-high with 15 points and Chloe Kitts had 11 points and 10 rebounds as No. 1 South Carolina rolled to the PowerHER Player Classic title with a 109-41 victory over Alabama A&M on Sunday.",
+      "url": "http://www.espn.com/ncw/recap?gameId=401930980"
+    },
+    {
       "headline": "West Virginia fires coordinator Zac Alley, entire defensive staff",
       "date": "2026-11-29",
       "sport": "College football",
       "summary": "West Virginia fired its entire defensive staff, including coordinator Zac Alley, on Sunday.",
       "url": "https://www.espn.com/college-football/story/_/id/50636921/west-virginia-fires-zac-alley-entire-defensive-staff",
-      "top": true
-    },
-    {
-      "headline": "Week 12 NFL highlights: Best plays, moments, touchdowns, more",
-      "date": "2026-11-29",
-      "sport": "NFL",
-      "summary": "Check here for all of the top moments, TDs and analysis from Sunday's games.",
-      "url": "https://www.espn.com/nfl/story/_/id/50633042/week-12-highlights-sunday-best-plays-touchdowns-2026",
       "top": true
     },
     {
@@ -61,11 +672,11 @@
       "url": "http://www.espn.com/ncb/recap?gameId=401920238"
     },
     {
-      "headline": "Highlights, results from Sunday's Feast Week matchups",
+      "headline": "F1 2026 results: Winners, podium, final positions from every race",
       "date": "2026-11-29",
-      "sport": "Women's college basketball",
-      "summary": "The top nonconference matchups over the next 11 days also include South Carolina-UConn and a trio of USC contests.",
-      "url": "https://www.espn.com/womens-college-basketball/story/_/id/50513465/2026-womens-feast-week-thanksgiving-tournament-schedule",
+      "sport": "F1",
+      "summary": "The 2026 Formula 1 season has been full of twists and turns with the new rules and regulations shaking things up.",
+      "url": "https://www.espn.com/f1/story/_/id/49535228/formula-1-2026-results-kimi-antonelli-lewis-hamilton-george-russell-winners-podium-final-positions-every-race",
       "top": true
     },
     {
@@ -83,27 +694,19 @@
       "url": "http://www.espn.com/ncb/recap?gameId=401929036"
     },
     {
-      "headline": "NFL Week 12 arrivals: Stefon Diggs leads arrivals on his birthday",
-      "date": "2026-11-29",
-      "sport": "NFL",
-      "summary": "NFL stars continue to turn game-day arrivals into their own weekly fashion showcase.",
-      "url": "https://www.espn.com/nfl/story/_/id/50588078/nfl-week-12-fashionable-arrivals",
-      "top": true
-    },
-    {
-      "headline": "VAR review: No Man City penalty vs. Arsenal was a big error",
-      "date": "2026-11-29",
-      "sport": "Soccer",
-      "summary": "VAR often causes controversy, but how are decisions made? Our resident ref, Andy Davies, explains all.",
-      "url": "https://www.espn.com/soccer/story/_/id/49703019/premier-league-var-review-red-card-penalty-handball-goal-line-technology",
-      "top": true
-    },
-    {
       "headline": "Erichsen’s 22 help Radford take down UMass-Lowell 76-69",
       "date": "2026-11-29",
       "sport": "College basketball",
       "summary": "— Frederik Erichsen scored 22 points as Radford beat UMass-Lowell 76-69 on Sunday.",
       "url": "http://www.espn.com/ncb/recap?gameId=401921415"
+    },
+    {
+      "headline": "Formula 1 start times: When does each 2026 race begin?",
+      "date": "2026-11-29",
+      "sport": "F1",
+      "summary": "The first half of the Formula 1 2026 season has been full of ups and downs for teams and drivers across the grid.",
+      "url": "https://www.espn.com/f1/story/_/id/49535006/formula-1-start-s-does-2026-race-begin",
+      "top": true
     },
     {
       "headline": "No. 4 USC women beat Iowa State 90-59 in Bahamas behind 43 combined points from Watkins, Hall",
@@ -127,13 +730,6 @@
       "summary": "Manchester United's path to signing Fulham Calvin Bassey looks clear as they try to strengthen their defense in January. Transfer Talk has the latest.",
       "url": "https://www.espn.com/soccer/story/_/id/50630837/transfer-rumors-news-manchester-united-bassey",
       "top": true
-    },
-    {
-      "headline": "Texans All-Pro DE Will Anderson ruled out after being poked in eye",
-      "date": "2026-11-29",
-      "sport": "NFL",
-      "summary": "Texans All-Pro defensive end Will Anderson Jr. was ruled out of Sunday's game against the Ravens after getting poked in the eye in the first quarter.",
-      "url": "https://www.espn.com/nfl/story/_/id/50636193/texans-all-pro-de-anderson-ruled-being-poked-eye"
     },
     {
       "headline": "Bastien Rieber scores 19 to lead Niagara to 89-80 victory over Maine at Lafayette Classic",
@@ -201,14 +797,6 @@
       "url": "http://www.espn.com/ncb/recap?gameId=401920776"
     },
     {
-      "headline": "Sources: Texans OT Blake Fisher inactive due to assault accusation in video",
-      "date": "2026-11-29",
-      "sport": "NFL",
-      "summary": "Texans offensive tackle Blake Fisher is inactive against the Baltimore Ravens after being accused of assaulting multiple women, sources told ESPN.",
-      "url": "https://www.espn.com/nfl/story/_/id/50634255/sources-texans-fisher-inactive-assault-accusation",
-      "top": true
-    },
-    {
       "headline": "Premier League recap:  Arsenal draw Man City; Liverpool draw Everton",
       "date": "2026-11-29",
       "sport": "Soccer",
@@ -245,14 +833,6 @@
       "sport": "Soccer",
       "summary": "Micah Richards has branded VAR's decision not to award Manchester City a stoppage-time penalty in their 2-2 draw at Arsenal as \"a disgrace.\"",
       "url": "https://www.espn.com/soccer/story/_/id/50636084/arsenal-manchester-city-micah-richards-disgrace-premier-league"
-    },
-    {
-      "headline": "Alabama drops to No. 13 in AP poll after costly loss; BYU, Indiana rejoin top 10",
-      "date": "2026-11-29",
-      "sport": "College football",
-      "summary": "BYU and Indiana moved back into the top 10 of the AP Top 25, Wake Forest earned its highest ranking in program history at No. 7, and Alabama plunged seven spots to No. 13 following its loss to Auburn.",
-      "url": "https://www.espn.com/college-football/story/_/id/50635506/alabama-drops-no-13-ap-poll-costly-loss",
-      "top": true
     },
     {
       "headline": "Glenn Schumann leaning on others to make FSU-Georgia juggling act work",
@@ -293,14 +873,6 @@
       "top": true
     },
     {
-      "headline": "Who are the candidates and roster priorities after Cincinnati fires Satterfield?",
-      "date": "2026-11-29",
-      "sport": "College football",
-      "summary": "After navigating a new Power 4 league, the Bearcats never broke through with Scott Satterfield, who is out after four years.",
-      "url": "https://www.espn.com/college-football/story/_/id/50513232/cincinnati-satterfield-candidates-roster",
-      "top": true
-    },
-    {
       "headline": "Timber salvages Arsenal point in feisty clash with Man City",
       "date": "2026-11-29",
       "sport": "Soccer",
@@ -338,14 +910,6 @@
       "url": "http://www.espn.com/ncw/recap?gameId=401921244"
     },
     {
-      "headline": "Kimi Antonelli takes Qatar Grand Prix victory as George Russell suffers damage",
-      "date": "2026-11-29",
-      "sport": "F1",
-      "summary": "George Russell's misery continued as a block of polystyrene stuck under his Mercedes handed victory at the Qatar Grand Prix to world champion Kimi Antonelli.",
-      "url": "https://www.espn.com/f1/story/_/id/50603982/kimi-antonelli-george-russell-mercedes-qatar-grand-prix-formula-1",
-      "top": true
-    },
-    {
       "headline": "Qatar Grand Prix results: Kimi Antonelli takes 10th win as George Russell's bad luck continues - as it happened",
       "date": "2026-11-29",
       "sport": "F1",
@@ -354,27 +918,11 @@
       "top": true
     },
     {
-      "headline": "2026 college football coaching carousel: Tracking every open job",
-      "date": "2026-11-29",
-      "sport": "College football",
-      "summary": "As the carousel spins, we'll keep you updated with all the comings and goings.",
-      "url": "https://www.espn.com/college-football/story/_/id/50358611/2026-cfb-coaching-carousel-firings-hirings",
-      "top": true
-    },
-    {
       "headline": "Liverpool draw at Everton is a reality check for Premier League title ambitions",
       "date": "2026-11-29",
       "sport": "Soccer",
       "summary": "Perhaps it was a bridge too far to expect that Liverpool would cap off a dream week with a Premier League win at Everton in the 249th Merseyside derby.",
       "url": "https://www.espn.com/soccer/story/_/id/50633431/liverpool-everton-merseyside-derby-premier-league",
-      "top": true
-    },
-    {
-      "headline": "MLB free agency tracker: 2026-27 offseason trades, moves",
-      "date": "2026-11-29",
-      "sport": "MLB",
-      "summary": "Grades for every notable offseason move Notable offseason transactions Nov. 29 Starter Shota Imanaga is in agreement on a three-year, $51 million contract with the Texas Rangers , sources tell ESPN. Nov. 28 Left-handed reliever Alex Vesia and the New York Mets are in agreement on a three-year, $39 million contract, sources tell ESPN. We've got you covered on all the major MLB hot stove signings and trades.",
-      "url": "https://www.espn.com/mlb/story/_/id/50328768/free-agency-tracker-offseason-trades-moves-2026-2027",
       "top": true
     },
     {
@@ -5277,10 +5825,10 @@
       "url": "https://www.espn.com/nhl/story/_/id/50601479/bruins-tanner-jeannot-jets-tyrel-bauer-lengthy-fight"
     },
     {
-      "headline": "With Aaron Rodgers gone, Mason Rudolph will try to save a Steelers season, again",
+      "headline": "The Steelers are turning to Mason Rudolph to salvage their season. It's not the first time",
       "date": "2026-11-26",
       "sport": "NFL",
-      "summary": "With Aaron Rodgers gone, Mason Rudolph will try to save a Steelers season, again.",
+      "summary": "— A season on the brink of crumbling. A disgruntled quarterback unhappy with the state of things. A team in need of a jolt.",
       "url": "http://www.espn.com/nfl/preview?gameId=401873083"
     },
     {
@@ -11339,22 +11887,6 @@
       "top": true
     },
     {
-      "headline": "F1 2026 results: Winners, podium, final positions from every race",
-      "date": "2026-11-22",
-      "sport": "F1",
-      "summary": "The 2026 Formula 1 season has been full of twists and turns with the new rules and regulations shaking things up.",
-      "url": "https://www.espn.com/f1/story/_/id/49535228/formula-1-2026-results-kimi-antonelli-lewis-hamilton-george-russell-winners-podium-final-positions-every-race",
-      "top": true
-    },
-    {
-      "headline": "Formula 1 start times: When does each 2026 race begin?",
-      "date": "2026-11-22",
-      "sport": "F1",
-      "summary": "The first half of the Formula 1 2026 season has been full of ups and downs for teams and drivers across the grid.",
-      "url": "https://www.espn.com/f1/story/_/id/49535006/formula-1-start-s-does-2026-race-begin",
-      "top": true
-    },
-    {
       "headline": "Max Verstappen likens Las Vegas Grand Prix to Mario Kart after victory",
       "date": "2026-11-22",
       "sport": "F1",
@@ -13659,7 +14191,7 @@
     {
       "headline": "Tom Brady tops list of athletes who became owners",
       "date": "2026-11-20",
-      "sport": "F1",
+      "sport": "WNBA",
       "summary": "The legendary quarterback is a member of an exclusive list of athletes that includes LeBron James, Serena Williams and Wayne Gretzky.",
       "url": "https://www.espn.com/nfl/story/_/id/29553205/dwyane-wade-tom-brady-lebron-james-athletes-team-owners",
       "top": true
@@ -32007,334 +32539,6 @@
       "summary": "— Vaughn Weems scored 33 points and Styles Phipps had 11 of his 25 in overtime as Nevada took down Saint Mary's 96-95 on Sunday.",
       "url": "http://www.espn.com/ncb/recap?gameId=401911453",
       "top": true
-    },
-    {
-      "headline": "Kitts' double-double leads No. 1 South Carolina to dominant 84-39 win over North Carolina",
-      "date": "2026-11-09",
-      "sport": "Women's college basketball",
-      "summary": "— Chloe Kitts had 17 points and 10 rebounds and Joyce Edwards added 15 points as No. 1 South Carolina rolled past No. 12 North Carolina 84-39 at the Ally Tipoff on Sunday night.",
-      "url": "http://www.espn.com/ncw/recap?gameId=401906089",
-      "top": true
-    },
-    {
-      "headline": "Saints hold on for a 23-22 overtime victory over the Browns by stopping a 2-point conversion",
-      "date": "2026-11-09",
-      "sport": "NFL",
-      "summary": "— Saints second-year quarterback Tyler Shough likes to think he has a refined and thoughtful approach to remaining calm and in control in the clutch.",
-      "url": "http://www.espn.com/nfl/recap?gameId=401873039"
-    },
-    {
-      "headline": "Jeremiah Quigley finishes a rebound shy of a triple-double, leads Binghamton over Rider 75-63",
-      "date": "2026-11-09",
-      "sport": "College basketball",
-      "summary": "— Jeremiah Quigley totaled 18 points and 12 assists, finishing a rebound shy of a triple-double to lead Binghamton to a 75-63 victory over Rider on Sunday.",
-      "url": "http://www.espn.com/ncb/recap?gameId=401911274",
-      "top": true
-    },
-    {
-      "headline": "Man arrested on stalking charges at LeBron James' home in Los Angeles",
-      "date": "2026-11-09",
-      "sport": "NBA",
-      "summary": "A man was arrested on Friday night at LeBron James' Brentwood, California, home, a Los Angeles Police Department spokesperson confirmed to ESPN on Saturday.",
-      "url": "https://www.espn.com/nba/story/_/id/50410292/man-arrested-stalking-charges-lebron-james-home-la",
-      "top": true
-    },
-    {
-      "headline": "Ajsa Sivka scores 32 in 3rd collegiate game to lead No. 14 Kentucky women over No. 25 NC State 93-78",
-      "date": "2026-11-09",
-      "sport": "Women's college basketball",
-      "summary": "— Ajsa Sivka scored 32 points and matched a program record with eight 3-pointers in her third collegiate game, and 14th-ranked Kentucky breezed to a 93-78 victory over No. 25 N.C. State on Sunday at the fourth annual Ally Tipoff.",
-      "url": "http://www.espn.com/ncw/recap?gameId=401913737"
-    },
-    {
-      "headline": "Brandon Stores Jr. hits half-court buzzer beater to lift NJIT to 54-52 victory over Saint Peter's",
-      "date": "2026-11-09",
-      "sport": "College basketball",
-      "summary": "— Brandon Stores Jr. sank a shot from just beyond half court at the buzzer to rally NJIT to a 54-52 victory over Saint Peter’s on Sunday.",
-      "url": "http://www.espn.com/ncb/recap?gameId=401920865",
-      "top": true
-    },
-    {
-      "headline": "Tajianna Roberts scores 20 as No. 7 Louisville beats Southern Indiana 80-57",
-      "date": "2026-11-09",
-      "sport": "Women's college basketball",
-      "summary": "— Tajianna Roberts scored 20 points, hitting a career-high six 3-pointers, to help No. 7 Louisville rout Southern Indiana 80-57 on Sunday.",
-      "url": "http://www.espn.com/ncw/recap?gameId=401906076",
-      "top": true
-    },
-    {
-      "headline": "Javonte Williams' late TD run helps Cowboys avoid another 4th-quarter collapse and beat Colts 27-23",
-      "date": "2026-11-09",
-      "sport": "NFL",
-      "summary": "— With the Dallas Cowboys trailing by three points and on the verge of yet another fourth-quarter collapse, Dak Prescott needed 29 seconds to bail them out.",
-      "url": "http://www.espn.com/nfl/recap?gameId=401873040"
-    },
-    {
-      "headline": "Broncos WR Jaylen Waddle, CB Riley Moss suffer concussions against Panthers",
-      "date": "2026-11-08",
-      "sport": "NFL",
-      "summary": "Broncos wide receiver Jaylen Waddle and cornerback Riley Moss both suffered concussions against the Panthers.",
-      "url": "https://www.espn.com/nfl/story/_/id/50423176/broncos-wr-jaylen-waddle-cb-riley-moss-suffer-concussions"
-    },
-    {
-      "headline": "Jyi Dawkins scores 23 to help Wofford cruise to 100-67 victory over Allen",
-      "date": "2026-11-08",
-      "sport": "College basketball",
-      "summary": "— Jyi Dawkins finished with 23 points and Wofford cruised to a 100-67 victory over Allen on Sunday.",
-      "url": "http://www.espn.com/ncb/recap?gameId=401926210",
-      "top": true
-    },
-    {
-      "headline": "Winston, McCarthy combine to lead Giants to 19-11 win and hand Eagles 7th straight loss",
-      "date": "2026-11-08",
-      "sport": "NFL",
-      "summary": "— J.J. McCarthy may as well have been any New York Giants fan nervously watching on TV as the injured quarterback tossed a football to keep warm and paced around the locker room.",
-      "url": "http://www.espn.com/nfl/recap?gameId=401873044"
-    },
-    {
-      "headline": "Jon Carroll's double-double powers Drake to 75-68 victory over Southern",
-      "date": "2026-11-08",
-      "sport": "College basketball",
-      "summary": "— Jon Carroll totaled 21 points and 11 rebounds to lead Drake to a 75-68 victory over Southern on Sunday.",
-      "url": "http://www.espn.com/ncb/recap?gameId=401927362"
-    },
-    {
-      "headline": "Grant Best scores 25 to help Air Force hold off Idaho State 89-82",
-      "date": "2026-11-08",
-      "sport": "College basketball",
-      "summary": "— Grant Best finished with 25 points to help Air Force defeat Idaho State 89-82 on Sunday.",
-      "url": "http://www.espn.com/ncb/recap?gameId=401911335"
-    },
-    {
-      "headline": "Sources: Puka Nacua set for tests on late-game knee injury; Rams believe ACL OK",
-      "date": "2026-11-08",
-      "sport": "NFL",
-      "summary": "The Rams do not believe Puka Nacua suffered a torn ACL, but the imaging Monday will tell more, sources said.",
-      "url": "https://www.espn.com/nfl/story/_/id/50425853/sources-rams-puka-nacua-undergo-tests-knee"
-    },
-    {
-      "headline": "AJ Lesburt Jr. scores 25 to guide Merrimack to 73-60 victory over Albany",
-      "date": "2026-11-08",
-      "sport": "College basketball",
-      "summary": "— AJ Lesburt Jr. scored 25 points to help Merrimack defeat Albany 73-60 on Sunday.",
-      "url": "http://www.espn.com/ncb/recap?gameId=401921686"
-    },
-    {
-      "headline": "Victor Payne, James Jones rally Central Connecticut to 78-71 victory over Dartmouth in OT",
-      "date": "2026-11-08",
-      "sport": "College basketball",
-      "summary": "— Victor Payne had 17 points, James Jones scored 15 and Central Connecticut pulled away in overtime to beat Dartmouth 78-71 on Sunday.",
-      "url": "http://www.espn.com/ncb/recap?gameId=401920233"
-    },
-    {
-      "headline": "Tomas Hertl scores twice as Golden Knights beat Sabres 4-1 for third straight win",
-      "date": "2026-11-08",
-      "sport": "NHL",
-      "summary": "— Tomas Hertl scored two goals and the Vegas Golden Knights won their third straight game, 4-1 over the Buffalo Sabres on Sunday.",
-      "url": "http://www.espn.com/nhl/recap?gameId=401892675",
-      "top": true
-    },
-    {
-      "headline": "Bo Nix throws for 2 TDs, Broncos win key challenge to beat Panthers 26-21 for fifth straight victory",
-      "date": "2026-11-08",
-      "sport": "NFL",
-      "summary": "Bo Nix throws for 2 TDs, Broncos win key challenge to beat Panthers 26-21 for fifth straight victory.",
-      "url": "http://www.espn.com/nfl/recap?gameId=401873041"
-    },
-    {
-      "headline": "Mercedes completes the double with constructors' title at São Paulo Grand Prix",
-      "date": "2026-11-08",
-      "sport": "F1",
-      "summary": "Mercedes clinched the 2026 Formula 1 constructors' championship at the São Paulo Grand Prix, completing a clean sweep of both titles this year.",
-      "url": "https://www.espn.com/f1/story/_/id/50389085/mercedes-sao-paulo-grand-prix-brazil-formula-1",
-      "top": true
-    },
-    {
-      "headline": "Lando Norris holds off Max Verstappen to win São Paulo Grand Prix",
-      "date": "2026-11-08",
-      "sport": "F1",
-      "summary": "Lando Norris won the São Paulo Grand Prix after new world champion Kimi Antonelli spun out of the lead in slippery conditions at Interlagos.",
-      "url": "https://www.espn.com/f1/story/_/id/50389075/lando-norris-sao-paulo-grand-prix-brazil-formula-1",
-      "top": true
-    },
-    {
-      "headline": "Puka Nacua, Myles Garrett lead Rams to 20-13 win over Commanders",
-      "date": "2026-11-08",
-      "sport": "NFL",
-      "summary": "— There's still room for growth from the star-studded Rams, but they're starting to show again why they were a preseason Super Bowl favorite.",
-      "url": "http://www.espn.com/nfl/recap?gameId=401873043"
-    },
-    {
-      "headline": "Brown, Maxey and James combine for 78 points in 76ers' 127-121 win over Bulls",
-      "date": "2026-11-08",
-      "sport": "NBA",
-      "summary": "— Jaylen Brown scored 29 points, Tyrese Maxey added 27 and LeBron James had his highest-scoring effort so far in a Philadelphia uniform as the 76ers held off the struggling Chicago Bulls 127-121 on Sunday afternoon.",
-      "url": "http://www.espn.com/nba/recap?gameId=401909945",
-      "top": true
-    },
-    {
-      "headline": "Making sense of Jaylen Brown's previous impact with Celtics",
-      "date": "2026-11-08",
-      "sport": "NBA",
-      "summary": "Ahead of the 76ers-Celtics game, we dive into the gap between Brown and on/off statistics.",
-      "url": "https://www.espn.com/nba/story/_/id/50401786/nba-data-jaylen-brown-celtics-76ers",
-      "top": true
-    },
-    {
-      "headline": "Kenneth Walker scores 3 TDs as the Chiefs roll past the woeful Jets 35-12 to end their 2-game skid",
-      "date": "2026-11-08",
-      "sport": "NFL",
-      "summary": "— Chiefs quarterback Patrick Mahomes walked off the field dangling his right arm, which had been bent grotesquely on a strip-sack by the Jets' David Bailey, and for the briefest of moments a pall seemed to descend over Arrowhead Stadium on Sunday.",
-      "url": "http://www.espn.com/nfl/recap?gameId=401873045",
-      "top": true
-    },
-    {
-      "headline": "Brown has 17 in Green Bay’s 76-67 victory against St. Thomas",
-      "date": "2026-11-08",
-      "sport": "College basketball",
-      "summary": "— Ne’quan Brown’s 17 points helped Green Bay defeat St. Thomas 76-67 on Sunday.",
-      "url": "http://www.espn.com/ncb/recap?gameId=401920843"
-    },
-    {
-      "headline": "Hornets' Kon Knueppel out at least 4 weeks with latest hamstring strain",
-      "date": "2026-11-08",
-      "sport": "NBA",
-      "summary": "Charlotte Hornets second-year guard Kon Knueppel has a left hamstring strain and will be out for at least four weeks before he is reevaluated.",
-      "url": "https://www.espn.com/nba/story/_/id/50425681/kon-knueppel-least-four-weeks-hamstring-strain"
-    },
-    {
-      "headline": "Western Michigan defeats Campbell 87-71",
-      "date": "2026-11-08",
-      "sport": "College basketball",
-      "summary": "— Jaylen Washington's 27 points helped Western Michigan defeat Campbell 87-71 on Sunday.",
-      "url": "http://www.espn.com/ncb/recap?gameId=401920739"
-    },
-    {
-      "headline": "Lions grind past Dolphins 19-9 as Jahmyr Gibbs scores and Jake Bates makes 4 field goals",
-      "date": "2026-11-08",
-      "sport": "NFL",
-      "summary": "— Jahmyr Gibbs had a rushing touchdown, Jared Goff threw for 170 yards and the Detroit Lions beat the Miami Dolphins 19-9 on Sunday for their fourth straight victory.",
-      "url": "http://www.espn.com/nfl/recap?gameId=401873042",
-      "top": true
-    },
-    {
-      "headline": "Bruno Guimarães vows 'unbelievable' Arsenal will keep up Premier League title pace",
-      "date": "2026-11-08",
-      "sport": "Soccer",
-      "summary": "Bruno Guimarães saluted \"unbelievable\" Arsenal after they stretched their lead at the top of the Premier League with a gritty 1-0 win over Hull.",
-      "url": "https://www.espn.com/soccer/story/_/id/50419027/bruno-guimaraes-arsenal-premier-league",
-      "top": true
-    },
-    {
-      "headline": "Cannady’s 13 help UMass-Lowell beat Marist 63-61",
-      "date": "2026-11-08",
-      "sport": "College basketball",
-      "summary": "— Jasiah Cannady scored 13 points as UMass-Lowell beat Marist 63-61 on Sunday.",
-      "url": "http://www.espn.com/ncb/recap?gameId=401921687"
-    },
-    {
-      "headline": "Turnage scores 17, Quinnipiac defeats Vermont 79-76",
-      "date": "2026-11-08",
-      "sport": "College basketball",
-      "summary": "— Tai Turnage scored 17 points as Quinnipiac beat Vermont 79-76 on Sunday.",
-      "url": "http://www.espn.com/ncb/recap?gameId=401920692"
-    },
-    {
-      "headline": "Abalos scores 13, Cornell defeats Keuka 99-59",
-      "date": "2026-11-08",
-      "sport": "College basketball",
-      "summary": "— Jax Abalos’ 13 points helped Cornell defeat Keuka 99-59 on Sunday.",
-      "url": "http://www.espn.com/ncb/recap?gameId=401924719"
-    },
-    {
-      "headline": "Max Verstappen's Red Bull a 'disaster to drive' despite front-row finish",
-      "date": "2026-11-08",
-      "sport": "F1",
-      "summary": "Despite racing from 21st on the grid to second at the checkered flag, Max Verstappen said he is convinced more was possible at the São Paulo Grand Prix had his Red Bull not been \"a disaster to drive.\"",
-      "url": "https://www.espn.com/f1/story/_/id/50389072/max-verstappen-sao-paulo-grand-prix-brazil-formula-1",
-      "top": true
-    },
-    {
-      "headline": "Freshman LeeLee Bell secures 1st double-double and No. 21 Oklahoma women rout Morgan State 95-38",
-      "date": "2026-11-08",
-      "sport": "Women's college basketball",
-      "summary": "— Freshman LeeLee Bell had 20 points and 12 rebounds for her first double-double, Sa’Myah Smith added 18 points, nine boards and two blocks off the bench, and No. 21 Oklahoma beat Morgan State 95-38 on Sunday in its home opener.",
-      "url": "http://www.espn.com/ncw/recap?gameId=401927414"
-    },
-    {
-      "headline": "Army honors the Ivy Soldiers with special camouflage uniforms against Navy",
-      "date": "2026-11-08",
-      "sport": "College football",
-      "summary": "Army's uniforms against Navy will pay tribute to the legacy of the 4th Infantry Division.",
-      "url": "https://www.espn.com/college-football/story/_/id/50424777/army-uniforms-2026-navy-game",
-      "top": true
-    },
-    {
-      "headline": "Man United's Michael Carrick backs Diogo Dalot after Old Trafford boos: 'He gives everything'",
-      "date": "2026-11-08",
-      "sport": "Soccer",
-      "summary": "Michael Carrick has defended Diogo Dalot after the Manchester United defender appeared to be ironically cheered by fans when he was substituted during the 4-4 draw with Aston Villa on Sunday.",
-      "url": "https://www.espn.com/soccer/story/_/id/50425072/michael-carrick-diogo-dalot-man-united-aston-villa",
-      "top": true
-    },
-    {
-      "headline": "Man United rescue 4-4 draw vs. Aston Villa but remain in relegation zone",
-      "date": "2026-11-08",
-      "sport": "Soccer",
-      "summary": "Manchester United conceded two goals against Aston Villa on Sunday in just three minutes and 42 seconds, the earliest they have ever been 2-0 down in a Premier League game.",
-      "url": "https://www.espn.com/soccer/story/_/id/50421297/man-united-aston-villa-premier-league",
-      "top": true
-    },
-    {
-      "headline": "Dabo’s 14 lead Brown over Lehigh 65-55",
-      "date": "2026-11-08",
-      "sport": "College basketball",
-      "summary": "— N’famara Dabo’s 14 points helped Brown defeat Lehigh 65-55 on Sunday.",
-      "url": "http://www.espn.com/ncb/recap?gameId=401911306"
-    },
-    {
-      "headline": "Clara Silva, Lanie Grant propel No. 15 TCU women to 89-42 romp over Tarleton State",
-      "date": "2026-11-08",
-      "sport": "Women's college basketball",
-      "summary": "— Clara Silva had 15 points and Lanie Grant scored 14 to lead 15th-ranked TCU to a lopsided 89-42 victory over Tarleton State on Sunday.",
-      "url": "http://www.espn.com/ncw/recap?gameId=401917940"
-    },
-    {
-      "headline": "Neto's 25 lead Boise State over Butler 100-81",
-      "date": "2026-11-08",
-      "sport": "College basketball",
-      "summary": "— Aginaldo Neto had 25 points in Boise State's 100-81 win over Butler on Sunday.",
-      "url": "http://www.espn.com/ncb/recap?gameId=401902277"
-    },
-    {
-      "headline": "Lando Norris praises McLaren for win, celebrates mastering São Paulo conditions",
-      "date": "2026-11-08",
-      "sport": "F1",
-      "summary": "Lando Norris hailed one of his best wins after conquering the weather in São Paulo a week after losing his status as world champion.",
-      "url": "https://www.espn.com/f1/story/_/id/50389084/lando-norris-mclaren-sao-paulo-grand-prix-brazil-formula-1",
-      "top": true
-    },
-    {
-      "headline": "Thunder get Nique Clifford in trade with Kings",
-      "date": "2026-11-08",
-      "sport": "NBA",
-      "summary": "The Thunder have acquired 2025 first-round pick Nique Clifford in a trade with the Kings.",
-      "url": "https://www.espn.com/nba/story/_/id/50422647/thunder-get-nique-clifford-trade-kings-sources-say",
-      "top": true
-    },
-    {
-      "headline": "Jaylen Robinson scores 21, hits go-ahead jumper in OT to lift Sacred Heart over New Hampshire 81-76",
-      "date": "2026-11-08",
-      "sport": "College basketball",
-      "summary": "— Jaylen Robinson had 21 points and hit a go-ahead jumper in the final minute of overtime and Sacred Heart beat New Hampshire 81-76 on Sunday.",
-      "url": "http://www.espn.com/ncb/recap?gameId=401921685"
-    },
-    {
-      "headline": "Skylar Forbes, Gia Cooke help No. 24 West Virginia women roll to 81-63 victory over Georgia Tech",
-      "date": "2026-11-08",
-      "sport": "Women's college basketball",
-      "summary": "— Skylar Forbes had 23 points, Gia Cooke scored 20 and No. 24 West Virginia rolled to an 81-63 victory over Georgia Tech on Sunday.",
-      "url": "http://www.espn.com/ncw/recap?gameId=401907165"
     }
   ]
 }
