@@ -4109,6 +4109,14 @@ a.ce-tab {
   stroke-width: 2;
 }
 
+/* Map files lose their fill="none" when fills are stripped on load; open
+   border/separator lines (US states map) would otherwise fill black. */
+.geo-map-frame svg g.borders path,
+.geo-map-frame svg path[class^="separator"] {
+  fill: none;
+  pointer-events: none;
+}
+
 .geo-map-frame .geo-tiny-hit {
   fill: transparent;
   stroke: none;
@@ -4903,6 +4911,10 @@ body:has(.view:not([hidden]) .geo-play--study) .top {
   justify-content: flex-end;
 }
 
+.geo-map-count {
+  display: none;
+}
+
 .geo-play-close {
   display: none;
   flex: 0 0 auto;
@@ -5186,6 +5198,39 @@ body:has(.view:not([hidden]) .geo-play--study) .top {
     border-radius: 999px;
     background: #fff;
     box-shadow: var(--shadow);
+  }
+
+  .geo-play--map .geo-map-count {
+    position: absolute;
+    top: 0.5rem;
+    left: 0.5rem;
+    z-index: 8;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    height: 2.5rem;
+    padding: 0 0.85rem;
+    border: 1px solid var(--stripe);
+    border-radius: 999px;
+    background: #fff;
+    box-shadow: var(--shadow);
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: var(--ink);
+    pointer-events: none;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .geo-play--map .geo-map-count-ok {
+    color: var(--ink-soft);
+    font-weight: 600;
+  }
+
+  .geo-play--map.geo-play--type .geo-map-count {
+    position: fixed;
+    top: calc(0.5rem + env(safe-area-inset-top, 0px));
+    left: max(0.5rem, env(safe-area-inset-left, 0px));
+    z-index: 20;
   }
 
   .geo-play--map.geo-play--type .geo-play-close {

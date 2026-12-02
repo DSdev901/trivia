@@ -70,7 +70,7 @@ const PACIFIC_LAND_SEE_PX = 22;
 const MODE_META = {
   pin: {
     label: "Pin",
-    blurb: "Find the named place on the map. Two misses, then the answer is shown.",
+    blurb: "Find the named place on the map. Three tries, then the answer is shown.",
   },
   type: {
     label: "Type",
@@ -1058,6 +1058,9 @@ function markerFitScale(pts) {
 
 /** Far island groups (Hawaii, Alaska) stay reachable by pan, not the opening camera. */
 function markerCameraIds(host, ids) {
+  // Pin mode asks you to find every marker, so none may start off-screen
+  // (Western Australia, Honolulu and the Denmark Strait were cropped out).
+  if (geo.mode === "pin") return ids;
   const pts = [];
   for (const id of ids) {
     const a = regionAnchor(host, id);
@@ -1256,12 +1259,49 @@ function quizBoundsForIds(host, ids, { mapW, mapH, core, coreOnly = false } = {}
     });
   }
   const used = coreOnly ? coreLandBoxes(boxes) : boxes;
-  const bounds = bboxUnion(used);
+  let bounds = bboxUnion(used);
+  if (coreOnly && bounds && used.length < boxes.length) {
+    bounds = keepDroppedInView(bounds, boxes.filter((b) => !used.includes(b)));
+  }
   if (!bounds) return { useFullMap: true };
   const w = bounds.maxX - bounds.minX;
   const h = bounds.maxY - bounds.minY;
   if (mapW && mapH && w > mapW * 0.62 && h > mapH * 0.55) return { useFullMap: true };
   return bounds;
+}
+
+/**
+ * The core framing drops outliers so the main cluster is bigger, but every
+ * quiz place must still start on screen (Iceland, Cyprus, Cape Verde, Morocco
+ * were off-screen on phones). Small outliers are included whole; big ones
+ * only by the edge nearest the core.
+ */
+function keepDroppedInView(bounds, dropped) {
+  let { minX, minY, maxX, maxY } = bounds;
+  const coreSpan = Math.max(maxX - minX, maxY - minY);
+  for (const b of dropped) {
+    const bw = b.maxX - b.minX;
+    const bh = b.maxY - b.minY;
+    if (Math.max(bw, bh) <= coreSpan * 0.25) {
+      minX = Math.min(minX, b.minX);
+      minY = Math.min(minY, b.minY);
+      maxX = Math.max(maxX, b.maxX);
+      maxY = Math.max(maxY, b.maxY);
+      continue;
+    }
+    // Large place: bring in the strip nearest the core, ~25% of its size deep.
+    const cx = (minX + maxX) / 2;
+    const cy = (minY + maxY) / 2;
+    const nx = Math.min(Math.max(cx, b.minX), b.maxX);
+    const ny = Math.min(Math.max(cy, b.minY), b.maxY);
+    const px = nx + Math.sign(b.cx - nx) * bw * 0.25;
+    const py = ny + Math.sign(b.cy - ny) * bh * 0.25;
+    minX = Math.min(minX, px);
+    minY = Math.min(minY, py);
+    maxX = Math.max(maxX, px);
+    maxY = Math.max(maxY, py);
+  }
+  return { ...bounds, minX, minY, maxX, maxY, cx: (minX + maxX) / 2, cy: (minY + maxY) / 2 };
 }
 
 function coreLandBoxes(boxes) {
@@ -1611,6 +1651,9 @@ function mapTargetId(e) {
   }
   const stack = document.elementsFromPoint(e.clientX, e.clientY);
   let tinyId = null;
+  let tinyD = Infinity;
+  let strokeId = null;
+  let boosted = null;
   const oceania = isOceaniaIslandPack();
   for (const node of stack) {
     if (
@@ -1625,7 +1668,12 @@ function mapTargetId(e) {
       continue;
     }
     if (node.classList?.contains("geo-tiny-hit") || node.classList?.contains("geo-island-mark")) {
-      if (!tinyId && node.dataset.id) tinyId = node.dataset.id;
+      // Pads overlap; take the one centred nearest the finger, not the first in DOM order.
+      const d = node.dataset.id ? padDistance(node, e.clientX, e.clientY) : Infinity;
+      if (d < tinyD) {
+        tinyD = d;
+        tinyId = node.dataset.id;
+      }
       continue;
     }
     const id = regionIdFromNode(node);
@@ -1634,14 +1682,68 @@ function mapTargetId(e) {
         tinyId = tinyId || id;
         continue;
       }
+      // A neighbour's border stroke overlaps the edge of small places; only
+      // let it win if no region's fill is under the finger.
+      if (!nodeFillContains(node, e.clientX, e.clientY)) {
+        strokeId = strokeId || id;
+        continue;
+      }
+      // An enlarged tiny country drawn over a real one: if the finger is on
+      // the real country's land too, pick whichever centre is closer.
+      if (node.classList?.contains("is-boosted") && !boosted) {
+        boosted = { id, d: anchorScreenDistance(host, svg, id, e) };
+        continue;
+      }
+      if (boosted && boosted.id !== id) {
+        return anchorScreenDistance(host, svg, id, e) < boosted.d ? id : boosted.id;
+      }
       return id;
     }
   }
+  if (boosted) return boosted.id;
+  if (strokeId) return strokeId;
   if (oceania && host && svg) {
     const snap = nearestPacificIslandId(host, svg, e);
     if (snap) return snap;
   }
   return tinyId;
+}
+
+/** Screen distance from the tap to a place's anchor (its main landmass centre). */
+function anchorScreenDistance(host, svg, id, e) {
+  const a = host && svg ? regionAnchor(host, id) : null;
+  const m = svg?.getScreenCTM();
+  if (!a || !m) return 1e9;
+  const p = new DOMPoint(a.x, a.y).matrixTransform(m);
+  return Math.hypot(p.x - e.clientX, p.y - e.clientY);
+}
+
+/** Screen distance from a point to a pad circle's centre. */
+function padDistance(node, clientX, clientY) {
+  try {
+    const m = node.getScreenCTM();
+    const cx = parseFloat(node.getAttribute("cx"));
+    const cy = parseFloat(node.getAttribute("cy"));
+    if (!m || !Number.isFinite(cx) || !Number.isFinite(cy)) return 1e9;
+    const p = new DOMPoint(cx, cy).matrixTransform(m);
+    return Math.hypot(p.x - clientX, p.y - clientY);
+  } catch {
+    return 1e9;
+  }
+}
+
+/** True unless `node` is a path whose fill (not just stroke) misses the point. */
+function nodeFillContains(node, clientX, clientY) {
+  if (node.closest?.(".geo-pin")) return true;
+  if (typeof node.isPointInFill !== "function") return true;
+  try {
+    const m = node.getScreenCTM();
+    if (!m) return true;
+    const p = new DOMPoint(clientX, clientY).matrixTransform(m.inverse());
+    return node.isPointInFill(p);
+  } catch {
+    return true;
+  }
 }
 
 function regionIdFromNode(node) {
@@ -1994,6 +2096,8 @@ function placeAnchorCached(host, id) {
 const TINY_LAND_SEE_PX = 8;
 const TINY_LAND_DRAW_PX = 16;
 const TINY_LAND_FULL_PX = 24;
+/** Largest on-screen span a boosted (scaled-up) country may cover. */
+const TINY_LAND_BOOST_MAX_PX = 28;
 const ENCLAVE_STROKE_PX = 48;
 
 function landPixelSize(anchor, sx, sy) {
@@ -2254,7 +2358,14 @@ function syncTinyIslandScale(host) {
       clearIslandBoost(a.el);
       continue;
     }
-    const scale = Math.min(24, TINY_LAND_DRAW_PX / Math.max(landPx, 0.2));
+    // Scale is sized from the largest island, but the transform scales the
+    // whole country; cap it so spread-out archipelagos (Bahamas, Cape Verde,
+    // Marshall Islands) don't balloon over their neighbours and steal taps.
+    const scale = Math.min(
+      24,
+      TINY_LAND_DRAW_PX / Math.max(landPx, 0.2),
+      Math.max(1, TINY_LAND_BOOST_MAX_PX / Math.max(fullPx, 0.2))
+    );
     if (fullPx < TINY_LAND_FULL_PX && scale > 1.08) {
       a.el.setAttribute(
         "transform",
@@ -3685,8 +3796,14 @@ function bindPreviewIdentify() {
 }
 
 function startMode(mode, retryItems = null) {
+  const pinChanged = (geo.mode === "pin") !== (mode === "pin");
   geo.mode = mode;
   applyWaterItemFilters();
+  // Marker camera framing depends on pin mode; refit when crossing it.
+  if (pinChanged && geo.pack?.overlay === "markers") {
+    geo._packViewBox = null;
+    geo._panLimit = null;
+  }
   const retry = Array.isArray(retryItems) && retryItems.length
     ? retryItems.map((item) => byId(item.id || item)).filter(Boolean)
     : null;
@@ -3910,7 +4027,7 @@ function renderPlay() {
   if (geo.mode === "pin") {
     prompt = `
       <p class="geo-prompt">${promptForMode(item)}</p>
-      <p class="geo-hint">Tap the correct ${escapeHtml(pinTargetNoun())}. Two misses allowed.</p>`;
+      <p class="geo-hint" id="geo-pin-hint">${pinHintText()}</p>`;
   } else if (geo.mode === "type" || geo.mode === "outline") {
     prompt = `<p class="geo-prompt">${promptForMode(item)}</p>`;
     controls = `
@@ -3940,7 +4057,7 @@ function renderPlay() {
     .filter(Boolean)
     .join(" ");
 
-  const closeHtml = showMap ? playCloseHtml() : "";
+  const closeHtml = showMap ? `${playCloseHtml()}${mapCountHtml()}` : "";
   const actionsHtml = controls
     ? `<div class="geo-quiz-actions">${controls}</div>`
     : "";
@@ -4016,6 +4133,24 @@ function renderPlay() {
 }
 
 const PIN_MISS_LIMIT = 3;
+
+function pinHintText() {
+  const left = PIN_MISS_LIMIT - (geo._pinMisses || 0);
+  if (left >= PIN_MISS_LIMIT) {
+    return `Tap the correct ${escapeHtml(pinTargetNoun())}. You get ${PIN_MISS_LIMIT} tries.`;
+  }
+  return left === 1 ? "Not that one. Last try." : `Not that one. ${left} tries left.`;
+}
+
+/** Compact progress shown on the map on phones, where the toolbar is hidden. */
+function mapCountHtml() {
+  if (geo.mode === "study") return "";
+  const total = geo.queue.length;
+  const n = Math.min(geo.index + 1, total);
+  return `<div class="geo-map-count" id="geo-map-count" aria-label="Question ${n} of ${total}, ${geo.correct} correct">
+      <span>${n}/${total}</span><span class="geo-map-count-ok">✓ ${geo.correct}</span>
+    </div>`;
+}
 const PIN_MISS_MS = 1500;
 
 function clearPinMissFlash() {
@@ -4143,6 +4278,8 @@ function bindPlay() {
         judge(false, id);
         return;
       }
+      const hint = geo.root.querySelector("#geo-pin-hint");
+      if (hint) hint.textContent = pinHintText();
       flashPinMiss(id);
     });
     return;
@@ -4205,6 +4342,8 @@ function judge(ok, clickedMapId = null, clickedBtn = null) {
     feedback.innerHTML = confirmAnswerHtml(ok, item);
   }
   fillWaterMenu(item);
+  const count = geo.root.querySelector("#geo-map-count");
+  if (count) count.outerHTML = mapCountHtml();
   if (nextRow) nextRow.hidden = false;
   geo.root.querySelector(".geo-play")?.classList.add("is-answered");
 
