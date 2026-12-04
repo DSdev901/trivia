@@ -1,9 +1,9 @@
 {
   "source": "ESPN",
-  "generatedAt": "2026-12-04T06:31:56.610Z",
+  "generatedAt": "2026-12-04T09:23:46.772Z",
   "retentionDays": 21,
-  "windowStart": "2026-11-13T06:31:56.610Z",
-  "windowEnd": "2026-12-04T06:31:56.610Z",
+  "windowStart": "2026-11-13T09:23:46.772Z",
+  "windowEnd": "2026-12-04T09:23:46.772Z",
   "snapshotIntervalHours": 3,
   "configuredLeagues": [
     "NFL",
@@ -21,8 +21,338 @@
     "Tennis",
     "MMA"
   ],
-  "count": 7162,
+  "count": 7171,
   "items": [
+    {
+      "key": "50682915",
+      "id": "50682915",
+      "headline": "Predators host the Blue Jackets after Stamkos' 2-goal game",
+      "summary": "Columbus Blue Jackets (11-14-1, in the Metropolitan Division) vs. Nashville Predators (15-7-6, in the Central Division)",
+      "url": "http://www.espn.com/nhl/preview?gameId=401892861",
+      "sport": "NHL",
+      "published": "2026-12-04T09:11:49.000Z",
+      "firstSeen": "2026-12-04T09:23:46.772Z",
+      "bestRank": 1
+    },
+    {
+      "key": "50682914",
+      "id": "50682914",
+      "headline": "Flames host the Capitals, look to stop home skid",
+      "summary": "Washington Capitals (13-13, in the Metropolitan Division) vs. Calgary Flames (12-16-2, in the Pacific Division)",
+      "url": "http://www.espn.com/nhl/preview?gameId=401892863",
+      "sport": "NHL",
+      "published": "2026-12-04T09:11:48.000Z",
+      "firstSeen": "2026-12-04T09:23:46.772Z",
+      "bestRank": 2
+    },
+    {
+      "key": "50682913",
+      "id": "50682913",
+      "headline": "Mammoth visit the Kings in Western Conference action",
+      "summary": "Utah Mammoth (16-12-3, in the Central Division) vs. Los Angeles Kings (11-13-2, in the Pacific Division)",
+      "url": "http://www.espn.com/nhl/preview?gameId=401892869",
+      "sport": "NHL",
+      "published": "2026-12-04T09:11:47.000Z",
+      "firstSeen": "2026-12-04T09:23:46.772Z",
+      "bestRank": 3
+    },
+    {
+      "key": "50682912",
+      "id": "50682912",
+      "headline": "Golden Knights take on the Jets after Theodore's 2-goal game",
+      "summary": "Winnipeg Jets (14-11-5, in the Central Division) vs. Vegas Golden Knights (17-7-6, in the Pacific Division)",
+      "url": "http://www.espn.com/nhl/preview?gameId=401892867",
+      "sport": "NHL",
+      "published": "2026-12-04T09:11:46.000Z",
+      "firstSeen": "2026-12-04T09:23:46.772Z",
+      "bestRank": 4
+    },
+    {
+      "key": "50682911",
+      "id": "50682911",
+      "headline": "Sharks bring losing streak into game against the Islanders",
+      "summary": "San Jose Sharks (12-17-2, in the Pacific Division) vs. New York Islanders (14-9-5, in the Metropolitan Division)",
+      "url": "http://www.espn.com/nhl/preview?gameId=401892855",
+      "sport": "NHL",
+      "published": "2026-12-04T09:11:44.000Z",
+      "firstSeen": "2026-12-04T09:23:46.772Z",
+      "bestRank": 5
+    },
+    {
+      "key": "50682910",
+      "id": "50682910",
+      "headline": "Maple Leafs visit the Hurricanes in Eastern Conference action",
+      "summary": "Toronto Maple Leafs (11-15-4, in the Atlantic Division) vs. Carolina Hurricanes (21-4-3, in the Metropolitan Division)",
+      "url": "http://www.espn.com/nhl/preview?gameId=401892866",
+      "sport": "NHL",
+      "published": "2026-12-04T09:11:43.000Z",
+      "firstSeen": "2026-12-04T09:23:46.772Z",
+      "bestRank": 6
+    },
+    {
+      "key": "50682909",
+      "id": "50682909",
+      "headline": "Flyers head into matchup against the Wild on losing streak",
+      "summary": "Philadelphia Flyers (10-15-6, in the Metropolitan Division) vs. Minnesota Wild (20-5-6, in the Central Division)",
+      "url": "http://www.espn.com/nhl/preview?gameId=401892868",
+      "sport": "NHL",
+      "published": "2026-12-04T09:11:42.000Z",
+      "firstSeen": "2026-12-04T09:23:46.772Z",
+      "bestRank": 7
+    },
+    {
+      "key": "50682908",
+      "id": "50682908",
+      "headline": "Devils bring 6-game win streak into matchup with the Penguins",
+      "summary": "New Jersey Devils (21-8, in the Metropolitan Division) vs. Pittsburgh Penguins (10-16-2, in the Metropolitan Division)",
+      "url": "http://www.espn.com/nhl/preview?gameId=401892862",
+      "sport": "NHL",
+      "published": "2026-12-04T09:11:41.000Z",
+      "firstSeen": "2026-12-04T09:23:46.772Z",
+      "bestRank": 8
+    },
+    {
+      "key": "50682907",
+      "id": "50682907",
+      "headline": "Avalanche aim to keep win streak alive, visit the Rangers",
+      "summary": "Colorado Avalanche (18-7-3, in the Central Division) vs. New York Rangers (15-12-1, in the Metropolitan Division)",
+      "url": "http://www.espn.com/nhl/preview?gameId=401892865",
+      "sport": "NHL",
+      "published": "2026-12-04T09:11:39.000Z",
+      "firstSeen": "2026-12-04T09:23:46.772Z",
+      "bestRank": 9
+    },
+    {
+      "key": "50682906",
+      "id": "50682906",
+      "headline": "Red Wings take losing streak into game against the Bruins",
+      "summary": "Detroit Red Wings (10-15-3, in the Atlantic Division) vs. Boston Bruins (16-10-1, in the Atlantic Division)",
+      "url": "http://www.espn.com/nhl/preview?gameId=401892859",
+      "sport": "NHL",
+      "published": "2026-12-04T09:11:38.000Z",
+      "firstSeen": "2026-12-04T09:23:46.772Z",
+      "bestRank": 10
+    },
+    {
+      "key": "50682905",
+      "id": "50682905",
+      "headline": "Blues take on the Blackhawks in division play",
+      "summary": "Chicago Blackhawks (12-15-2, in the Central Division) vs. St. Louis Blues (14-11-3, in the Central Division)",
+      "url": "http://www.espn.com/nhl/preview?gameId=401892856",
+      "sport": "NHL",
+      "published": "2026-12-04T09:11:37.000Z",
+      "firstSeen": "2026-12-04T09:23:46.772Z",
+      "bestRank": 11
+    },
+    {
+      "key": "50682904",
+      "id": "50682904",
+      "headline": "Canucks host the Sabres on losing streak",
+      "summary": "Buffalo Sabres (12-11-5, in the Atlantic Division) vs. Vancouver Canucks (6-22-2, in the Pacific Division)",
+      "url": "http://www.espn.com/nhl/preview?gameId=401892857",
+      "sport": "NHL",
+      "published": "2026-12-04T09:11:36.000Z",
+      "firstSeen": "2026-12-04T09:23:46.772Z",
+      "bestRank": 12
+    },
+    {
+      "key": "50682903",
+      "id": "50682903",
+      "headline": "Tampa Bay brings road win streak into game against Ottawa",
+      "summary": "Tampa Bay Lightning (17-8-2, in the Atlantic Division) vs. Ottawa Senators (18-9-3, in the Atlantic Division)",
+      "url": "http://www.espn.com/nhl/preview?gameId=401892864",
+      "sport": "NHL",
+      "published": "2026-12-04T09:11:35.000Z",
+      "firstSeen": "2026-12-04T09:23:46.772Z",
+      "bestRank": 13
+    },
+    {
+      "key": "50682902",
+      "id": "50682902",
+      "headline": "Ducks bring losing streak into home matchup against the Kraken",
+      "summary": "Seattle Kraken (13-11-2, in the Pacific Division) vs. Anaheim Ducks (12-15-2, in the Pacific Division)",
+      "url": "http://www.espn.com/nhl/preview?gameId=401892858",
+      "sport": "NHL",
+      "published": "2026-12-04T09:11:34.000Z",
+      "firstSeen": "2026-12-04T09:23:46.772Z",
+      "bestRank": 14
+    },
+    {
+      "key": "50682901",
+      "id": "50682901",
+      "headline": "Canadiens take losing streak into home matchup with the Panthers",
+      "summary": "Florida Panthers (17-9-3, in the Atlantic Division) vs. Montreal Canadiens (14-10-5, in the Atlantic Division)",
+      "url": "http://www.espn.com/nhl/preview?gameId=401892860",
+      "sport": "NHL",
+      "published": "2026-12-04T09:11:32.000Z",
+      "firstSeen": "2026-12-04T09:23:46.772Z",
+      "bestRank": 15
+    },
+    {
+      "key": "50663565",
+      "id": "50663565",
+      "headline": "Why 200th Arsenal vs. Tottenham Hotspur clash is only 192nd North London derby",
+      "summary": "Tottenham Hotspur host Arsenal on Sunday in the 200th competitive match between the two clubs. So why isn't it the 200th North London derby?",
+      "url": "https://www.espn.com/soccer/story/_/id/50663565/arsenal-tottenham-hotspur-north-london-derby",
+      "sport": "Soccer",
+      "published": "2026-12-04T08:44:30.000Z",
+      "firstSeen": "2026-12-04T09:23:46.772Z",
+      "bestRank": 4
+    },
+    {
+      "key": "50673819",
+      "id": "50673819",
+      "headline": "Man United transfer targets assessed: Who could help avoid Premier League relegation?",
+      "summary": "Manchester United are battling against relegation and need to use the January transfer window to land a center back, left back and forward. But which of those linked could work out?",
+      "url": "https://www.espn.com/soccer/story/_/id/50673819/manchester-united-premier-league-relegation-transfers-january",
+      "sport": "Soccer",
+      "published": "2026-12-04T08:38:28.000Z",
+      "firstSeen": "2026-12-04T09:23:46.772Z",
+      "bestRank": 1
+    },
+    {
+      "key": "50669348",
+      "id": "50669348",
+      "headline": "Premier League distance data: Does running equal winning?",
+      "summary": "How much distance does every Premier League team run? All 20 teams ranked -- but does it really mean anything?",
+      "url": "https://www.espn.com/soccer/story/_/id/50669348/premier-league-distance-data-sprinting-running-teams-ranked",
+      "sport": "Soccer",
+      "published": "2026-12-04T08:34:38.000Z",
+      "firstSeen": "2026-12-04T09:23:46.772Z",
+      "bestRank": 3
+    },
+    {
+      "key": "50676731",
+      "id": "50676731",
+      "headline": "MLS conference semifinals predictions: Who will make the playoffs' final four?",
+      "summary": "With the conference semifinals upon us, MLS will soon be down to its final four. ESPN analysts predict who's moving on to the conference finals.",
+      "url": "https://www.espn.com/soccer/story/_/id/50676731/mls-playoff-conference-semifinals-predictions",
+      "sport": "Soccer",
+      "published": "2026-12-04T08:32:56.000Z",
+      "firstSeen": "2026-12-04T09:23:46.772Z",
+      "bestRank": 1
+    },
+    {
+      "key": "50682472",
+      "id": "50682472",
+      "headline": "Sources: MLBPA to start stipend payments amid lockout",
+      "summary": "The MLBPA will pay players $225,000 if they opt in to its stipend program and told them there are funds to last through the end of the '28 season, sources said.",
+      "url": "https://www.espn.com/mlb/story/_/id/50682472/mlbpa-start-stipend-payments-amid-lockout-2028",
+      "sport": "MLB",
+      "published": "2026-12-04T08:31:41.000Z",
+      "firstSeen": "2026-12-04T09:23:46.772Z",
+      "bestRank": 1
+    },
+    {
+      "key": "49637958",
+      "id": "49637958",
+      "headline": "Arteta, Alonso, Iraola: Three Premier League managers all come from one tiny club",
+      "summary": "Whether it be the Premier League, Champions League or World Cup, hiring a coach from Spain's northern coast is bringing clubs guaranteed success.",
+      "url": "https://www.espn.com/soccer/story/_/id/49637958/arteta-alonso-iraola-tiny-basque-club-shaped-premier-league-top-bosses",
+      "sport": "Soccer",
+      "published": "2026-12-04T08:28:15.000Z",
+      "firstSeen": "2026-12-04T09:23:46.772Z",
+      "bestRank": 5
+    },
+    {
+      "key": "50682709",
+      "id": "50682709",
+      "headline": "Transfer rumors, news: Man United, City, Arsenal line up for Como star Nico Paz",
+      "summary": "Manchester United, Manchester City and Arsenal are in regular contact with the representatives of Como midfielder Nico Paz. Transfer Talk has the latest.",
+      "url": "https://www.espn.com/soccer/story/_/id/50682709/transfer-rumors-news-premier-league-united-city-arsenal-paz",
+      "sport": "Soccer",
+      "published": "2026-12-04T08:27:39.000Z",
+      "firstSeen": "2026-12-04T09:23:46.772Z",
+      "bestRank": 2
+    },
+    {
+      "key": "50682463",
+      "id": "50682463",
+      "headline": "Justin Tucker hopes to win over Chiefs fans after hitting 3 FGs in debut vs. Rams",
+      "summary": "In his first game in nearly two years, Justin Tucker made three of four field goal attempts in the Chiefs' 17-10 win over the Rams and said he hoped he could \"do right by Chiefs fans.\"",
+      "url": "https://www.espn.com/nfl/story/_/id/50682463/justin-tucker-debuts-3-fgs-hopes-win-chiefs-fans",
+      "sport": "NFL",
+      "published": "2026-12-04T08:19:06.000Z",
+      "firstSeen": "2026-12-04T09:23:46.772Z",
+      "bestRank": 1
+    },
+    {
+      "key": "50682641",
+      "id": "50682641",
+      "headline": "Wild's Quinn Hughes extends point streak to 14 games in return vs. Kings",
+      "summary": "Quinn Hughes, playing for the first time since Nov. 19, had an assist in his return Thursday night in the Wild's 5-3 win over the Kings.",
+      "url": "https://www.espn.com/nhl/story/_/id/50682641/wild-hughes-extends-point-streak-14-games-return-injury",
+      "sport": "NHL",
+      "published": "2026-12-04T08:00:44.000Z",
+      "firstSeen": "2026-12-04T09:23:46.772Z",
+      "bestRank": 17
+    },
+    {
+      "key": "50682600",
+      "id": "50682600",
+      "headline": "Wild's Jesper Wallstedt becomes 19th goalie in NHL history to score",
+      "summary": "Wild goalie Jesper Wallstedt said he figured \"might as well\" when he fired the puck into an empty net in a 5-3 win over the Kings on Thursday night.",
+      "url": "https://www.espn.com/nhl/story/_/id/50682600/wild-jesper-wallstedt-becomes-19th-goalie-nhl-history-score",
+      "sport": "NHL",
+      "published": "2026-12-04T08:00:15.000Z",
+      "firstSeen": "2026-12-04T09:23:46.772Z",
+      "bestRank": 18
+    },
+    {
+      "key": "41589293",
+      "id": "41589293",
+      "headline": "Who has scored the most goals in NHL history?",
+      "summary": "Alex Ovechkin holds the record for the most individual career goals in NHL history. Which other players are at the top of the list?",
+      "url": "https://www.espn.com/nhl/story/_/id/41589293/who-scored-most-goals-nhl-history",
+      "sport": "NHL",
+      "published": "2026-12-04T07:53:49.000Z",
+      "firstSeen": "2026-09-30T21:29:29.506Z",
+      "bestRank": 1
+    },
+    {
+      "key": "50604076",
+      "id": "50604076",
+      "headline": "Abu Dhabi Grand Prix 2026: Race start time, how to watch, full schedule, predictions",
+      "summary": "Formula 1 heads to Abu Dhabi for the season finale under the lights, and while the drivers' title has been decided, there are still battles further down the grid that need to be settled.",
+      "url": "https://www.espn.com/f1/story/_/id/50604076/abu-dhabi-grand-prix-2026-race-f1-start-s-how-watch-schedule-tv-channel-live-stream-predictions",
+      "sport": "F1",
+      "published": "2026-12-04T07:51:44.000Z",
+      "firstSeen": "2026-11-30T15:22:04.892Z",
+      "bestRank": 1
+    },
+    {
+      "key": "50682465",
+      "id": "50682465",
+      "headline": "Pistons and Celtics meet Saturday in NBA Cup group stage",
+      "summary": "Boston Celtics (14-8, fourth in the Eastern Conference) vs. Detroit Pistons (14-7, third in the Eastern Conference)",
+      "url": "http://www.espn.com/nba/preview?gameId=401909452",
+      "sport": "NBA",
+      "published": "2026-12-04T07:03:33.000Z",
+      "firstSeen": "2026-12-04T09:23:46.772Z",
+      "bestRank": 1
+    },
+    {
+      "key": "50682464",
+      "id": "50682464",
+      "headline": "Trail Blazers host Grizzlies Saturday for NBA Cup group stage game",
+      "summary": "Memphis Grizzlies (15-8, sixth in the Western Conference) vs. Portland Trail Blazers (15-7, fifth in the Western Conference)",
+      "url": "http://www.espn.com/nba/preview?gameId=401909453",
+      "sport": "NBA",
+      "published": "2026-12-04T07:03:32.000Z",
+      "firstSeen": "2026-12-04T09:23:46.772Z",
+      "bestRank": 2
+    },
+    {
+      "key": "48431082",
+      "id": "48431082",
+      "headline": "Which NHL coaches have the most wins in history?",
+      "summary": "Scotty Bowman leads all NHL coaches in wins all-time. Find out who else makes the list.",
+      "url": "https://www.espn.com/nhl/story/_/id/48431082/which-nhl-coaches-most-wins-history",
+      "sport": "NHL",
+      "published": "2026-12-04T06:28:43.000Z",
+      "firstSeen": "2026-11-04T06:29:49.827Z",
+      "bestRank": 1
+    },
     {
       "key": "47539505",
       "id": "47539505",
@@ -44,6 +374,17 @@
       "published": "2026-12-04T06:25:33.000Z",
       "firstSeen": "2026-12-04T01:10:38.624Z",
       "bestRank": 2
+    },
+    {
+      "key": "50681932",
+      "id": "50681932",
+      "headline": "Favour Nwaedozi credits Mississippi State's composure in win vs. Virginia",
+      "summary": "After posting 16 points and eight rebounds in the win over the Cavaliers, Nwaedozi explains how the Bulldogs were able to use their defense and win the game of runs late.",
+      "url": "https://www.espn.com/video/clip/_/id/50681932/favour-nwaedozi-credits-mississippi-state-composure-win-vs-virginia",
+      "sport": "Women's college basketball",
+      "published": "2026-12-04T06:22:55.000Z",
+      "firstSeen": "2026-12-04T06:31:56.610Z",
+      "bestRank": 4
     },
     {
       "key": "50682233",
@@ -352,17 +693,6 @@
       "published": "2026-12-04T05:13:32.000Z",
       "firstSeen": "2026-12-04T06:31:56.610Z",
       "bestRank": 12
-    },
-    {
-      "key": "50681932",
-      "id": "50681932",
-      "headline": "Favour Nwaedozi credits Mississippi State's composure in win vs. Virginia",
-      "summary": "After posting 16 points and eight rebounds in the win over the Cavaliers, Nwaedozi explains how the Bulldogs were able to use their defense and win the game of runs late.",
-      "url": "https://www.espn.com/video/clip/_/id/50681932/favour-nwaedozi-credits-mississippi-state-composure-win-vs-virginia",
-      "sport": "Women's college basketball",
-      "published": "2026-12-04T05:13:26.000Z",
-      "firstSeen": "2026-12-04T06:31:56.610Z",
-      "bestRank": 4
     },
     {
       "key": "50681929",
@@ -843,7 +1173,7 @@
       "headline": "SEC, LSU reach resolution, ending threat of expelling school",
       "summary": "LSU and the SEC reached an agreement to keep the school in the conference on Thursday after the Tigers had run afoul of rules prohibiting former professional athletes.",
       "url": "https://www.espn.com/college-football/story/_/id/50678211/sec-lsu-reach-resolution-ending-threat-expelling-school",
-      "sport": "College football",
+      "sport": "College basketball",
       "published": "2026-12-04T03:25:34.000Z",
       "firstSeen": "2026-12-03T21:24:40.753Z",
       "bestRank": 1
@@ -3487,17 +3817,6 @@
       "published": "2026-12-03T07:29:31.000Z",
       "firstSeen": "2026-12-03T06:43:41.243Z",
       "bestRank": 3
-    },
-    {
-      "key": "50604076",
-      "id": "50604076",
-      "headline": "Abu Dhabi Grand Prix 2026: Race start time, how to watch, full schedule, predictions",
-      "summary": "Formula 1 heads to Abu Dhabi for the season finale under the lights, and while the drivers' title has been decided, there are still battles further down the grid that need to be settled.",
-      "url": "https://www.espn.com/f1/story/_/id/50604076/abu-dhabi-grand-prix-2026-race-f1-start-s-how-watch-schedule-tv-channel-live-stream-predictions",
-      "sport": "F1",
-      "published": "2026-12-03T07:18:39.000Z",
-      "firstSeen": "2026-11-30T15:22:04.892Z",
-      "bestRank": 1
     },
     {
       "key": "50670928",
@@ -7920,17 +8239,6 @@
       "published": "2026-12-02T07:03:32.000Z",
       "firstSeen": "2026-12-02T09:30:08.685Z",
       "bestRank": 11
-    },
-    {
-      "key": "48431082",
-      "id": "48431082",
-      "headline": "Which NHL coaches have the most wins in history?",
-      "summary": "Scotty Bowman leads all NHL coaches in wins all-time. Find out who else makes the list.",
-      "url": "https://www.espn.com/nhl/story/_/id/48431082/which-nhl-coaches-most-wins-history",
-      "sport": "NHL",
-      "published": "2026-12-02T06:59:47.000Z",
-      "firstSeen": "2026-11-04T06:29:49.827Z",
-      "bestRank": 1
     },
     {
       "key": "50660974",
@@ -13255,17 +13563,6 @@
       "published": "2026-11-30T23:52:33.000Z",
       "firstSeen": "2026-12-01T06:42:40.183Z",
       "bestRank": 20
-    },
-    {
-      "key": "41589293",
-      "id": "41589293",
-      "headline": "Who has scored the most goals in NHL history?",
-      "summary": "Alex Ovechkin holds the record for the most individual career goals in NHL history. Which other players are at the top of the list?",
-      "url": "https://www.espn.com/nhl/story/_/id/41589293/who-scored-most-goals-nhl-history",
-      "sport": "NHL",
-      "published": "2026-11-30T23:46:09.000Z",
-      "firstSeen": "2026-09-30T21:29:29.506Z",
-      "bestRank": 1
     },
     {
       "key": "50648045",
@@ -78606,204 +78903,6 @@
       "published": "2026-11-13T09:43:51.000Z",
       "firstSeen": "2026-11-13T12:26:44.690Z",
       "bestRank": 49
-    },
-    {
-      "key": "50469928",
-      "id": "50469928",
-      "headline": "Florida visits St. Louis after Lundell's 2-goal game",
-      "summary": "Florida Panthers (11-7-2, in the Atlantic Division) vs. St. Louis Blues (9-8-2, in the Central Division)",
-      "url": "http://www.espn.com/nhl/preview?gameId=401892716",
-      "sport": "NHL",
-      "published": "2026-11-13T09:11:49.000Z",
-      "firstSeen": "2026-11-13T09:22:43.308Z",
-      "bestRank": 1
-    },
-    {
-      "key": "50469927",
-      "id": "50469927",
-      "headline": "Winnipeg visits Chicago after Mercer's 2-goal game",
-      "summary": "Winnipeg Jets (9-8-3, in the Central Division) vs. Chicago Blackhawks (5-13-1, in the Central Division)",
-      "url": "http://www.espn.com/nhl/preview?gameId=401892708",
-      "sport": "NHL",
-      "published": "2026-11-13T09:11:48.000Z",
-      "firstSeen": "2026-11-13T09:22:43.308Z",
-      "bestRank": 2
-    },
-    {
-      "key": "50469926",
-      "id": "50469926",
-      "headline": "Red Wings take losing streak into game against the Lightning",
-      "summary": "Detroit Red Wings (7-10-3, in the Atlantic Division) vs. Tampa Bay Lightning (13-4-2, in the Atlantic Division)",
-      "url": "http://www.espn.com/nhl/preview?gameId=401892712",
-      "sport": "NHL",
-      "published": "2026-11-13T09:11:47.000Z",
-      "firstSeen": "2026-11-13T09:22:43.308Z",
-      "bestRank": 3
-    },
-    {
-      "key": "50469925",
-      "id": "50469925",
-      "headline": "Columbus takes losing streak into game against Philadelphia",
-      "summary": "Philadelphia Flyers (5-10-6, in the Metropolitan Division) vs. Columbus Blue Jackets (7-10, in the Metropolitan Division)",
-      "url": "http://www.espn.com/nhl/preview?gameId=401892715",
-      "sport": "NHL",
-      "published": "2026-11-13T09:11:46.000Z",
-      "firstSeen": "2026-11-13T09:22:43.308Z",
-      "bestRank": 4
-    },
-    {
-      "key": "50469924",
-      "id": "50469924",
-      "headline": "Anaheim faces New York in a non-conference matchup",
-      "summary": "New York Islanders (8-6-4, in the Metropolitan Division) vs. Anaheim Ducks (10-8-1, in the Pacific Division)",
-      "url": "http://www.espn.com/nhl/preview?gameId=401892719",
-      "sport": "NHL",
-      "published": "2026-11-13T09:11:45.000Z",
-      "firstSeen": "2026-11-13T09:22:43.308Z",
-      "bestRank": 5
-    },
-    {
-      "key": "50469923",
-      "id": "50469923",
-      "headline": "Bruins host the Wild after Mittelstadt's 2-goal game",
-      "summary": "Minnesota Wild (14-3-4, in the Central Division) vs. Boston Bruins (13-5-1, in the Atlantic Division)",
-      "url": "http://www.espn.com/nhl/preview?gameId=401892709",
-      "sport": "NHL",
-      "published": "2026-11-13T09:11:44.000Z",
-      "firstSeen": "2026-11-13T09:22:43.308Z",
-      "bestRank": 6
-    },
-    {
-      "key": "50469922",
-      "id": "50469922",
-      "headline": "Mammoth take losing streak into home matchup against the Sharks",
-      "summary": "San Jose Sharks (8-11-2, in the Pacific Division) vs. Utah Mammoth (10-8-2, in the Central Division)",
-      "url": "http://www.espn.com/nhl/preview?gameId=401892718",
-      "sport": "NHL",
-      "published": "2026-11-13T09:11:42.000Z",
-      "firstSeen": "2026-11-13T09:22:43.308Z",
-      "bestRank": 7
-    },
-    {
-      "key": "50469921",
-      "id": "50469921",
-      "headline": "Sabres enter matchup with the Stars on losing streak",
-      "summary": "Buffalo Sabres (8-7-4, in the Atlantic Division) vs. Dallas Stars (10-6-2, in the Central Division)",
-      "url": "http://www.espn.com/nhl/preview?gameId=401892717",
-      "sport": "NHL",
-      "published": "2026-11-13T09:11:41.000Z",
-      "firstSeen": "2026-11-13T09:22:43.308Z",
-      "bestRank": 8
-    },
-    {
-      "key": "50469920",
-      "id": "50469920",
-      "headline": "Canadiens host the Avalanche in a non-conference matchup",
-      "summary": "Colorado Avalanche (11-6-3, in the Central Division) vs. Montreal Canadiens (12-3-4, in the Atlantic Division)",
-      "url": "http://www.espn.com/nhl/preview?gameId=401892711",
-      "sport": "NHL",
-      "published": "2026-11-13T09:11:40.000Z",
-      "firstSeen": "2026-11-13T09:22:43.308Z",
-      "bestRank": 9
-    },
-    {
-      "key": "50469919",
-      "id": "50469919",
-      "headline": "Los Angeles takes losing streak into game against Calgary",
-      "summary": "Calgary Flames (8-10-1, in the Pacific Division) vs. Los Angeles Kings (5-10-2, in the Pacific Division)",
-      "url": "http://www.espn.com/nhl/preview?gameId=401892720",
-      "sport": "NHL",
-      "published": "2026-11-13T09:11:39.000Z",
-      "firstSeen": "2026-11-13T09:22:43.308Z",
-      "bestRank": 10
-    },
-    {
-      "key": "50469918",
-      "id": "50469918",
-      "headline": "Ottawa visits Pittsburgh after shootout victory",
-      "summary": "Ottawa Senators (12-6-2, in the Atlantic Division) vs. Pittsburgh Penguins (7-10-2, in the Metropolitan Division)",
-      "url": "http://www.espn.com/nhl/preview?gameId=401892713",
-      "sport": "NHL",
-      "published": "2026-11-13T09:11:38.000Z",
-      "firstSeen": "2026-11-13T09:22:43.308Z",
-      "bestRank": 11
-    },
-    {
-      "key": "50469917",
-      "id": "50469917",
-      "headline": "Metropolitan Division foes meet when Washington hosts New Jersey",
-      "summary": "New Jersey Devils (14-6, in the Metropolitan Division) vs. Washington Capitals (10-7, in the Metropolitan Division)",
-      "url": "http://www.espn.com/nhl/preview?gameId=401892714",
-      "sport": "NHL",
-      "published": "2026-11-13T09:11:37.000Z",
-      "firstSeen": "2026-11-13T09:22:43.308Z",
-      "bestRank": 12
-    },
-    {
-      "key": "50469916",
-      "id": "50469916",
-      "headline": "Oilers look to keep win streak going, visit the Maple Leafs",
-      "summary": "Edmonton Oilers (14-3-3, in the Pacific Division) vs. Toronto Maple Leafs (8-11-2, in the Atlantic Division)",
-      "url": "http://www.espn.com/nhl/preview?gameId=401892710",
-      "sport": "NHL",
-      "published": "2026-11-13T09:11:35.000Z",
-      "firstSeen": "2026-11-13T09:22:43.308Z",
-      "bestRank": 13
-    },
-    {
-      "key": "50469915",
-      "id": "50469915",
-      "headline": "Hurricanes aim to keep win streak going, host the Kraken",
-      "summary": "Seattle Kraken (9-7-1, in the Pacific Division) vs. Carolina Hurricanes (15-3-2, in the Metropolitan Division)",
-      "url": "http://www.espn.com/nhl/preview?gameId=401891809",
-      "sport": "NHL",
-      "published": "2026-11-13T09:11:34.000Z",
-      "firstSeen": "2026-11-13T09:22:43.308Z",
-      "bestRank": 14
-    },
-    {
-      "key": "50460760",
-      "id": "50460760",
-      "headline": "Alexis Mac Allister's father: No contract renewal talks with Liverpool yet",
-      "summary": "The father of Alexis Mac Allister has said that there have been no talks between his son and Liverpool but has also suggested there may be a breakthrough before the end of the year.",
-      "url": "https://www.espn.com/soccer/story/_/id/50460760/alexis-mac-allister-liverpool-contract-renewal-talks",
-      "sport": "Soccer",
-      "published": "2026-11-13T08:12:00.000Z",
-      "firstSeen": "2026-11-13T09:22:43.308Z",
-      "bestRank": 1
-    },
-    {
-      "key": "50469530",
-      "id": "50469530",
-      "headline": "Kings' Fiala happy to put leg injury behind him, has assist in season debut",
-      "summary": "Kings forward Kevin Fiala, back for the first time since breaking his left leg at Olympics, had an assist in his season debut Thursday night against the Islanders",
-      "url": "https://www.espn.com/nhl/story/_/id/50469530/kings-kevin-fiala-puts-injury-assist-season-debut",
-      "sport": "NHL",
-      "published": "2026-11-13T08:03:11.000Z",
-      "firstSeen": "2026-11-13T09:22:43.308Z",
-      "bestRank": 15
-    },
-    {
-      "key": "50469309",
-      "id": "50469309",
-      "headline": "Giants' Jameis Winston lets 'the dogs out' on 4th down; Commanders don't bite",
-      "summary": "Giants quarterback Jameis Winston broke into a rendition of \"Who Let the Dogs Out\" in an attempt to draw the Commanders offside on fourth down in New York's 24-21 loss.",
-      "url": "https://www.espn.com/nfl/story/_/id/50469309/giants-jameis-winston-barks-let-dogs-vs-commanders",
-      "sport": "NFL",
-      "published": "2026-11-13T07:26:59.000Z",
-      "firstSeen": "2026-11-13T09:22:43.308Z",
-      "bestRank": 1
-    },
-    {
-      "key": "50461800",
-      "id": "50461800",
-      "headline": "Overeem-Manuwa boxing match added to Dec. 24 Paul-Doumbé card",
-      "summary": "A six-round boxing match between former UFC stars Alistair Overeem and Jimi Manuwa will serve as the co-main event on the Dec. 24 card headlined by Jake Paul vs. Cedric Doumbé.",
-      "url": "https://www.espn.com/boxing/story/_/id/50461800/paul-doumbe-card-adds-overeem-manuwa-boxing-match-co-main",
-      "sport": "MMA",
-      "published": "2026-11-13T07:06:14.000Z",
-      "firstSeen": "2026-11-12T18:23:09.171Z",
-      "bestRank": 1
     }
   ]
 }
