@@ -1,9 +1,9 @@
 {
   "source": "ESPN",
-  "generatedAt": "2026-12-03T21:24:40.753Z",
+  "generatedAt": "2026-12-04T01:10:38.624Z",
   "retentionDays": 21,
-  "windowStart": "2026-11-12T21:24:40.753Z",
-  "windowEnd": "2026-12-03T21:24:40.753Z",
+  "windowStart": "2026-11-13T01:10:38.624Z",
+  "windowEnd": "2026-12-04T01:10:38.624Z",
   "snapshotIntervalHours": 3,
   "configuredLeagues": [
     "NFL",
@@ -21,18 +21,513 @@
     "Tennis",
     "MMA"
   ],
-  "count": 7141,
+  "count": 7149,
   "items": [
+    {
+      "key": "50679668",
+      "id": "50679668",
+      "headline": "Bryce Lindsay scores 16 as unbeaten No. 19 Indiana takes the easy rout past Western Illinois, 88-57",
+      "summary": "— Bryce Lindsay scored 16 points, Aiden Sherrell finished with 15 points and nine rebounds, and No. 19 Indiana routed Western Illinois 88-57 on...",
+      "url": "http://www.espn.com/ncb/recap?gameId=401916292",
+      "sport": "College basketball",
+      "published": "2026-12-04T01:04:33.000Z",
+      "firstSeen": "2026-12-04T01:10:38.624Z",
+      "bestRank": 1
+    },
+    {
+      "key": "50679612",
+      "id": "50679612",
+      "headline": "Kings GM Scott Perry cites underperformance for Doug Christie firing",
+      "summary": "Sacramento general manager Scott Perry fired coach Doug Christie amid the Kings' NBA-worst start to the season.",
+      "url": "https://www.espn.com/nba/story/_/id/50679612/kings-gm-perry-underperformance-christie-firing",
+      "sport": "NBA",
+      "published": "2026-12-04T01:04:32.000Z",
+      "firstSeen": "2026-12-04T01:10:38.624Z",
+      "bestRank": 1
+    },
+    {
+      "key": "50677152",
+      "id": "50677152",
+      "headline": "Week 13 Thursday Night Football highlights: Chiefs to visit the Rams",
+      "summary": "Catch all of the touchdowns and more as Patrick Mahomes and the Chiefs play the Los Angeles Rams on TNF.",
+      "url": "https://www.espn.com/nfl/story/_/id/50677152/week-13-thursday-night-football-chiefs-rams-highlights",
+      "sport": "NFL",
+      "published": "2026-12-04T01:01:18.000Z",
+      "firstSeen": "2026-12-03T21:24:40.753Z",
+      "bestRank": 13
+    },
+    {
+      "key": "50679424",
+      "id": "50679424",
+      "headline": "Sources: Michigan picks Derek Kerr as interim AD to assess Kyle Whittingham",
+      "summary": "Michigan has tapped Derek Kerr, a former airline executive and Wolverines baseball alumnus, as interim athletic director to assess the future of Kyle Whittingham, sources told ESPN",
+      "url": "https://www.espn.com/college-football/story/_/id/50679424/michigan-picks-derek-kerr-interim-athletic-director",
+      "sport": "College football",
+      "published": "2026-12-04T00:59:35.000Z",
+      "firstSeen": "2026-12-04T01:10:38.624Z",
+      "bestRank": 2
+    },
+    {
+      "key": "50679596",
+      "id": "50679596",
+      "headline": "NFL Week 13 arrivals: Travis Kelce's pinstripe look ahead of TNF tops fashion",
+      "summary": "Rounding up all top pregame and tunnel arrivals from around the league in Week 13.",
+      "url": "https://www.espn.com/nfl/story/_/id/50679596/week-13-nfl-fashion",
+      "sport": "NFL",
+      "published": "2026-12-04T00:57:21.000Z",
+      "firstSeen": "2026-12-04T01:10:38.624Z",
+      "bestRank": 1
+    },
+    {
+      "key": "50679639",
+      "id": "50679639",
+      "headline": "Princeton Tigers vs. Vermont Catamounts: Game Highlights",
+      "summary": "Princeton Tigers vs. Vermont Catamounts: Game Highlights",
+      "url": "https://www.espn.com/video/clip/_/id/50679639/game-highlights",
+      "sport": "College basketball",
+      "published": "2026-12-04T00:56:50.000Z",
+      "firstSeen": "2026-12-04T01:10:38.624Z",
+      "bestRank": 2
+    },
+    {
+      "key": "50679617",
+      "id": "50679617",
+      "headline": "Watch all-time best SEC Championship Game moments",
+      "summary": "Ahead of the 2026 SEC Championship Game, look back at the most legendary plays and wins dating back to 1992 as the game's historic 35-year run comes to an end.",
+      "url": "https://www.espn.com/video/clip/_/id/50679617/watch-all-best-sec-championship-game-moments",
+      "sport": "College football",
+      "published": "2026-12-04T00:51:51.000Z",
+      "firstSeen": "2026-12-04T01:10:38.624Z",
+      "bestRank": 1
+    },
+    {
+      "key": "50679101",
+      "id": "50679101",
+      "headline": "Bills DB Davison Igbinosun breaks down use of matching glove color",
+      "summary": "The Bills' defensive backs adopted a position-wide glove-matching approach midseason, and the change matches an uptick in success. But it's not just the gloves.",
+      "url": "https://www.espn.com/nfl/story/_/id/50679101/buffalo-bills-davison-igbinosun-matching-gloves",
+      "sport": "NFL",
+      "published": "2026-12-04T00:48:29.000Z",
+      "firstSeen": "2026-12-04T01:10:38.624Z",
+      "bestRank": 2
+    },
+    {
+      "key": "50679583",
+      "id": "50679583",
+      "headline": "Packers look to stem a 2-game slide and start a playoff push against the struggling Saints",
+      "summary": "— Experience tells Green Bay tight end Tucker Kraft that the Packers have no reason to let a recent two-game skid sow doubt about their playoff prospects.",
+      "url": "http://www.espn.com/nfl/preview?gameId=401873099",
+      "sport": "NFL",
+      "published": "2026-12-04T00:43:33.000Z",
+      "firstSeen": "2026-12-04T01:10:38.624Z",
+      "bestRank": 3
+    },
+    {
+      "key": "50679459",
+      "id": "50679459",
+      "headline": "De Zerbi demands more from Marmoush after shot-shy Spurs held to draw",
+      "summary": "Tottenham coach Roberto De Zerbi said forward Omar Marmoush must find more belief in himself after his side again struggled in attack during a 1-1 draw with Fulham.",
+      "url": "https://www.espn.com/soccer/story/_/id/50679459/tottenham-roberto-de-zerbi-omar-marmoush-fulham",
+      "sport": "Soccer",
+      "published": "2026-12-04T00:25:25.000Z",
+      "firstSeen": "2026-12-04T01:10:38.624Z",
+      "bestRank": 1
+    },
+    {
+      "key": "50679432",
+      "id": "50679432",
+      "headline": "Bears' Jeffery Simmons: Business as usual with communication along D-line",
+      "summary": "Jeffery Simmons said he won't change his approach to altering Chicago's defensive calls at the line of scrimmage after he was accused of mimicking the Lions' snap count.",
+      "url": "https://www.espn.com/nfl/story/_/id/50679432/bears-jeffery-simmons-change-way-communicates",
+      "sport": "NFL",
+      "published": "2026-12-04T00:15:46.000Z",
+      "firstSeen": "2026-12-04T01:10:38.624Z",
+      "bestRank": 4
+    },
+    {
+      "key": "50679405",
+      "id": "50679405",
+      "headline": "Playoff push time as Commanders visit Titans on a 3-game win streak",
+      "summary": "— The Washington Commanders have played their way into contention as the NFL calendar turns to December, and their ability to focus...",
+      "url": "http://www.espn.com/nfl/preview?gameId=401873102",
+      "sport": "NFL",
+      "published": "2026-12-04T00:07:34.000Z",
+      "firstSeen": "2026-12-04T01:10:38.624Z",
+      "bestRank": 5
+    },
     {
       "key": "50678211",
       "id": "50678211",
       "headline": "SEC, LSU reach resolution, ending threat of expelling school",
       "summary": "LSU and the SEC reached an agreement to keep the school in the conference on Thursday after the Tigers had run afoul of rules prohibiting former professional athletes.",
       "url": "https://www.espn.com/college-football/story/_/id/50678211/sec-lsu-reach-resolution-ending-threat-expelling-school",
-      "sport": "College basketball",
-      "published": "2026-12-03T21:19:31.000Z",
+      "sport": "Women's college basketball",
+      "published": "2026-12-04T00:06:46.000Z",
       "firstSeen": "2026-12-03T21:24:40.753Z",
       "bestRank": 1
+    },
+    {
+      "key": "50679111",
+      "id": "50679111",
+      "headline": "Illinois lawmakers pass stadium bill in effort to keep Chicago Bears in state",
+      "summary": "The Illinois Senate and House passed legislation Thursday that establishes a clearer pathway for the Bears to build a stadium in the state.",
+      "url": "https://www.espn.com/nfl/story/_/id/50679111/illinois-lawmakers-pass-stadium-bill-effort-keep-bears-state",
+      "sport": "NFL",
+      "published": "2026-12-04T00:03:35.000Z",
+      "firstSeen": "2026-12-04T01:10:38.624Z",
+      "bestRank": 7
+    },
+    {
+      "key": "50679358",
+      "id": "50679358",
+      "headline": "Chicago State Cougars vs. Winthrop Eagles: Game Highlights",
+      "summary": "Chicago State Cougars vs. Winthrop Eagles: Game Highlights",
+      "url": "https://www.espn.com/video/clip/_/id/50679358/game-highlights",
+      "sport": "Women's college basketball",
+      "published": "2026-12-03T23:58:53.000Z",
+      "firstSeen": "2026-12-04T01:10:38.624Z",
+      "bestRank": 1
+    },
+    {
+      "key": "50679189",
+      "id": "50679189",
+      "headline": "Pitchers continuing training amid MLB lockout with hopes to play in 2027",
+      "summary": "Pitchers are following their typical routines even though there is no telling when or if Opening Day might arrive.",
+      "url": "https://www.espn.com/mlb/story/_/id/50679189/pitchers-continue-training-mlb-lockout-hopes-play-2027",
+      "sport": "MLB",
+      "published": "2026-12-03T23:57:23.000Z",
+      "firstSeen": "2026-12-04T01:10:38.624Z",
+      "bestRank": 1
+    },
+    {
+      "key": "50678651",
+      "id": "50678651",
+      "headline": "Jay Hill finalizes deal to coach Cincinnati after stint as Michigan DC",
+      "summary": "Jay Hill was named the next football coach at Cincinnati.",
+      "url": "https://www.espn.com/college-football/story/_/id/50678651/sources-cincinnati-targeting-michigan-jay-hill-coach",
+      "sport": "College football",
+      "published": "2026-12-03T23:50:43.000Z",
+      "firstSeen": "2026-12-04T01:10:38.624Z",
+      "bestRank": 5
+    },
+    {
+      "key": "50678895",
+      "id": "50678895",
+      "headline": "Von Miller says he can still contribute as he joins Giants",
+      "summary": "Von Miller thinks he has more to give on top of the 139.5 career sacks already on his resume.",
+      "url": "https://www.espn.com/nfl/story/_/id/50678895/von-miller-says-contribute-joins-giants",
+      "sport": "NFL",
+      "published": "2026-12-03T23:47:12.000Z",
+      "firstSeen": "2026-12-04T01:10:38.624Z",
+      "bestRank": 11
+    },
+    {
+      "key": "50679113",
+      "id": "50679113",
+      "headline": "Seahawks' Drew Lock might need surgery, likely done for season",
+      "summary": "Seahawks coach Mike Macdonald said there's only a \"small chance\" that backup quarterback Drew Lock (elbow) will be able to return this season.",
+      "url": "https://www.espn.com/nfl/story/_/id/50679113/seahawks-drew-lock-need-surgery-likely-done-season",
+      "sport": "NFL",
+      "published": "2026-12-03T23:45:14.000Z",
+      "firstSeen": "2026-12-04T01:10:38.624Z",
+      "bestRank": 6
+    },
+    {
+      "key": "50679192",
+      "id": "50679192",
+      "headline": "Burley: Tottenham's attacking problems are clear",
+      "summary": "Craig Burley analyses Tottenham's attacking struggles following their draw to Fulham",
+      "url": "https://www.espn.com/video/clip/_/id/50679192/tottenham-attacking-problems-clear",
+      "sport": "Soccer",
+      "published": "2026-12-03T23:41:24.000Z",
+      "firstSeen": "2026-12-04T01:10:38.624Z",
+      "bestRank": 2
+    },
+    {
+      "key": "50679181",
+      "id": "50679181",
+      "headline": "Hislop: Pro Ref's VAR statement was 'empty'",
+      "summary": "Shaka Hislop questions Pro Ref's response to the Viktor Gyokeres handball decision.",
+      "url": "https://www.espn.com/video/clip/_/id/50679181/pro-ref-var-statement-was-empty",
+      "sport": "Soccer",
+      "published": "2026-12-03T23:41:19.000Z",
+      "firstSeen": "2026-12-04T01:10:38.624Z",
+      "bestRank": 3
+    },
+    {
+      "key": "50678946",
+      "id": "50678946",
+      "headline": "QB Kyler Murray understands Vikings' decision to bring back Kirk Cousins",
+      "summary": "Kyler Murray, who recently returned from a hamstring injury, says he understands why the Vikings brought back Kirk Cousins last month during his injury absence.",
+      "url": "https://www.espn.com/nfl/story/_/id/50678946/qb-murray-understands-vikings-decision-bring-back-cousins",
+      "sport": "NFL",
+      "published": "2026-12-03T23:27:49.000Z",
+      "firstSeen": "2026-12-04T01:10:38.624Z",
+      "bestRank": 10
+    },
+    {
+      "key": "50678962",
+      "id": "50678962",
+      "headline": "Tiger Woods struggles to 77 in long-awaited return at Hero World Challenge",
+      "summary": "Tiger Woods returned from the longest layoff of his career and it showed in the Hero World Challenge when he finished with a 5-over 77 that left him in last place.",
+      "url": "https://www.espn.com/golf/story/_/id/50678962/tiger-woods-shoots-77-return-hero-world-challenge",
+      "sport": "Golf",
+      "published": "2026-12-03T23:27:10.000Z",
+      "firstSeen": "2026-12-04T01:10:38.624Z",
+      "bestRank": 1
+    },
+    {
+      "key": "50678798",
+      "id": "50678798",
+      "headline": "Texas' Sarkisian says it'd be wrong to penalize losers of conference title games",
+      "summary": "Texas coach Steve Sarkisian doesn't believe teams competing in conference championship games should be penalized in the CFP committee's final rankings.",
+      "url": "https://www.espn.com/college-football/story/_/id/50678798/texas-coach-says-penalize-conference-title-game-losers",
+      "sport": "College football",
+      "published": "2026-12-03T23:15:13.000Z",
+      "firstSeen": "2026-12-04T01:10:38.624Z",
+      "bestRank": 3
+    },
+    {
+      "key": "50679052",
+      "id": "50679052",
+      "headline": "Jaxon Smith-Njigba and CeeDee Lamb headline pivotal Cowboys-Seahawks matchup on Monday night",
+      "summary": "— Two of the NFL’s premier wide receivers will take center stage Monday night when Jaxson Smith-Njigba and the Seattle Seahawks host CeeDee Lamb and the",
+      "url": "http://www.espn.com/nfl/preview?gameId=401873108",
+      "sport": "NFL",
+      "published": "2026-12-03T23:05:33.000Z",
+      "firstSeen": "2026-12-04T01:10:38.624Z",
+      "bestRank": 8
+    },
+    {
+      "key": "50678577",
+      "id": "50678577",
+      "headline": "Packers' Josh Jacobs hoping to return vs. Saints, may need to alter how he plays",
+      "summary": "If Josh Jacobs returns this week from hand surgery, the Packers running back will have to wear a makeshift, homemade glove to protect it.",
+      "url": "https://www.espn.com/nfl/story/_/id/50678577/packers-josh-jacobs-hoping-return-vs-saints",
+      "sport": "NFL",
+      "published": "2026-12-03T23:05:27.000Z",
+      "firstSeen": "2026-12-04T01:10:38.624Z",
+      "bestRank": 16
+    },
+    {
+      "key": "50656912",
+      "id": "50656912",
+      "headline": "NFL Week 13 uniforms: Bears rock 1936 throwbacks, Steelers flash back to 1933",
+      "summary": "Here's a look at what each NFL team is wearing in Week 13, led by a throwback look from the Chicago Bears.",
+      "url": "https://www.espn.com/nfl/story/_/id/50656912/nfl-week-13-uniforms",
+      "sport": "NFL",
+      "published": "2026-12-03T23:03:14.000Z",
+      "firstSeen": "2026-12-03T21:24:40.753Z",
+      "bestRank": 9
+    },
+    {
+      "key": "50678462",
+      "id": "50678462",
+      "headline": "Carson Benge, A.J. Ewing to get Mets deferred money through 2050",
+      "summary": "Bobby Bonilla Day eventually could be be renamed Carson Benge/A.J. Ewing Day by the New York Mets.",
+      "url": "https://www.espn.com/mlb/story/_/id/50678462/carson-benge-aj-ewing-get-mets-deferred-money-2050",
+      "sport": "MLB",
+      "published": "2026-12-03T22:52:03.000Z",
+      "firstSeen": "2026-12-04T01:10:38.624Z",
+      "bestRank": 2
+    },
+    {
+      "key": "50678819",
+      "id": "50678819",
+      "headline": "Liam Coen and Ben Johnson meet again as the Jacksonville Jaguars visit the Chicago Bears",
+      "summary": "— Liam Coen and Ben Johnson go back far enough that they aren't sure exactly when they met. The coaches remember most of the details, but the timing has faded over the years.",
+      "url": "http://www.espn.com/nfl/preview?gameId=401873100",
+      "sport": "NFL",
+      "published": "2026-12-03T22:45:33.000Z",
+      "firstSeen": "2026-12-04T01:10:38.624Z",
+      "bestRank": 12
+    },
+    {
+      "key": "50677120",
+      "id": "50677120",
+      "headline": "MLS reveals new format, five-division lineup for 2027-28 season",
+      "summary": "Major League Soccer announced its competition format for the 2027-28 season on Thursday, the first campaign under the new fall-spring calendar.",
+      "url": "https://www.espn.com/soccer/story/_/id/50677120/mls-new-format-lineup-five-divisions-2027-28-season",
+      "sport": "Soccer",
+      "published": "2026-12-03T22:45:29.000Z",
+      "firstSeen": "2026-12-03T21:24:40.753Z",
+      "bestRank": 1
+    },
+    {
+      "key": "50678753",
+      "id": "50678753",
+      "headline": "Simon Edvinsson calls Red Wings contract offer slap in face",
+      "summary": "As Simon Edvinsson awaits his return to the NHL, the 23-year-old defenseman told a Swedish publication he felt disrespected by the initial contract offer from the Red Wings.",
+      "url": "https://www.espn.com/nhl/story/_/id/50678753/simon-edvinsson-calls-red-wings-contract-offer-slap-face",
+      "sport": "NHL",
+      "published": "2026-12-03T22:45:19.000Z",
+      "firstSeen": "2026-12-04T01:10:38.624Z",
+      "bestRank": 1
+    },
+    {
+      "key": "50678635",
+      "id": "50678635",
+      "headline": "ACC penalizes Clemson, Virginia, Virginia Tech, suspends five players",
+      "summary": "The ACC fined Clemson, Virginia and Virginia Tech for unsportsmanlike actions during last week's games and also suspended five players for fighting.",
+      "url": "https://www.espn.com/college-football/story/_/id/50678635/acc-penalizes-clemson-virginia-va-tech-suspends-5-players",
+      "sport": "College football",
+      "published": "2026-12-03T22:44:21.000Z",
+      "firstSeen": "2026-12-04T01:10:38.624Z",
+      "bestRank": 6
+    },
+    {
+      "key": "50678800",
+      "id": "50678800",
+      "headline": "Patriots expecting to get Josh Allen’s best when division-leading Bills visit New England",
+      "summary": "— Mike Vrabel doesn’t mind that his team will be a heavy underdog Sunday when New England hosts division rival",
+      "url": "http://www.espn.com/nfl/preview?gameId=401873105",
+      "sport": "NFL",
+      "published": "2026-12-03T22:41:45.000Z",
+      "firstSeen": "2026-12-04T01:10:38.624Z",
+      "bestRank": 13
+    },
+    {
+      "key": "50678424",
+      "id": "50678424",
+      "headline": "Arkansas State hires SFA's Colby Carthel to replace Butch Jones as head coach",
+      "summary": "Arkansas State has hired Stephen F. Austin's Colby Carthel to be its next coach.",
+      "url": "https://www.espn.com/college-football/story/_/id/50678424/arkansas-state-hires-sfa-colby-carthel-head-coach",
+      "sport": "College football",
+      "published": "2026-12-03T22:40:41.000Z",
+      "firstSeen": "2026-12-04T01:10:38.624Z",
+      "bestRank": 7
+    },
+    {
+      "key": "50605088",
+      "id": "50605088",
+      "headline": "Spurs held to draw by Fulham after goal controversially ruled out",
+      "summary": "Tottenham Hotspur's momentum was checked after they were forced to settle for a 1-1 draw at home to Fulham on Thursday.",
+      "url": "http://www.espn.com/soccer/report/_/gameId/401878749",
+      "sport": "Soccer",
+      "published": "2026-12-03T22:34:41.000Z",
+      "firstSeen": "2026-12-04T01:10:38.624Z",
+      "bestRank": 4
+    },
+    {
+      "key": "50678759",
+      "id": "50678759",
+      "headline": "Bryce Young and the surging Panthers face their biggest challenge yet, with the Vikings on the road",
+      "summary": "— The Carolina Panthers have found their stride as an offense in quarterback Bryce Young's fourth season, carrying a three-game winning streak and...",
+      "url": "http://www.espn.com/nfl/preview?gameId=401873106",
+      "sport": "NFL",
+      "published": "2026-12-03T22:33:32.000Z",
+      "firstSeen": "2026-12-04T01:10:38.624Z",
+      "bestRank": 14
+    },
+    {
+      "key": "50678389",
+      "id": "50678389",
+      "headline": "Sources: UTSA expected to hire FAU's Zach Kittley as head coach",
+      "summary": "Zach Kittley, who guided FAU to an 8-4 record as the youngest coach in FBS this season, is expected to become the new coach at UTSA, sources told ESPN.",
+      "url": "https://www.espn.com/college-football/story/_/id/50678389/sources-utsa-expected-hire-fau-zach-kittley-coach",
+      "sport": "College football",
+      "published": "2026-12-03T22:33:09.000Z",
+      "firstSeen": "2026-12-04T01:10:38.624Z",
+      "bestRank": 8
+    },
+    {
+      "key": "50358611",
+      "id": "50358611",
+      "headline": "2026 college football coaching carousel: Tracking every open job",
+      "summary": "As the carousel spins, we'll keep you updated with all the comings and goings.",
+      "url": "https://www.espn.com/college-football/story/_/id/50358611/2026-cfb-coaching-carousel-firings-hirings",
+      "sport": "College football",
+      "published": "2026-12-03T22:30:12.000Z",
+      "firstSeen": "2026-11-02T18:23:20.764Z",
+      "bestRank": 1
+    },
+    {
+      "key": "50664996",
+      "id": "50664996",
+      "headline": "Tracking Ann Michael Maye's 'Bakemas' recipes -- and Drake Maye's grades",
+      "summary": "Here's every recipe Ann Michael Maye posted during her annual 'Bakemas' tradition.",
+      "url": "https://www.espn.com/nfl/story/_/id/50664996/ann-michael-maye-drake-maye-bakemas",
+      "sport": "NFL",
+      "published": "2026-12-03T22:20:44.000Z",
+      "firstSeen": "2026-12-02T18:33:50.348Z",
+      "bestRank": 7
+    },
+    {
+      "key": "50675614",
+      "id": "50675614",
+      "headline": "'Controlled chaos' -- The Onion will sponsor the 2026 Holiday Bowl",
+      "summary": "The satirical newspaper will have five commercial slots during the game and is inviting All Elite Wrestling to perform on the field.",
+      "url": "https://www.espn.com/college-football/story/_/id/50675614/2026-holiday-bowl-onion",
+      "sport": "College football",
+      "published": "2026-12-03T22:16:59.000Z",
+      "firstSeen": "2026-12-03T21:24:40.753Z",
+      "bestRank": 3
+    },
+    {
+      "key": "50678456",
+      "id": "50678456",
+      "headline": "Bengals brace for a 'rough and grimy' AFC North test as Browns turn to Shedeur Sanders",
+      "summary": "— Joe Burrow and the Cincinnati Bengals are right where they want to be as the December stretch run begins on Sunday with a key AFC North road test against the Cleveland Browns.",
+      "url": "http://www.espn.com/nfl/preview?gameId=401873097",
+      "sport": "NFL",
+      "published": "2026-12-03T21:51:32.000Z",
+      "firstSeen": "2026-12-04T01:10:38.624Z",
+      "bestRank": 17
+    },
+    {
+      "key": "50673209",
+      "id": "50673209",
+      "headline": "Transfer rumors, news: Virgil van Dijk to stay at Liverpool?",
+      "summary": "Liverpool are reportedly taking their time to offer captain Virgil van Dijk a new contract. Transfer Talk has the latest.",
+      "url": "https://www.espn.com/soccer/story/_/id/50673209/transfer-rumors-news-chelsea-liverpool-lamine-camara",
+      "sport": "Soccer",
+      "published": "2026-12-03T21:48:10.000Z",
+      "firstSeen": "2026-12-03T09:30:55.316Z",
+      "bestRank": 2
+    },
+    {
+      "key": "50678113",
+      "id": "50678113",
+      "headline": "The reasons the SEC didn't expel LSU from conference",
+      "summary": "The reasons the SEC didn't expel LSU from conference",
+      "url": "https://www.espn.com/video/clip/_/id/50678113/the-reasons-sec-expel-lsu-conference",
+      "sport": "College football",
+      "published": "2026-12-03T21:41:46.000Z",
+      "firstSeen": "2026-12-04T01:10:38.624Z",
+      "bestRank": 10
+    },
+    {
+      "key": "50664053",
+      "id": "50664053",
+      "headline": "Highlights from Tiger Wood's first-round struggles at the Hero World Challenge",
+      "summary": "Tiger Woods is back in action in the Bahamas. Here's a look back at his first round at the 2026 Hero World Challenge.",
+      "url": "https://www.espn.com/golf/story/_/id/50664053/tiger-woods-tracker-2026-hero-world-challenge",
+      "sport": "Golf",
+      "published": "2026-12-03T21:37:42.000Z",
+      "firstSeen": "2026-12-03T18:30:44.377Z",
+      "bestRank": 1
+    },
+    {
+      "key": "50676232",
+      "id": "50676232",
+      "headline": "From beer to a Porsche, what athletes have traded to wear a teammate's number",
+      "summary": "A BMW, a steak dinner and equity in a chicken company are just some of the trades players have made for a teammate's jersey number.",
+      "url": "https://www.espn.com/nfl/story/_/id/50676232/jersey-number-swap-cost",
+      "sport": "MLB",
+      "published": "2026-12-03T21:35:54.000Z",
+      "firstSeen": "2026-12-03T21:24:40.753Z",
+      "bestRank": 1
+    },
+    {
+      "key": "50677921",
+      "id": "50677921",
+      "headline": "Gayle Benson gives nod to miffed Saints fans, says no big changes during season",
+      "summary": "Saints owner Gayle Benson said she won't make any decisions about the futures of her coaches or staff during the season.",
+      "url": "https://www.espn.com/nfl/story/_/id/50677921/saints-owner-gayle-benson-no-major-changes-season",
+      "sport": "NFL",
+      "published": "2026-12-03T21:25:38.000Z",
+      "firstSeen": "2026-12-03T21:24:40.753Z",
+      "bestRank": 12
     },
     {
       "key": "50678101",
@@ -68,17 +563,6 @@
       "bestRank": 1
     },
     {
-      "key": "50676232",
-      "id": "50676232",
-      "headline": "From beer to a Porsche, what athletes have traded to wear a teammate's number",
-      "summary": "A BMW, a steak dinner and equity in a chicken company are just some of the trades players have made for a teammate's jersey number.",
-      "url": "https://www.espn.com/nfl/story/_/id/50676232/jersey-number-swap-cost",
-      "sport": "NHL",
-      "published": "2026-12-03T21:14:03.000Z",
-      "firstSeen": "2026-12-03T21:24:40.753Z",
-      "bestRank": 1
-    },
-    {
       "key": "50678137",
       "id": "50678137",
       "headline": "49ers move toward clinching a playoff spot as they visit the NFC East-leading Giants",
@@ -95,7 +579,7 @@
       "headline": "2027 NBA mock draft: Projecting all 30 first-round picks",
       "summary": "Which top prospects are making early waves ahead of the 2027 NBA draft, and which need more time to develop?",
       "url": "https://www.espn.com/nba/story/_/id/50596923/2027-nba-mock-draft-60-picks",
-      "sport": "College basketball",
+      "sport": "NBA",
       "published": "2026-12-03T21:08:00.000Z",
       "firstSeen": "2026-12-03T12:37:20.210Z",
       "bestRank": 1
@@ -110,6 +594,17 @@
       "published": "2026-12-03T21:07:35.000Z",
       "firstSeen": "2026-12-03T21:24:40.753Z",
       "bestRank": 1
+    },
+    {
+      "key": "50676412",
+      "id": "50676412",
+      "headline": "Tiger Woods finds bunker in first competitive golf shot in 867 days",
+      "summary": "Tiger Woods finds bunker in first competitive golf shot in 867 days",
+      "url": "https://www.espn.com/video/clip/_/id/50676412/tiger-woods-finds-bunker-first-competitive-golf-shot-867-days",
+      "sport": "Golf",
+      "published": "2026-12-03T21:05:38.000Z",
+      "firstSeen": "2026-12-03T18:30:44.377Z",
+      "bestRank": 2
     },
     {
       "key": "50677829",
@@ -178,17 +673,6 @@
       "bestRank": 4
     },
     {
-      "key": "50677921",
-      "id": "50677921",
-      "headline": "Gayle Benson gives nod to miffed Saints fans, says no big changes during season",
-      "summary": "Saints owner Gayle Benson said she won't make any decisions about the futures of her coaches or staff during the season.",
-      "url": "https://www.espn.com/nfl/story/_/id/50677921/saints-owner-gayle-benson-no-major-changes-season",
-      "sport": "NFL",
-      "published": "2026-12-03T20:48:52.000Z",
-      "firstSeen": "2026-12-03T21:24:40.753Z",
-      "bestRank": 12
-    },
-    {
       "key": "50678015",
       "id": "50678015",
       "headline": "Lions look to get back on track after disappointing loss to Chicago, facing the struggling Falcons",
@@ -233,17 +717,6 @@
       "bestRank": 1
     },
     {
-      "key": "50656912",
-      "id": "50656912",
-      "headline": "NFL Week 13 uniforms: Bears rock 1936 throwbacks, Steelers flash back to 1933",
-      "summary": "Here's a look at what each NFL team is wearing in Week 13, led by a throwback look from the Chicago Bears.",
-      "url": "https://www.espn.com/nfl/story/_/id/50656912/nfl-week-13-uniforms",
-      "sport": "NFL",
-      "published": "2026-12-03T20:37:57.000Z",
-      "firstSeen": "2026-12-03T21:24:40.753Z",
-      "bestRank": 9
-    },
-    {
       "key": "50676360",
       "id": "50676360",
       "headline": "Kings fire Doug Christie after NBA-worst 2-19 start to season",
@@ -275,17 +748,6 @@
       "published": "2026-12-03T20:05:07.000Z",
       "firstSeen": "2026-12-01T12:37:12.775Z",
       "bestRank": 2
-    },
-    {
-      "key": "50675614",
-      "id": "50675614",
-      "headline": "'Controlled chaos' -- The Onion will sponsor the 2026 Holiday Bowl",
-      "summary": "The satirical newspaper will have five commercial slots during the game and is inviting All Elite Wrestling to perform on the field.",
-      "url": "https://www.espn.com/college-football/story/_/id/50675614/2026-holiday-bowl-onion",
-      "sport": "College football",
-      "published": "2026-12-03T19:59:00.000Z",
-      "firstSeen": "2026-12-03T21:24:40.753Z",
-      "bestRank": 3
     },
     {
       "key": "50677580",
@@ -330,17 +792,6 @@
       "published": "2026-12-03T19:52:30.000Z",
       "firstSeen": "2026-12-03T12:37:20.210Z",
       "bestRank": 3
-    },
-    {
-      "key": "50677120",
-      "id": "50677120",
-      "headline": "MLS reveals new format, five-division lineup for 2027-28 season",
-      "summary": "Major League Soccer announced its competition format for the 2027-28 season on Thursday, the first campaign under the new fall-spring calendar.",
-      "url": "https://www.espn.com/soccer/story/_/id/50677120/mls-new-format-lineup-five-divisions-2027-28-season",
-      "sport": "Soccer",
-      "published": "2026-12-03T19:47:54.000Z",
-      "firstSeen": "2026-12-03T21:24:40.753Z",
-      "bestRank": 1
     },
     {
       "key": "50676286",
@@ -396,28 +847,6 @@
       "published": "2026-12-03T19:17:43.000Z",
       "firstSeen": "2026-12-03T21:24:40.753Z",
       "bestRank": 5
-    },
-    {
-      "key": "50677152",
-      "id": "50677152",
-      "headline": "Week 13 Thursday Night Football highlights: Chiefs to visit the Rams",
-      "summary": "Catch all of the touchdowns and more as Patrick Mahomes and the Chiefs play the Los Angeles Rams on TNF.",
-      "url": "https://www.espn.com/nfl/story/_/id/50677152/week-13-thursday-night-football-chiefs-rams-highlights",
-      "sport": "NFL",
-      "published": "2026-12-03T19:13:01.000Z",
-      "firstSeen": "2026-12-03T21:24:40.753Z",
-      "bestRank": 13
-    },
-    {
-      "key": "50664053",
-      "id": "50664053",
-      "headline": "Best moments from Tiger Woods' first round at the Hero World Challenge",
-      "summary": "Tiger Woods is back in action in the Bahamas. Here are live updates of his run at the 2026 Hero World Challenge.",
-      "url": "https://www.espn.com/golf/story/_/id/50664053/tiger-woods-tracker-2026-hero-world-challenge",
-      "sport": "Golf",
-      "published": "2026-12-03T19:11:07.000Z",
-      "firstSeen": "2026-12-03T18:30:44.377Z",
-      "bestRank": 1
     },
     {
       "key": "50647164",
@@ -561,28 +990,6 @@
       "published": "2026-12-03T17:52:38.000Z",
       "firstSeen": "2026-12-03T18:30:44.377Z",
       "bestRank": 1
-    },
-    {
-      "key": "50676412",
-      "id": "50676412",
-      "headline": "Tiger Woods finds bunker in first competitive golf shot in 867 days",
-      "summary": "Tiger Woods finds bunker in first competitive golf shot in 867 days",
-      "url": "https://www.espn.com/video/clip/_/id/50676412/tiger-woods-finds-bunker-first-competitive-golf-shot-867-days",
-      "sport": "Golf",
-      "published": "2026-12-03T17:38:30.000Z",
-      "firstSeen": "2026-12-03T18:30:44.377Z",
-      "bestRank": 2
-    },
-    {
-      "key": "50673209",
-      "id": "50673209",
-      "headline": "Transfer rumors, news: Chelsea, Liverpool chase midfielder Camara",
-      "summary": "AS Monaco midfielder Lamine Camara is attracting attention from Premier League giants. Transfer Talk has the latest.",
-      "url": "https://www.espn.com/soccer/story/_/id/50673209/transfer-rumors-news-chelsea-liverpool-lamine-camara",
-      "sport": "Soccer",
-      "published": "2026-12-03T17:35:14.000Z",
-      "firstSeen": "2026-12-03T09:30:55.316Z",
-      "bestRank": 2
     },
     {
       "key": "50665056",
@@ -4556,17 +4963,6 @@
       "bestRank": 2
     },
     {
-      "key": "50664996",
-      "id": "50664996",
-      "headline": "Tracking Ann Michael Maye's 'Bakemas' recipes -- and Drake Maye's grades",
-      "summary": "Here's every recipe Ann Michael Maye posted during her annual 'Bakemas' tradition.",
-      "url": "https://www.espn.com/nfl/story/_/id/50664996/ann-michael-maye-drake-maye-bakemas",
-      "sport": "NFL",
-      "published": "2026-12-02T18:41:54.000Z",
-      "firstSeen": "2026-12-02T18:33:50.348Z",
-      "bestRank": 7
-    },
-    {
       "key": "50665846",
       "id": "50665846",
       "headline": "Gardner-Webb Runnin' Bulldogs vs. Western Carolina Catamounts: Game Highlights",
@@ -5048,17 +5444,6 @@
       "sport": "College football",
       "published": "2026-12-02T15:52:50.000Z",
       "firstSeen": "2026-11-04T18:22:35.964Z",
-      "bestRank": 1
-    },
-    {
-      "key": "50358611",
-      "id": "50358611",
-      "headline": "2026 college football coaching carousel: Tracking every open job",
-      "summary": "As the carousel spins, we'll keep you updated with all the comings and goings.",
-      "url": "https://www.espn.com/college-football/story/_/id/50358611/2026-cfb-coaching-carousel-firings-hirings",
-      "sport": "College football",
-      "published": "2026-12-02T15:40:51.000Z",
-      "firstSeen": "2026-11-02T18:23:20.764Z",
       "bestRank": 1
     },
     {
@@ -78276,303 +78661,6 @@
       "published": "2026-11-13T01:11:38.000Z",
       "firstSeen": "2026-11-13T03:23:36.979Z",
       "bestRank": 31
-    },
-    {
-      "key": "50466274",
-      "id": "50466274",
-      "headline": "South Florida Bulls vs. Florida Gators: Game Highlights",
-      "summary": "South Florida Bulls vs. Florida Gators: Game Highlights",
-      "url": "https://www.espn.com/video/clip/_/id/50466274/game-highlights",
-      "sport": "Women's college basketball",
-      "published": "2026-11-13T01:09:49.000Z",
-      "firstSeen": "2026-11-13T03:23:36.979Z",
-      "bestRank": 12
-    },
-    {
-      "key": "50452846",
-      "id": "50452846",
-      "headline": "How Cubs' Pete Crow-Armstrong became unanimous NL MVP",
-      "summary": "The Cubs' star center fielder hit another level midway through the 2026 season. Here's what shaped PCA's superstar turn.",
-      "url": "https://www.espn.com/mlb/story/_/id/50452846/pete-crow-armstrong-national-league-mvp-pca-superstar",
-      "sport": "MLB",
-      "published": "2026-11-13T01:05:37.000Z",
-      "firstSeen": "2026-11-12T12:27:50.367Z",
-      "bestRank": 1
-    },
-    {
-      "key": "42367618",
-      "id": "42367618",
-      "headline": "Who has won the MLB MVP Award? All-time winners list",
-      "summary": "MLB's MVP Award is given to top players in the American League and National League. Take a look at the all-time winners list now.",
-      "url": "https://www.espn.com/mlb/story/_/id/42367618/who-won-mlb-mvp-award-all-winners-list",
-      "sport": "MLB",
-      "published": "2026-11-13T01:04:46.000Z",
-      "firstSeen": "2026-11-13T03:23:36.979Z",
-      "bestRank": 2
-    },
-    {
-      "key": "50466241",
-      "id": "50466241",
-      "headline": "Virginia Tech Hokies vs. VCU Rams: Game Highlights",
-      "summary": "Virginia Tech Hokies vs. VCU Rams: Game Highlights",
-      "url": "https://www.espn.com/video/clip/_/id/50466241/game-highlights",
-      "sport": "Women's college basketball",
-      "published": "2026-11-13T01:03:12.000Z",
-      "firstSeen": "2026-11-13T03:23:36.979Z",
-      "bestRank": 13
-    },
-    {
-      "key": "50391276",
-      "id": "50391276",
-      "headline": "2026 MLB Awards: Results, analysis on MVP, Cy Young, more",
-      "summary": "Baseball's best players and managers of 2026 collect their hardware this week -- starting Tuesday with the year's top rookies.",
-      "url": "https://www.espn.com/mlb/story/_/id/50391276/2026-season-awards-mvp-cy-young-al-nl",
-      "sport": "MLB",
-      "published": "2026-11-13T01:01:21.000Z",
-      "firstSeen": "2026-11-09T12:27:10.641Z",
-      "bestRank": 1
-    },
-    {
-      "key": "50466223",
-      "id": "50466223",
-      "headline": "Johnson & Wales Griffins vs. Boston University Terriers: Game Highlights",
-      "summary": "Johnson & Wales Griffins vs. Boston University Terriers: Game Highlights",
-      "url": "https://www.espn.com/video/clip/_/id/50466223/game-highlights",
-      "sport": "College basketball",
-      "published": "2026-11-13T01:00:18.000Z",
-      "firstSeen": "2026-11-13T03:23:36.979Z",
-      "bestRank": 32
-    },
-    {
-      "key": "50465866",
-      "id": "50465866",
-      "headline": "Kamario Taylor: Easy call to return to Mississippi St., unfinished business left",
-      "summary": "Kamario Taylor said Thursday that his decision to return to Mississippi State next season was an easy call.",
-      "url": "https://www.espn.com/college-football/story/_/id/50465866/kamario-taylor-easy-call-return-mississippi-st",
-      "sport": "College football",
-      "published": "2026-11-13T00:31:40.000Z",
-      "firstSeen": "2026-11-13T00:40:41.870Z",
-      "bestRank": 1
-    },
-    {
-      "key": "50465316",
-      "id": "50465316",
-      "headline": "Rockets' Marcus Smart suspended three games for punch",
-      "summary": "The NBA on Thursday suspended Rockets guard Marcus Smart three games without pay for throwing a punch at Warriors center Charles Bassey.",
-      "url": "https://www.espn.com/nba/story/_/id/50465316/rockets-marcus-smart-suspended-three-games-punch",
-      "sport": "NBA",
-      "published": "2026-11-13T00:10:45.000Z",
-      "firstSeen": "2026-11-13T00:40:41.870Z",
-      "bestRank": 1
-    },
-    {
-      "key": "50465608",
-      "id": "50465608",
-      "headline": "GM Joe Hortiz says Chargers were listening to trade offers, none were enticing",
-      "summary": "GM Joe Hortiz pushed back against any narrative that the Chargers were unwilling or reluctant to pick up their phone ahead of Tuesday's trade deadline.",
-      "url": "https://www.espn.com/nfl/story/_/id/50465608/joe-hortiz-says-chargers-were-listening-trade-offers",
-      "sport": "NFL",
-      "published": "2026-11-13T00:02:09.000Z",
-      "firstSeen": "2026-11-13T00:40:41.870Z",
-      "bestRank": 7
-    },
-    {
-      "key": "50465791",
-      "id": "50465791",
-      "headline": "Steelers and Bengals meet for AFC North lead on Sunday night, both 6-2",
-      "summary": "Joe Burrow and the Cincinnati Bengals have been on a record run during their four-game winning streak.",
-      "url": "http://www.espn.com/nfl/preview?gameId=401873064",
-      "sport": "NFL",
-      "published": "2026-11-13T00:00:41.000Z",
-      "firstSeen": "2026-11-13T00:40:41.870Z",
-      "bestRank": 3
-    },
-    {
-      "key": "50465734",
-      "id": "50465734",
-      "headline": "Jack Grealish issues public apology after making Everton comeback in friendly",
-      "summary": "Jack Grealish has issued a public apology to Everton fans after he made his comeback in a behind-closed-doors match with Derby.",
-      "url": "https://www.espn.com/soccer/story/_/id/50465734/jack-grealish-public-apology-everton-comeback",
-      "sport": "Soccer",
-      "published": "2026-11-13T00:00:29.000Z",
-      "firstSeen": "2026-11-13T00:40:41.870Z",
-      "bestRank": 1
-    },
-    {
-      "key": "50465755",
-      "id": "50465755",
-      "headline": "Reunion for Jim Harbaugh and Jesse Minter comes with both the Chargers and Ravens spiraling",
-      "summary": "— Jim Harbaugh and Jesse Minter won a national championship together at the college level, then led the Los Angeles Chargers to back-to-back playoff appearances.",
-      "url": "http://www.espn.com/nfl/preview?gameId=401873065",
-      "sport": "NFL",
-      "published": "2026-11-12T23:58:44.000Z",
-      "firstSeen": "2026-11-13T00:40:41.870Z",
-      "bestRank": 4
-    },
-    {
-      "key": "50455027",
-      "id": "50455027",
-      "headline": "Fantasy hockey rookie watch: Jacob Fowler, Cole Hutson living up to expectations",
-      "summary": "Let's check in on the rookies around fantasy hockey, which the players you should be starting or monitoring.",
-      "url": "https://www.espn.com/fantasy/hockey/story/_/id/50455027/fantasy-hockey-rookies-goalies-forwards-defensemen",
-      "sport": "NHL",
-      "published": "2026-11-12T23:55:17.000Z",
-      "firstSeen": "2026-11-12T21:20:54.107Z",
-      "bestRank": 3
-    },
-    {
-      "key": "50465647",
-      "id": "50465647",
-      "headline": "Cardinals' rookie QB Carson Beck makes his NFL debut against stellar Rams defense",
-      "summary": "— First-year Arizona Cardinals coach Mike LaFleur is earning his paycheck this week as he works to develop an offensive game plan with a rookie...",
-      "url": "http://www.espn.com/nfl/preview?gameId=401873061",
-      "sport": "NFL",
-      "published": "2026-11-12T23:33:35.000Z",
-      "firstSeen": "2026-11-13T00:40:41.870Z",
-      "bestRank": 5
-    },
-    {
-      "key": "50464962",
-      "id": "50464962",
-      "headline": "UConn's Nik Khamenia to have foot surgery, be rechecked in 6-8 weeks",
-      "summary": "UConn coach Dan Hurley said Thursday that starting forward Nik Khamenia will have surgery on his left foot and be reevaluated in six to eight weeks.",
-      "url": "https://www.espn.com/mens-college-basketball/story/_/id/50464962/uconn-nik-khamenia-foot-surgery",
-      "sport": "College basketball",
-      "published": "2026-11-12T23:33:30.000Z",
-      "firstSeen": "2026-11-13T00:40:41.870Z",
-      "bestRank": 1
-    },
-    {
-      "key": "50465631",
-      "id": "50465631",
-      "headline": "Raiders QB Fernando Mendoza’s first start will come against the Seahawks' NFL-best defense",
-      "summary": "— The change came quickly Tuesday, but it was not unexpected when the",
-      "url": "http://www.espn.com/nfl/preview?gameId=401873062",
-      "sport": "NFL",
-      "published": "2026-11-12T23:29:36.000Z",
-      "firstSeen": "2026-11-13T00:40:41.870Z",
-      "bestRank": 6
-    },
-    {
-      "key": "50463328",
-      "id": "50463328",
-      "headline": "FIFA loses New York court ruling against UEFA in World Cup investor case",
-      "summary": "A judge in Manhattan denied requests by FIFA subsidiaries to block UEFA's attempts to get evidence about Gianni Infantino's failed World Cup investor plan.",
-      "url": "https://www.espn.com/soccer/story/_/id/50463328/fifa-uefa-case-disclosure-new-york-court-thrive-jp-morgan",
-      "sport": "Soccer",
-      "published": "2026-11-12T23:26:46.000Z",
-      "firstSeen": "2026-11-12T21:20:54.107Z",
-      "bestRank": 1
-    },
-    {
-      "key": "50465394",
-      "id": "50465394",
-      "headline": "QB Kyle McCord eager to make his 1st NFL start as Dolphins and Colts meet in battle of reeling teams",
-      "summary": "— Miami Dolphins quarterback Kyle McCord has dreamed about this moment his entire life.",
-      "url": "http://www.espn.com/nfl/preview?gameId=401873059",
-      "sport": "NFL",
-      "published": "2026-11-12T23:10:35.000Z",
-      "firstSeen": "2026-11-13T00:40:41.870Z",
-      "bestRank": 8
-    },
-    {
-      "key": "50465162",
-      "id": "50465162",
-      "headline": "Rising UFC featherweight Tommy McMillen 'OK' after nightclub scare, says coach",
-      "summary": "Rising UFC featherweight Tommy McMillen is \"completely OK,\" his coach says, after the fighter was hospitalized Sunday after being found unresponsive in an Arizona nightclub.",
-      "url": "https://www.espn.com/mma/story/_/id/50465162/ufc-featherweight-mcmillen-ok-club-scare-says-coach",
-      "sport": "MMA",
-      "published": "2026-11-12T22:53:50.000Z",
-      "firstSeen": "2026-11-13T00:40:41.870Z",
-      "bestRank": 1
-    },
-    {
-      "key": "50465194",
-      "id": "50465194",
-      "headline": "NFL rushing leaders in spotlight as Kenneth Walker III and Chiefs face Bijan Robinson and Falcons",
-      "summary": "— The NFL's rushing leaders will be in the spotlight on Sunday when Bijan Robinson and the Atlanta Falcons face Kenneth Walker III and the Kansas City Chiefs.",
-      "url": "http://www.espn.com/nfl/preview?gameId=401873058",
-      "sport": "NFL",
-      "published": "2026-11-12T22:44:35.000Z",
-      "firstSeen": "2026-11-13T00:40:41.870Z",
-      "bestRank": 9
-    },
-    {
-      "key": "50464938",
-      "id": "50464938",
-      "headline": "Ravens QB Jacoby Brissett immersed in 'crash course' for Chargers tilt",
-      "summary": "New Ravens quarterback Jacoby Brissett says he's focused on Monday's game against the Chargers, not the team's plans at quarterback for the remainder of the season.",
-      "url": "https://www.espn.com/nfl/story/_/id/50464938/ravens-qb-brissett-immersed-crash-course-chargers",
-      "sport": "NFL",
-      "published": "2026-11-12T22:44:30.000Z",
-      "firstSeen": "2026-11-13T00:40:41.870Z",
-      "bestRank": 10
-    },
-    {
-      "key": "50465151",
-      "id": "50465151",
-      "headline": "Hislop: Pochettino's late arrival 'on brand' for Manchester United",
-      "summary": "Hislop: Pochettino's late arrival 'on brand' for Manchester United",
-      "url": "https://www.espn.com/video/clip/_/id/50465151/pochettino-late-arrival-brand-manchester-united",
-      "sport": "Soccer",
-      "published": "2026-11-12T22:39:12.000Z",
-      "firstSeen": "2026-11-13T00:40:41.870Z",
-      "bestRank": 2
-    },
-    {
-      "key": "50451803",
-      "id": "50451803",
-      "headline": "Argentina coach Lionel Scaloni signs new long-term deal through 2030 World Cup",
-      "summary": "Lionel Scaloni has signed a new contract to remain as Argentina coach heading into the 2030 World Cup.",
-      "url": "https://www.espn.com/soccer/story/_/id/50451803/argentina-coach-lionel-scaloni-new-contract-2030-world-cup",
-      "sport": "Soccer",
-      "published": "2026-11-12T22:36:43.000Z",
-      "firstSeen": "2026-11-12T21:20:54.107Z",
-      "bestRank": 1
-    },
-    {
-      "key": "50464631",
-      "id": "50464631",
-      "headline": "Travis Hunter makes Jessie Bates' Jaguars trade a hit with his nephews",
-      "summary": "The safety's young nephews were thrilled to learn their uncle would be Hunter's teammate.",
-      "url": "https://www.espn.com/nfl/story/_/id/50464631/jaguars-jessie-bates-trade-travis-hunter",
-      "sport": "NFL",
-      "published": "2026-11-12T22:19:47.000Z",
-      "firstSeen": "2026-11-13T00:40:41.870Z",
-      "bestRank": 11
-    },
-    {
-      "key": "50464665",
-      "id": "50464665",
-      "headline": "Kirk Cousins begins his 2nd stint with Vikings as they face the Packers in an NFC North showdown",
-      "summary": "— Kirk Cousins’ career seemed at a crossroads when he tore his Achilles tendon during his last visit to Lambeau Field.",
-      "url": "http://www.espn.com/nfl/preview?gameId=401873060",
-      "sport": "NFL",
-      "published": "2026-11-12T21:50:35.000Z",
-      "firstSeen": "2026-11-13T00:40:41.870Z",
-      "bestRank": 13
-    },
-    {
-      "key": "50464587",
-      "id": "50464587",
-      "headline": "Despite slow starts, the Panthers and Saints meet with a chance to become sole leaders of NFC South",
-      "summary": "— Never mind the Carolina Panthers' three-game losing streak, or that the New Orleans Saints dropped five of their first seven games this season.",
-      "url": "http://www.espn.com/nfl/preview?gameId=401873055",
-      "sport": "NFL",
-      "published": "2026-11-12T21:39:35.000Z",
-      "firstSeen": "2026-11-13T00:40:41.870Z",
-      "bestRank": 15
-    },
-    {
-      "key": "50464197",
-      "id": "50464197",
-      "headline": "Braves, reliever Evan Phillips agree to 3-year, $35M deal",
-      "summary": "The Braves and free agent relief pitcher Evan Phillips, who appeared in 31 games for the Dodgers last season, have agreed to a three-year, $35 million contract.",
-      "url": "https://www.espn.com/mlb/story/_/id/50464197/braves-reliever-evan-phillips-agree-3-year-35m-deal",
-      "sport": "MLB",
-      "published": "2026-11-12T21:24:44.000Z",
-      "firstSeen": "2026-11-12T21:20:54.107Z",
-      "bestRank": 1
     }
   ]
 }
