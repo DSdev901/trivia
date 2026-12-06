@@ -1,9 +1,9 @@
 {
   "source": "ESPN",
-  "generatedAt": "2026-12-06T06:29:31.704Z",
+  "generatedAt": "2026-12-06T09:21:55.150Z",
   "retentionDays": 21,
-  "windowStart": "2026-11-15T06:29:31.704Z",
-  "windowEnd": "2026-12-06T06:29:31.704Z",
+  "windowStart": "2026-11-15T09:21:55.150Z",
+  "windowEnd": "2026-12-06T09:21:55.150Z",
   "snapshotIntervalHours": 3,
   "configuredLeagues": [
     "NFL",
@@ -21,18 +21,139 @@
     "Tennis",
     "MMA"
   ],
-  "count": 7060,
+  "count": 7050,
   "items": [
     {
-      "key": "50692840",
-      "id": "50692840",
-      "headline": "Projecting the final College Football Playoff field",
-      "summary": "One last time, we assess how the selection committee could stack the top teams in the country.",
-      "url": "https://www.espn.com/college-football/story/_/id/50692840/projecting-final-2026-playoff-field",
+      "key": "50700890",
+      "id": "50700890",
+      "headline": "Colorado visits New York after shootout victory",
+      "summary": "Colorado Avalanche (19-7-3, in the Central Division) vs. New York Islanders (14-10-5, in the Metropolitan Division)",
+      "url": "http://www.espn.com/nhl/preview?gameId=401892877",
+      "sport": "NHL",
+      "published": "2026-12-06T09:11:40.000Z",
+      "firstSeen": "2026-12-06T09:21:55.150Z",
+      "bestRank": 1
+    },
+    {
+      "key": "50700889",
+      "id": "50700889",
+      "headline": "Winnipeg brings losing streak into matchup with Anaheim",
+      "summary": "Winnipeg Jets (14-12-5, in the Central Division) vs. Anaheim Ducks (13-15-2, in the Pacific Division)",
+      "url": "http://www.espn.com/nhl/preview?gameId=401892875",
+      "sport": "NHL",
+      "published": "2026-12-06T09:11:39.000Z",
+      "firstSeen": "2026-12-06T09:21:55.150Z",
+      "bestRank": 2
+    },
+    {
+      "key": "50700888",
+      "id": "50700888",
+      "headline": "Sharks visit the Penguins after Marchment's 2-goal game",
+      "summary": "San Jose Sharks (13-17-2, in the Pacific Division) vs. Pittsburgh Penguins (10-17-2, in the Metropolitan Division)",
+      "url": "http://www.espn.com/nhl/preview?gameId=401892871",
+      "sport": "NHL",
+      "published": "2026-12-06T09:11:38.000Z",
+      "firstSeen": "2026-12-06T09:21:55.150Z",
+      "bestRank": 3
+    },
+    {
+      "key": "50700887",
+      "id": "50700887",
+      "headline": "Blue Jackets take win streak into matchup with the Lightning",
+      "summary": "Columbus Blue Jackets (12-14-1, in the Metropolitan Division) vs. Tampa Bay Lightning (17-9-2, in the Atlantic Division)",
+      "url": "http://www.espn.com/nhl/preview?gameId=401892878",
+      "sport": "NHL",
+      "published": "2026-12-06T09:11:37.000Z",
+      "firstSeen": "2026-12-06T09:21:55.150Z",
+      "bestRank": 4
+    },
+    {
+      "key": "50700886",
+      "id": "50700886",
+      "headline": "Montreal takes on Ottawa after Kapanen's 2-goal performance",
+      "summary": "Ottawa Senators (19-9-3, in the Atlantic Division) vs. Montreal Canadiens (15-10-5, in the Atlantic Division)",
+      "url": "http://www.espn.com/nhl/preview?gameId=401892873",
+      "sport": "NHL",
+      "published": "2026-12-06T09:11:36.000Z",
+      "firstSeen": "2026-12-06T09:21:55.150Z",
+      "bestRank": 5
+    },
+    {
+      "key": "50700885",
+      "id": "50700885",
+      "headline": "Blues play the Predators after Snuggerud's 2-goal performance",
+      "summary": "Nashville Predators (15-8-6, in the Central Division) vs. St. Louis Blues (15-11-3, in the Central Division)",
+      "url": "http://www.espn.com/nhl/preview?gameId=401892872",
+      "sport": "NHL",
+      "published": "2026-12-06T09:11:35.000Z",
+      "firstSeen": "2026-12-06T09:21:55.150Z",
+      "bestRank": 6
+    },
+    {
+      "key": "50700884",
+      "id": "50700884",
+      "headline": "Devils take win streak into matchup against the Rangers",
+      "summary": "New Jersey Devils (22-8, in the Metropolitan Division) vs. New York Rangers (15-12-2, in the Metropolitan Division)",
+      "url": "http://www.espn.com/nhl/preview?gameId=401892879",
+      "sport": "NHL",
+      "published": "2026-12-06T09:11:33.000Z",
+      "firstSeen": "2026-12-06T09:21:55.150Z",
+      "bestRank": 7
+    },
+    {
+      "key": "50700883",
+      "id": "50700883",
+      "headline": "Capitals visit the Canucks after Jenner's 2-goal game",
+      "summary": "Washington Capitals (14-13, in the Metropolitan Division) vs. Vancouver Canucks (6-24-2, in the Pacific Division)",
+      "url": "http://www.espn.com/nhl/preview?gameId=401892880",
+      "sport": "NHL",
+      "published": "2026-12-06T09:11:32.000Z",
+      "firstSeen": "2026-12-06T09:21:55.150Z",
+      "bestRank": 8
+    },
+    {
+      "key": "50699816",
+      "id": "50699816",
+      "headline": "Indiana's Cignetti eyes 'sold-out' CFP home game after Hoosiers win Big Ten",
+      "summary": "After holding off UCLA 31-21 in Saturday night's final Big Ten title game, Indiana coach Curt Cignetti told reporters that the Hoosiers are \"looking forward to playing a home game in Memorial Stadium in two weeks in front of a sold-out crowd\" in the CFP.",
+      "url": "https://www.espn.com/college-football/story/_/id/50699816/indiana-clinches-cfp-berth-big-ten-title-win-ucla",
       "sport": "College football",
-      "published": "2026-12-06T06:27:25.000Z",
+      "published": "2026-12-06T08:51:34.000Z",
       "firstSeen": "2026-12-06T06:29:31.704Z",
-      "bestRank": 10
+      "bestRank": 4
+    },
+    {
+      "key": "50700679",
+      "id": "50700679",
+      "headline": "No. 14 UCLA beats Gonzaga 89-81 in overtime behind Perry and Booker",
+      "summary": "— Trent Perry scored 22 points, including the tiebreaking three-point play and then a crucial 3-pointer in overtime as No. 14 UCLA held off Gonzaga 89-81 on Saturday night.",
+      "url": "http://www.espn.com/ncb/recap?gameId=401926138",
+      "sport": "College basketball",
+      "published": "2026-12-06T08:22:32.000Z",
+      "firstSeen": "2026-12-06T09:21:55.150Z",
+      "bestRank": 1
+    },
+    {
+      "key": "50672149",
+      "id": "50672149",
+      "headline": "Week 13 betting preview: Analysis, best bets, TD predictions for Sunday",
+      "summary": "Our experts dive into the odds and player props for Week 13 and offer their betting tips and favorite plays.",
+      "url": "https://www.espn.com/espn/betting/story/_/id/50672149/week-13-nfl-odds-touchdown-props-best-bets-sunday-games",
+      "sport": "NFL",
+      "published": "2026-12-06T08:20:14.000Z",
+      "firstSeen": "2026-12-04T18:25:08.951Z",
+      "bestRank": 1
+    },
+    {
+      "key": "50700502",
+      "id": "50700502",
+      "headline": "Bob Chesney bullish on UCLA's future after Big Ten title game loss to Indiana",
+      "summary": "After falling to Indiana and seeing its CFP hopes dashed, UCLA remains confident it has a blueprint for winning after Bob Chesney's first season.",
+      "url": "https://www.espn.com/college-football/story/_/id/50700502/bob-chesney-bullish-ucla-future-loss-indiana",
+      "sport": "College football",
+      "published": "2026-12-06T08:19:30.000Z",
+      "firstSeen": "2026-12-06T09:21:55.150Z",
+      "bestRank": 3
     },
     {
       "key": "49577473",
@@ -41,9 +162,152 @@
       "summary": "Here's everything you need to know about the fourth annual in-season tournament, including the recent wins from the Pacers and the Spurs.",
       "url": "https://www.espn.com/nba/story/_/id/49577473/2026-nba-season-tournament-cup-format-highlights-updates",
       "sport": "NBA",
-      "published": "2026-12-06T06:09:13.000Z",
+      "published": "2026-12-06T07:51:33.000Z",
       "firstSeen": "2026-10-30T12:31:12.438Z",
       "bestRank": 1
+    },
+    {
+      "key": "50700672",
+      "id": "50700672",
+      "headline": "Joaquin Niemann holds off Ryo Hisatsune in playoff for 2nd Australian Open title",
+      "summary": "Joaquin Niemann won his second Australian Open title after sinking a clutch birdie on the first playoff hole against Ryo Hisatsune at Kingston Heath on Sunday.",
+      "url": "https://www.espn.com/golf/story/_/id/50700672/joaquin-niemann-wins-second-australian-open-title-playoff",
+      "sport": "Golf",
+      "published": "2026-12-06T07:39:36.000Z",
+      "firstSeen": "2026-12-06T09:21:55.150Z",
+      "bestRank": 1
+    },
+    {
+      "key": "50700189",
+      "id": "50700189",
+      "headline": "Grizzlies move past Blazers, to face Spurs in NBA Cup semifinals",
+      "summary": "Cam Spencer led a balanced Grizzlies scoring attack with 24 points as Memphis knocked off Portland to advance to the NBA Cup semifinals vs. San Antonio.",
+      "url": "https://www.espn.com/nba/story/_/id/50700189/grizzlies-beat-blazers-face-spurs-nba-cup-semifinals",
+      "sport": "NBA",
+      "published": "2026-12-06T07:15:52.000Z",
+      "firstSeen": "2026-12-06T06:29:31.704Z",
+      "bestRank": 2
+    },
+    {
+      "key": "50692840",
+      "id": "50692840",
+      "headline": "Projecting the final College Football Playoff field",
+      "summary": "One last time, we assess how the selection committee could stack the top teams in the country.",
+      "url": "https://www.espn.com/college-football/story/_/id/50692840/projecting-final-2026-playoff-field",
+      "sport": "College football",
+      "published": "2026-12-06T07:15:16.000Z",
+      "firstSeen": "2026-12-06T06:29:31.704Z",
+      "bestRank": 10
+    },
+    {
+      "key": "50700632",
+      "id": "50700632",
+      "headline": "Bob Chesney proud of 'the foundation that's been laid' at UCLA",
+      "summary": "Bob Chesney proud of 'the foundation that's been laid' at UCLA",
+      "url": "https://www.espn.com/video/clip/_/id/50700632/bob-chesney-proud-foundation-laid-ucla",
+      "sport": "College football",
+      "published": "2026-12-06T07:10:06.000Z",
+      "firstSeen": "2026-12-06T09:21:55.150Z",
+      "bestRank": 1
+    },
+    {
+      "key": "50700614",
+      "id": "50700614",
+      "headline": "Randle, Nets to visit Giddey, Bulls",
+      "summary": "Brooklyn Nets (6-15, 13th in the Eastern Conference) vs. Chicago Bulls (8-13, 10th in the Eastern Conference)",
+      "url": "http://www.espn.com/nba/preview?gameId=401937105",
+      "sport": "NBA",
+      "published": "2026-12-06T07:04:36.000Z",
+      "firstSeen": "2026-12-06T09:21:55.150Z",
+      "bestRank": 1
+    },
+    {
+      "key": "50700613",
+      "id": "50700613",
+      "headline": "Charlotte faces Toronto, looks to stop road losing streak",
+      "summary": "Charlotte Hornets (5-15, 14th in the Eastern Conference) vs. Toronto Raptors (8-13, ninth in the Eastern Conference)",
+      "url": "http://www.espn.com/nba/preview?gameId=401937104",
+      "sport": "NBA",
+      "published": "2026-12-06T07:04:34.000Z",
+      "firstSeen": "2026-12-06T09:21:55.150Z",
+      "bestRank": 2
+    },
+    {
+      "key": "50700612",
+      "id": "50700612",
+      "headline": "Golden State faces New Orleans on 6-game road skid",
+      "summary": "Golden State Warriors (11-10, ninth in the Western Conference) vs. New Orleans Pelicans (7-16, 12th in the Western Conference)",
+      "url": "http://www.espn.com/nba/preview?gameId=401937106",
+      "sport": "NBA",
+      "published": "2026-12-06T07:04:33.000Z",
+      "firstSeen": "2026-12-06T09:21:55.150Z",
+      "bestRank": 3
+    },
+    {
+      "key": "50700611",
+      "id": "50700611",
+      "headline": "Miami faces Indiana on 4-game win streak",
+      "summary": "Miami Heat (14-7, second in the Eastern Conference) vs. Indiana Pacers (8-14, 11th in the Eastern Conference)",
+      "url": "http://www.espn.com/nba/preview?gameId=401937103",
+      "sport": "NBA",
+      "published": "2026-12-06T07:04:32.000Z",
+      "firstSeen": "2026-12-06T09:21:55.150Z",
+      "bestRank": 4
+    },
+    {
+      "key": "50700579",
+      "id": "50700579",
+      "headline": "Daniel Freitag’s career-high 43 points lead Oregon State over Southern Miss 99-85",
+      "summary": "— Daniel Freitag put up a career-high 43 points as Oregon State beat Southern Miss 99-85 on Saturday night.",
+      "url": "http://www.espn.com/ncb/recap?gameId=401929193",
+      "sport": "College basketball",
+      "published": "2026-12-06T06:53:32.000Z",
+      "firstSeen": "2026-12-06T09:21:55.150Z",
+      "bestRank": 2
+    },
+    {
+      "key": "50700518",
+      "id": "50700518",
+      "headline": "Efe Demirel scores 22 as Grand Canyon downs Santa Clara 83-78",
+      "summary": "— Efe Demirel’s 22 points helped Grand Canyon defeat Santa Clara 83-78 on Saturday night.",
+      "url": "http://www.espn.com/ncb/recap?gameId=401911350",
+      "sport": "College basketball",
+      "published": "2026-12-06T06:42:32.000Z",
+      "firstSeen": "2026-12-06T09:21:55.150Z",
+      "bestRank": 3
+    },
+    {
+      "key": "50700508",
+      "id": "50700508",
+      "headline": "Mason Williams scores 25 as Seattle U beats San Jose State 73-62",
+      "summary": "— Mason Williams scored 25 points as Seattle U beat San Jose State 73-62 on Saturday night.",
+      "url": "http://www.espn.com/ncb/recap?gameId=401911474",
+      "sport": "College basketball",
+      "published": "2026-12-06T06:38:42.000Z",
+      "firstSeen": "2026-12-06T09:21:55.150Z",
+      "bestRank": 4
+    },
+    {
+      "key": "50700503",
+      "id": "50700503",
+      "headline": "Northern Arizona Lumberjacks vs. South Dakota Coyotes: Full Highlights",
+      "summary": "Northern Arizona Lumberjacks vs. South Dakota Coyotes: Full Highlights",
+      "url": "https://www.espn.com/video/clip/_/id/50700503/full-highlights",
+      "sport": "College football",
+      "published": "2026-12-06T06:36:09.000Z",
+      "firstSeen": "2026-12-06T09:21:55.150Z",
+      "bestRank": 2
+    },
+    {
+      "key": "50700490",
+      "id": "50700490",
+      "headline": "South Dakota beats Northern Arizona 35-28 in FCS playoffs, advances to 4th straight quarterfinals",
+      "summary": "— Austyn Modrzewski threw a 26-yard touchdown pass to Chris Herrin and added a 1-yard rushing TD to help No. 10 seed South Dakota beat seventh-seeded Northern Arizona beat South Dakota 35-28 on Saturday night in the second round of the Football...",
+      "url": "http://www.espn.com/ncf/recap?gameId=401934103",
+      "sport": "College football",
+      "published": "2026-12-06T06:34:32.000Z",
+      "firstSeen": "2026-12-06T09:21:55.150Z",
+      "bestRank": 4
     },
     {
       "key": "50700286",
@@ -79,17 +343,6 @@
       "bestRank": 2
     },
     {
-      "key": "50700189",
-      "id": "50700189",
-      "headline": "Grizzlies move past Blazers, to face Spurs in NBA Cup semifinals",
-      "summary": "Cam Spencer led a balanced Grizzlies scoring attack with 24 points as Memphis knocked off Portland to advance to the NBA Cup semifinals vs. San Antonio.",
-      "url": "https://www.espn.com/nba/story/_/id/50700189/grizzlies-beat-blazers-face-spurs-nba-cup-semifinals",
-      "sport": "NBA",
-      "published": "2026-12-06T05:50:55.000Z",
-      "firstSeen": "2026-12-06T06:29:31.704Z",
-      "bestRank": 2
-    },
-    {
       "key": "50699854",
       "id": "50699854",
       "headline": "No. 10 Indiana takes playoff spot with 31-21 win over No. 15 UCLA in Big Ten title game",
@@ -99,17 +352,6 @@
       "published": "2026-12-06T05:48:44.000Z",
       "firstSeen": "2026-12-06T06:29:31.704Z",
       "bestRank": 3
-    },
-    {
-      "key": "50699816",
-      "id": "50699816",
-      "headline": "Indiana clinches CFP berth, Big Ten title with win over UCLA",
-      "summary": "No. 11 Indiana beat No. 14 UCLA 31-21 on Saturday night in the Big Ten championship game as the defending national champion Hoosiers have won back-to-back Big Ten titles for the first time in school history.",
-      "url": "https://www.espn.com/college-football/story/_/id/50699816/indiana-clinches-cfp-berth-big-ten-title-win-ucla",
-      "sport": "College football",
-      "published": "2026-12-06T05:47:44.000Z",
-      "firstSeen": "2026-12-06T06:29:31.704Z",
-      "bestRank": 4
     },
     {
       "key": "50700200",
@@ -6611,17 +6853,6 @@
       "published": "2026-12-04T16:01:24.000Z",
       "firstSeen": "2026-12-04T18:25:08.951Z",
       "bestRank": 3
-    },
-    {
-      "key": "50672149",
-      "id": "50672149",
-      "headline": "Week 13 betting preview: Analysis, best bets, TD predictions for Sunday",
-      "summary": "Our experts dive into the odds and player props for Week 13 and offer their betting tips and favorite plays.",
-      "url": "https://www.espn.com/espn/betting/story/_/id/50672149/week-13-nfl-odds-touchdown-props-best-bets-sunday-games",
-      "sport": "NFL",
-      "published": "2026-12-04T15:55:03.000Z",
-      "firstSeen": "2026-12-04T18:25:08.951Z",
-      "bestRank": 13
     },
     {
       "key": "50684750",
@@ -77341,347 +77572,6 @@
       "published": "2026-11-15T09:22:14.000Z",
       "firstSeen": "2026-11-13T15:20:28.909Z",
       "bestRank": 1
-    },
-    {
-      "key": "50489054",
-      "id": "50489054",
-      "headline": "New York takes on Montreal following Gawdin's 2-goal showing",
-      "summary": "Montreal Canadiens (12-4-4, in the Atlantic Division) vs. New York Rangers (12-8-1, in the Metropolitan Division)",
-      "url": "http://www.espn.com/nhl/preview?gameId=401892726",
-      "sport": "NHL",
-      "published": "2026-11-15T09:11:39.000Z",
-      "firstSeen": "2026-11-15T09:21:06.243Z",
-      "bestRank": 1
-    },
-    {
-      "key": "50489053",
-      "id": "50489053",
-      "headline": "Panthers take on the Stars on 3-game winning streak",
-      "summary": "Florida Panthers (12-7-2, in the Atlantic Division) vs. Dallas Stars (11-6-2, in the Central Division)",
-      "url": "http://www.espn.com/nhl/preview?gameId=401892722",
-      "sport": "NHL",
-      "published": "2026-11-15T09:11:38.000Z",
-      "firstSeen": "2026-11-15T09:21:06.243Z",
-      "bestRank": 2
-    },
-    {
-      "key": "50489052",
-      "id": "50489052",
-      "headline": "Flames head to the Ducks in Pacific Division play",
-      "summary": "Calgary Flames (9-10-1, in the Pacific Division) vs. Anaheim Ducks (10-9-1, in the Pacific Division)",
-      "url": "http://www.espn.com/nhl/preview?gameId=401892723",
-      "sport": "NHL",
-      "published": "2026-11-15T09:11:37.000Z",
-      "firstSeen": "2026-11-15T09:21:06.243Z",
-      "bestRank": 3
-    },
-    {
-      "key": "50489051",
-      "id": "50489051",
-      "headline": "Predators bring win streak into matchup with the Sharks",
-      "summary": "Nashville Predators (11-4-5, in the Central Division) vs. San Jose Sharks (9-11-2, in the Pacific Division)",
-      "url": "http://www.espn.com/nhl/preview?gameId=401892725",
-      "sport": "NHL",
-      "published": "2026-11-15T09:11:36.000Z",
-      "firstSeen": "2026-11-15T09:21:06.243Z",
-      "bestRank": 4
-    },
-    {
-      "key": "50489050",
-      "id": "50489050",
-      "headline": "Flyers take on the Oilers following Barkey's 2-goal showing",
-      "summary": "Edmonton Oilers (15-3-3, in the Pacific Division) vs. Philadelphia Flyers (6-10-6, in the Metropolitan Division)",
-      "url": "http://www.espn.com/nhl/preview?gameId=401892721",
-      "sport": "NHL",
-      "published": "2026-11-15T09:11:34.000Z",
-      "firstSeen": "2026-11-15T09:21:06.243Z",
-      "bestRank": 5
-    },
-    {
-      "key": "50488524",
-      "id": "50488524",
-      "headline": "Ah Yat throws 3 TD passes, 2 to Gillman, Montana beats Idaho State 38-30",
-      "summary": "— Keali’i Ah Yat threw two of his three touchdown passes to Eli Gillman, and Montana beat Idaho State 38-30 on Saturday night.",
-      "url": "http://www.espn.com/ncf/recap?gameId=401868109",
-      "sport": "College football",
-      "published": "2026-11-15T08:55:37.000Z",
-      "firstSeen": "2026-11-15T09:21:06.243Z",
-      "bestRank": 10
-    },
-    {
-      "key": "50488265",
-      "id": "50488265",
-      "headline": "Sharangovich and Wolf help the Flames hold off the Kings for a 3-2 win",
-      "summary": "— Matvei Gridin scored the go-ahead goal with 8:39 remaining and the Calgary Flames held off the Los Angeles Kings 3-2 on Saturday night.",
-      "url": "http://www.espn.com/nhl/recap?gameId=401892720",
-      "sport": "NHL",
-      "published": "2026-11-15T08:51:50.000Z",
-      "firstSeen": "2026-11-15T09:21:06.243Z",
-      "bestRank": 6
-    },
-    {
-      "key": "50432839",
-      "id": "50432839",
-      "headline": "Every Manchester United player, manager, executive since Glazers' takeover: Where are they now?",
-      "summary": "The Glazer family took over Manchester United in 2005, but what has happened to the players, managers and executive staff since?",
-      "url": "https://www.espn.com/soccer/story/_/id/50432839/manchester-united-glazers-transfers-players-managers",
-      "sport": "Soccer",
-      "published": "2026-11-15T08:47:18.000Z",
-      "firstSeen": "2026-11-15T09:21:06.243Z",
-      "bestRank": 1
-    },
-    {
-      "key": "50485499",
-      "id": "50485499",
-      "headline": "Gane deserves a home fight; Nunes fought right into Harrison's hands",
-      "summary": "Ciryl Gane deserves a chance to win over fans, while Amanda Nunes fought the wrong fight against Kayla Harrison.",
-      "url": "https://www.espn.com/mma/story/_/id/50485499/ufc-334-gane-homecoming-fight-nunes-mistakes",
-      "sport": "MMA",
-      "published": "2026-11-15T08:31:09.000Z",
-      "firstSeen": "2026-11-15T09:21:06.243Z",
-      "bestRank": 1
-    },
-    {
-      "key": "50484778",
-      "id": "50484778",
-      "headline": "Patience starting to run thin for head coaches in Week 11",
-      "summary": "Saturday didn't offer much that changed the season's complexion, but some coaches are coming under pressure.",
-      "url": "https://www.espn.com/college-football/story/_/page/gamedayfinal111426/week-11-top-games-highlights-takeaways",
-      "sport": "College football",
-      "published": "2026-11-15T08:17:38.000Z",
-      "firstSeen": "2026-11-15T06:27:53.652Z",
-      "bestRank": 3
-    },
-    {
-      "key": "50488607",
-      "id": "50488607",
-      "headline": "Dampier accounts for 4 TDs, No. 2 Utah remains undefeated with 40-39 win over No. 22 Arizona",
-      "summary": "— Utah's day began with a morning flight that left a day late.",
-      "url": "http://www.espn.com/ncf/recap?gameId=401856864",
-      "sport": "College football",
-      "published": "2026-11-15T08:14:41.000Z",
-      "firstSeen": "2026-11-15T09:21:06.243Z",
-      "bestRank": 5
-    },
-    {
-      "key": "50488267",
-      "id": "50488267",
-      "headline": "No. 10 Texas Tech routs Oklahoma State 52-27",
-      "summary": "— Thomas Castellanos threw for 263 yards and four touchdowns, Malcolm Simmons returned the opening kickoff 97 yards for a score and No. 10 Texas Tech routed Oklahoma State 52-27 early Sunday to stay on track for a return to the Big 12 championship...",
-      "url": "http://www.espn.com/ncf/recap?gameId=401856863",
-      "sport": "College football",
-      "published": "2026-11-15T08:03:35.000Z",
-      "firstSeen": "2026-11-15T09:21:06.243Z",
-      "bestRank": 14
-    },
-    {
-      "key": "50488798",
-      "id": "50488798",
-      "headline": "Dylan Warwick, Chamberlain Burgess guide Weber State to 80-57 victory over Lincoln (CA)",
-      "summary": "— Dylan Warlick scored 13 points on 6-for-8 shooting and Chamberlain Burgess added a double-double off the bench as Weber State cruised to an 80-57 victory over Lincoln (CA) on Saturday night.",
-      "url": "http://www.espn.com/ncb/recap?gameId=401925948",
-      "sport": "College basketball",
-      "published": "2026-11-15T08:01:34.000Z",
-      "firstSeen": "2026-11-15T09:21:06.243Z",
-      "bestRank": 1
-    },
-    {
-      "key": "50488768",
-      "id": "50488768",
-      "headline": "North Dakota State Bison vs. Hawai'i Rainbow Warriors: Full Highlights",
-      "summary": "North Dakota State Bison vs. Hawai'i Rainbow Warriors: Full Highlights",
-      "url": "https://www.espn.com/video/clip/_/id/50488768/full-highlights",
-      "sport": "College football",
-      "published": "2026-11-15T07:52:31.000Z",
-      "firstSeen": "2026-11-15T09:21:06.243Z",
-      "bestRank": 1
-    },
-    {
-      "key": "50485568",
-      "id": "50485568",
-      "headline": "Predicting the College Football Playoff: Who's most likely to make the field?",
-      "summary": "Find out which teams our experts think will make this season's CFP.",
-      "url": "https://www.espn.com/college-football/story/_/page/playoffpredictions111426/cfp-predictions-week-11",
-      "sport": "College football",
-      "published": "2026-11-15T07:48:30.000Z",
-      "firstSeen": "2026-11-15T09:21:06.243Z",
-      "bestRank": 6
-    },
-    {
-      "key": "50488675",
-      "id": "50488675",
-      "headline": "Aaron Clark scores 14 to help Little Rock edge Northwestern State 84-83 in OT",
-      "summary": "— Aaron Clark’s 14 points helped Little Rock defeat Northwestern State 84-83 in overtime on Saturday night.",
-      "url": "http://www.espn.com/ncb/recap?gameId=401925079",
-      "sport": "College basketball",
-      "published": "2026-11-15T07:39:34.000Z",
-      "firstSeen": "2026-11-15T09:21:06.243Z",
-      "bestRank": 2
-    },
-    {
-      "key": "50488615",
-      "id": "50488615",
-      "headline": "DJ Scott, Ray James Jr. rally North Dakota State to 21-13 victory over Hawaii",
-      "summary": "— DJ Scott capped a 16-play, fourth-quarter drive with a touchdown run, and Ray James Jr. returned an interception 49 yards for a score as North Dakota State rallied to beat Hawaii 21-13 on Saturday night.",
-      "url": "http://www.espn.com/ncf/recap?gameId=401864537",
-      "sport": "College football",
-      "published": "2026-11-15T07:34:37.000Z",
-      "firstSeen": "2026-11-15T09:21:06.243Z",
-      "bestRank": 3
-    },
-    {
-      "key": "50488538",
-      "id": "50488538",
-      "headline": "Utah survives, takes down Arizona to remain undefeated",
-      "summary": "Utah survives, takes down Arizona to remain undefeated",
-      "url": "https://www.espn.com/video/clip/_/id/50488538/utah-survives-takes-arizona-remain-undefeated",
-      "sport": "College football",
-      "published": "2026-11-15T07:27:33.000Z",
-      "firstSeen": "2026-11-15T09:21:06.243Z",
-      "bestRank": 8
-    },
-    {
-      "key": "50488540",
-      "id": "50488540",
-      "headline": "Idaho State Bengals vs. Montana Grizzlies: Full Highlights",
-      "summary": "Idaho State Bengals vs. Montana Grizzlies: Full Highlights",
-      "url": "https://www.espn.com/video/clip/_/id/50488540/full-highlights",
-      "sport": "College football",
-      "published": "2026-11-15T07:25:15.000Z",
-      "firstSeen": "2026-11-15T09:21:06.243Z",
-      "bestRank": 7
-    },
-    {
-      "key": "50488532",
-      "id": "50488532",
-      "headline": "Kirby Vorhees has 4 of 9 TD runs by Washington State in skid-busting 73-7 romp over Colorado State",
-      "summary": "— Kirby Vorhees ran for career highs of 197 yards and four of Washington State's school-record nine rushing touchdowns on 12 carries, including a Pac-12 Conference",
-      "url": "http://www.espn.com/ncf/recap?gameId=401860917",
-      "sport": "College football",
-      "published": "2026-11-15T07:22:35.000Z",
-      "firstSeen": "2026-11-15T09:21:06.243Z",
-      "bestRank": 9
-    },
-    {
-      "key": "50488455",
-      "id": "50488455",
-      "headline": "Portland faces Minnesota on 3-game win streak",
-      "summary": "Portland Trail Blazers (9-3, fourth in the Western Conference) vs. Minnesota Timberwolves (9-4, fifth in the Western Conference)",
-      "url": "http://www.espn.com/nba/preview?gameId=401909999",
-      "sport": "NBA",
-      "published": "2026-11-15T07:04:37.000Z",
-      "firstSeen": "2026-11-15T09:21:06.243Z",
-      "bestRank": 1
-    },
-    {
-      "key": "50488454",
-      "id": "50488454",
-      "headline": "Pelicans take on the Warriors on 6-game skid",
-      "summary": "Golden State Warriors (8-5, eighth in the Western Conference) vs. New Orleans Pelicans (4-10, 12th in the Western Conference)",
-      "url": "http://www.espn.com/nba/preview?gameId=401910000",
-      "sport": "NBA",
-      "published": "2026-11-15T07:04:36.000Z",
-      "firstSeen": "2026-11-15T09:21:06.243Z",
-      "bestRank": 2
-    },
-    {
-      "key": "50488453",
-      "id": "50488453",
-      "headline": "Celtics face the Mavericks on 5-game win streak",
-      "summary": "Dallas Mavericks (7-6, 10th in the Western Conference) vs. Boston Celtics (10-2, first in the Eastern Conference)",
-      "url": "http://www.espn.com/nba/preview?gameId=401909989",
-      "sport": "NBA",
-      "published": "2026-11-15T07:04:35.000Z",
-      "firstSeen": "2026-11-15T09:21:06.243Z",
-      "bestRank": 3
-    },
-    {
-      "key": "50487254",
-      "id": "50487254",
-      "headline": "Kirby Vorhees takes off for FBS season-long 98-yard TD for Washington State",
-      "summary": "Kirby Vorhees takes off for FBS season-long 98-yard TD for Washington State",
-      "url": "https://www.espn.com/video/clip/_/id/50487254/kirby-vorhees-takes-fbs-season-long-98-yard-td-washington-state",
-      "sport": "College football",
-      "published": "2026-11-15T07:04:24.000Z",
-      "firstSeen": "2026-11-15T09:21:06.243Z",
-      "bestRank": 33
-    },
-    {
-      "key": "50488448",
-      "id": "50488448",
-      "headline": "Cleveland and Chicago face off in conference matchup",
-      "summary": "Chicago Bulls (3-9, 14th in the Eastern Conference) vs. Cleveland Cavaliers (7-7, sixth in the Eastern Conference)",
-      "url": "http://www.espn.com/nba/preview?gameId=401909995",
-      "sport": "NBA",
-      "published": "2026-11-15T07:03:35.000Z",
-      "firstSeen": "2026-11-15T09:21:06.243Z",
-      "bestRank": 4
-    },
-    {
-      "key": "50488403",
-      "id": "50488403",
-      "headline": "Peterson's 4 TDs help UTSA beat North Texas 35-16 for share of American Conference lead",
-      "summary": "— A'marion Peterson ran for career-high a 179 yards and a career-best four touchdowns and UTSA beat North Texas 35-16 on Saturday to claim a share of first place in the American Conference.",
-      "url": "http://www.espn.com/ncf/recap?gameId=401862827",
-      "sport": "College football",
-      "published": "2026-11-15T06:51:34.000Z",
-      "firstSeen": "2026-11-15T09:21:06.243Z",
-      "bestRank": 11
-    },
-    {
-      "key": "50488388",
-      "id": "50488388",
-      "headline": "Cooper DiLeva kicks 3 FGs, throws TD pass off trick play as San Diego State beats Utah State 30-13",
-      "summary": "— Cooper DiLeva made three field goals and threw a touchdown pass off a trick play to help San Diego State beat Utah State 30-13 on Saturday night.",
-      "url": "http://www.espn.com/ncf/recap?gameId=401860915",
-      "sport": "College football",
-      "published": "2026-11-15T06:48:34.000Z",
-      "firstSeen": "2026-11-15T09:21:06.243Z",
-      "bestRank": 12
-    },
-    {
-      "key": "50488340",
-      "id": "50488340",
-      "headline": "Samuel Harris scores 2 TDs, Wyoming beats UTEP 27-15 for 6th consecutive win",
-      "summary": "— Landon Sims threw for 289 yards and a touchdown in his first career start, Samuel Harris added two touchdowns and Wyoming beat UTEP 27-15 on Saturday night for its fifth consecutive win.",
-      "url": "http://www.espn.com/ncf/recap?gameId=401864540",
-      "sport": "College football",
-      "published": "2026-11-15T06:40:34.000Z",
-      "firstSeen": "2026-11-15T09:21:06.243Z",
-      "bestRank": 13
-    },
-    {
-      "key": "50488260",
-      "id": "50488260",
-      "headline": "Texas Tech picks up huge road win over Oklahoma State",
-      "summary": "Texas Tech picks up huge road win over Oklahoma State",
-      "url": "https://www.espn.com/video/clip/_/id/50488260/texas-tech-picks-huge-road-win-oklahoma-state",
-      "sport": "College football",
-      "published": "2026-11-15T06:33:24.000Z",
-      "firstSeen": "2026-11-15T09:21:06.243Z",
-      "bestRank": 15
-    },
-    {
-      "key": "50444358",
-      "id": "50444358",
-      "headline": "UFC 334 results: Gane defeats Hokit, Harrison submits Nunes",
-      "summary": "Both champions retained their titles at UFC 334. Relive all the action from Madison Square Garden.",
-      "url": "https://www.espn.com/mma/story/_/id/50444358/ufc-334-live-results-analysis-ciryl-gane-josh-hokit",
-      "sport": "MMA",
-      "published": "2026-11-15T06:30:23.000Z",
-      "firstSeen": "2026-11-15T00:43:26.703Z",
-      "bestRank": 1
-    },
-    {
-      "key": "50488255",
-      "id": "50488255",
-      "headline": "Texas Tech Red Raiders vs. Oklahoma State Cowboys: Full Highlights",
-      "summary": "Texas Tech Red Raiders vs. Oklahoma State Cowboys: Full Highlights",
-      "url": "https://www.espn.com/video/clip/_/id/50488255/full-highlights",
-      "sport": "College football",
-      "published": "2026-11-15T06:29:49.000Z",
-      "firstSeen": "2026-11-15T09:21:06.243Z",
-      "bestRank": 16
     }
   ]
 }
