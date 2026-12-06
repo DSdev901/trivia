@@ -1,12 +1,22 @@
 {
   "source": "Google News World",
-  "generatedAt": "2026-12-06T06:41:33.516Z",
+  "generatedAt": "2026-12-06T09:36:40.045Z",
   "retentionDays": 21,
   "windowStart": "2026-11-15",
   "windowEnd": "2026-12-06",
   "snapshotIntervalHours": 3,
-  "count": 2035,
+  "count": 2037,
   "items": [
+    {
+      "headline": "Fire breaks out in Chinese traffic tunnel, killing 26",
+      "date": "2026-12-06",
+      "bucket": "World",
+      "summary": "Chinese state media reports a truck caught fire in a tunnel in southeastern China, trapping other vehicles and killing 26 passengers on a long distance bus",
+      "url": "https://www.npr.org/2026/12/06/g-s1-157722/fire-breaks-out-in-chinese-traffic-tunnel-killing-26",
+      "firstSeen": "2026-12-05T06:41:58.683Z",
+      "top": true,
+      "bestRank": 1
+    },
     {
       "headline": "CIA chief says Russia won't end Ukraine war this winter, touts Trump’s ‘strategic patience’ on Iran",
       "date": "2026-12-06",
@@ -28,6 +38,16 @@
       "firstSeen": "2026-12-06T06:41:33.516Z"
     },
     {
+      "headline": "Hamas military chief killed in overnight Gaza strike, says IDF",
+      "date": "2026-12-06",
+      "bucket": "World",
+      "summary": "The IDF says Nafiz Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
+      "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+      "firstSeen": "2026-11-26T06:46:03.680Z",
+      "top": true,
+      "bestRank": 33
+    },
+    {
       "headline": "Word of the Year: How do dictionaries choose them?",
       "date": "2026-12-06",
       "bucket": "World",
@@ -38,22 +58,40 @@
       "firstSeen": "2026-12-06T06:41:33.516Z"
     },
     {
+      "headline": "Canada's Barrick suspends Pakistan mining operations after militants kill 8",
+      "date": "2026-12-06",
+      "bucket": "World",
+      "summary": "Canadian mining company Barrick has suspended operations at its Reko Diq copper and gold project in Pakistan after militants killed eight hostages, including an Australian and two South Africans",
+      "url": "https://www.npr.org/2026/12/06/g-s1-157719/canadas-barrick-suspends-pakistan-mining-operations-after-militants-kill-8",
+      "firstSeen": "2026-12-06T09:36:40.045Z"
+    },
+    {
+      "headline": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
+      "date": "2026-12-06",
+      "bucket": "World",
+      "summary": "Thousands are gathering in Sydney to commemorate a year since a deadly mass shooting at a Hanukkah celebration.",
+      "url": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
+      "firstSeen": "2026-12-06T09:36:40.045Z"
+    },
+    {
       "headline": "Surfer dies in shark attack in eastern Australia",
       "date": "2026-12-06",
       "bucket": "World",
       "summary": "Police said the remains of a man in his 20s were found during a search and rescue mission at Handkerchief beach in New South Wales.",
       "url": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
-      "firstSeen": "2026-12-06T06:41:33.516Z"
+      "firstSeen": "2026-12-06T06:41:33.516Z",
+      "top": false,
+      "bestRank": null
     },
     {
-      "headline": "Fire breaks out in Chinese traffic tunnel, killing 26",
-      "date": "2026-12-05",
+      "headline": "BBC speaks to journalist who witnessed Fort Hood firing squad execution",
+      "date": "2026-12-06",
       "bucket": "World",
-      "summary": "Reported by AP News.",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdWp1X3dZR2otQ0xNcXJMQnRIeUtKMFg1bEVRZElPOVhzR3poclF3c21YNWI3VWRUNU16OW4ybVlCeWJCNzU0di1pSlFDa25Wa1A5UW5fY2RBV19zZGh0UG81dWRCWmZDMmxQSE5GcS1GNHAyOUV4azlRR2I4ekoxbU13N1c0UHF0MFN3Ug?oc=5",
-      "top": true,
-      "bestRank": 1,
-      "firstSeen": "2026-12-05T06:41:58.683Z"
+      "summary": "Nidal Hasan has been executed by a US military firing squad, 17 years after he killed 13 unarmed personnel at the Ford Hood army base in Texas.",
+      "url": "https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo?at_medium=RSS&at_campaign=rss",
+      "firstSeen": "2026-12-05T21:37:35.863Z",
+      "top": false,
+      "bestRank": null
     },
     {
       "headline": "Barrick (B) Reports Attack at Pakistan’s Reko Diq Copper Mine",
@@ -536,6 +574,26 @@
       "bestRank": null
     },
     {
+      "headline": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
+      "date": "2026-12-05",
+      "bucket": "World",
+      "summary": "The Fort Hood attacker's death by firing squad, scheduled for Saturday, will be the first military firing squad execution since 1945.",
+      "url": "https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_medium=RSS&at_campaign=rss",
+      "firstSeen": "2026-12-05T09:36:13.736Z",
+      "top": false,
+      "bestRank": null
+    },
+    {
+      "headline": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
+      "date": "2026-12-05",
+      "bucket": "World",
+      "summary": "Newly released transcripts show that the Nvidia boss said \"I don't recall\" 138 times and \"I do not know\" 122 times during nearly 12 hours of testimony.",
+      "url": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
+      "firstSeen": "2026-12-05T06:41:58.683Z",
+      "top": false,
+      "bestRank": null
+    },
+    {
       "headline": "Young Nigerians going off campus and getting online as social media industry booms",
       "date": "2026-12-05",
       "bucket": "World",
@@ -552,16 +610,6 @@
       "summary": "Three foreign nationals and five Pakistanis have been killed in a militant attack on a mining project in Balochistan region of Pakistan, authorities say.",
       "url": "https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o?at_medium=RSS&at_campaign=rss",
       "firstSeen": "2026-12-06T00:48:55.527Z",
-      "top": false,
-      "bestRank": null
-    },
-    {
-      "headline": "US military executes Fort Hood attacker by firing squad",
-      "date": "2026-12-05",
-      "bucket": "World",
-      "summary": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
-      "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
-      "firstSeen": "2026-12-05T21:37:35.863Z",
       "top": false,
       "bestRank": null
     },
@@ -616,16 +664,6 @@
       "bestRank": null
     },
     {
-      "headline": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
-      "date": "2026-12-05",
-      "bucket": "World",
-      "summary": "The Fort Hood attacker's death by firing squad, scheduled for Saturday, will be the first military firing squad execution since 1945.",
-      "url": "https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_medium=RSS&at_campaign=rss",
-      "firstSeen": "2026-12-05T09:36:13.736Z",
-      "top": false,
-      "bestRank": null
-    },
-    {
       "headline": "Meet the face behind a viral AI chatbot",
       "date": "2026-12-05",
       "bucket": "World",
@@ -642,16 +680,6 @@
       "summary": "Greta Otteson’s father is still looking for answers two years after a drink containing methanol poisoned his daughter and her fiance.",
       "url": "https://www.bbc.co.uk/news/articles/cx987p44lrdgo?at_medium=RSS&at_campaign=rss",
       "firstSeen": "2026-12-05T09:36:13.736Z",
-      "top": false,
-      "bestRank": null
-    },
-    {
-      "headline": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
-      "date": "2026-12-05",
-      "bucket": "World",
-      "summary": "Newly released transcripts show that the Nvidia boss said \"I don't recall\" 138 times and \"I do not know\" 122 times during nearly 12 hours of testimony.",
-      "url": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
-      "firstSeen": "2026-12-05T06:41:58.683Z",
       "top": false,
       "bestRank": null
     },
@@ -1676,6 +1704,16 @@
       "bestRank": null
     },
     {
+      "headline": "Edmundo González, Venezuela's election winner, returns from exile in Spain",
+      "date": "2026-12-04",
+      "bucket": "Politics",
+      "summary": "González, the retired ambassador widely recognized as the winner of Venezuela's last presidential election, returned from exile Thursday, more than two years after he left the country to avoid arrest.",
+      "url": "https://www.npr.org/2026/12/04/nx-s1-6064742/edmundo-gonzalez-venezuela-return",
+      "firstSeen": "2026-12-04T06:44:01.493Z",
+      "top": false,
+      "bestRank": null
+    },
+    {
       "headline": "Why are Cubans scavenging for goods on a beach?",
       "date": "2026-12-04",
       "bucket": "World",
@@ -1772,16 +1810,6 @@
       "summary": "Unsatisfied with Nvidia CEO Jensen Huang's testimony, senators have decided to ramp up investigations into what the company knew. And, the Iran war could expand after Syrian officers were killed.",
       "url": "https://www.npr.org/2026/12/04/g-s1-157031/up-first-newsletter-jensen-huang-ai-encryption-syria-iran-us-israel-war",
       "firstSeen": "2026-12-04T12:40:39.125Z",
-      "top": false,
-      "bestRank": null
-    },
-    {
-      "headline": "Edmundo González, Venezuela's election winner, returns from exile in Spain",
-      "date": "2026-12-04",
-      "bucket": "Politics",
-      "summary": "González, the retired ambassador widely recognized as the winner of Venezuela's last presidential election, returned from exile Thursday, more than two years after he left the country to avoid arrest.",
-      "url": "https://www.npr.org/2026/12/04/nx-s1-6064742/edmundo-gonzalez-venezuela-return",
-      "firstSeen": "2026-12-04T06:44:01.493Z",
       "top": false,
       "bestRank": null
     },
@@ -11354,16 +11382,6 @@
       "top": true,
       "bestRank": 33,
       "firstSeen": "2026-11-25T06:47:11.849Z"
-    },
-    {
-      "headline": "IDF, Shin Bet target senior Hamas terrorist in overnight Gaza strike",
-      "date": "2026-11-24",
-      "bucket": "World",
-      "summary": "Reported by BBC.",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1aWXBtVV9ybjU2N1lialNXc0EtYlJQU1NpRWdtcURtY3ZaMVZJcklRNVdpQ0xhcUUzOUhSMzJtUTY3d0FueUpTWEVKVE5QUDVlUTVVeFZNbVFHMWc?oc=5",
-      "top": true,
-      "bestRank": 33,
-      "firstSeen": "2026-11-26T06:46:03.680Z"
     },
     {
       "headline": "Weapons, war and wavering trust: Germans want to see more restraint in foreign policy",
