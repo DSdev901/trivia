@@ -735,6 +735,35 @@ async function openBatch(batchNumber) {
   }
 }
 
+/** A sentence whose word initials spell the section's last names, in order. */
+function mnemonicHtml(batch) {
+  const text = String(batch.mnemonic || "").trim();
+  if (!text) return "";
+  // Bold each word's first letter (escape per piece so "Grandma's" stays one word).
+  const sentence = text
+    .split(/(\s+)/)
+    .map((tok) => {
+      const i = tok.search(/[A-Za-z]/);
+      if (i < 0) return escapeHtml(tok);
+      return `${escapeHtml(tok.slice(0, i))}<strong>${escapeHtml(tok[i])}</strong>${escapeHtml(tok.slice(i + 1))}`;
+    })
+    .join("");
+  const lastNames = (batch.presidents || []).map((p) => {
+    if (p.name === "Martin Van Buren") return "Van Buren";
+    if (p.name === "John Quincy Adams") return "Adams";
+    return p.name.replace(/\./g, "").trim().split(/\s+/).pop();
+  });
+  const keys = lastNames
+    .map((n) => `<span><strong>${escapeHtml(n.charAt(0))}</strong>${escapeHtml(n.slice(1))}</span>`)
+    .join("");
+  return `
+    <aside class="mnemonic" aria-label="Memory trick">
+      <p class="mnemonic-kicker">Memory trick</p>
+      <p class="mnemonic-line">${sentence}</p>
+      <p class="mnemonic-key">${keys}</p>
+    </aside>`;
+}
+
 async function renderPresidents(batch) {
   const category = state.category;
   const chrome = await getSpeechChrome();
@@ -754,6 +783,7 @@ async function renderPresidents(batch) {
     )}
     <h2 class="section-title">Section ${batch.batch}: Presidents ${batch.range}</h2>
     <p class="lede">Tap a president for facts, or listen to names and years served.</p>
+    ${mnemonicHtml(batch)}
     ${speechPanelHtml(
       `speech-fold-presidents-${batch.batch}`,
       "Hear each president’s name and years served in order.",

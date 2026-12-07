@@ -1817,6 +1817,47 @@ a.ce-tab {
   max-width: 42rem;
 }
 
+.mnemonic {
+  margin: -0.35rem 0 1.35rem;
+  padding: 0.85rem 1rem;
+  max-width: 42rem;
+  border: 1px solid var(--stripe);
+  border-left: 4px solid var(--accent, var(--ink));
+  border-radius: 10px;
+  background: #fff;
+}
+
+.mnemonic-kicker {
+  margin: 0 0 0.25rem;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+}
+
+.mnemonic-line {
+  margin: 0;
+  font-size: 1.15rem;
+  line-height: 1.4;
+  color: var(--ink);
+}
+
+.mnemonic-line strong,
+.mnemonic-key strong {
+  color: var(--accent, var(--ink));
+  font-weight: 800;
+}
+
+.mnemonic-key {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.2rem 0.7rem;
+  margin: 0.45rem 0 0;
+  font-size: 0.85rem;
+  color: var(--ink-soft);
+}
+
 .hub-actions {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
