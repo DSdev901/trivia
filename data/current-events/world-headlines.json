@@ -1,11 +1,11 @@
 {
   "source": "Google News World",
-  "generatedAt": "2026-12-07T06:54:35.920Z",
+  "generatedAt": "2026-12-07T09:38:54.560Z",
   "retentionDays": 21,
   "windowStart": "2026-11-16",
   "windowEnd": "2026-12-07",
   "snapshotIntervalHours": 3,
-  "count": 2049,
+  "count": 2060,
   "items": [
     {
       "headline": "Riyadh's iconic Faisaliah Tower struck by drone in Houthi attack",
@@ -18,14 +18,24 @@
       "firstSeen": "2026-12-06T18:38:01.430Z"
     },
     {
-      "headline": "Israel’s Eisenkot says he has formed a new government for parliament approval",
+      "headline": "Eisenkot says he has formed a government to replace Netanyahu as Israeli PM",
       "date": "2026-12-07",
-      "bucket": "Politics",
-      "summary": "Reported by AP News.",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdENRT3pKN2RXUmxlRzFHaDN4WUU4SDRLekhZWkhpWUM0bGVMeXUyZnp3c0xGNGwyLXBxMUNLZWV1UzFlQnRCTmN5LTBUT1VMdUREbXFvdnJUdFNIY2pKVjNKbElMcHRZUWNaMXl6QW05bEN2NVd2N3NDVUl1YlN5Ym42dHRPMUlWdFRtRlFaRkx5b2xaMWdRZWY5LUtCU1dHYUZCX3pyRm94aUdvZzFtazlEakQ?oc=5",
+      "bucket": "World",
+      "summary": "The former military chief said he had no choice but to form an \"emergency government\" before continuing negotiations to broaden his coalition.",
+      "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
+      "firstSeen": "2026-12-07T06:54:35.920Z",
       "top": true,
-      "bestRank": 1,
-      "firstSeen": "2026-12-07T06:54:35.920Z"
+      "bestRank": 1
+    },
+    {
+      "headline": "Search for missing MH370 plane resumes, families say, as they 'remain hopeful'",
+      "date": "2026-12-07",
+      "bucket": "World",
+      "summary": "The Malaysia Airlines jet vanished in 2014, sparking one of the largest search operations in aviation history.",
+      "url": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss",
+      "firstSeen": "2026-12-06T15:34:41.559Z",
+      "top": true,
+      "bestRank": 2
     },
     {
       "headline": "Unknown Projectile Attacks Indian-Flagged Oil Tanker, 5 Others In UAE",
@@ -58,6 +68,16 @@
       "firstSeen": "2026-12-07T03:40:00.501Z"
     },
     {
+      "headline": "China touts new era of military capability at air show as US officers look on",
+      "date": "2026-12-07",
+      "bucket": "World",
+      "summary": "Reported by Reuters.",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRWlCZ19pMjZJRGJqOGQwWjRNQTZBVXBnLURLMWwzcVF3QV95SHpKWVE1b05SQlJ6VENjY1BaaE0xdjVIQllZZjREQkYtcWNRVWNsVXUwNUxhWVh2OWJLN2dVTTJ6dHpXMWlLempLQ3ZpVXdrN3FLVTQ0V2FYM1oyWGtYNHVqU3FfNUNHLVJJU2pmRGQ1MnUzVVBQcFBmYzJDcVV4NGdValhzelhiUFI2V0Y4UTNnMDZGMHFFM1dudGF1MjQ?oc=5",
+      "top": true,
+      "bestRank": 5,
+      "firstSeen": "2026-12-07T06:54:35.920Z"
+    },
+    {
       "headline": "Revenue at China military firms turns the corner after corruption crackdown",
       "date": "2026-12-07",
       "bucket": "World",
@@ -68,24 +88,34 @@
       "firstSeen": "2026-12-07T03:40:00.501Z"
     },
     {
-      "headline": "China touts new era of military capability at air show as US officers look on",
+      "headline": "China Fires Water Cannon at Philippine Vessel in South China Sea",
+      "date": "2026-12-07",
+      "bucket": "World",
+      "summary": "Reported by AP News.",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWTJIeURwamdSM3NkeklMYkc1N2xUdk4ybnBzc3A0eHFrMFJ6UnBYUWxJRkZrVHAzdGdnMTJ2SnZqOHRjOWhncVcybWlOb3VOeDRFNkNGaHZDTUQzeFV5cmgtejY1WXFTdTBfMUxidzVyUVFIWGxseVBfQTkwSGNGZF9SUUdmQmhEaEpKRHV5SC1RazBlVmNTb1N6S3Z2RHc1ZWF5Mg?oc=5",
+      "top": true,
+      "bestRank": 14,
+      "firstSeen": "2026-12-07T09:38:54.560Z"
+    },
+    {
+      "headline": "Why El Niño may leave Europe freezing while other nations bake in 45C",
+      "date": "2026-12-07",
+      "bucket": "World",
+      "summary": "Reported by Euronews.",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNMGY2cTBnc2hQQWhtZ1h2ZXhnT2xyaEJjNVJVbk01TG5MbXVMZ1JxUkc2cDN2eTd2ZXA2TjBaMi1adGstOVprQjZrUHdsSFE2SVZIbDFlVjRxd18xdUhpcDVBRlBPYzZsNG9nWFg4R08zZEU2YUJleHdGVDRMOXIzU1ppVjhCY00za19mblZGeEpKNHBJdmlrX1NaMHBsY215cC1GUjdnaVp1TGdfc2J3NjBBYWFRTU1uelpRUl8zWnYwUkdE?oc=5",
+      "top": true,
+      "bestRank": 28,
+      "firstSeen": "2026-12-07T09:38:54.560Z"
+    },
+    {
+      "headline": "Taiwan Warns of Chinese Infiltration as 13 Nations Condemn Beijing’s Transnational Repression",
       "date": "2026-12-07",
       "bucket": "World",
       "summary": "Reported by Reuters.",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRWlCZ19pMjZJRGJqOGQwWjRNQTZBVXBnLURLMWwzcVF3QV95SHpKWVE1b05SQlJ6VENjY1BaaE0xdjVIQllZZjREQkYtcWNRVWNsVXUwNUxhWVh2OWJLN2dVTTJ6dHpXMWlLempLQ3ZpVXdrN3FLVTQ0V2FYM1oyWGtYNHVqU3FfNUNHLVJJU2pmRGQ1MnUzVVBQcFBmYzJDcVV4NGdValhzelhiUFI2V0Y4UTNnMDZGMHFFM1dudGF1MjQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWHpmTnI1ZUl3SmVJRFZtSjlKWHVjd0t6M2JLRFlWVUNxTGVGb1VJVDhoMGxRZ0I4VGhPWmFRV3NPYmJZMkVWSzV4RjB3dkhpbGd6Nk96N25vNjVJdlQ2WDc5QV9IWmJLakE0X3ZLMWx2MktteEpWS3JVdXlBamN0S2lPQ0lUNnNTcTdOUUhaRE1TbU5fTGt2bWx4Q2xIZmY0aDhCeEdOOEV3N3FvWmo0cUtQTVEyaUU?oc=5",
       "top": true,
-      "bestRank": 7,
-      "firstSeen": "2026-12-07T06:54:35.920Z"
-    },
-    {
-      "headline": "Search for missing MH370 plane resumes, families say, as they 'remain hopeful'",
-      "date": "2026-12-07",
-      "bucket": "World",
-      "summary": "The Malaysia Airlines jet vanished in 2014, sparking one of the largest search operations in aviation history.",
-      "url": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss",
-      "firstSeen": "2026-12-06T15:34:41.559Z",
-      "top": true,
-      "bestRank": 15
+      "bestRank": 30,
+      "firstSeen": "2026-12-07T09:38:54.560Z"
     },
     {
       "headline": "U.S. says it disabled tanker trying to run Iran blockade as Hormuz talks stall",
@@ -98,6 +128,26 @@
       "firstSeen": "2026-12-07T06:54:35.920Z"
     },
     {
+      "headline": "U.S. Forces Disable Iran-Linked LPG Carrier in Gulf of Oman",
+      "date": "2026-12-07",
+      "bucket": "World",
+      "summary": "Reported by CNBC.",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5sS0trY3d4UW5Yd3ZPdTRwck94cVkwY1djMkV1ODF4cGtsMDU4TGNMcllrdFNUdk45UVpydjFYUllxVVVnemFHNFRPTTloRTd4UktvUTU0ajhyVkh2T1pySzVGZk5rS2tFVG8weGdEZ9IBdEFVX3lxTE1iSEZLaTZYZFFLQnFIVFB1aW1lbWZ4VEl6ZUhMOE5NQ28waktKR1Bqc0l4aC1ieUFRUHVfejdhSkc2S3dqUjVhUkQzV2lxMndXTUNwOVg2akNXa1RwNzRKUGRJcEs3QUwya0xpZTY5QV84ellJ?oc=5",
+      "top": true,
+      "bestRank": 33,
+      "firstSeen": "2026-12-07T09:38:54.560Z"
+    },
+    {
+      "headline": "Russia Sent Deported Ukrainian Children to North Korean Camp for Indoctrination",
+      "date": "2026-12-07",
+      "bucket": "World",
+      "summary": "Reported by Kyiv Post.",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9RbzBPeEgySmdHdEhOVC1nU25jbFE2d0VzLXNHRHpkdG5zRTVuVzhyTmcwdUNzdTk5YzhaZEthZkYwempqNGNiRmJtQQ?oc=5",
+      "top": true,
+      "bestRank": 38,
+      "firstSeen": "2026-12-07T09:38:54.560Z"
+    },
+    {
       "headline": "India's chipmaking ambitions are taking off, but the real challenge is ahead",
       "date": "2026-12-07",
       "bucket": "World",
@@ -106,12 +156,30 @@
       "firstSeen": "2026-12-07T03:40:00.501Z"
     },
     {
+      "headline": "South Africa's ports face fresh disruption after cyber threat",
+      "date": "2026-12-07",
+      "bucket": "World",
+      "summary": "The threat has been contained but it will likely add more pressure to a struggling port network.",
+      "url": "https://www.bbc.co.uk/news/articles/c3y0x1q0yl8go?at_medium=RSS&at_campaign=rss",
+      "firstSeen": "2026-12-07T09:38:54.560Z"
+    },
+    {
+      "headline": "Grounded aircraft, mounting debts: Can India's SpiceJet get back in the air?",
+      "date": "2026-12-07",
+      "bucket": "World",
+      "summary": "Amid mounting losses and repeated flight cancellations, SpiceJet has suspended its flights for six days starting 5 December.",
+      "url": "https://www.bbc.co.uk/news/articles/c57427wxm38go?at_medium=RSS&at_campaign=rss",
+      "firstSeen": "2026-12-07T09:38:54.560Z"
+    },
+    {
       "headline": "'They hate you,' Zelensky warns UK about Russia",
       "date": "2026-12-07",
       "bucket": "World",
       "summary": "During a visit to the UK Ukraine's president says Russia will increase its hybrid attacks, especially on its financial markets.",
       "url": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss",
-      "firstSeen": "2026-12-07T06:54:35.920Z"
+      "firstSeen": "2026-12-07T06:54:35.920Z",
+      "top": false,
+      "bestRank": null
     },
     {
       "headline": "New 23-hour-a-day Wall Street trading kicks off in Asia",
@@ -119,7 +187,9 @@
       "bucket": "World",
       "summary": "Investors in key Asian financial hubs can now more easily trade US shares during their own working day.",
       "url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
-      "firstSeen": "2026-12-07T06:54:35.920Z"
+      "firstSeen": "2026-12-07T06:54:35.920Z",
+      "top": false,
+      "bestRank": null
     },
     {
       "headline": "India wants to be a chip powerhouse. What's standing in its way?",
@@ -127,7 +197,9 @@
       "bucket": "World",
       "summary": "Despite a government push, catching up with Taiwan or South Korea will take time, say experts.",
       "url": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss",
-      "firstSeen": "2026-12-07T06:54:35.920Z"
+      "firstSeen": "2026-12-07T06:54:35.920Z",
+      "top": false,
+      "bestRank": null
     },
     {
       "headline": "New plot lines and corners of Hogwarts – Harry Potter cast on the new TV show",
@@ -317,7 +389,7 @@
       "url": "https://www.npr.org/2026/12/06/g-s1-157719/pakistan-accuses-indian-spy-agency-of-orchestrating-deadly-mine-attack",
       "firstSeen": "2026-12-06T21:33:55.726Z",
       "top": true,
-      "bestRank": 7
+      "bestRank": 6
     },
     {
       "headline": "France's Le Pen to meet Meloni in Rome with eye on new European alliances",
@@ -370,6 +442,16 @@
       "firstSeen": "2026-12-07T03:40:00.501Z"
     },
     {
+      "headline": "Live: Stand Together With Bondi This Chanukah",
+      "date": "2026-12-06",
+      "bucket": "World",
+      "summary": "Reported by COLlive.",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE12MEZYMk5JMVVSOFh4Wk1SZGxaUm5jbnBMSXM1M2plUFhGSzlkbUdaTzlFV1RTc2k5aFpMLVNfNFB6eFN3NlllOHFUSmlHMFl3SG4xT1BhM2tqS2FxcGc5QXdqb2RlS2U1LUNVd0c1OHY1Wlk?oc=5",
+      "top": true,
+      "bestRank": 10,
+      "firstSeen": "2026-12-07T06:54:35.920Z"
+    },
+    {
       "headline": "Gambia Leader Wins New Term in Face-off Against Split Opposition",
       "date": "2026-12-06",
       "bucket": "World",
@@ -418,16 +500,6 @@
       "top": true,
       "bestRank": 13,
       "firstSeen": "2026-12-06T12:38:00.764Z"
-    },
-    {
-      "headline": "Live: Stand Together With Bondi This Chanukah",
-      "date": "2026-12-06",
-      "bucket": "World",
-      "summary": "Reported by COLlive.",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE12MEZYMk5JMVVSOFh4Wk1SZGxaUm5jbnBMSXM1M2plUFhGSzlkbUdaTzlFV1RTc2k5aFpMLVNfNFB6eFN3NlllOHFUSmlHMFl3SG4xT1BhM2tqS2FxcGc5QXdqb2RlS2U1LUNVd0c1OHY1Wlk?oc=5",
-      "top": true,
-      "bestRank": 13,
-      "firstSeen": "2026-12-07T06:54:35.920Z"
     },
     {
       "headline": "Poland Calls Emergency Security Meeting Over Russian Threat",
@@ -486,8 +558,18 @@
       "summary": "Reported by Common Dreams.",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE95WHJ2azhoSnNxSEpvQ3BYYmVOMGx2cEEyYU9UYkkzTXhaZU5fWVFDb0J1RWQwZGZiUGlmY0ZXem9aMEV6dkpXOG42NVpjeEFPTFh5TWpPVHRhajB1dThYTmg5UWhNcTg4bGRTcGEyZUI?oc=5",
       "top": true,
-      "bestRank": 20,
+      "bestRank": 19,
       "firstSeen": "2026-12-07T06:54:35.920Z"
+    },
+    {
+      "headline": "Happiness Factors — Key to Well-Being Beyond Wealth and Status",
+      "date": "2026-12-06",
+      "bucket": "World",
+      "summary": "Reported by The Jerusalem Post.",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBZbTk1ZFBFaFlZQ0pxeHA1U3hLTVQzTkp1ckx5V0ozR0F5aEdJTE1EY2hSRE9qWmU4SUpYSjZIRWh0ZXhuYmdJTU5HUFZZM21ObW1HZE16NFg0bEJ2ZG9jTklRLVRoVnc?oc=5",
+      "top": true,
+      "bestRank": 20,
+      "firstSeen": "2026-12-07T09:38:54.560Z"
     },
     {
       "headline": "Israel’s Enemies Bet on Its Exhaustion; the Data Tell a Different Story",
@@ -498,6 +580,16 @@
       "top": true,
       "bestRank": 21,
       "firstSeen": "2026-12-06T21:33:55.726Z"
+    },
+    {
+      "headline": "Iran says women can ride motorcycles - but only if they wear a hijab",
+      "date": "2026-12-06",
+      "bucket": "World",
+      "summary": "Tehran has launched a programme allowing women to receive a motorcycle licence - with conditions from police.",
+      "url": "https://www.bbc.co.uk/news/articles/cm9d74128nzpo?at_medium=RSS&at_campaign=rss",
+      "firstSeen": "2026-12-06T18:38:01.430Z",
+      "top": true,
+      "bestRank": 21
     },
     {
       "headline": "Russia Bets on Arctic Trade Routes as It Launches Its Latest Nuclear-Powered Icebreaker",
@@ -518,6 +610,16 @@
       "top": true,
       "bestRank": 25,
       "firstSeen": "2026-12-06T18:38:01.430Z"
+    },
+    {
+      "headline": "Ukraine's Zelenskiy in Britain for talks with PM, meeting of Crimea Platform",
+      "date": "2026-12-06",
+      "bucket": "World",
+      "summary": "Reported by The Telegraph.",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUmd4Qk4wT3BjVU1IeTBlZmZUUE9WWTRqcndHeTVVci1NNnBIWlVwbVdMaXBITEtLR3FSbXR3cjloUEc2UWtkRk9QTzg5QmxwblpkNEo3eWE5Tm1DNTRNWHk0RXpNY3N4QmdKU2tiWmNyQmxwNzkzc3UwQjlHMFdYNTdJTzN2NEdqVmpxU09NUTJNNmhN?oc=5",
+      "top": true,
+      "bestRank": 25,
+      "firstSeen": "2026-12-07T09:38:54.560Z"
     },
     {
       "headline": "Launching Leningrad nuclear-powered icebreaker",
@@ -668,6 +770,16 @@
       "top": true,
       "bestRank": 34,
       "firstSeen": "2026-12-07T00:55:52.507Z"
+    },
+    {
+      "headline": "Duterte lawyers seek to limit Maria Ressa's ICC testimony, 'expert' status",
+      "date": "2026-12-06",
+      "bucket": "World",
+      "summary": "Reported by The Hill.",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaG81b2s2SWg1dThlWlRLRmZSRnJKalc1aUZIRVlkSWgyYkdCanBNOE9vTld6alNTNWp3VDE1aDA0NHZxVWFrS0l6MFlqaE5YTjFkVHRhYUVKeGFHUG1TU1pIZHR3VlU0Vm9QbmVOTk12VGZrSm1ic1g3ZklXNjRKZmxwVXROdVnSAYwBQVVfeXFMTnc0cnhMTHFYdlBiaVp0MnFzTzd0TnhHdHRDNDVCc0hNWFFqRFJYUm43eUNBTzdHdVNhc3AtTGxBSFhWZDZHWEw3UEdmSXlfWlZMaW9FZ2luRENBN05KdHNkQlZNdGdiSGFOQks3TFlxNjJGbkt2NlBnaUtnY2tHQlJfZEhXOHJjS1pZeFU?oc=5",
+      "top": true,
+      "bestRank": 34,
+      "firstSeen": "2026-12-07T09:38:54.560Z"
     },
     {
       "headline": "Word of the Year: How do dictionaries choose them?",
@@ -868,16 +980,6 @@
       "bestRank": null
     },
     {
-      "headline": "Iran says women can ride motorcycles - but only if they wear a hijab",
-      "date": "2026-12-06",
-      "bucket": "World",
-      "summary": "Tehran has launched a programme allowing women to receive a motorcycle licence - with conditions from police.",
-      "url": "https://www.bbc.co.uk/news/articles/cm9d74128nzpo?at_medium=RSS&at_campaign=rss",
-      "firstSeen": "2026-12-06T18:38:01.430Z",
-      "top": false,
-      "bestRank": null
-    },
-    {
       "headline": "French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival",
       "date": "2026-12-06",
       "bucket": "World",
@@ -998,6 +1100,16 @@
       "firstSeen": "2026-12-05T15:34:00.612Z"
     },
     {
+      "headline": "Eisenkot Says He Hopes to Have New Israel Government in Place in the Next Week",
+      "date": "2026-12-05",
+      "bucket": "World",
+      "summary": "Reported by The Times of Israel.",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTlBBc19QN0xjck83aUk4X2hocnVvM0ZvVllGdEFHMXZaOVQ1d1N4VDVVZi1TVGRNMUlpOVAyVmJEU09iZzVRVjVJSWJOOFg2Zk5NbHZ2cU5wbE1SV0tPT3RpMmt3dmoyR211U1pMR3lNQXhaclR5UmFSY0xJdnhyS3ZQckF2MkpMRDIzZ1NvM1AtTWt0alR3azJjWlNNOTdycEhhTmtkeFpRQVd5a0pfSmhB0gG3AUFVX3lxTE9SZGdWc1B1M042c3VTRHNvTHhBZGs0a0FFaExMcFVNUTdraVhZZEh6QWNtVVRWZXdUR3F2UVZXVmZEX2xwanVqVDd0NE9IaVY4RXRmWUtXSF9vQ2p2Z0FvNkphd2M0RUszdkpPY2pRZ2xsUGE0V2VEUGdsMUdsSzFYdTBra2NLLW5zQXZJYVF6bFFhVG1mUGNKMmQ5dnZGM2F1b0FBNDc1SEpReExNbUpHbk4wTnZmdw?oc=5",
+      "top": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-04T18:38:47.065Z"
+    },
+    {
       "headline": "Highway tunnel fire in China kills 26, state media reports",
       "date": "2026-12-05",
       "bucket": "World",
@@ -1006,16 +1118,6 @@
       "firstSeen": "2026-12-05T09:36:13.736Z",
       "top": true,
       "bestRank": 2
-    },
-    {
-      "headline": "Eisenkot Says He Hopes to Have New Israel Government in Place in the Next Week",
-      "date": "2026-12-05",
-      "bucket": "World",
-      "summary": "Reported by The Times of Israel.",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTlBBc19QN0xjck83aUk4X2hocnVvM0ZvVllGdEFHMXZaOVQ1d1N4VDVVZi1TVGRNMUlpOVAyVmJEU09iZzVRVjVJSWJOOFg2Zk5NbHZ2cU5wbE1SV0tPT3RpMmt3dmoyR211U1pMR3lNQXhaclR5UmFSY0xJdnhyS3ZQckF2MkpMRDIzZ1NvM1AtTWt0alR3azJjWlNNOTdycEhhTmtkeFpRQVd5a0pfSmhB0gG3AUFVX3lxTE9SZGdWc1B1M042c3VTRHNvTHhBZGs0a0FFaExMcFVNUTdraVhZZEh6QWNtVVRWZXdUR3F2UVZXVmZEX2xwanVqVDd0NE9IaVY4RXRmWUtXSF9vQ2p2Z0FvNkphd2M0RUszdkpPY2pRZ2xsUGE0V2VEUGdsMUdsSzFYdTBra2NLLW5zQXZJYVF6bFFhVG1mUGNKMmQ5dnZGM2F1b0FBNDc1SEpReExNbUpHbk4wTnZmdw?oc=5",
-      "top": true,
-      "bestRank": 2,
-      "firstSeen": "2026-12-04T18:38:47.065Z"
     },
     {
       "headline": "Insurgents Kill 8 Hostages in Attack on Mining Project in Pakistan",
@@ -1138,6 +1240,16 @@
       "firstSeen": "2026-12-06T00:48:55.527Z"
     },
     {
+      "headline": "Tanker struck by unidentified projectile off UAE's Fujairah, UKMTO says",
+      "date": "2026-12-05",
+      "bucket": "World",
+      "summary": "Reported by Reuters.",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVkp6YUloV2poc0JUSW5KallveHFzMk5ZRS1TTkVPVThTbDdhaHJzSzliNnQ1ajdFWE9XQ0ZON0xUV0ZfdFFnWlpTd1FqYXRVRzEzMVAxME8wUnRTVDhxajJ6X25WZGdNelF4azVEdFE2dGVTLThkaDFoRmpMcmNjaC1wUXUxbHQ1bkFzcks3cFpsNksyUGNSRkJoNnFmaFlRUDZPMnFyZUx1WG4zVlVHMWtDcmZseGtCTGJlWVVPalo?oc=5",
+      "top": true,
+      "bestRank": 4,
+      "firstSeen": "2026-12-07T00:55:52.507Z"
+    },
+    {
       "headline": "A Zimbabwean writer won a prestigious literary award, then came the AI allegations",
       "date": "2026-12-05",
       "bucket": "World",
@@ -1188,14 +1300,14 @@
       "firstSeen": "2026-12-06T12:38:00.764Z"
     },
     {
-      "headline": "Tanker struck by unidentified projectile off UAE's Fujairah, UKMTO says",
+      "headline": "Voters Drop Marbles in Gambia Election",
       "date": "2026-12-05",
-      "bucket": "World",
-      "summary": "Reported by Reuters.",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVkp6YUloV2poc0JUSW5KallveHFzMk5ZRS1TTkVPVThTbDdhaHJzSzliNnQ1ajdFWE9XQ0ZON0xUV0ZfdFFnWlpTd1FqYXRVRzEzMVAxME8wUnRTVDhxajJ6X25WZGdNelF4azVEdFE2dGVTLThkaDFoRmpMcmNjaC1wUXUxbHQ1bkFzcks3cFpsNksyUGNSRkJoNnFmaFlRUDZPMnFyZUx1WG4zVlVHMWtDcmZseGtCTGJlWVVPalo?oc=5",
+      "bucket": "Politics",
+      "summary": "Reported by Newser.",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdlNKZ1Q0Ri1LYThGaWt2S3BBTHgzN0J4VHpWTW9HYWJ5UHJYbDl0RUF3TnNCSnVzcTk1clRWRlRlcHBVSTBnS1Vva3BiMENaZVdGbHdHdm94ZkJJemtFYXozQzNPbld6WGdrbjlUSldXQUlFMkFZUU1NVzMwZ1cxX295WDhHS09hRHc?oc=5",
       "top": true,
       "bestRank": 7,
-      "firstSeen": "2026-12-07T00:55:52.507Z"
+      "firstSeen": "2026-12-07T09:38:54.560Z"
     },
     {
       "headline": "Protestors delay Manchester United match",
@@ -1528,6 +1640,16 @@
       "firstSeen": "2026-12-06T21:33:55.726Z"
     },
     {
+      "headline": "MI6 Head Warns Russia Plans to Ramp Up Disinformation in Europe",
+      "date": "2026-12-05",
+      "bucket": "World",
+      "summary": "Reported by AP News.",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRkV2eGE0TnpHZWYyS0pZbzJUcWRWRlJuY3Y5eUwxSjFRemplekE0QWpwQmF4cFRGdDZaQk1KVDZPYVNnVU9rWDU5VkRGNDlrMGxSaHhOREJVeWRFOE9uX0hpbXRnLWVmbnV5Vm1MUXkxcEpGYVJYXzFzWjJiSG43X2k4a25WVkRRYW1wTTlKdEJCNFgyQlpGNw?oc=5",
+      "top": true,
+      "bestRank": 32,
+      "firstSeen": "2026-12-07T09:38:54.560Z"
+    },
+    {
       "headline": "Hillary Clinton Says Biden Rejected Huang’s China Chip Request. Then Trump ‘Comes In.’",
       "date": "2026-12-05",
       "bucket": "World",
@@ -1668,36 +1790,6 @@
       "bestRank": null
     },
     {
-      "headline": "Young Nigerians going off campus and getting online as social media industry booms",
-      "date": "2026-12-05",
-      "bucket": "World",
-      "summary": "As Nigeria's creator economy booms, more young people are ditching college for social media fame and fortune, sparking a fierce debate over the future of education.",
-      "url": "https://www.npr.org/2026/12/05/nx-s1-6035811/young-nigerians-going-off-campus-and-getting-online-as-social-media-industry-booms",
-      "firstSeen": "2026-12-06T00:48:55.527Z",
-      "top": false,
-      "bestRank": null
-    },
-    {
-      "headline": "Watch: What we know about attack on Pakistan mine",
-      "date": "2026-12-05",
-      "bucket": "World",
-      "summary": "Three foreign nationals and five Pakistanis have been killed in a militant attack on a mining project in Balochistan region of Pakistan, authorities say.",
-      "url": "https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o?at_medium=RSS&at_campaign=rss",
-      "firstSeen": "2026-12-06T00:48:55.527Z",
-      "top": false,
-      "bestRank": null
-    },
-    {
-      "headline": "Luigi Mangione's lawyers ask for 25-year maximum sentence",
-      "date": "2026-12-05",
-      "bucket": "World",
-      "summary": "Luigi Mangione, 28, pleaded guilty in August to federal charges for the 2024 murder of UnitedHealthcare CEO Brian Thompson.",
-      "url": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
-      "firstSeen": "2026-12-05T21:37:35.863Z",
-      "top": false,
-      "bestRank": null
-    },
-    {
       "headline": "Hezbollah says it is launching political movement to defend its existence",
       "date": "2026-12-05",
       "bucket": "World",
@@ -1724,6 +1816,36 @@
       "summary": "Trump's renaming of the San Bernardino National Forest comes after the actor's name was stripped from a nearby airport.",
       "url": "https://www.bbc.co.uk/news/articles/c67423j09vwzo?at_medium=RSS&at_campaign=rss",
       "firstSeen": "2026-12-05T18:37:50.402Z",
+      "top": false,
+      "bestRank": null
+    },
+    {
+      "headline": "Young Nigerians going off campus and getting online as social media industry booms",
+      "date": "2026-12-05",
+      "bucket": "World",
+      "summary": "As Nigeria's creator economy booms, more young people are ditching college for social media fame and fortune, sparking a fierce debate over the future of education.",
+      "url": "https://www.npr.org/2026/12/05/nx-s1-6035811/young-nigerians-going-off-campus-and-getting-online-as-social-media-industry-booms",
+      "firstSeen": "2026-12-06T00:48:55.527Z",
+      "top": false,
+      "bestRank": null
+    },
+    {
+      "headline": "Watch: What we know about attack on Pakistan mine",
+      "date": "2026-12-05",
+      "bucket": "World",
+      "summary": "Three foreign nationals and five Pakistanis have been killed in a militant attack on a mining project in Balochistan region of Pakistan, authorities say.",
+      "url": "https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o?at_medium=RSS&at_campaign=rss",
+      "firstSeen": "2026-12-06T00:48:55.527Z",
+      "top": false,
+      "bestRank": null
+    },
+    {
+      "headline": "Luigi Mangione's lawyers ask for 25-year maximum sentence",
+      "date": "2026-12-05",
+      "bucket": "World",
+      "summary": "Luigi Mangione, 28, pleaded guilty in August to federal charges for the 2024 murder of UnitedHealthcare CEO Brian Thompson.",
+      "url": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
+      "firstSeen": "2026-12-05T21:37:35.863Z",
       "top": false,
       "bestRank": null
     },
@@ -3906,16 +4028,6 @@
       "bestRank": null
     },
     {
-      "headline": "Senegal families mourn after more than 100 dead in migrant boat tragedy",
-      "date": "2026-12-03",
-      "bucket": "World",
-      "summary": "Families in Senegal tell the BBC of their grief after the overcrowded boat carrying migrants ran aground off the coast of Mauritania.",
-      "url": "https://www.bbc.co.uk/news/videos/cqx2wgrjzeejo?at_medium=RSS&at_campaign=rss",
-      "firstSeen": "2026-12-03T18:43:45.151Z",
-      "top": false,
-      "bestRank": null
-    },
-    {
       "headline": "India's parliament expansion draws scrutiny over gerrymandering, Modi gains",
       "date": "2026-12-03",
       "bucket": "Politics",
@@ -3952,6 +4064,16 @@
       "summary": "US Senator Elizabeth Warren pressed Nvidia CEO Jensen Huang over reports chips were diverted to China, accusing him of misleading the public. Huang says he answered truthfully.",
       "url": "https://www.bbc.co.uk/news/videos/c699ek1l3ge3o?at_medium=RSS&at_campaign=rss",
       "firstSeen": "2026-12-03T12:49:46.152Z",
+      "top": false,
+      "bestRank": null
+    },
+    {
+      "headline": "Senegal families mourn after more than 100 dead in migrant boat tragedy",
+      "date": "2026-12-03",
+      "bucket": "World",
+      "summary": "Families in Senegal tell the BBC of their grief after the overcrowded boat carrying migrants ran aground off the coast of Mauritania.",
+      "url": "https://www.bbc.co.uk/news/videos/cqx2wgrjzeejo?at_medium=RSS&at_campaign=rss",
+      "firstSeen": "2026-12-03T18:43:45.151Z",
       "top": false,
       "bestRank": null
     },
@@ -18636,16 +18758,6 @@
       "top": true,
       "bestRank": 12,
       "firstSeen": "2026-11-17T19:05:16.239Z"
-    },
-    {
-      "headline": "Tankers hit in Strait of Hormuz as drone raises alarm at Iraq gas field",
-      "date": "2026-11-17",
-      "bucket": "World",
-      "summary": "Reported by Al Jazeera.",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSWFGd3ktYlF2emZzeXI2bTVaemZMNW1WRl9meXBBVHJIWkgxVGh6Vml3RGkxS0lJeWtaNXhfQmQzN21IZnJVZ0FEcUZZb0dkenJOdk9tZjRoNkNUalJQdXpXaVhhZkp4MVF2Mkx5RE5LVlI4TmI2ZWpPM3ozTURQMVQ1ZjhocjZWUTh4YS16N1ItMmR5NmFJZm9ZZkZIOV9TdkdtdzhVRExMc0xkZGhRMnpDNNIBuAFBVV95cUxQNm5ZRWY1TnA3YjlNWkpRemlWX184cFFZdlBwMzROcFVpY2VFaVZIaTAzMERONmF5U1ZRT1hDeHNTWk94dk1qWXk5ZzM0c2dPdjhFRWxKc3pfTlUwcWtzZ3UzcnE0dktxSjBrX0JJSDdMV1h2cXJSc1hEYURDNDNBRVZ1dmtJNGpUVzlGQ0h3RlAya3hVSFVoanhZLWxZRS16eDYydW9uNXVWbWFnSHREZWJyMXlUazdP?oc=5",
-      "top": true,
-      "bestRank": 12,
-      "firstSeen": "2026-11-17T21:39:45.151Z"
     },
     {
       "headline": "Iran Protest Breaks Out After Deadly Bus Crash, Fars Reports",
