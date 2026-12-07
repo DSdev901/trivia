@@ -83,6 +83,15 @@ function stopTour() {
 }
 
 function spokenScript(el) {
+  return elementSpokenScript(el, pt.data?.categoryLabels);
+}
+
+/**
+ * Read-aloud lines for one element. Exported so the Heart clip generator
+ * (scripts/kokoro/generate-clips.mjs) records exactly what is spoken here.
+ */
+export function elementSpokenScript(el, categoryLabels = {}) {
+  const labelFor = (cat) => categoryLabels?.[cat] || cat;
   const lines = [];
   lines.push(
     prepareSpokenLine(

@@ -5,6 +5,7 @@
  *   cd scripts/kokoro && npm install          # once
  *   node scripts/kokoro/generate-clips.mjs --pack lord-of-the-rings
  *   node scripts/kokoro/generate-clips.mjs --presidents
+ *   node scripts/kokoro/generate-clips.mjs --periodic-table
  *   node scripts/kokoro/generate-clips.mjs --pack lord-of-the-rings --workers 4
  *
  * Text comes from the app's own speech helpers (speech.js), so clip names
@@ -75,6 +76,22 @@ function linesForPresidents(h) {
   return pages;
 }
 
+/** Periodic table: each element's lines, plus the one-line-per-element tour. */
+async function linesForPeriodicTable(h) {
+  const pt = await import(pathToFileURL(path.join(ROOT, "periodic-table.js")).href);
+  const data = readJson("data/periodic-table/elements.json");
+  const elements = Array.isArray(data) ? data : data.elements;
+  const pages = [];
+  const tour = [];
+  for (const el of elements) {
+    const lines = pt.elementSpokenScript(el, data.categoryLabels);
+    pages.push(lines);
+    tour.push(lines.join(" "));
+  }
+  pages.push(tour);
+  return pages;
+}
+
 function writeManifest() {
   const keys = readdirSync(OUT_DIR)
     .filter((f) => /^[0-9a-f]{14}\.mp3$/.test(f))
@@ -118,11 +135,12 @@ async function main() {
   for (let i = 0; i < args.length; i += 1) {
     if (args[i] === "--pack") pages.push(...linesForPack(args[++i], h));
     if (args[i] === "--presidents") pages.push(...linesForPresidents(h));
+    if (args[i] === "--periodic-table") pages.push(...(await linesForPeriodicTable(h)));
   }
   const workersArg = args.indexOf("--workers");
   const workers = workersArg >= 0 ? Math.max(1, Number(args[workersArg + 1]) || 1) : 3;
   if (!pages.length) {
-    console.log("Nothing selected. Use --pack <id> and/or --presidents.");
+    console.log("Nothing selected. Use --pack <id>, --presidents and/or --periodic-table.");
     return;
   }
   mkdirSync(OUT_DIR, { recursive: true });
