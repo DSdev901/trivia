@@ -1,11 +1,11 @@
 {
   "source": "Google News World",
-  "generatedAt": "2026-12-09T12:45:47.909Z",
+  "generatedAt": "2026-12-09T15:39:31.491Z",
   "retentionDays": 21,
   "windowStart": "2026-11-18",
   "windowEnd": "2026-12-09",
   "snapshotIntervalHours": 3,
-  "count": 2057,
+  "count": 2071,
   "items": [
     {
       "headline": "AfD's Weidel sets sights on federal power after Saxony-Anhalt win",
@@ -48,24 +48,64 @@
       "firstSeen": "2026-12-09T12:45:47.909Z"
     },
     {
-      "headline": "Israel's Knesset set to hold confidence vote on new Eisenkot government on Thursday",
+      "headline": "Supreme Court scrutinizes Trump’s policy of deporting people to ‘third countries’",
+      "date": "2026-12-09",
+      "bucket": "World",
+      "summary": "Reported by NBC News.",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPd2FwakxvQUZweTdJeUU1Nzlyak1NbkdaWFB0MDZrRGs0VUdEZGpFcnhZV2VPTTBEV2c2aWx1RXRQemJvcUV5endYeVRrUU5ZYVlqSXdPRUotUWRXT1BWYkM5UGhWeXppVWtIdEtCNmZIVlFZTHFmcDV6amNOS0NkZWF6Ri00RXV0Q0hfMzNCSFRTc3ZEcTZibUFiVDJGc2FTN2J4TzM5Ujk5NGhFelN2Y2h4MGdROV84NTNBN292bUhkNjdlbDNR?oc=5",
+      "top": true,
+      "bestRank": 3,
+      "firstSeen": "2026-12-09T12:45:47.909Z"
+    },
+    {
+      "headline": "Eisenkot Moves to Set Vote for Thursday on New Israeli Government",
       "date": "2026-12-09",
       "bucket": "Politics",
-      "summary": "Reported by CNBC.",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5KUklpbGpjZXJLeXp6TElTcDBkai1YN19XRzQ2UkQ2ODltakxMSnRrMFRVNmVxNFljNjFTM1FOQVBJWnJvN1pSemF6RkxMU2NNOUpjNUJfRHVSQVlxbjJsOXoyVjA1NmdnZFZKTFY0em5IUzZEbnc2cnVn0gF_QVVfeXFMTU9fbGRWQmJFdkx0aTRySjY0Rmk2OGxsbERVNTJmLXdZeGlNOXBrVGpEeEVRcnV6RzFQZl8ydFRwdUVlOEdFelJPOXBmc0xDaDY3Tk9WNkRuYWtfSEdZUm50YUczSG0zQ2Uxb1ZvZ05qN0d5MlVvLUNpRkprZ0NNSQ?oc=5",
+      "summary": "Reported by The New York Times.",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOYWI0SllFWnpXRnBFWWktWHF5aWNPdHVIXzNYRWtWa1dwdWdzaHNBVTlXcl8ybmZrWlR6bXp4UlMyRTRJY09tOExrYlh0UTdBQjYxYVRmYzFjM0FVZFp2eXFmZkFzOGpoV2ktU2RsejdId05NWUtWNS1xMFlabm4tTFR3aUVCNC1PdVBCb254RkFWdw?oc=5",
       "top": true,
       "bestRank": 4,
       "firstSeen": "2026-12-09T09:40:26.105Z"
     },
     {
-      "headline": "'We are outside of society,' says deportee as U.S. Supreme Court weighs Trump policy",
+      "headline": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
+      "date": "2026-12-09",
+      "bucket": "Politics",
+      "summary": "The opposition leader needs a simple majority in a confidence vote currently scheduled for Thursday to replace Prime Minister Benjamin Netanyahu.",
+      "url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss",
+      "firstSeen": "2026-12-08T15:35:54.023Z",
+      "top": true,
+      "bestRank": 5
+    },
+    {
+      "headline": "European Commission reveals rapid-action trade war tools including ‘kill switch’",
+      "date": "2026-12-09",
+      "bucket": "Conflict",
+      "summary": "Reported by Financial Times.",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdkRTbU03QnBXaExLbjROMkZyX09hSmF5MG5UNHpoRXUydnFoTGtSOHBpTG1HSkl5RmpsQ0lDWGgwVm9ZVWVZWVROc3RxT3BBaGI4S2xhZWhSNkZUSk4zVmhILS1MM1lfSW5ld1I4X094SUVPWDBVV1VtQUNrNXUxcjBMcG4?oc=5",
+      "top": true,
+      "bestRank": 5,
+      "firstSeen": "2026-12-09T15:39:31.491Z"
+    },
+    {
+      "headline": "Syrians celebrate the anniversary of the fall of a dictator",
       "date": "2026-12-09",
       "bucket": "World",
-      "summary": "Reported by NPR.",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMktwVEg5UzJZMHptY1hsQWVlZVVZOGJxX0x4VXg4ZTlYVjVybGl4VU1veVdnaEVhd2hRSy1tSl9mODZkc250WEVQTFBoNzFSOU9VbXg0a0F3dkcxaWl1YXVzTFRadTdkZWhxWk9POXU0TkxyWVo0MkgzczU5NDdHS21fVnV1U2dZd2FPNg?oc=5",
+      "summary": "Two years, Syrian dictator Bashar al-Assad jumped on a plane to Moscow as rebels stormed the capital Damascus after a lighting campaign across the country. Today, Syrians celebrated the anniversary",
+      "url": "https://www.npr.org/2026/12/09/nx-s1-6069812/syria-revolution-war-anniversary",
+      "firstSeen": "2026-12-09T12:45:47.909Z",
       "top": true,
-      "bestRank": 4,
-      "firstSeen": "2026-12-09T12:45:47.909Z"
+      "bestRank": 6
+    },
+    {
+      "headline": "North Korea fires possible ballistic missile into the sea",
+      "date": "2026-12-09",
+      "bucket": "Conflict",
+      "summary": "Reported by Al Jazeera.",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWlNpS2NFLThZVlJxTFRTb2NWQUtqdUtkZjRrZTFVUGpOYjZPeXd1UDYwbnlKWDd0SEtHYzUyclVKM2pyT3hKcjZnUVBTYWlKOFNDd05TVVVfYjZhbUZPVVl4MjRQUUxtaU10U0FXTFVmWFBxb2ZFVDJsRUJWMUY5Vk9jWlpOZTg1OFYxOEkwSFg2XzZwdk9raGM2LTNLZWvSAaQBQVVfeXFMT0pUOHdseTc1Rk1HaFViWGFKWEtpeU5MbWRvWTM0Tk5rekVvUlNYUndQd3BrNzM0VjJ0QTNQTWl4QlhDdkNKcm92eXh3cDdlbGk2Y0JRS2RGcFVYYmlUZHpSWXZ3MHBFQldjYjRRM2U3elZzQVRJY3NDQ0FFcGQ4TjJ4VUN5aFYxUWJYdklmaXZTZGVWR2t0NWRlZVlJbjFCajk2WEo?oc=5",
+      "top": true,
+      "bestRank": 7,
+      "firstSeen": "2026-12-09T09:40:26.105Z"
     },
     {
       "headline": "SCOTUS to weigh third-country deportation policy. And, CEO accused of helping Megaspeed",
@@ -76,6 +116,16 @@
       "firstSeen": "2026-12-09T03:41:06.386Z",
       "top": true,
       "bestRank": 8
+    },
+    {
+      "headline": "Russia says it is planning to storm Ukraine’s Zaporizhzhia, a key target in Putin’s war",
+      "date": "2026-12-09",
+      "bucket": "Conflict",
+      "summary": "Reported by AP News.",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPU1NCbDhHSGUyUkRfOGNRcFVna2o5OWo4bFdaNjY4cEg5S0twTU9OVWl3bHRWYWJOWDlNQVg5eEZiZXBhbHc0VlNCUG5NdF9IRzFpdWhMY2lGMFl1ZjdtT2VyUzV6Qk5wWU1qV3NQMHdFQjdRbnhzMWgyTF9ualRrSXY2RmpLQTBmX1ZzZ0R0UTBpOU1veF81Yk5KN24zYjFvX3I1dGxtQ3UzX3FnNGlV?oc=5",
+      "top": true,
+      "bestRank": 8,
+      "firstSeen": "2026-12-09T15:39:31.491Z"
     },
     {
       "headline": "Zelenskyy: Trump doesn’t want Ukraine to win",
@@ -98,14 +148,54 @@
       "firstSeen": "2026-12-09T12:45:47.909Z"
     },
     {
-      "headline": "North Korea fires possible ballistic missile into the sea",
+      "headline": "UK-Iranian national in court charged with spying on UK Foreign Office staff",
       "date": "2026-12-09",
-      "bucket": "Conflict",
-      "summary": "Reported by Al Jazeera.",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWlNpS2NFLThZVlJxTFRTb2NWQUtqdUtkZjRrZTFVUGpOYjZPeXd1UDYwbnlKWDd0SEtHYzUyclVKM2pyT3hKcjZnUVBTYWlKOFNDd05TVVVfYjZhbUZPVVl4MjRQUUxtaU10U0FXTFVmWFBxb2ZFVDJsRUJWMUY5Vk9jWlpOZTg1OFYxOEkwSFg2XzZwdk9raGM2LTNLZWvSAaQBQVVfeXFMT0pUOHdseTc1Rk1HaFViWGFKWEtpeU5MbWRvWTM0Tk5rekVvUlNYUndQd3BrNzM0VjJ0QTNQTWl4QlhDdkNKcm92eXh3cDdlbGk2Y0JRS2RGcFVYYmlUZHpSWXZ3MHBFQldjYjRRM2U3elZzQVRJY3NDQ0FFcGQ4TjJ4VUN5aFYxUWJYdklmaXZTZGVWR2t0NWRlZVlJbjFCajk2WEo?oc=5",
+      "bucket": "World",
+      "summary": "Reported by Reuters.",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWHBtenV3UlNMczBPMGdTNkN5bHVEd2JtNzdVUS12dV9mc2JzNFo2Z0trSHEwLTJTcW4wZGFTc2FrWFlVVU5vTC1rNU5aTGFXaGRENGMtT0JYaG5PTW0yLUNXRThIckFsZFduMFpCNVJNUkJ6RFktc3k1RGE3Q2VSTTIzMWEwcFBoYm1rQS1pb1dENjJxcFYxcE5DbXdDdTE1V1BueS1n?oc=5",
       "top": true,
-      "bestRank": 19,
-      "firstSeen": "2026-12-09T09:40:26.105Z"
+      "bestRank": 9,
+      "firstSeen": "2026-12-09T15:39:31.491Z"
+    },
+    {
+      "headline": "Multiple People Killed in ‘Major’ Ukrainian Strike on Taganrog, Officials Say",
+      "date": "2026-12-09",
+      "bucket": "World",
+      "summary": "Reported by The Moscow Times.",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQ3VKeGFKMEZONkZnY003eFEzOGE4Q1V5ZF9ETFp0a0F4M0d6Y0tVLW10OUFVZVh5MUo2WEpUWnlPTmNKZnVXRlpncFZKVFpJY0tqR1dQdnBOS3I4Q09mVldCZVV5QmlpX0pEMHlBVWVIZ1JNM3JsM3kydUZFdlVBTk5ZUVMweUNNMkt2Q1dfbmM2YWVlelYyQnlpeTlrRzFndGF1Tm85andTZ28wSFZSUnNxMFBxYjA1clFDaEZTeGtCQQ?oc=5",
+      "top": true,
+      "bestRank": 10,
+      "firstSeen": "2026-12-09T15:39:31.491Z"
+    },
+    {
+      "headline": "Water is now a problem for rich countries. Will that force them to act? | The Debrief w/ Nick Kraft",
+      "date": "2026-12-09",
+      "bucket": "World",
+      "summary": "Reported by Nature.",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9lYmJvNVYzMXhDTi00WUhlSlpfc0ZuelB3NWRuOHF6dnYwT2k2dGE1TWVJcGtIMDJxNGhsU3BKT2VVeU5xNjROdnNDRnd2QU5BQ0NSTlZCR1I2LTBQUWdN?oc=5",
+      "top": true,
+      "bestRank": 12,
+      "firstSeen": "2026-12-09T15:39:31.491Z"
+    },
+    {
+      "headline": "The Malware Iran Used to Hack US Water Utilities Was Disruptive, Simple, and Likely AI-Coded",
+      "date": "2026-12-09",
+      "bucket": "World",
+      "summary": "Reported by NPR.",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNaGhzLXBQWWx1S285aWQzd3RPX2dueWNUaUpMb2ZkZzdwcFdIRFJUMEVwTXZyN2JsOEJBYVRhaEtWQmZ2blNnb0I1NHZLclB2aXpkaVRPZDJjX1JWMVJTMmV1T2w5amJlZ0tkY1ZFOEJ0eTlkWHhEZExMT3FZa2VpbFdVT1ZsMi1TeUE?oc=5",
+      "top": true,
+      "bestRank": 17,
+      "firstSeen": "2026-12-09T15:39:31.491Z"
+    },
+    {
+      "headline": "Iran’s Revolutionary Guard Is a System",
+      "date": "2026-12-09",
+      "bucket": "World",
+      "summary": "Reported by Fox News.",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNekZuWVloYTVCMFcwdTNNWUplUC1VVjdUWW13SExRTURpTno0UkxBQ2oySUxTM3FMVjJfTnN4NUFsMzhRTGF0cjAwcUFKY09EbEpwLWF6Q1M3T0p1QUhUMUc5MjhTUVdyT3g2b280b0hKQzdUcl90MEJlWWQ5andWQmxxREtXeXNmLVBVbWJCTDVKX2hORW95YUFtdjdpakhvTF8wc3lhWGNPSVJqbm84SGRKTXJ5Q3o3WVhvS0NZTdIBxAFBVV95cUxQRTVQQlp3UHVaYTJBcU1RNEoxTjk2MU1ZMDY4Z3pKby03cUx1SmpGMHBCSzlqUFdmZFk0M0VwWDJ2WnY3eV8xQ18wT0RnZFBOT0lLN0xGNWlyMEtJZ0hKMWZud2VVMnJ0a3d2TkFlbWdiT2VTb0xlSWxONU1CWnh2SDBkM3pEVklYdmRYbjU3SEhjTXBMUllaTTA4YkY4M0pmRmYyR2JoSWNSOXI2TlFuR1hDTEJ0a0Vtcm9jUHltak5JQlA2?oc=5",
+      "top": true,
+      "bestRank": 18,
+      "firstSeen": "2026-12-09T15:39:31.491Z"
     },
     {
       "headline": "Central Java, North Sumatra prepare to resettle displaced residents",
@@ -118,6 +208,26 @@
       "firstSeen": "2026-12-09T09:40:26.105Z"
     },
     {
+      "headline": "Rubio is set to take questions on his political future and divisive Trump policies",
+      "date": "2026-12-09",
+      "bucket": "World",
+      "summary": "Reported by AP News.",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeDR0dVJneVYyQkJYMEVDQ25paURwM2l5Vm5RZlpqcmVxeTBwRWkyWk5CcmRiLTltb29ZVk9JZE1WazFzNEVsWm0xYkVEamwtVk8yTER2aUtKczJoZFRGVjFLNjNOWEtTVlREakhkOGktNGRlZnUtWm0yMkJ0bDM4Q0VqWGlSMUhSS05zcUdzc2pMLUVwT1pSU05vMkx6MVB5ZXdLdzdwV1VQbUVT?oc=5",
+      "top": true,
+      "bestRank": 22,
+      "firstSeen": "2026-12-09T15:39:31.491Z"
+    },
+    {
+      "headline": "Renovating British Parliament Could Cost Up to $51B",
+      "date": "2026-12-09",
+      "bucket": "Politics",
+      "summary": "Reported by Newser.",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcWhKMm5LU01XWjcxSlB0Z1NCMXBEV2ZhTzUzeUtKQTBpZUlRaXdTQ2Y2SUYtcVk1OXFBWnpjUmpGdkhuLTVfN3dkWjJBNzd4TVA3TDdpOVlqMHBMc3BrZXhkeGlGbXE4V0ZJNFdWNTU5T3RIUWYtemxmNHRLUzVqTWdJdGlfX1hrWVk2YWhmWVFKZFJlVWc?oc=5",
+      "top": true,
+      "bestRank": 23,
+      "firstSeen": "2026-12-09T15:39:31.491Z"
+    },
+    {
       "headline": "Israel’s Knesset overturns Netanyahu’s judicial reforms",
       "date": "2026-12-09",
       "bucket": "World",
@@ -128,12 +238,52 @@
       "firstSeen": "2026-12-09T12:45:47.909Z"
     },
     {
-      "headline": "Syrians celebrate the anniversary of the fall of a dictator",
+      "headline": "Morning Keys: Leo’s Nativity speaks of second chances",
       "date": "2026-12-09",
       "bucket": "World",
-      "summary": "Two years, Syrian dictator Bashar al-Assad jumped on a plane to Moscow as rebels stormed the capital Damascus after a lighting campaign across the country. Today, Syrians celebrated the anniversary",
-      "url": "https://www.npr.org/2026/12/09/nx-s1-6069812/syria-revolution-war-anniversary",
-      "firstSeen": "2026-12-09T12:45:47.909Z"
+      "summary": "Reported by NPR.",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbHAxYUVIQUd5Zi00MWdPQXYzM21IZFZOYlRRZUFGaGZLcU4xVGhyN09zWEpXUkVITkhfX09fM0NIemYtMnpmSkFJRk9LS3V4MnAwcktxcGw4OVpvYlpFMFNlLTB4dVBmMzhqME5oNnlfOWo5VTd6cXpxYnRJalpQbVM4cnZLZUhEcUF0ODRnSndibHRxNUE?oc=5",
+      "top": true,
+      "bestRank": 31,
+      "firstSeen": "2026-12-09T15:39:31.491Z"
+    },
+    {
+      "headline": "North Korea turns to crowdfunding for warship construction program",
+      "date": "2026-12-09",
+      "bucket": "World",
+      "summary": "Reported by AP News.",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWWVQbS1odlBfRjdnM25WdnBfRlJ3eHliTVh3LW42T1pWMzMxWFFOdnZQaTEyalVEWVUxSFk2MHVWMDZmX3pxeGN5Smh2cnVpVlNFa2JiLXdQblVjQXBnVTh0OEU3ODRNcDI5UFZQMm5NcHhZOWwzTU9qM2FpZFMzN3NCdDI2UzJnaFo3bENKbTBzaFQ3VW1mdVJ2T0lxenVpLWFv?oc=5",
+      "top": true,
+      "bestRank": 32,
+      "firstSeen": "2026-12-09T15:39:31.491Z"
+    },
+    {
+      "headline": "The UN’s future might rest in the UK’s hands. Will it do the right thing? | Nesrine Malik",
+      "date": "2026-12-09",
+      "bucket": "World",
+      "summary": "Reported by Responsible Statecraft.",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5EUExmQjNONnRtZ1NkZGt0aHJQMHZQX01ub2xmcGVTck1xdktxMnFua09odEU2OEJQQjdzRjhHNEw4aHNrQ1cyWnpRcThzaV9IMkVKUU9haHFLS0o5Z0M5Wno5b0oyM1BqUVhjUUxRVi0zUE9LWDk2OENB?oc=5",
+      "top": true,
+      "bestRank": 33,
+      "firstSeen": "2026-12-09T15:39:31.491Z"
+    },
+    {
+      "headline": "Hitman found guilty of murdering Mafia-linked Canadian hair stylist in case of mistaken identity",
+      "date": "2026-12-09",
+      "bucket": "World",
+      "summary": "Reported by New York Post.",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQaGRtUklZbDVXV3d2VGlRZmJranhodUlGcDNyMTdIZXhacjJGX1BZbldEWGZwZ3dTeUZRVVgtS0dHNEJ0VGtGYlRpT3JidnhpSXVMUWxUQUhSYk15cVpIRzNCUzVCRnNvZFBBQUE5c2R4VFJYVFVVTUJlaWgwN0gta05pcUh4VHRhYWNGR2NUdnY5RzdCODlRNlRRajhvZzBqbUtuUWJqWDFpQ2FCZnE5R0NsR3hMbDdqdmN0VVNaZzhKeEtsbm83UjdyVW5Qdnhr?oc=5",
+      "top": true,
+      "bestRank": 40,
+      "firstSeen": "2026-12-09T15:39:31.491Z"
+    },
+    {
+      "headline": "Watch: Rare twin tropical cyclones in the Indian Ocean",
+      "date": "2026-12-09",
+      "bucket": "World",
+      "summary": "Rare twin tropical cyclones have formed in the Indian Ocean as Tomasz Schafernaker explains.",
+      "url": "https://www.bbc.co.uk/weather/videos/c65y1eem8r75o?at_medium=RSS&at_campaign=rss",
+      "firstSeen": "2026-12-09T15:39:31.491Z"
     },
     {
       "headline": "Flights cancelled across Japan after outage hits travel software firm Amadeus",
@@ -141,7 +291,9 @@
       "bucket": "World",
       "summary": "Some 14,000 travellers in Japan's airports were affected by the outages linked to the aviation services provider.",
       "url": "https://www.bbc.co.uk/news/articles/cqkg5p9w8970o?at_medium=RSS&at_campaign=rss",
-      "firstSeen": "2026-12-09T12:45:47.909Z"
+      "firstSeen": "2026-12-09T12:45:47.909Z",
+      "top": false,
+      "bestRank": null
     },
     {
       "headline": "Anthropic tries to block Claude AI from being used to crack security systems",
@@ -149,7 +301,9 @@
       "bucket": "World",
       "summary": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
       "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
-      "firstSeen": "2026-12-09T12:45:47.909Z"
+      "firstSeen": "2026-12-09T12:45:47.909Z",
+      "top": false,
+      "bestRank": null
     },
     {
       "headline": "Tracing the victims of one of Russia's deadliest attacks on Ukraine",
@@ -157,7 +311,9 @@
       "bucket": "World",
       "summary": "The BBC's Sarah Rainsford traces the stories of those killed in one of Russia's deadliest strikes on Ukraine.",
       "url": "https://www.bbc.co.uk/news/videos/c6x294k2jp8do?at_medium=RSS&at_campaign=rss",
-      "firstSeen": "2026-12-09T12:45:47.909Z"
+      "firstSeen": "2026-12-09T12:45:47.909Z",
+      "top": false,
+      "bestRank": null
     },
     {
       "headline": "They exposed alleged corruption, now two Nigerian journalists face prison",
@@ -165,7 +321,9 @@
       "bucket": "World",
       "summary": "The two journalists initially faced 12 charges, including criminal defamation and conspiracy but prosecutors dropped seven after the defence challenged them.",
       "url": "https://www.bbc.co.uk/news/articles/c6grepy1xyxxo?at_medium=RSS&at_campaign=rss",
-      "firstSeen": "2026-12-09T12:45:47.909Z"
+      "firstSeen": "2026-12-09T12:45:47.909Z",
+      "top": false,
+      "bestRank": null
     },
     {
       "headline": "Iran in public shutdown over flu outbreak and gas shortages",
@@ -298,14 +456,14 @@
       "firstSeen": "2026-12-09T00:54:28.365Z"
     },
     {
-      "headline": "Masses rally in Syria to celebrate two years since Assad’s fall",
+      "headline": "Two years after Assad, optimism gives way to realism in Syria",
       "date": "2026-12-08",
       "bucket": "World",
-      "summary": "Reported by The Times of Israel.",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQLWxEWHZWbEYySFhjR2F1aF9qMGZhQUV6T0ZVQXhqNUpmVnVkdjlpUFZjeU1sTmw1RnhpcTJWUGMxNEdrODdfX0lRYmJzbGozSFdGak1KQ3dJb21qY0hLTHZrdUh0ZGhWMHdTWENCNUp6R2M5ZWIySXlnMGFYS0JXZ3N0azFvWW1BSHFOTVdMZm92N0RUQmNsc9IBngFBVV95cUxOYVFISkcxUXRRcC1QMlNzei14Q2RybkIwcmU0V0d0M0xWZHBtdzl6bWVwWDRvTFNlWEV3VmRJenNNeXBPWXdwMmJrMmp4d0lnWXNYbkY2N1UtQzktWThHYnVIZGJaU0NPWVFRZ3FQTnhzcnVaemFlaEhHT1hhT2duRldvbFFOcXpONFozWHpPdEllcXlzTk1XQnhRdkUwdw?oc=5",
+      "summary": "It may be more stable and secure, but many Syrians say life is now harder than it was under the Assads.",
+      "url": "https://www.bbc.co.uk/news/articles/c6kgremdd4rdo?at_medium=RSS&at_campaign=rss",
+      "firstSeen": "2026-12-09T03:41:06.386Z",
       "top": true,
-      "bestRank": 2,
-      "firstSeen": "2026-12-09T03:41:06.386Z"
+      "bestRank": 2
     },
     {
       "headline": "Russia is targeting London's global finance hub, experts say, and it could impact \"ordinary American citizens\"",
@@ -376,16 +534,6 @@
       "top": true,
       "bestRank": 5,
       "firstSeen": "2026-12-01T11:25:05.090Z"
-    },
-    {
-      "headline": "Eisenkot Said to Reach Coalition Deal With Key Ultra-Orthodox Party",
-      "date": "2026-12-08",
-      "bucket": "World",
-      "summary": "Reported by The New York Times.",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQM2FNRnVJc2pSc0JSejdlMklHbnNrYmZYeDZuU1NsbF9pM1FTZUE0SmlYSy1ZTTdiSFZFbGFiMmxMcHB3Nm5zcTBESGdua0lJa2ttTkpubXdmQjQtdnU4NXFURVpmT2daaVczeEIzRndVbVBSMUVaWmctMUFuZHFMNnh5dlV2X2pRWEc3SnIxZUFOT2syeVM0SUFDdGtHMi1FLTBiT01UbFFFdw?oc=5",
-      "top": true,
-      "bestRank": 5,
-      "firstSeen": "2026-12-08T15:35:54.023Z"
     },
     {
       "headline": "Supreme Court Oral Argument Preview: DHS v DVD and Basic Procedural Fairness Prior to Third Country Removals",
@@ -496,6 +644,16 @@
       "top": true,
       "bestRank": 7,
       "firstSeen": "2026-12-09T06:50:26.582Z"
+    },
+    {
+      "headline": "Lebanon’s Aoun warns Hezbollah protests ‘threaten civil peace’",
+      "date": "2026-12-08",
+      "bucket": "World",
+      "summary": "Reported by Al Jazeera.",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMV9zRGFNYklQMkxFbkpPczhCVUdsMTJ6N2h3TWx1RkswU1N6bTJLWGptUUdXLXpXbEV5QjN1My00TWdMaUk5WVVSS3hRd2NSSHlUc1c0UW5rVGpGckpvWG5JSU96YUN4QjdIWU9LMDYtNWpEczRiOFZrM3dQdmhHYnZ3SEU4S1BYWFJXbGI1Z1Rrc0g4Vks0T2JlNkNTamJaUkx0Rkdwcl9PLUJwVEZub3dIb9IBuAFBVV95cUxOeGszN2Uxb3M1bXRxbW5yQzY1RDVEMVFvQXhMOVoyYW01ZVRaMDJHYzRiVzRZeDNnNk1jRmhsSTlydnRNN2IxaVgzWkw5bFpSYkMySUUwUmZFWlB1R3Q0WHNDVGJXRjhMd19sSllTSHl1dDZWUDMwbUZ2OUZNQVl2UW1GZXVqOXlMdlZpMm9ydEd2RGs0ZmZudEtEVXUwQm9sM1ducU9ZOE9vcUhFZ1VOTXpBdVJpRUlw?oc=5",
+      "top": true,
+      "bestRank": 7,
+      "firstSeen": "2026-12-06T12:38:00.764Z"
     },
     {
       "headline": "Carney’s Liberals flip Conservative seat in a fresh blow to Pierre Poilievre",
@@ -788,6 +946,16 @@
       "firstSeen": "2026-12-09T03:41:06.386Z"
     },
     {
+      "headline": "Carney’s Liberals lose seat over climate crisis amid Canadian byelection gains",
+      "date": "2026-12-08",
+      "bucket": "World",
+      "summary": "Reported by Politico.",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNVWdsN2k4NUpmQ0ZHM25kbFZldUxwZXI4VEZGZHBGbGdreTVsSjRMSGZCSURmU2IwUGxURU1IM2J3a3NYZEdxcVNqaVFMN09tS09PSkZYYmVQR081cHZ0MkxYNlZFVDI0LTZLWkktT0tOWjNxTktEeF9tSXVlTG5Yc0Rzd2JJS0RhT2dVLVR0THpmU2lRZmhzZGx2a3JLR2xjbmNnNVdvYUVtd0lzQm43RXducFo0QUk1X0xGRlBmZWVNVHU1aV9ZX1ZkZGFGdXVfdEJHR3JzV09hNmM?oc=5",
+      "top": true,
+      "bestRank": 21,
+      "firstSeen": "2026-12-09T15:39:31.491Z"
+    },
+    {
       "headline": "Security Council plans 11th poll in effort to agree on new UN chief",
       "date": "2026-12-08",
       "bucket": "World",
@@ -1071,7 +1239,9 @@
       "bucket": "World",
       "summary": "Democratic congresswoman Alexandria Ocasio-Cortez has announced a 2028 Senate run, putting to rest speculation that she could run for president in two years.",
       "url": "https://www.bbc.co.uk/news/videos/cxyvd2jedn3jo?at_medium=RSS&at_campaign=rss",
-      "firstSeen": "2026-12-09T12:45:47.909Z"
+      "firstSeen": "2026-12-09T12:45:47.909Z",
+      "top": false,
+      "bestRank": null
     },
     {
       "headline": "How does Trump's Lincoln Memorial promenade proposal compare with historic DC plan?",
@@ -1079,7 +1249,9 @@
       "bucket": "World",
       "summary": "President Trump has posted several AI-generated images of a proposed promenade in Washington DC.",
       "url": "https://www.bbc.co.uk/news/videos/c9m2jp3mj57po?at_medium=RSS&at_campaign=rss",
-      "firstSeen": "2026-12-09T12:45:47.909Z"
+      "firstSeen": "2026-12-09T12:45:47.909Z",
+      "top": false,
+      "bestRank": null
     },
     {
       "headline": "'NAZA' filmmakers expose Israeli military's killing of civilians in Gaza",
@@ -1248,16 +1420,6 @@
       "summary": "The biggest obstacle facing the opposition coalition is deciding which candidate should emerge as its flagbearer.",
       "url": "https://www.bbc.co.uk/news/articles/cr4gn871pj57o?at_medium=RSS&at_campaign=rss",
       "firstSeen": "2026-12-08T09:35:55.050Z",
-      "top": false,
-      "bestRank": null
-    },
-    {
-      "headline": "Two years after Assad, optimism gives way to realism in Syria",
-      "date": "2026-12-08",
-      "bucket": "World",
-      "summary": "It may be more stable and secure, but many Syrians say life is now harder than it was under the Assads.",
-      "url": "https://www.bbc.co.uk/news/articles/c6kgremdd4rdo?at_medium=RSS&at_campaign=rss",
-      "firstSeen": "2026-12-08T06:46:11.403Z",
       "top": false,
       "bestRank": null
     },
@@ -3586,16 +3748,6 @@
       "top": true,
       "bestRank": 7,
       "firstSeen": "2026-12-05T15:34:00.612Z"
-    },
-    {
-      "headline": "Lebanon’s Aoun urges calm after days of pro-Hezbollah protests",
-      "date": "2026-12-05",
-      "bucket": "World",
-      "summary": "Reported by BBC.",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBJM3l6dlRTaTNBR2NmME9GVzNwSmNLUEZoZmVVYkcxclkzWTlHZ1BVT1NoTEhMbmlNaFBraDAxZTdLb3lHYVVnV2ctbnhUcWVpblo0X3VXQU92UHM?oc=5",
-      "top": true,
-      "bestRank": 7,
-      "firstSeen": "2026-12-06T12:38:00.764Z"
     },
     {
       "headline": "Voters Drop Marbles in Gambia Election",
