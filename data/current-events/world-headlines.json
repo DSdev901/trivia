@@ -1,12 +1,22 @@
 {
   "source": "Google News World",
-  "generatedAt": "2026-12-13T06:47:43.654Z",
+  "generatedAt": "2026-12-13T09:38:01.100Z",
   "retentionDays": 21,
   "windowStart": "2026-11-22",
   "windowEnd": "2026-12-13",
   "snapshotIntervalHours": 3,
-  "count": 2037,
+  "count": 2042,
   "items": [
+    {
+      "headline": "Trump's tariff war fuels Canada’s reset with India",
+      "date": "2026-12-13",
+      "bucket": "Conflict",
+      "summary": "Reported by Reuters.",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdVhaWl9oQkpiVzB5VUJlUGtkRzktaV9DdXFYNm5jNXVhX3MtQk5JdXc2Z2ZsblBNaC1nbS0yVFM2Wm5RQUdsLTZXTnFxWktLbWNwRzBDaWxSMEdLZGJ6TlRzek16ald3Q3R1X1lMSjNuVDF1V0VTUGpILVBkcEVrdVZRWmlyT0MzcFY5Q2pOODd6cDN4YThYRHRQQjdsR0gxNTNtbjNCeUlwSTg?oc=5",
+      "top": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-13T09:38:01.100Z"
+    },
     {
       "headline": "30 arrested as right-wing protest blocks Tel Aviv highway for 5 hours; Netanyahu: ‘We’re just getting started’",
       "date": "2026-12-13",
@@ -16,6 +26,16 @@
       "top": true,
       "bestRank": 3,
       "firstSeen": "2026-12-13T01:05:07.589Z"
+    },
+    {
+      "headline": "Princess Aiko supporters take to Tokyo's streets with a message for Japan's lawmakers",
+      "date": "2026-12-13",
+      "bucket": "World",
+      "summary": "Reported by AP News.",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPaFFuVGdhTC1GSTNMSlVNZ0ZTVjdhcGZlTml4V1VvNUdMeDJibVBsZnBKTEg5cWZBMEo3T2NGMGxLbE1iUDdjcFVPcTU0SkkwTGpMRm5FQTNFdml3bENudXRMMHRfa1pMVWI1S0xTTjRVOGRvV0c0NFh0aDlHN2o5aUswS1JVUndXRURBTjcwejFmT0xUMTFTQk1Vek9YMFBnQ1NadFdTRWRZVDBUTVVyNDI3RDh0dHM?oc=5",
+      "top": true,
+      "bestRank": 3,
+      "firstSeen": "2026-12-13T09:38:01.100Z"
     },
     {
       "headline": "Haiti evacuates thousands from city near capital as forces battle gangs",
@@ -28,14 +48,14 @@
       "firstSeen": "2026-12-13T06:47:43.654Z"
     },
     {
-      "headline": "New law bans Japanese princess from becoming empress. Her fans are taking to the streets to protest",
+      "headline": "New law bans Japanese princess from becoming empress, prompting protests",
       "date": "2026-12-13",
       "bucket": "World",
-      "summary": "Reported by AP News.",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPaFFuVGdhTC1GSTNMSlVNZ0ZTVjdhcGZlTml4V1VvNUdMeDJibVBsZnBKTEg5cWZBMEo3T2NGMGxLbE1iUDdjcFVPcTU0SkkwTGpMRm5FQTNFdml3bENudXRMMHRfa1pMVWI1S0xTTjRVOGRvV0c0NFh0aDlHN2o5aUswS1JVUndXRURBTjcwejFmT0xUMTFTQk1Vek9YMFBnQ1NadFdTRWRZVDBUTVVyNDI3RDh0dHM?oc=5",
+      "summary": "Admirers of Japan's beloved Princess Aiko have long hoped to see the only daughter of Emperor Naruhito and Empress Masako become empress someday. But a new law prevents that.",
+      "url": "https://www.npr.org/2026/12/13/nx-s1-6077346/japanese-princess-banned-from-becoming-empress",
+      "firstSeen": "2026-12-13T03:43:14.513Z",
       "top": true,
-      "bestRank": 24,
-      "firstSeen": "2026-12-13T03:43:14.513Z"
+      "bestRank": 24
     },
     {
       "headline": "'My world fell apart' - Cuban migrant deported by US to Central African Republic",
@@ -48,12 +68,22 @@
       "bestRank": 39
     },
     {
+      "headline": "What we know about the deadly Serbia factory blast",
+      "date": "2026-12-13",
+      "bucket": "World",
+      "summary": "Authorities have not ruled out the possibility of sabotage triggering multiple explosions that killed 11 people and injured hundreds.",
+      "url": "https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo?at_medium=RSS&at_campaign=rss",
+      "firstSeen": "2026-12-13T09:38:01.100Z"
+    },
+    {
       "headline": "Volunteers give mattresses and food to those displaced by Serbian blast",
       "date": "2026-12-13",
       "bucket": "World",
       "summary": "Thousands of people have been evacuated from the area around Barič were asked late on Saturday to stay away from their homes due to a potential risk of further explosions.",
       "url": "https://www.bbc.co.uk/news/videos/cw0k6myvv1ldo?at_medium=RSS&at_campaign=rss",
-      "firstSeen": "2026-12-13T06:47:43.654Z"
+      "firstSeen": "2026-12-13T06:47:43.654Z",
+      "top": false,
+      "bestRank": null
     },
     {
       "headline": "Escaped tiger recaptured alive in India after a week on loose",
@@ -61,7 +91,9 @@
       "bucket": "World",
       "summary": "The escaped tiger triggered an intensive search using elephants, armed commandos, thermal drones and even live goats.",
       "url": "https://www.bbc.co.uk/news/articles/c6eq4ee2e997o?at_medium=RSS&at_campaign=rss",
-      "firstSeen": "2026-12-13T06:47:43.654Z"
+      "firstSeen": "2026-12-13T06:47:43.654Z",
+      "top": false,
+      "bestRank": null
     },
     {
       "headline": "The hunt for missing flight MH370 is back on - but would finding it solve the mystery?",
@@ -69,7 +101,9 @@
       "bucket": "World",
       "summary": "The Malaysia Airlines plane disappeared in 2014. Even if the wreckage were found today, would it tell us anything about what happened?",
       "url": "https://www.bbc.co.uk/news/articles/c6x29kex5ly4o?at_medium=RSS&at_campaign=rss",
-      "firstSeen": "2026-12-13T06:47:43.654Z"
+      "firstSeen": "2026-12-13T06:47:43.654Z",
+      "top": false,
+      "bestRank": null
     },
     {
       "headline": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
@@ -150,16 +184,6 @@
       "firstSeen": "2026-12-12T09:39:06.174Z",
       "top": true,
       "bestRank": 1
-    },
-    {
-      "headline": "Yemen's Houthis claim attacks on Jeddah port, Saudi oil pipeline",
-      "date": "2026-12-12",
-      "bucket": "World",
-      "summary": "Reported by France 24.",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYzdlakhfMDlIcC03Rml6NnhzYVkwaHZDNkYtbGtTSDFpU2hrcjRWaUZLLTJWZHoxZW1oa2pMXzVjMnJYU1JrdWowcnc0R3JxN1FRR2dWd29VVFo3NElVSmJic2JUQUl2MF9ldWxLRE9iV3Q3ZGQ0ZWVicVRteEZOaFRPWjZzS2l5b3FsMXlPWkdhT0NFWTB4NW5OS1A2eUYwQW5oVXlfakxRaG15S1E?oc=5",
-      "top": true,
-      "bestRank": 1,
-      "firstSeen": "2026-11-27T21:34:48.366Z"
     },
     {
       "headline": "Netanyahu Vows to Fight Israel’s New Government. It Might Be His Last Stand.",
@@ -262,6 +286,26 @@
       "firstSeen": "2026-12-13T01:05:07.589Z"
     },
     {
+      "headline": "Catalan separatist Puigdemont returns to Spain after 9 years in self-imposed exile",
+      "date": "2026-12-12",
+      "bucket": "Politics",
+      "summary": "Puigdemont, 63, had been a fugitive from Spanish justice until recently. He fled to Waterloo, Belgium in 2017 after Catalonia's independence referendum was declared unconstitutional.",
+      "url": "https://www.npr.org/2026/12/12/nx-s1-6076829/catalan-separatist-puigdemont-returns-to-spain",
+      "firstSeen": "2026-12-12T15:36:43.133Z",
+      "top": true,
+      "bestRank": 5
+    },
+    {
+      "headline": "Putin Says Russia Is Adding Weapons to NATO’s Border as He Rattles Nuclear Saber",
+      "date": "2026-12-12",
+      "bucket": "World",
+      "summary": "Reported by The New York Times.",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPU3NjbDFXU1FENU9FRDRUaGJGcjNfdDNTNGNvaG5jRVhrbUxleUU5X1RpWHd6WU1GVmdhelpaQ2tjbndFYkN1Zm83SER3U3VaaV8wQy1kX3YxVG5UaDdqUUtuMzdoUWF0c1FGS3N1N3JHVmd2X3ROMnlRYkd0NFRHbmFYdw?oc=5",
+      "top": true,
+      "bestRank": 5,
+      "firstSeen": "2026-11-29T03:37:08.784Z"
+    },
+    {
       "headline": "Harry, Meghan, Altman: What we know about the global passport data exposure",
       "date": "2026-12-12",
       "bucket": "World",
@@ -330,16 +374,6 @@
       "firstSeen": "2026-12-12T18:40:38.112Z",
       "top": true,
       "bestRank": 10
-    },
-    {
-      "headline": "Catalan separatist Puigdemont returns to Spain after 9 years in self-imposed exile",
-      "date": "2026-12-12",
-      "bucket": "Politics",
-      "summary": "Puigdemont, 63, had been a fugitive from Spanish justice until recently. He fled to Waterloo, Belgium in 2017 after Catalonia's independence referendum was declared unconstitutional.",
-      "url": "https://www.npr.org/2026/12/12/nx-s1-6076829/catalan-separatist-puigdemont-returns-to-spain",
-      "firstSeen": "2026-12-12T15:36:43.133Z",
-      "top": true,
-      "bestRank": 11
     },
     {
       "headline": "Secretary of State Marco Rubio Remarks to the Press",
@@ -412,6 +446,16 @@
       "firstSeen": "2026-12-12T15:36:43.133Z"
     },
     {
+      "headline": "French presidential election: David Lisnard's unclear and demagogic liberal rupture",
+      "date": "2026-12-12",
+      "bucket": "Politics",
+      "summary": "Reported by The New York Times.",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbGhPaFdfSUF3NktyakFsckt2VzlIZnc2LWZBajBzcktPZnRDeDJGRVpvWktYV2ZkcU9Za0NtRzZjX3hiVlZWbzdpQWJvRXN4TmNlOVJLbzFVeFVRRGZJMXRXeUcyOTZvUmItdW1GOUdXVmV2QTVVSjk1eEZpTWxtNkdyVVhZd1JYdUxJ?oc=5",
+      "top": true,
+      "bestRank": 25,
+      "firstSeen": "2026-12-13T09:38:01.100Z"
+    },
+    {
       "headline": "Sánchez passes poisoned EU budget chalice to Feijóo",
       "date": "2026-12-12",
       "bucket": "World",
@@ -472,11 +516,11 @@
       "firstSeen": "2026-12-13T01:05:07.589Z"
     },
     {
-      "headline": "Iran's Khamenei rejects calls to act as top Shi'ite Muslim authority",
+      "headline": "Iran's Mojtaba Khamenei declines title of top religious authority",
       "date": "2026-12-12",
       "bucket": "World",
-      "summary": "Reported by Reuters.",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPUlhzZzN0aHF2dmJJMDVtWElUQ1NnTXQzd3oxLXlNSVlKNEh2bVNQRGw1VFVOY1V3cGNseUpvM0VvYTFyYlZOZ1ZoT1EtLU1NV2xGVUxqUmVzSWo2SmZDVUI0RlNsa0ljMXZEMHA0RThNQ0tMWXhrQUFYN2h2am9aalFVM3Q0ZEd1aC1NVlJzX0MxN0FYdU9OanFERV9IVUxYSFc5U0tBNHpVYWZfdHdDekNtSVpSTjJwR2ZlMGp6ZzhpcFRRcXpubDNUSVU5WjA?oc=5",
+      "summary": "Reported by France 24.",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMzFldTI3VERJYnltNnM4eGhxRzFWYjl5bUFXRWlGMk1fY1lNWm1LanlvRDhVTFBLUzRPdWZNTUVRbk80R2trbW04b25GMGxfcHNDVWZXU0F2UkNndi0zeWY5amhHd2VSd0xqQ1phM0lPQ09oVURWY1BmVFJDRHlnRkE4MlJoR2lSZ2Fzb3plRGQxeVV2VkcxaUVDOEg0NWt3U3JYMk95RkYxSkQ5b2tQV2tpbHA?oc=5",
       "top": true,
       "bestRank": 33,
       "firstSeen": "2026-12-12T21:39:16.218Z"
@@ -542,6 +586,26 @@
       "firstSeen": "2026-12-12T21:39:16.218Z"
     },
     {
+      "headline": "'Almost apocalyptic scenes': BBC reporter at the scene of Serbian blast",
+      "date": "2026-12-12",
+      "bucket": "World",
+      "summary": "A massive blast at a Serbian explosives factory has killed 11 people and injured nearly 1,800 others, Serbia's PM says.",
+      "url": "https://www.bbc.co.uk/news/videos/cwj3k6vd008jo?at_medium=RSS&at_campaign=rss",
+      "firstSeen": "2026-12-12T18:40:38.112Z",
+      "top": false,
+      "bestRank": null
+    },
+    {
+      "headline": "Can Nigeria's 'Obidient' movement turn their online energy into political power again?",
+      "date": "2026-12-12",
+      "bucket": "World",
+      "summary": "Peter Obi races for president with a fractured movement and a country under economic strain.",
+      "url": "https://www.bbc.co.uk/news/articles/ck3wg3yd3yp4o?at_medium=RSS&at_campaign=rss",
+      "firstSeen": "2026-12-12T09:39:06.174Z",
+      "top": false,
+      "bestRank": null
+    },
+    {
       "headline": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
       "date": "2026-12-12",
       "bucket": "World",
@@ -592,16 +656,6 @@
       "bestRank": null
     },
     {
-      "headline": "'Almost apocalyptic scenes': BBC reporter at the scene of Serbian blast",
-      "date": "2026-12-12",
-      "bucket": "World",
-      "summary": "A massive blast at a Serbian explosives factory has killed 11 people and injured nearly 1,800 others, Serbia's PM says.",
-      "url": "https://www.bbc.co.uk/news/videos/cwj3k6vd008jo?at_medium=RSS&at_campaign=rss",
-      "firstSeen": "2026-12-12T18:40:38.112Z",
-      "top": false,
-      "bestRank": null
-    },
-    {
       "headline": "Will the UN enter the new year without a secretary-general?",
       "date": "2026-12-12",
       "bucket": "World",
@@ -637,16 +691,6 @@
       "bucket": "World",
       "summary": "The singer claims his song was never properly licensed for use in the rapper's hit Anxiety.",
       "url": "https://www.bbc.co.uk/news/articles/cm4gnkrgk4p0o?at_medium=RSS&at_campaign=rss",
-      "firstSeen": "2026-12-12T09:39:06.174Z",
-      "top": false,
-      "bestRank": null
-    },
-    {
-      "headline": "Can Nigeria's 'Obidient' movement turn their online energy into political power again?",
-      "date": "2026-12-12",
-      "bucket": "World",
-      "summary": "Peter Obi races for president with a fractured movement and a country under economic strain.",
-      "url": "https://www.bbc.co.uk/news/articles/ck3wg3yd3yp4o?at_medium=RSS&at_campaign=rss",
       "firstSeen": "2026-12-12T09:39:06.174Z",
       "top": false,
       "bestRank": null
@@ -1312,6 +1356,16 @@
       "firstSeen": "2026-12-12T18:40:38.112Z"
     },
     {
+      "headline": "Passport details of Harry and Meghan, Sam Altman and other leading figures posted online in hack",
+      "date": "2026-12-11",
+      "bucket": "World",
+      "summary": "Reported by AP News.",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORXZrdV8tU0ZFRGlPOGU4S0R0aUNSOG9OV1hPVEpFTW81ZWdTSk9hcUQ5NUI0UmVHbHViaWE3dUN3NGEyQVZKWU9RYmJBd0JFOU1MVGRrRGFVcHlFRmN1d2hwbm1zdHBCWGRpendOMXBBYjlCcm10UE5URy03ZkRIZFRxSF9lNWhDalJJS19lNG8za3pKTmhPSHhRMA?oc=5",
+      "top": true,
+      "bestRank": 22,
+      "firstSeen": "2026-12-13T09:38:01.100Z"
+    },
+    {
       "headline": "UN Nuclear Watchdog Denies Chief Said Iran War Was A ‘Waste of Time’",
       "date": "2026-12-11",
       "bucket": "Conflict",
@@ -1472,6 +1526,16 @@
       "firstSeen": "2026-12-12T12:42:37.793Z"
     },
     {
+      "headline": "Yemen's Houthis threaten attacks on Riyadh financial district, Jeddah port",
+      "date": "2026-12-11",
+      "bucket": "World",
+      "summary": "Reported by Reuters.",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeVlSc1VxNUZod1FSNVZtY2F0SkhSbU1yRWpfLTRTSjBaWS1Sd0R5VHN6ZjFaaEx0SEJZako2ODdVeU1UaWF4OHNmT2h1MEJsV2FHcTZyTE1oYXUyUUNseEVFZV9QbW5odU56LXI2eF9naEg3WUxmcHYzUExLaTlxTEljNkl6YXNMT2dGOG80V2xxMlYzQmRvd1V0UHVzUjNYUTFQTmFPOERVcFpjdFRIeg?oc=5",
+      "top": true,
+      "bestRank": 31,
+      "firstSeen": "2026-12-13T09:38:01.100Z"
+    },
+    {
       "headline": "China, Britain agree to expand military cooperation",
       "date": "2026-12-11",
       "bucket": "World",
@@ -1532,6 +1596,16 @@
       "firstSeen": "2026-12-12T21:39:16.218Z"
     },
     {
+      "headline": "Ukraine Tests Water and Air Drones to Rescue Wounded Troops With 10 Successful Flights Confirmed",
+      "date": "2026-12-11",
+      "bucket": "Conflict",
+      "summary": "Reported by The Kyiv Independent.",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWWVlbFl5TlhjZW40ZXRlOWVtM1UtNW45NzNmNVFUd0hMTTJVZXN6b3ZLOE1iMnhQc0tVSFg3bE4zVU5zMG5Hbk9RaWJfZGFFeTE3SkZNdGgzNmlvSU5mVjRkZGtrMjV6MjhtRkJsV1Q2QVN2WmNwdnhZbDhkakJ0eHZDZmtDVHVYMWJhN3J1MVljOG9iSEV3QlhlV0hHcVVtYVRj?oc=5",
+      "top": true,
+      "bestRank": 35,
+      "firstSeen": "2026-12-13T01:05:07.589Z"
+    },
+    {
       "headline": "Chinese Institute funded papers in over 20 nations to strengthen China's spying: MI5",
       "date": "2026-12-11",
       "bucket": "World",
@@ -1560,16 +1634,6 @@
       "top": true,
       "bestRank": 37,
       "firstSeen": "2026-12-12T06:46:58.372Z"
-    },
-    {
-      "headline": "Ukraine Tests Water and Air Drones to Rescue Wounded Troops With 10 Successful Flights Confirmed",
-      "date": "2026-12-11",
-      "bucket": "Conflict",
-      "summary": "Reported by The Kyiv Independent.",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWWVlbFl5TlhjZW40ZXRlOWVtM1UtNW45NzNmNVFUd0hMTTJVZXN6b3ZLOE1iMnhQc0tVSFg3bE4zVU5zMG5Hbk9RaWJfZGFFeTE3SkZNdGgzNmlvSU5mVjRkZGtrMjV6MjhtRkJsV1Q2QVN2WmNwdnhZbDhkakJ0eHZDZmtDVHVYMWJhN3J1MVljOG9iSEV3QlhlV0hHcVVtYVRj?oc=5",
-      "top": true,
-      "bestRank": 37,
-      "firstSeen": "2026-12-13T01:05:07.589Z"
     },
     {
       "headline": "Trump Ally Expands Influence Inside Bolivia Government",
@@ -1740,6 +1804,16 @@
       "bestRank": null
     },
     {
+      "headline": "Eisenkot becomes Israel's new PM. And, why Diane Rehm wants a physician-assisted death",
+      "date": "2026-12-11",
+      "bucket": "World",
+      "summary": "Israel approved a new government, but Netanyahu has vowed to take it down. And, Diane Rehm explains her decision after a terminal cancer diagnosis and shares how she wants to cherish her remaining time.",
+      "url": "https://www.npr.org/2026/12/11/g-s1-158867/up-first-newsletter-gadi-eisenkot-israel-jensen-huang-stock-market-ai-inflation",
+      "firstSeen": "2026-12-11T12:45:26.999Z",
+      "top": false,
+      "bestRank": null
+    },
+    {
       "headline": "Napoleon sword sells for €3.16m but must remain permanently in France",
       "date": "2026-12-11",
       "bucket": "World",
@@ -1835,16 +1909,6 @@
       "bucket": "World",
       "summary": "Joke is in the process of removing around 250 tattoos, which she says were a result of coercion.",
       "url": "https://www.bbc.co.uk/news/videos/c54gnyklpjkvo?at_medium=RSS&at_campaign=rss",
-      "firstSeen": "2026-12-11T12:45:26.999Z",
-      "top": false,
-      "bestRank": null
-    },
-    {
-      "headline": "Eisenkot becomes Israel's new PM. And, why Diane Rehm wants a physician-assisted death",
-      "date": "2026-12-11",
-      "bucket": "World",
-      "summary": "Israel approved a new government, but Netanyahu has vowed to take it down. And, Diane Rehm explains her decision after a terminal cancer diagnosis and shares how she wants to cherish her remaining time.",
-      "url": "https://www.npr.org/2026/12/11/g-s1-158867/up-first-newsletter-gadi-eisenkot-israel-jensen-huang-stock-market-ai-inflation",
       "firstSeen": "2026-12-11T12:45:26.999Z",
       "top": false,
       "bestRank": null
@@ -13184,6 +13248,16 @@
       "bestRank": null
     },
     {
+      "headline": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
+      "date": "2026-11-29",
+      "bucket": "World",
+      "summary": "The attack comes as Saudi-led coalition forces say they targeted the Yemeni port of Ras Isa, controlled by the Houthis.",
+      "url": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss",
+      "firstSeen": "2026-11-27T21:34:48.366Z",
+      "top": true,
+      "bestRank": 1
+    },
+    {
       "headline": "Israel's Netanyahu and Eisenkot met to discuss forming 'national unity government'",
       "date": "2026-11-29",
       "bucket": "World",
@@ -13947,16 +14021,6 @@
       "bucket": "World",
       "summary": "Audience members watched on in horror as the woman lost her balance while posing for a photo after the show in Melbourne.",
       "url": "https://www.bbc.co.uk/news/articles/c6174pld80rko?at_medium=RSS&at_campaign=rss",
-      "firstSeen": "2026-11-29T21:33:20.698Z",
-      "top": false,
-      "bestRank": null
-    },
-    {
-      "headline": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
-      "date": "2026-11-29",
-      "bucket": "World",
-      "summary": "The attack comes as Saudi-led coalition forces say they targeted the Yemeni port of Ras Isa, controlled by the Houthis.",
-      "url": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss",
       "firstSeen": "2026-11-29T21:33:20.698Z",
       "top": false,
       "bestRank": null
@@ -15030,16 +15094,6 @@
       "top": true,
       "bestRank": 5,
       "firstSeen": "2026-11-28T15:33:57.400Z"
-    },
-    {
-      "headline": "Russia Prioritizing Nuclear Weapons Infrastructure as NATO Tensions Spike",
-      "date": "2026-11-27",
-      "bucket": "World",
-      "summary": "Reported by Al Jazeera.",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUEFxTF85S2lWaFRwVDdNdm01RDc4bjZHMUxZSC1LNnNReU1QSFV0WkMtbEIxUUQtc0Iwel9WRWhFc2xxVC1rVlJ0X0FaVl8ybTd4Z29rMEpIVzRfOXF5LW5CMmpOSGc0c0NOb2tDcWw4Vm5lc2l3d05QVmhtTnZuc05hbnBRS1ZUaWlBcjg3Z05jeFpBM0VSMTVsQzVXZ1BrbDVHbEoxd2ZaZWJqMm9hLUFpdXdBbmMw0gG-AUFVX3lxTE1Wa2J5VW5zb1pWQWFCOGMtYkV1Rzc0UVloOWhNM1NBVWp5aExXS3hCRHJsUl9iX2pCNFN6MGkzSTByMGloQUxrVnlOTUw4Nk41V3dmT1lDWXVzNG9vV2RwclV4V3VBQmVGcElOSVhXN0lRS0QxdmtZQ3Y0Tlg5UkRvM1RCYzA3Tk1Yd0xWTXBzcGppYTAxUWx4OGtoQi1xVGk2WEo0cE03X1BhM1loa0swamFQdFdIdk16NHZXR3c?oc=5",
-      "top": true,
-      "bestRank": 5,
-      "firstSeen": "2026-11-29T03:37:08.784Z"
     },
     {
       "headline": "Trump backs Iraqi leader's efforts to assert more state authority",
