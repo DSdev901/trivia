@@ -1,11 +1,11 @@
 {
   "source": "Google News World",
-  "generatedAt": "2026-12-15T15:38:47.953Z",
+  "generatedAt": "2026-12-15T19:01:50.171Z",
   "retentionDays": 21,
   "windowStart": "2026-11-24",
   "windowEnd": "2026-12-15",
   "snapshotIntervalHours": 3,
-  "count": 2131,
+  "count": 2135,
   "items": [
     {
       "headline": "European leaders at G20 summit confront Vladimir Putin over Ukraine",
@@ -208,6 +208,16 @@
       "firstSeen": "2026-12-15T06:51:10.757Z"
     },
     {
+      "headline": "AfD premier plans office to organise 'remigration' from eastern German state",
+      "date": "2026-12-15",
+      "bucket": "World",
+      "summary": "Ulrich Siegmund announces a string of policies including the highly contentious migrant plan in first speech as Saxony-Anhalt leader.",
+      "url": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss",
+      "firstSeen": "2026-12-15T11:39:40.512Z",
+      "top": true,
+      "bestRank": 10
+    },
+    {
       "headline": "North Korea, Russia threaten Japan with countermoves over missile deployment",
       "date": "2026-12-15",
       "bucket": "Conflict",
@@ -408,12 +418,64 @@
       "firstSeen": "2026-12-15T15:38:47.953Z"
     },
     {
+      "headline": "Hope and anguish as Indian miners remain trapped since Sunday",
+      "date": "2026-12-15",
+      "bucket": "World",
+      "summary": "More than 50 miners are trapped underground after a coal mine explosion in West Bengal state on Sunday.",
+      "url": "https://www.bbc.co.uk/news/articles/cm2klej1zw49o?at_medium=RSS&at_campaign=rss",
+      "firstSeen": "2026-12-15T09:40:29.201Z",
+      "top": false,
+      "bestRank": null
+    },
+    {
+      "headline": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
+      "date": "2026-12-15",
+      "bucket": "World",
+      "summary": "The US president is expected to sit for his deposition from 19 January after lawyers reached an agreement on Tuesday.",
+      "url": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss",
+      "firstSeen": "2026-12-15T19:01:50.171Z"
+    },
+    {
+      "headline": "Belgium confirms raids on houses linked to DR Congo president",
+      "date": "2026-12-15",
+      "bucket": "World",
+      "summary": "Nine relatives of Félix Tshisekedi have been accused of money-laundering, which their lawyers have previously denied.",
+      "url": "https://www.bbc.co.uk/news/articles/cqg7lx2dyvjko?at_medium=RSS&at_campaign=rss",
+      "firstSeen": "2026-12-15T19:01:50.171Z"
+    },
+    {
+      "headline": "UN decries Haiti raids that killed nearly 300 people",
+      "date": "2026-12-15",
+      "bucket": "World",
+      "summary": "The UN's human rights chief condemns the country's powerful gangs but calls for an investigation into the tactics used to combat them.",
+      "url": "https://www.bbc.co.uk/news/articles/cqly40gg0jglo?at_medium=RSS&at_campaign=rss",
+      "firstSeen": "2026-12-15T19:01:50.171Z"
+    },
+    {
+      "headline": "Watch: Crowds cross border in major Ukraine-Russia prisoner swap",
+      "date": "2026-12-15",
+      "bucket": "World",
+      "summary": "Around 1,000 prisoners were exchanged on Tuesday, with more expected in coming days.",
+      "url": "https://www.bbc.co.uk/news/videos/ckx27dqq15gjo?at_medium=RSS&at_campaign=rss",
+      "firstSeen": "2026-12-15T19:01:50.171Z"
+    },
+    {
+      "headline": "Trump puts himself at the center of G20 in Miami",
+      "date": "2026-12-15",
+      "bucket": "World",
+      "summary": "Trump, who is hosting the summit, is expected to hold a press conference and meet with Chinese leader Xi Jinping one-on-one.",
+      "url": "https://www.npr.org/2026/12/15/nx-s1-6078237/trump-g20-miami-takeaways",
+      "firstSeen": "2026-12-15T19:01:50.171Z"
+    },
+    {
       "headline": "Three people injured after planes clip tails at JFK airport in New York",
       "date": "2026-12-15",
       "bucket": "World",
       "summary": "Authorities say three people received minor injuries and that the airport is running as normal.",
       "url": "https://www.bbc.co.uk/news/articles/cqvg20m52zm1o?at_medium=RSS&at_campaign=rss",
-      "firstSeen": "2026-12-15T15:38:47.953Z"
+      "firstSeen": "2026-12-15T15:38:47.953Z",
+      "top": false,
+      "bestRank": null
     },
     {
       "headline": "Venezuela pardons more than 1,000 people detained over political protests",
@@ -502,16 +564,6 @@
       "summary": "Serote, 82, won numerous awards locally and internationally for his work, and also campaigned against apartheid.",
       "url": "https://www.bbc.co.uk/news/articles/cq8j4z9w13myo?at_medium=RSS&at_campaign=rss",
       "firstSeen": "2026-12-15T11:23:35.656Z",
-      "top": false,
-      "bestRank": null
-    },
-    {
-      "headline": "Hope and anguish as Indian miners remain trapped since Sunday",
-      "date": "2026-12-15",
-      "bucket": "World",
-      "summary": "More than 50 miners are trapped underground after a coal mine explosion in West Bengal state on Sunday.",
-      "url": "https://www.bbc.co.uk/news/articles/cm2klej1zw49o?at_medium=RSS&at_campaign=rss",
-      "firstSeen": "2026-12-15T09:40:29.201Z",
       "top": false,
       "bestRank": null
     },
@@ -954,16 +1006,6 @@
       "top": true,
       "bestRank": 10,
       "firstSeen": "2026-12-15T00:55:46.683Z"
-    },
-    {
-      "headline": "Saxony-Anhalt: AfD premier to establish 'remigration office'",
-      "date": "2026-12-14",
-      "bucket": "World",
-      "summary": "Reported by UnHerd.",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA5TlhtR0ZZSVFydS1jcV8tZzlGWEVrTmVzLTlYQWJBNVd3QkowZk9lbkhHaGlGdXRKREdCc0NWb2dFZXFpeWFpUDhUZnowdlFEWGJvVWN5NldQM05GWEtSYzZpS2VnN2xKcUlwaVdRbG1jSUgyS1Rz?oc=5",
-      "top": true,
-      "bestRank": 10,
-      "firstSeen": "2026-12-15T11:39:40.512Z"
     },
     {
       "headline": "EU adopts sanctions against Iran over French supermarket cyber attack",
@@ -1618,16 +1660,6 @@
       "bestRank": null
     },
     {
-      "headline": "Race to find survivors as dozens feared trapped in India coal mine",
-      "date": "2026-12-14",
-      "bucket": "World",
-      "summary": "More than 50 workers are feared trapped underground after an explosion at a coal mine in West Bengal.",
-      "url": "https://www.bbc.co.uk/news/articles/c32l5875vrpqo?at_medium=RSS&at_campaign=rss",
-      "firstSeen": "2026-12-14T09:44:10.324Z",
-      "top": false,
-      "bestRank": null
-    },
-    {
       "headline": "India's biggest airline cancels more than 200 flights after Microsoft outage",
       "date": "2026-12-14",
       "bucket": "World",
@@ -1708,6 +1740,16 @@
       "bestRank": null
     },
     {
+      "headline": "Satellite images reveal scale of Serbia blast damage",
+      "date": "2026-12-14",
+      "bucket": "World",
+      "summary": "More than 2,000 buildings have been damaged or destroyed in a deadly blast at an explosives factory in Serbia, BBC Verify analysis shows.",
+      "url": "https://www.bbc.co.uk/news/videos/cw8084m18ry3o?at_medium=RSS&at_campaign=rss",
+      "firstSeen": "2026-12-14T21:36:16.306Z",
+      "top": false,
+      "bestRank": null
+    },
+    {
       "headline": "Diplomacy and Trump branding collide at G20 summit",
       "date": "2026-12-14",
       "bucket": "World",
@@ -1724,16 +1766,6 @@
       "summary": "Aapple Wong is now suing the boy, his parents, school officials and the Malaysian government.",
       "url": "https://www.bbc.co.uk/news/articles/cme3dn9gezvwo?at_medium=RSS&at_campaign=rss",
       "firstSeen": "2026-12-15T00:55:46.683Z",
-      "top": false,
-      "bestRank": null
-    },
-    {
-      "headline": "Satellite images reveal scale of Serbia blast damage",
-      "date": "2026-12-14",
-      "bucket": "World",
-      "summary": "More than 2,000 buildings have been damaged or destroyed in a deadly blast at an explosives factory in Serbia, BBC Verify analysis shows.",
-      "url": "https://www.bbc.co.uk/news/videos/cw8084m18ry3o?at_medium=RSS&at_campaign=rss",
-      "firstSeen": "2026-12-14T21:36:16.306Z",
       "top": false,
       "bestRank": null
     },
