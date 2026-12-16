@@ -1,21 +1,63 @@
 {
   "source": "Google News World",
-  "generatedAt": "2026-12-16T06:44:15.155Z",
+  "generatedAt": "2026-12-16T09:35:28.581Z",
   "retentionDays": 21,
   "windowStart": "2026-11-25",
   "windowEnd": "2026-12-16",
   "snapshotIntervalHours": 3,
-  "count": 2091,
+  "count": 2099,
   "items": [
     {
       "headline": "Jensen Huang, Nvidia CEO, Admitted Sex With More Foreign Women, Prompting Concerns",
       "date": "2026-12-16",
       "bucket": "World",
-      "summary": "Reported by Reuters.",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeElQTy1xX1c2RFNwR3JmYVZfZDhWSzI5c09mX0RtanNMUGF6R0d1aG1wdmNORzZRa3ZhdFlYcmF3dXhGQlBERmhmQ2VvWm1lRVpyUm1DYi0yZGVLZjRDNmlnbjhEal96MFQxNHd0bl9WaWxaQWpSNFFwRnZuMDd2V0ltWXZjUWN5UXhEZmw2c21TZHpLcGZwcHh2dWFoVko2a20xSU5vNGFIRG90NHJYcFk5UFB4UzNaSUVfZm1JTTlpZw?oc=5",
+      "summary": "Reported by Investing.com.",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPUDIwbUtXWjVmUmgyWEVQNllZS2pZTTVlbUluRHAwMWxjQmFnZGpUNXgzbGFoR1dEOFd2amU5OVlIWkdlRXFrN0pleHlzWGdlUklWYU1ySU1ud3NhVmdiS055bVBmYXhyTko1UVh3bEN1XzZad28zbVJIbFBzV3UzbW9XVmpUNlFpdEJla0JlWUktcUh4bTFmOWQ4RS1sXzN4TFJFMmVjUUJoZ05faGtOcGI0c3JVTHdzRHg1VktveHNEc0RmckhOS2V0cWJ0aWN5YzhMM1BPMXY?oc=5",
       "top": true,
       "bestRank": 1,
       "firstSeen": "2026-12-16T06:44:15.155Z"
+    },
+    {
+      "headline": "Trump-hosted G20 summit wraps up",
+      "date": "2026-12-16",
+      "bucket": "World",
+      "summary": "President Trump wrapped his time hosting the G20 summit at his Miami golf club with a press conference and dinner with China's president Xi.",
+      "url": "https://www.npr.org/2026/12/16/nx-s1-6080000/trump-hosted-g20-summit-wraps-up",
+      "firstSeen": "2026-12-16T03:38:52.627Z",
+      "top": true,
+      "bestRank": 16
+    },
+    {
+      "headline": "Ukrainian lawmaker discusses war in Ukraine as it approaches the five-year mark",
+      "date": "2026-12-16",
+      "bucket": "Conflict",
+      "summary": "NPR's Steve Inskeep speaks with Ukrainian member of parliament Oleksandr Merezkho about wartime life in Ukraine.",
+      "url": "https://www.npr.org/2026/12/16/nx-s1-6079935/ukrainian-lawmaker-discusses-war-in-ukraine-as-it-approaches-the-five-year-mark",
+      "firstSeen": "2026-12-16T09:35:28.581Z"
+    },
+    {
+      "headline": "Ukraine and Russia swap prisoners ahead of ceasefire",
+      "date": "2026-12-16",
+      "bucket": "Conflict",
+      "summary": "Ukraine and Russia agreed to swap more than a thousand prisoners ahead of a Christmas ceasefire. 500 Ukrainians have already been returned.",
+      "url": "https://www.npr.org/2026/12/16/nx-s1-6080218/ukraine-and-russia-swap-prisoners-ahead-of-ceasefire",
+      "firstSeen": "2026-12-16T09:35:28.581Z"
+    },
+    {
+      "headline": "Takeaways from Trump-Xi meeting at G20",
+      "date": "2026-12-16",
+      "bucket": "World",
+      "summary": "NPR's Steve Inskeep speaks with Nicholas Burns, former U.S. ambassador to China, about President Trump's meeting with Chinese leader Xi Jinping on the sidelines of the G20 summit in Florida.",
+      "url": "https://www.npr.org/2026/12/16/nx-s1-6079932/takeaways-from-trump-xi-meeting-at-g20",
+      "firstSeen": "2026-12-16T09:35:28.581Z"
+    },
+    {
+      "headline": "Russia and Ukraine say they've exchanged 500 prisoners from each side",
+      "date": "2026-12-16",
+      "bucket": "Conflict",
+      "summary": "Ukraine and Russia exchanged 500 prisoners of war from each side on Tuesday, in the first stage of what is expected to be the largest such swap of captives in the nearly 5-year-old war.",
+      "url": "https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap",
+      "firstSeen": "2026-12-16T09:35:28.581Z"
     },
     {
       "headline": "Doomsday for Doomsday: Critics pan Marvel's Avengers reunion",
@@ -23,7 +65,9 @@
       "bucket": "World",
       "summary": "Critics have questioned if Marvel's multiverse crossover blockbuster is the worst ever film from the franchise.",
       "url": "https://www.bbc.co.uk/news/articles/cvkg5k91lj10o?at_medium=RSS&at_campaign=rss",
-      "firstSeen": "2026-12-16T06:44:15.155Z"
+      "firstSeen": "2026-12-16T06:44:15.155Z",
+      "top": false,
+      "bestRank": null
     },
     {
       "headline": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
@@ -106,6 +150,16 @@
       "firstSeen": "2026-12-15T21:38:38.406Z"
     },
     {
+      "headline": "Watch: Crowds cross border in major Ukraine-Russia prisoner swap",
+      "date": "2026-12-15",
+      "bucket": "World",
+      "summary": "Around 1,000 prisoners were exchanged on Tuesday, with more expected in coming days.",
+      "url": "https://www.bbc.co.uk/news/videos/ckx27dqq15gjo?at_medium=RSS&at_campaign=rss",
+      "firstSeen": "2026-12-15T19:01:50.171Z",
+      "top": true,
+      "bestRank": 1
+    },
+    {
       "headline": "EXCLUSIVE: Japan to delay replacing Aegis destroyers as budget pressures bite, sources say",
       "date": "2026-12-15",
       "bucket": "World",
@@ -166,16 +220,6 @@
       "firstSeen": "2026-12-15T21:38:38.406Z"
     },
     {
-      "headline": "Watch: Crowds cross border in major Ukraine-Russia prisoner swap",
-      "date": "2026-12-15",
-      "bucket": "World",
-      "summary": "Around 1,000 prisoners were exchanged on Tuesday, with more expected in coming days.",
-      "url": "https://www.bbc.co.uk/news/videos/ckx27dqq15gjo?at_medium=RSS&at_campaign=rss",
-      "firstSeen": "2026-12-15T19:01:50.171Z",
-      "top": true,
-      "bestRank": 3
-    },
-    {
       "headline": "Japan Seeks to Fund Defense Buildup Through Spending Reforms",
       "date": "2026-12-15",
       "bucket": "World",
@@ -224,6 +268,16 @@
       "firstSeen": "2026-12-15T12:46:31.394Z",
       "top": true,
       "bestRank": 4
+    },
+    {
+      "headline": "Brazil, Canada, Mexico Form Group To Counter Trump On Trade And Crime, Report Says",
+      "date": "2026-12-15",
+      "bucket": "World",
+      "summary": "Reported by Al Jazeera.",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSFlVTUtGME5NMU5zR1JBRVFuN3RhYTJNQkJDa1hoNExNb2RqRW9NLWhzbFo2WkVVek9rUFMxMThFeWdTbFp1TFdqVllzaDc2YlJIQ0hpSUF0YjFlRk1SaUdNR05MOFViU2czcGQwMWZNRTFjRFZGRFJFLTI4OXpSS0w3WE0xRWFSc1pFLWdZdGNYenFjM0VndWVrTVhSdHNz0gGmAUFVX3lxTFBHU014VmZXazVYQ2pfbzlmV3RIWWNYUkpwNWdFOThybWk5RldiNTB5TGxYT0RXOVB1R1dYYW5jb0c5dGZocklEaF9TcENRQy1WZFY3SlNvTzdQdWN5bTRsbldvNU5MVVVEd3RZQWJ3OC1vTlF5bG5rb2YxXzVMWmVpRFRRM2xjR3VQNkZqNlFqcDBuYVlZMWNOOUhDUjFFdEVrTWU2SlE?oc=5",
+      "top": true,
+      "bestRank": 4,
+      "firstSeen": "2026-12-15T15:38:47.953Z"
     },
     {
       "headline": "Israel strikes Lebanon in first attack under new Eisenkot government",
@@ -456,6 +510,26 @@
       "firstSeen": "2026-12-16T06:44:15.155Z"
     },
     {
+      "headline": "Nearly 300 killed in security operation against Haitian gangs in Carrefour",
+      "date": "2026-12-15",
+      "bucket": "World",
+      "summary": "Reported by The Guardian.",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZjFlazNnS29FUkZFZ2dIMXI5SmNOOHBubkRvd3VSTlJZRXBHem1KUEdvQkkzdnNQeTBtSDNRcXNkWkZMN1dWaEJ6WEFYdjFMYlo3eGNzV0lCMDFfTXBGRlN2VDgyMnBydFJtN3RwQVN3MFhSU0gxVE1LSUVUZDA0ZVJUb1Foc3dmalBhYmdoZThxYUtGdGJQQ2hjYlpKSUMwNkdYMk1BWUJWVkhqWlRrRg?oc=5",
+      "top": true,
+      "bestRank": 11,
+      "firstSeen": "2026-12-16T09:35:28.581Z"
+    },
+    {
+      "headline": "India Coal Mine Death Toll Rises as Rescuers Battle Toxic Gases",
+      "date": "2026-12-15",
+      "bucket": "World",
+      "summary": "Reported by AP News.",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWk1sZmpuLWdMV1BYZk5mTEhWX0Fla2Y1Rk5ySTF1TGdfaEtXQ2h0MmVqZmNoLURZcm9mQzllWmFEX1B5c3MxRnVpazUzU2VHSXc0QWktbERJVURTdDVIZ25KdGk5VHVaMFVPaXVUbnpnVnVHbFQ3QnRwSFFkWkx2dDh3S3U5bS1lbGQzT28yMDRyZTlzb1VyVDg2ZFA4NUJhTElZMWZn?oc=5",
+      "top": true,
+      "bestRank": 13,
+      "firstSeen": "2026-12-16T09:35:28.581Z"
+    },
+    {
       "headline": "North Korea, Russia threaten Japan with countermoves over missile deployment",
       "date": "2026-12-15",
       "bucket": "Conflict",
@@ -474,16 +548,6 @@
       "top": true,
       "bestRank": 16,
       "firstSeen": "2026-12-15T21:38:38.406Z"
-    },
-    {
-      "headline": "Live updates: Donald Trump wraps G20 Summit with news conference; Xi Jinping dinner follows",
-      "date": "2026-12-15",
-      "bucket": "World",
-      "summary": "Reported by Bloomberg.",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSDdlT21GQjJjVHkxUnQwcjMxVnZYSkpnc2xsUThpMWVYQzh4UXVjMm5OV3hESGNIUEZybnRWMjNGODdXV2RBRjRxc1hSdXRsWXBuQU5xSWRYSXlwVXRaM25hV2g5b2dWQ0R5U2dhNEV1a2N1X1o0cDZUdW4xaVp6S3ZqLTE2bU91czNSMVJyd095Wm1HeDZHbnltQUJDTjdjRzVCVm9ONjNxTWRJZzhRWUV3?oc=5",
-      "top": true,
-      "bestRank": 16,
-      "firstSeen": "2026-12-16T03:38:52.627Z"
     },
     {
       "headline": "Merz Basks in Trump’s Praise for His Dressing Down of Putin",
@@ -506,6 +570,16 @@
       "firstSeen": "2026-12-16T03:38:52.627Z"
     },
     {
+      "headline": "The defence show open to the US, North Korea and Iran",
+      "date": "2026-12-15",
+      "bucket": "World",
+      "summary": "Reported by Financial Times.",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbDdDWVBpTXpuRzlyeVEtQm1KbHZxdGNPNmtwM1hPaG5uX2xyZFBaMGFfbEtVNzNheHBueFQxaGVKR0xCNzJDaGpXMW1LMnV4ZjhkSF84TFcybzJDeXRINTlnb1ZBZXp2LURZSTM3blFocTJGMi1EdjZkY1FpXzhnZUloYzY?oc=5",
+      "top": true,
+      "bestRank": 17,
+      "firstSeen": "2026-12-15T21:38:38.406Z"
+    },
+    {
       "headline": "Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores",
       "date": "2026-12-15",
       "bucket": "World",
@@ -514,16 +588,6 @@
       "firstSeen": "2026-12-13T03:43:14.513Z",
       "top": true,
       "bestRank": 18
-    },
-    {
-      "headline": "The defence show open to the US, North Korea and Iran",
-      "date": "2026-12-15",
-      "bucket": "World",
-      "summary": "Reported by Financial Times.",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbDdDWVBpTXpuRzlyeVEtQm1KbHZxdGNPNmtwM1hPaG5uX2xyZFBaMGFfbEtVNzNheHBueFQxaGVKR0xCNzJDaGpXMW1LMnV4ZjhkSF84TFcybzJDeXRINTlnb1ZBZXp2LURZSTM3blFocTJGMi1EdjZkY1FpXzhnZUloYzY?oc=5",
-      "top": true,
-      "bestRank": 18,
-      "firstSeen": "2026-12-15T21:38:38.406Z"
     },
     {
       "headline": "Hirschorn Examines Silicon Valley's Growing Media Influence",
@@ -586,24 +650,24 @@
       "firstSeen": "2026-12-15T06:51:10.757Z"
     },
     {
-      "headline": "Brazil, Canada, Mexico Form Group To Counter Trump On Trade And Crime, Report Says",
-      "date": "2026-12-15",
-      "bucket": "World",
-      "summary": "Reported by Bloomberg.",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbWIxRHdvZHEyMktJN2hocDdqMWFvZ3NNZkQ3cXhxYVA4WHcwdGF1Z3NwLUIwTkNPbzdIYWpXYVRCSGN2VDJYcXMyTTU1dGozUlFLMEdSRzh4TEd2OTAyeUdXSUdMX2l0MmtEYmNPa3JoMno1X0k0eldWeEpNUFdpZmUtdHp0eFFoOUNWQjNBbXJDWWIxbVJvWEt0dGFPbEpaV3RwVFFXYlBqdEZBVHhwejlR?oc=5",
-      "top": true,
-      "bestRank": 25,
-      "firstSeen": "2026-12-15T15:38:47.953Z"
-    },
-    {
       "headline": "Takaichi’s Defense Fight Pits Hawk vs. Hawk",
       "date": "2026-12-15",
       "bucket": "World",
       "summary": "Reported by Reuters.",
       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNMTNPdlZ5cF9GWVo0RmpsRloyM090dG94eWJRZ0RBR1MwenExOUxBRzFvWUZLenJaRWJLVVdjUjFwRWJwN3FTVU0xMnRtV1U0TlB3WnFldFBVWXlVSGpNNURpeWlrdTBSejNLT2NfRW82Um41a3oxdUtiRWtCeVZhcDlIV2ZtelZ4UVo2M0J4RUs4RWx4bEhQX0dfUmhJMHlNRnpSaEpRaVNpckxOT1JxdWRhdF8zelVKUG1aX3BqczlDMjI2WXB6NWNTT1RSRWtE?oc=5",
       "top": true,
-      "bestRank": 25,
+      "bestRank": 24,
       "firstSeen": "2026-12-16T06:44:15.155Z"
+    },
+    {
+      "headline": "Exclusive | General Atomics to Reopen Reaper Drone Production After U.S. Losses in Iran War",
+      "date": "2026-12-15",
+      "bucket": "Conflict",
+      "summary": "Reported by WSJ.",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNdzBhQ0w4b0NxNFdvQXU0V3JpZzlKbkdsWGZDem9vOHg0eWx2cEN5ZzVYb2xsUFJwWDFram1zR0xYbkJwTTF1bWJXWGFJQnBfQW9jVE1zbHRWM3RzaDB3a3ltQVYwa3BPMGJfeGZheF9Dcl9iemRJTlA2WUdTZHNhUzFtendHN0dFazJQcXBOWnlkQ2lTZjIxaDRBSkFvUUlSM2xsMjRxTDBjTFdQaENFTkJwdUtqaXRUbGZTSzJ6S0FsOXExQ09kTU1FVDR1Wk0?oc=5",
+      "top": true,
+      "bestRank": 28,
+      "firstSeen": "2026-12-15T21:38:38.406Z"
     },
     {
       "headline": "A.I. Discovers Possible Errors or Fraud in Hundreds of Science Papers",
@@ -616,14 +680,14 @@
       "firstSeen": "2026-12-15T15:38:47.953Z"
     },
     {
-      "headline": "Exclusive | General Atomics to Reopen Reaper Drone Production After U.S. Losses in Iran War",
+      "headline": "Polish President’s look at Russia’s Lavrov at G20 goes viral",
       "date": "2026-12-15",
-      "bucket": "Conflict",
-      "summary": "Reported by WSJ.",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNdzBhQ0w4b0NxNFdvQXU0V3JpZzlKbkdsWGZDem9vOHg0eWx2cEN5ZzVYb2xsUFJwWDFram1zR0xYbkJwTTF1bWJXWGFJQnBfQW9jVE1zbHRWM3RzaDB3a3ltQVYwa3BPMGJfeGZheF9Dcl9iemRJTlA2WUdTZHNhUzFtendHN0dFazJQcXBOWnlkQ2lTZjIxaDRBSkFvUUlSM2xsMjRxTDBjTFdQaENFTkJwdUtqaXRUbGZTSzJ6S0FsOXExQ09kTU1FVDR1Wk0?oc=5",
+      "bucket": "World",
+      "summary": "Reported by TVP World.",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNOGx6UGlkNnlldlVZeURXalQzQlE5Zm9FN0h3Vi12VzYwd3F3ZDZJYUpNb3poa3FzQTRnU3FLTXJkY283X1dWeG9vVFBUMWo4NlRwVnNNNHJETHFNUnh1NkFvWHYzSmFPWC1uXzBQeTZ5aUxENmxIb2Rla2loc2JFM3hqaDE3SlhMZmVfMXV2SWp3Qld3eHowSVZ3RHg3MmtIbVVZ?oc=5",
       "top": true,
-      "bestRank": 30,
-      "firstSeen": "2026-12-15T21:38:38.406Z"
+      "bestRank": 31,
+      "firstSeen": "2026-12-15T15:38:47.953Z"
     },
     {
       "headline": "UK to oppose candidacy of UAE’s Lana Nusseibeh for UN secretary general",
@@ -634,16 +698,6 @@
       "top": true,
       "bestRank": 32,
       "firstSeen": "2026-12-14T18:42:09.665Z"
-    },
-    {
-      "headline": "Polish President’s look at Russia’s Lavrov at G20 goes viral",
-      "date": "2026-12-15",
-      "bucket": "World",
-      "summary": "Reported by TVP World.",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNOGx6UGlkNnlldlVZeURXalQzQlE5Zm9FN0h3Vi12VzYwd3F3ZDZJYUpNb3poa3FzQTRnU3FLTXJkY283X1dWeG9vVFBUMWo4NlRwVnNNNHJETHFNUnh1NkFvWHYzSmFPWC1uXzBQeTZ5aUxENmxIb2Rla2loc2JFM3hqaDE3SlhMZmVfMXV2SWp3Qld3eHowSVZ3RHg3MmtIbVVZ?oc=5",
-      "top": true,
-      "bestRank": 34,
-      "firstSeen": "2026-12-15T15:38:47.953Z"
     },
     {
       "headline": "Prince Harry and Meghan dealt major blow as TalkTV presenter issues furious demand",
@@ -666,6 +720,16 @@
       "firstSeen": "2026-12-15T12:46:31.394Z"
     },
     {
+      "headline": "Richard Deakin: Doorman who celebrated after killing man with single punch jailed",
+      "date": "2026-12-15",
+      "bucket": "World",
+      "summary": "Reported by The Independent.",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbkI5aDNmdFIyUmxMUHJDSFBfVjVGdzBuc2xJVk0zM3U2RHhyWktiWEEybHUyRm9wUnVTQVVVOU12a21EOWxraFRjM29CMUpIWkQyUzhIVVVmTUNJWWZRUjF0ZU1QcFZLdG9UcG8yRDBwRFFqWjVJT3M3clNIVmFTaWVDeDNITWt2eTRjajRsaVBteDJ2RXY1ckFJOEZ6T3BiaGpB?oc=5",
+      "top": true,
+      "bestRank": 36,
+      "firstSeen": "2026-12-16T09:35:28.581Z"
+    },
+    {
       "headline": "View / The G20 no longer serves its founding purpose",
       "date": "2026-12-15",
       "bucket": "World",
@@ -684,6 +748,16 @@
       "top": true,
       "bestRank": 38,
       "firstSeen": "2026-12-15T11:23:35.656Z"
+    },
+    {
+      "headline": "Farmers Feeling the Heat as Australia Gets Hotter, New Report Confirms",
+      "date": "2026-12-15",
+      "bucket": "World",
+      "summary": "Reported by The Guardian.",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNS0toeWliLXBXSzE5MEFYMWlzSk9BakcybnhnWEt2WGh4cjcyWDU5RFgzQ0V2VFoyUnJpa1NFNWJqdDY3blJmUzBZOEx0di1kUVExb3lURHpROHREUVp4NVhVRU5hZG9BbUhWZWg2ejlVVnU3cm5Sb1pPSC1MeXdrNkUzZGlOYlIxdXg4ZUtUY2dCU2l2blFxU0FVaFctYjVkUGJZZE9VRWloNXNhZnZVeTdKWkVqZkdHbkhBVVNCNzR0YThBWk52WTY2YktJSUdpdkFxdHJ5amFiVDJOWmxwZlhmVmptelh5?oc=5",
+      "top": true,
+      "bestRank": 38,
+      "firstSeen": "2026-12-16T09:35:28.581Z"
     },
     {
       "headline": "Questions raised over former Trump official’s family spy connection",
@@ -816,6 +890,16 @@
       "bestRank": null
     },
     {
+      "headline": "Putin tells the G20 in a video address that Russia is open to peace with Ukraine",
+      "date": "2026-12-15",
+      "bucket": "World",
+      "summary": "Putin's rare video address at the Group of 20 summit and the outcry from European leaders highlighted the Russian leader's defiance of international pressure to halt the fighting in Ukraine.",
+      "url": "https://www.npr.org/2026/12/15/nx-s1-6079629/putin-g20-ukraine",
+      "firstSeen": "2026-12-15T11:23:35.656Z",
+      "top": false,
+      "bestRank": null
+    },
+    {
       "headline": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
       "date": "2026-12-15",
       "bucket": "World",
@@ -941,16 +1025,6 @@
       "bucket": "World",
       "summary": "As Washington scrutinized the flow of advanced Nvidia AI chips this year, server maker Super Micro dramatically ramped up its D.C. lobbying, hiring top firms to weigh in on export controls.",
       "url": "https://www.npr.org/2026/12/15/nx-s1-6078557/nvidia-partner-super-micro-steps-up-lobbying-amid-chip-smuggling-scrutiny",
-      "firstSeen": "2026-12-15T11:23:35.656Z",
-      "top": false,
-      "bestRank": null
-    },
-    {
-      "headline": "Putin tells the G20 in a video address that Russia is open to peace with Ukraine",
-      "date": "2026-12-15",
-      "bucket": "World",
-      "summary": "Putin's rare video address at the Group of 20 summit and the outcry from European leaders highlighted the Russian leader's defiance of international pressure to halt the fighting in Ukraine.",
-      "url": "https://www.npr.org/2026/12/15/nx-s1-6079629/putin-g20-ukraine",
       "firstSeen": "2026-12-15T11:23:35.656Z",
       "top": false,
       "bestRank": null
@@ -1622,7 +1696,7 @@
       "summary": "Reported by France 24.",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbEZEblBjemJGR011SExfRVdrTGhkTXJIY1VSZ0lPbFJEcTFNNHRwQ1BDUWNmRFlKYTV4S2xVak9TU3VRVGJYek1mLXhUaVlnZGlyNko4U0VaeG13ZGdXcS1DZmxjdHJDbjhxa0I1Y29VNTIwa0FQSVQ2ampITmdoSkhlcU5jQUROQWtSTVBYZkM4bHBPQi1SeU9TUGwyNkRfckU3T3loS3lQOXFpM3c5VFJ3R3FudkNR?oc=5",
       "top": true,
-      "bestRank": 17,
+      "bestRank": 16,
       "firstSeen": "2026-12-16T06:44:15.155Z"
     },
     {
@@ -1684,6 +1758,16 @@
       "top": true,
       "bestRank": 20,
       "firstSeen": "2026-12-15T06:51:10.757Z"
+    },
+    {
+      "headline": "Archbishop Hicks is becoming a cardinal: What that means for NY Catholics",
+      "date": "2026-12-14",
+      "bucket": "World",
+      "summary": "Reported by The Pillar.",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAzRjJVZWwzbVVLUWhJaEVDdEZfYlBlS2RfRV9VejVhd0ZvQzZNQlZ6N0R5UEI4LXNMUEFLVzBDMTRZajhscDJ3WXcwY0hfRTFvYk15ZlAyUGIwZE5sTE9FLTQtVFA2NmpHcWxHNU1B?oc=5",
+      "top": true,
+      "bestRank": 20,
+      "firstSeen": "2026-12-15T21:38:38.406Z"
     },
     {
       "headline": "Russia Aims to Intensify Sabotage Attacks on Europe, U.K. Defense Chief To Warn",
@@ -1834,16 +1918,6 @@
       "top": true,
       "bestRank": 27,
       "firstSeen": "2026-12-14T15:39:41.215Z"
-    },
-    {
-      "headline": "Archbishop Hicks is becoming a cardinal: What that means for NY Catholics",
-      "date": "2026-12-14",
-      "bucket": "World",
-      "summary": "Reported by The Pillar.",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAzRjJVZWwzbVVLUWhJaEVDdEZfYlBlS2RfRV9VejVhd0ZvQzZNQlZ6N0R5UEI4LXNMUEFLVzBDMTRZajhscDJ3WXcwY0hfRTFvYk15ZlAyUGIwZE5sTE9FLTQtVFA2NmpHcWxHNU1B?oc=5",
-      "top": true,
-      "bestRank": 27,
-      "firstSeen": "2026-12-15T21:38:38.406Z"
     },
     {
       "headline": "At least 13 killed in armed attack in Colombia, president says",
@@ -2006,6 +2080,16 @@
       "firstSeen": "2026-12-15T00:55:46.683Z"
     },
     {
+      "headline": "King Charles will invite China's Li to Balmoral, says UK PM",
+      "date": "2026-12-14",
+      "bucket": "World",
+      "summary": "Reported by Reuters.",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTnNJMFhVa1IweXNEQlRBV2ZDYTRVbHViVWJtTGxQNmtWMjU2ZGw3Z1ZFU2o3eHNOQ0lqZXZFQmFqUC1rbGczTThkZFhxa25ER1FNYVU5V3RSM1dDbFQweXdDblpFZEk2cDhYUWZ2UDNMaWNlTXdLdDJHbWJtV09VaVNJTHI0bENaMlAyWHFBc1pXWnZybVpqZ3pSa0VsbmFrbl9aRA?oc=5",
+      "top": true,
+      "bestRank": 37,
+      "firstSeen": "2026-12-16T06:44:15.155Z"
+    },
+    {
       "headline": "First-ever drone evacuation brings former service member out of Russian-occupied Oleshky, video shows",
       "date": "2026-12-14",
       "bucket": "World",
@@ -2024,16 +2108,6 @@
       "top": true,
       "bestRank": 38,
       "firstSeen": "2026-12-15T09:40:29.201Z"
-    },
-    {
-      "headline": "King Charles will invite China's Li to Balmoral, says UK PM",
-      "date": "2026-12-14",
-      "bucket": "World",
-      "summary": "Reported by Reuters.",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTnNJMFhVa1IweXNEQlRBV2ZDYTRVbHViVWJtTGxQNmtWMjU2ZGw3Z1ZFU2o3eHNOQ0lqZXZFQmFqUC1rbGczTThkZFhxa25ER1FNYVU5V3RSM1dDbFQweXdDblpFZEk2cDhYUWZ2UDNMaWNlTXdLdDJHbWJtV09VaVNJTHI0bENaMlAyWHFBc1pXWnZybVpqZ3pSa0VsbmFrbl9aRA?oc=5",
-      "top": true,
-      "bestRank": 38,
-      "firstSeen": "2026-12-16T06:44:15.155Z"
     },
     {
       "headline": "Palestinian human rights lawyer discusses Israel's new government",
@@ -3248,6 +3322,16 @@
       "bestRank": 2
     },
     {
+      "headline": "Houthi strikes have ruined Saudi Arabia’s grand plans, and put its very future in jeopardy | Nesrine Malik",
+      "date": "2026-12-12",
+      "bucket": "World",
+      "summary": "Reported by France 24.",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYzdlakhfMDlIcC03Rml6NnhzYVkwaHZDNkYtbGtTSDFpU2hrcjRWaUZLLTJWZHoxZW1oa2pMXzVjMnJYU1JrdWowcnc0R3JxN1FRR2dWd29VVFo3NElVSmJic2JUQUl2MF9ldWxLRE9iV3Q3ZGQ0ZWVicVRteEZOaFRPWjZzS2l5b3FsMXlPWkdhT0NFWTB4NW5OS1A2eUYwQW5oVXlfakxRaG15S1E?oc=5",
+      "top": true,
+      "bestRank": 2,
+      "firstSeen": "2026-12-13T18:39:57.966Z"
+    },
+    {
       "headline": "A pro-business mayor is shaking up France’s presidential race",
       "date": "2026-12-12",
       "bucket": "World",
@@ -3356,16 +3440,6 @@
       "top": true,
       "bestRank": 6,
       "firstSeen": "2026-12-13T01:05:07.589Z"
-    },
-    {
-      "headline": "Houthi strikes have ruined Saudi Arabia’s grand plans, and put its very future in jeopardy | Nesrine Malik",
-      "date": "2026-12-12",
-      "bucket": "World",
-      "summary": "Reported by France 24.",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYzdlakhfMDlIcC03Rml6NnhzYVkwaHZDNkYtbGtTSDFpU2hrcjRWaUZLLTJWZHoxZW1oa2pMXzVjMnJYU1JrdWowcnc0R3JxN1FRR2dWd29VVFo3NElVSmJic2JUQUl2MF9ldWxLRE9iV3Q3ZGQ0ZWVicVRteEZOaFRPWjZzS2l5b3FsMXlPWkdhT0NFWTB4NW5OS1A2eUYwQW5oVXlfakxRaG15S1E?oc=5",
-      "top": true,
-      "bestRank": 7,
-      "firstSeen": "2026-12-13T18:39:57.966Z"
     },
     {
       "headline": "Belgian government collapses, Premier De Wever quits amid budget spat",
@@ -14266,6 +14340,16 @@
       "firstSeen": "2026-12-02T01:05:45.934Z"
     },
     {
+      "headline": "Russian Attack Kills 5 in Kyiv, Damages Hospital and University",
+      "date": "2026-12-01",
+      "bucket": "World",
+      "summary": "Reported by Kyiv Post.",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1vQld5MU9ISnNaMmVubnlJZ0J0UTUwZ3E1UDc3U0dNQUxpT1UtTWJRWDZfaDEyV0cyS2lGTUkyMG1Pcmw1N2JIUVZBdw?oc=5",
+      "top": true,
+      "bestRank": 5,
+      "firstSeen": "2026-12-01T21:39:49.437Z"
+    },
+    {
       "headline": "The retired Israeli generals protecting Palestinians from West Bank settler attacks",
       "date": "2026-12-01",
       "bucket": "World",
@@ -14494,16 +14578,6 @@
       "top": true,
       "bestRank": 15,
       "firstSeen": "2026-12-01T01:11:41.312Z"
-    },
-    {
-      "headline": "Russian Attack Kills 5 in Kyiv, Damages Hospital and University",
-      "date": "2026-12-01",
-      "bucket": "World",
-      "summary": "Reported by Kyiv Post.",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1vQld5MU9ISnNaMmVubnlJZ0J0UTUwZ3E1UDc3U0dNQUxpT1UtTWJRWDZfaDEyV0cyS2lGTUkyMG1Pcmw1N2JIUVZBdw?oc=5",
-      "top": true,
-      "bestRank": 15,
-      "firstSeen": "2026-12-01T21:39:49.437Z"
     },
     {
       "headline": "More than 220 migrants die after boat capsizes off Mauritania, official says",
