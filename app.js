@@ -1,4 +1,5 @@
 import {
+  buildBookmarkedPresidentQuestions,
   buildEasyElementQuestions,
   buildElementQuestions,
   buildMovieQuestions,
@@ -9,6 +10,16 @@ import {
   recordAnswer,
   removeFromRotation,
 } from "./quiz.js";
+import {
+  bookmarkCount,
+  clearBookmarks,
+  factBookmarkId,
+  isBookmarked,
+  listBookmarks,
+  movieBookmarkId,
+  removeBookmark,
+  toggleBookmark,
+} from "./bookmarks.js";
 import {
   clearFlags,
   factFlagId,
@@ -47,6 +58,7 @@ import {
   speechSupported,
   stopSpeech,
   subscribeSpeechPlayback,
+  toggleSpeechPause,
   toConversationalSpeech,
   toMovieQuestionSpeech,
   toPresidentRosterSpeech,
@@ -87,6 +99,7 @@ const els = {
   quiz: document.getElementById("view-quiz"),
   quizDone: document.getElementById("view-quiz-done"),
   flags: document.getElementById("view-flags"),
+  bookmarks: document.getElementById("view-bookmarks"),
   currentEvents: document.getElementById("view-current-events"),
   trending: document.getElementById("view-trending"),
   periodicTable: document.getElementById("view-periodic-table"),
@@ -104,6 +117,7 @@ const VIEWS = [
   "quiz",
   "quizDone",
   "flags",
+  "bookmarks",
   "currentEvents",
   "trending",
   "periodicTable",
@@ -285,11 +299,21 @@ function initFloatingChrome() {
   const captionToggle = document.getElementById("now-playing-caption-toggle");
   const voiceEl = document.getElementById("now-playing-voice");
   const statusEl = document.getElementById("now-playing-status");
+  const pauseBtn = document.getElementById("now-playing-pause");
   const skipBtn = document.getElementById("now-playing-skip");
   const stopBtn = document.getElementById("now-playing-stop");
+  const barEl = document.getElementById("now-playing-bar");
 
   let captionOpen = getCaptionPref();
-  let lastPlayback = { active: false, status: "", voiceLabel: "", canSkip: false, caption: null, hideCaption: false };
+  let lastPlayback = {
+    active: false,
+    paused: false,
+    status: "",
+    voiceLabel: "",
+    canSkip: false,
+    caption: null,
+    hideCaption: false,
+  };
 
   const renderDock = (st) => {
     lastPlayback = st;
@@ -298,9 +322,23 @@ function initFloatingChrome() {
     const showBar = Boolean(st.active) && !isHome;
     dock.hidden = !showBar;
     document.body.classList.toggle("has-now-playing", showBar);
-    if (voiceEl) voiceEl.textContent = st.voiceLabel || "Audio";
+    barEl?.classList.toggle("is-paused", Boolean(st.paused));
+    if (voiceEl) {
+      const base = st.voiceLabel || "Audio";
+      voiceEl.textContent = st.paused ? `${base} · Paused` : base;
+    }
     if (statusEl) statusEl.textContent = st.status || "Reading aloud…";
+    if (pauseBtn) {
+      pauseBtn.textContent = st.paused ? "Resume" : "Pause";
+      pauseBtn.setAttribute("aria-pressed", String(Boolean(st.paused)));
+      pauseBtn.classList.toggle("is-paused", Boolean(st.paused));
+    }
     if (skipBtn) skipBtn.hidden = !st.canSkip;
+    document.querySelectorAll("[data-speech-pause-btn]").forEach((btn) => {
+      const live = Boolean(st.active) && !btn.disabled;
+      btn.textContent = live && st.paused ? "Resume" : "Pause";
+      btn.classList.toggle("is-paused", live && Boolean(st.paused));
+    });
 
     const allowCaption =
       showBar &&
@@ -346,6 +384,7 @@ function initFloatingChrome() {
       saveCaptionPref(captionOpen);
       renderDock(lastPlayback);
     });
+    pauseBtn?.addEventListener("click", () => toggleSpeechPause());
     skipBtn?.addEventListener("click", () => skipPlaylistUnit());
     stopBtn?.addEventListener("click", () => stopAllSpeech());
   }
@@ -924,6 +963,8 @@ function openCategory(id) {
 
 function renderHub(category) {
   const flagged = flagCount(category.id);
+  const saved = bookmarkCount(category.id);
+  const isMovies = category.type === "movies";
   // Flag-for-replacement is a local authoring tool — hidden on the live site.
   const canFlag = isLocalHost();
 
@@ -938,13 +979,13 @@ function renderHub(category) {
     <p class="lede">${
       canFlag
         ? "Study the material, or quiz yourself until every question is cleared from rotation. Flag weak facts while reviewing so they can be replaced later."
-        : "Study the material, or quiz yourself until every question is cleared from rotation."
+        : "Study the material, bookmark tricky items, or quiz yourself until every question is cleared from rotation."
     }</p>
     <div class="hub-actions">
       <a class="hub-card" href="${href([category.id, "study"])}">
         <h3>Study</h3>
         <p>${
-          category.type === "movies"
+          isMovies
             ? `Browse ${category.batchCount} rounds and review each question and answer.`
             : "Browse sections and review each president’s facts."
         }</p>
@@ -952,9 +993,17 @@ function renderHub(category) {
       <a class="hub-card" href="${href([category.id, "quiz"])}">
         <h3>Quiz</h3>
         <p>${
-          category.type === "movies"
+          isMovies
             ? "Pick one or more rounds and work through multiple-choice questions."
             : "Pick one or more sections and work through multiple-choice questions."
+        }</p>
+      </a>
+      <a class="hub-card" href="${href([category.id, "bookmarks"])}">
+        <h3>★ Bookmarked${saved ? ` (${saved})` : ""}</h3>
+        <p>${
+          saved
+            ? `${saved} saved ${isMovies ? (saved === 1 ? "question" : "questions") : (saved === 1 ? "fact" : "facts")} — review, listen, or quiz just these.`
+            : `Tap ★ on any ${isMovies ? "question" : "fact"} while studying or quizzing to build a custom review deck.`
         }</p>
       </a>
       ${
@@ -1131,11 +1180,20 @@ async function renderBatches(category) {
     </div>`
       : "";
 
+  const savedCount = bookmarkCount(category.id);
   const studiedBarHtml = `
     <div class="studied-bar" id="batches-studied-bar" ${studied.size ? "" : "hidden"}>
       <span id="batches-studied-count">${studied.size} of ${category.batchCount} ${unit.toLowerCase()}s studied</span>
       <button type="button" class="text-btn studied-reset" id="batches-studied-reset">Clear progress</button>
     </div>`;
+
+  const bookmarkShortcutHtml = savedCount
+    ? `<div class="bookmark-shortcut-row">
+        <a class="bookmark-shortcut-link" href="${href([category.id, "bookmarks"])}">
+          ★ Study ${savedCount} bookmarked ${isMovies ? (savedCount === 1 ? "question" : "questions") : (savedCount === 1 ? "fact" : "facts")} →
+        </a>
+      </div>`
+    : "";
 
   els.batches.innerHTML = `
     ${crumbsHtml(
@@ -1146,6 +1204,7 @@ async function renderBatches(category) {
       escapeHtml
     )}
     <h2 class="section-title">Choose a ${unit.toLowerCase()}</h2>
+    ${bookmarkShortcutHtml}
     <section class="speech-panel" aria-label="Listen across ${unit.toLowerCase()}s">
       <input type="checkbox" class="speech-fold" id="speech-fold-batches-${escapeHtml(category.id)}" aria-label="Show read-aloud options" />
       <div class="speech-panel-head">
@@ -1159,6 +1218,7 @@ async function renderBatches(category) {
         </div>
         <div class="speech-actions" role="group" aria-label="Playback">
           <button type="button" class="speech-btn speech-btn-primary" id="batches-listen">Listen</button>
+          <button type="button" class="speech-btn speech-btn-quiet" id="batches-pause" data-speech-pause-btn disabled>Pause</button>
           <button type="button" class="speech-btn speech-btn-quiet" id="batches-skip" disabled>Skip →</button>
           <button type="button" class="speech-btn speech-btn-quiet" id="batches-stop" disabled>Stop</button>
         </div>
@@ -1212,6 +1272,7 @@ async function renderBatches(category) {
 
   const panel = els.batches.querySelector(".speech-panel");
   const listenBtn = els.batches.querySelector("#batches-listen");
+  const pauseBtn = els.batches.querySelector("#batches-pause");
   const skipBtn = els.batches.querySelector("#batches-skip");
   const stopBtn = els.batches.querySelector("#batches-stop");
   const scopeSelect = els.batches.querySelector("#batches-scope");
@@ -1293,6 +1354,13 @@ async function renderBatches(category) {
     if (listenBtn) {
       listenBtn.disabled = active;
       listenBtn.classList.toggle("is-playing", active);
+    }
+    if (pauseBtn) {
+      pauseBtn.disabled = !active;
+      if (!active) {
+        pauseBtn.textContent = "Pause";
+        pauseBtn.classList.remove("is-paused");
+      }
     }
     if (skipBtn) skipBtn.disabled = !active;
     if (stopBtn) {
@@ -1423,6 +1491,10 @@ async function renderBatches(category) {
     }
   });
 
+  pauseBtn?.addEventListener("click", () => {
+    toggleSpeechPause();
+  });
+
   skipBtn?.addEventListener("click", () => {
     skipPlaylistUnit();
   });
@@ -1516,6 +1588,7 @@ async function renderPresidents(batch) {
         </div>
         <div class="speech-actions" role="group" aria-label="Playback">
           <button type="button" class="speech-btn speech-btn-primary" id="pres-sec-listen">Listen</button>
+          <button type="button" class="speech-btn speech-btn-quiet" id="pres-sec-pause" data-speech-pause-btn disabled>Pause</button>
           <button type="button" class="speech-btn speech-btn-quiet" id="pres-sec-skip" disabled>Skip →</button>
           <button type="button" class="speech-btn speech-btn-quiet" id="pres-sec-stop" disabled>Stop</button>
         </div>
@@ -1581,6 +1654,7 @@ async function renderPresidents(batch) {
 
   const panel = els.presidents.querySelector(".speech-panel");
   const listenBtn = els.presidents.querySelector("#pres-sec-listen");
+  const pauseBtn = els.presidents.querySelector("#pres-sec-pause");
   const skipBtn = els.presidents.querySelector("#pres-sec-skip");
   const stopBtn = els.presidents.querySelector("#pres-sec-stop");
   const modeSelect = els.presidents.querySelector("#pres-sec-mode");
@@ -1612,6 +1686,13 @@ async function renderPresidents(batch) {
     if (listenBtn) {
       listenBtn.disabled = active;
       listenBtn.classList.toggle("is-playing", active);
+    }
+    if (pauseBtn) {
+      pauseBtn.disabled = !active;
+      if (!active) {
+        pauseBtn.textContent = "Pause";
+        pauseBtn.classList.remove("is-paused");
+      }
     }
     if (skipBtn) skipBtn.disabled = !active;
     if (stopBtn) {
@@ -1689,6 +1770,7 @@ async function renderPresidents(batch) {
     }
   });
 
+  pauseBtn?.addEventListener("click", () => toggleSpeechPause());
   skipBtn?.addEventListener("click", () => skipPlaylistUnit());
   stopBtn?.addEventListener("click", () => {
     stopAllSpeech();
@@ -1734,6 +1816,7 @@ function speechControlIds(prefix) {
   const p = prefix || "speech";
   return {
     listen: `${p}-listen`,
+    pause: `${p}-pause`,
     stop: `${p}-stop`,
     voice: `${p}-voice`,
     rate: `${p}-rate`,
@@ -1776,6 +1859,7 @@ function speechPanelHtml(foldId, lede, chrome, idPrefix = "speech") {
             </div>
             <div class="speech-actions" role="group" aria-label="Playback">
               <button type="button" class="speech-btn speech-btn-primary" id="${ids.listen}">Listen</button>
+              <button type="button" class="speech-btn speech-btn-quiet" id="${ids.pause}" data-speech-pause-btn disabled>Pause</button>
               <button type="button" class="speech-btn speech-btn-quiet" id="${ids.stop}">Stop</button>
             </div>
           </div>
@@ -1819,6 +1903,7 @@ function bindSpeechPanel(root, chrome, { getLines, getCaptions, highlight, idPre
     chrome;
   const ids = speechControlIds(idPrefix);
   const statusEl = root.querySelector(`#${ids.status}`);
+  const pauseBtn = root.querySelector(`#${ids.pause}`);
   const stopBtn = root.querySelector(`#${ids.stop}`);
   const voiceSelect = root.querySelector(`#${ids.voice}`);
   const rateSelect = root.querySelector(`#${ids.rate}`);
@@ -1849,6 +1934,13 @@ function bindSpeechPanel(root, chrome, { getLines, getCaptions, highlight, idPre
     if (listenBtn) {
       listenBtn.disabled = active;
       listenBtn.classList.toggle("is-playing", active);
+    }
+    if (pauseBtn) {
+      pauseBtn.disabled = !active;
+      if (!active) {
+        pauseBtn.textContent = "Pause";
+        pauseBtn.classList.remove("is-paused");
+      }
     }
     speechPanel?.classList.toggle("is-live", active);
     if (statusEl) statusEl.textContent = message || currentTip();
@@ -1909,6 +2001,9 @@ function bindSpeechPanel(root, chrome, { getLines, getCaptions, highlight, idPre
     unlockAudioForTap();
     playAll();
   });
+  pauseBtn?.addEventListener("click", () => {
+    toggleSpeechPause();
+  });
   stopBtn?.addEventListener("click", () => {
     stopAllSpeech();
     setSpeakingUI(false, "");
@@ -1951,15 +2046,20 @@ async function renderMovieRound(batch) {
           const ansId = `movie-ans-${batch.batch}-${i}`;
           const flagId = factFlagId(state.category.id, `${batch.batch}-${i}`, 0);
           const flagged = canFlag && isFlagged(flagId);
+          const bmId = movieBookmarkId(category.id, q.id || `${batch.batch}-${i}`);
+          const saved = isBookmarked(bmId);
           return `
-        <article class="movie-q" data-index="${i}">
-          <button type="button" class="movie-q-toggle" data-index="${i}" aria-expanded="false" aria-controls="${ansId}">
-            <span class="num">#${i + 1}</span>
-            <span class="prompt">${escapeHtml(q.question)}</span>
-            <svg class="movie-q-chevron" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-              <path fill="currentColor" d="M9.4 6.6a1 1 0 0 1 1.4 0l5.2 5.2a1 1 0 0 1 0 1.4l-5.2 5.2a1 1 0 1 1-1.4-1.4L13.9 12 9.4 7.6a1 1 0 0 1 0-1.4Z"/>
-            </svg>
-          </button>
+        <article class="movie-q${saved ? " is-bookmarked" : ""}" data-index="${i}">
+          <div class="movie-q-row">
+            <button type="button" class="movie-q-toggle" data-index="${i}" aria-expanded="false" aria-controls="${ansId}">
+              <span class="num">#${i + 1}</span>
+              <span class="prompt">${escapeHtml(q.question)}</span>
+              <svg class="movie-q-chevron" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path fill="currentColor" d="M9.4 6.6a1 1 0 0 1 1.4 0l5.2 5.2a1 1 0 0 1 0 1.4l-5.2 5.2a1 1 0 1 1-1.4-1.4L13.9 12 9.4 7.6a1 1 0 0 1 0-1.4Z"/>
+              </svg>
+            </button>
+            <button type="button" class="bookmark-icon-btn${saved ? " is-on" : ""}" data-index="${i}" aria-pressed="${saved}" aria-label="${saved ? "Remove bookmark" : "Bookmark question"}" title="${saved ? "Bookmarked" : "Bookmark question"}">${saved ? "★" : "☆"}</button>
+          </div>
           <div class="movie-q-answer" id="${ansId}" hidden>
             <div class="movie-q-answer-inner">
               <p class="movie-q-answer-text">${escapeHtml(q.answer)}</p>
@@ -2035,6 +2135,35 @@ async function renderMovieRound(batch) {
       const card = btn.closest(".movie-q");
       if (!card) return;
       setMovieOpen(card, !card.classList.contains("is-open"));
+    });
+  });
+
+  els.presidents.querySelectorAll(".bookmark-icon-btn").forEach((btn) => {
+    btn.addEventListener("click", (event) => {
+      event.stopPropagation();
+      const index = Number(btn.dataset.index);
+      const q = batch.questions[index];
+      if (!q) return;
+      const bmId = movieBookmarkId(category.id, q.id || `${batch.batch}-${index}`);
+      const now = toggleBookmark({
+        id: bmId,
+        categoryId: category.id,
+        kind: "movie",
+        questionId: q.id || `${batch.batch}-${index}`,
+        batch: batch.batch,
+        questionIndex: index,
+        film,
+        question: q.question,
+        answer: q.answer,
+        note: q.note || "",
+        choices: Array.isArray(q.choices) ? q.choices : [],
+      });
+      btn.classList.toggle("is-on", now);
+      btn.setAttribute("aria-pressed", String(now));
+      btn.setAttribute("aria-label", now ? "Remove bookmark" : "Bookmark question");
+      btn.title = now ? "Bookmarked" : "Bookmark question";
+      btn.textContent = now ? "★" : "☆";
+      btn.closest(".movie-q")?.classList.toggle("is-bookmarked", now);
     });
   });
 
@@ -2226,18 +2355,23 @@ async function renderPresidentDetail() {
             const canFlag = isLocalHost();
             const id = factFlagId(state.category.id, president.number, i);
             const flagged = canFlag && isFlagged(id);
+            const bmId = factBookmarkId(state.category.id, president.number, i);
+            const saved = isBookmarked(bmId);
             return `
-              <li data-n="${i + 1}" class="${flagged ? "is-flagged" : ""}" data-fact-index="${i}">
+              <li data-n="${i + 1}" class="${flagged ? "is-flagged" : ""}${saved ? " is-bookmarked" : ""}" data-fact-index="${i}">
                 <div class="fact-text">${escapeHtml(fact)}</div>
-                ${
-                  canFlag
-                    ? `<div class="fact-actions">
-                  <button type="button" class="flag-btn ${flagged ? "is-on" : ""}" data-index="${i}" aria-pressed="${flagged}">
-                    ${flagged ? "Flagged" : "Flag for replacement"}
+                <div class="fact-actions">
+                  <button type="button" class="bookmark-pill-btn ${saved ? "is-on" : ""}" data-bm-index="${i}" aria-pressed="${saved}">
+                    ${saved ? "★ Bookmarked" : "☆ Bookmark"}
                   </button>
-                </div>`
-                    : ""
-                }
+                  ${
+                    canFlag
+                      ? `<button type="button" class="flag-btn ${flagged ? "is-on" : ""}" data-index="${i}" aria-pressed="${flagged}">
+                    ${flagged ? "Flagged" : "Flag for replacement"}
+                  </button>`
+                      : ""
+                  }
+                </div>
               </li>`;
           })
           .join("")}
@@ -2264,6 +2398,28 @@ async function renderPresidentDetail() {
         if (on) li.scrollIntoView({ block: "nearest", behavior: "smooth" });
       });
     },
+  });
+
+  els.detail.querySelectorAll(".bookmark-pill-btn").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const factIndex = Number(btn.dataset.bmIndex);
+      const bmId = factBookmarkId(state.category.id, president.number, factIndex);
+      const now = toggleBookmark({
+        id: bmId,
+        categoryId: state.category.id,
+        kind: "fact",
+        batch: batchNum,
+        presidentNumber: president.number,
+        presidentName: president.name,
+        served: president.served,
+        factIndex,
+        fact: president.trivia[factIndex],
+      });
+      btn.classList.toggle("is-on", now);
+      btn.setAttribute("aria-pressed", String(now));
+      btn.textContent = now ? "★ Bookmarked" : "☆ Bookmark";
+      btn.closest("li")?.classList.toggle("is-bookmarked", now);
+    });
   });
 
   els.detail.querySelectorAll(".flag-btn").forEach((btn) => {
@@ -2372,6 +2528,292 @@ function renderFlags() {
       }
     });
   }
+}
+
+async function startBookmarkedQuiz(category, items) {
+  const isMovies = category.type === "movies";
+  let questions = [];
+  if (isMovies) {
+    questions = buildMovieQuestions(
+      items.map((bm) => ({
+        id: bm.questionId || bm.id,
+        question: bm.question,
+        answer: bm.answer,
+        note: bm.note || "",
+        choices: bm.choices || [],
+        _batch: bm.batch,
+        _questionIndex: bm.questionIndex ?? 0,
+        _film: bm.film || "",
+      }))
+    );
+  } else if (category.id === "presidents") {
+    const batchNums = Array.from({ length: category.batchCount }, (_, i) => i + 1);
+    const batches = await Promise.all(batchNums.map((n) => loadBatch(category, n)));
+    const allPresidents = batches.flatMap((b) => b.presidents || []);
+    questions = buildBookmarkedPresidentQuestions(items, allPresidents);
+  }
+  if (!questions.length) {
+    alert("Not enough quiz choices saved for these bookmarked items.");
+    return;
+  }
+  state.quiz = {
+    mode: isMovies ? "movies" : "presidents",
+    fromBookmarks: true,
+    scopeLabel: `Bookmarked (${questions.length})`,
+    batchNumbers: [],
+    rotation: createRotation(questions),
+    total: questions.length,
+  };
+  state.lastResult = null;
+  renderQuizQuestion();
+  show("quiz");
+}
+
+async function renderBookmarks(category) {
+  const isMovies = category.type === "movies";
+  const allItems = listBookmarks(category.id);
+  const chrome = await getSpeechChrome();
+  if (state.category !== category) return;
+
+  const films = isMovies
+    ? [...new Set(allItems.map((b) => b.film).filter(Boolean))]
+    : [];
+
+  if (!allItems.length) {
+    els.bookmarks.innerHTML = `
+      ${crumbsHtml(
+        [
+          { label: category.name, href: href([category.id]) },
+          { label: "Bookmarked", href: href([category.id, "bookmarks"]) },
+        ],
+        escapeHtml
+      )}
+      <h2 class="section-title">★ Bookmarked</h2>
+      <p class="lede">No bookmarked ${isMovies ? "questions" : "facts"} yet.</p>
+      <p class="empty-flags">Tap the ☆ star on any ${
+        isMovies ? "question in Study or Quiz mode" : "fact in Study or Quiz mode"
+      } to save it here for focused review, audio playback, and quizzing.</p>
+      <div class="setup-actions">
+        <a class="primary-btn" href="${href([category.id, "study"])}">Browse Study</a>
+        <a class="secondary-btn" href="${href([category.id, "quiz"])}">Start Quiz</a>
+      </div>
+    `;
+    return;
+  }
+
+  const filterHtml =
+    films.length > 1
+      ? `
+    <div class="film-filter-row">
+      <label class="film-filter-field" for="bm-film-filter">
+        <span>Movie</span>
+        <select id="bm-film-filter">
+          <option value="all">All movies (${allItems.length})</option>
+          ${films
+            .map((f) => {
+              const c = allItems.filter((b) => b.film === f).length;
+              return `<option value="${escapeHtml(f)}">${escapeHtml(f)} (${c})</option>`;
+            })
+            .join("")}
+        </select>
+      </label>
+    </div>`
+      : "";
+
+  const cardsHtml = allItems
+    .map((bm, i) => {
+      if (bm.kind === "movie") {
+        const ansId = `bm-ans-${i}`;
+        const meta = [bm.film, bm.batch ? `Round ${bm.batch}` : ""].filter(Boolean).join(" · ");
+        return `
+        <article class="movie-q is-bookmarked" data-index="${i}" data-bm-id="${escapeHtml(bm.id)}" data-film="${escapeHtml(bm.film || "")}">
+          <div class="movie-q-row">
+            <button type="button" class="movie-q-toggle" data-index="${i}" aria-expanded="false" aria-controls="${ansId}">
+              <span class="num">#${i + 1}</span>
+              <span class="prompt">
+                ${meta ? `<span class="bm-card-meta">${escapeHtml(meta)}</span>` : ""}
+                <span>${escapeHtml(bm.question)}</span>
+              </span>
+              <svg class="movie-q-chevron" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path fill="currentColor" d="M9.4 6.6a1 1 0 0 1 1.4 0l5.2 5.2a1 1 0 0 1 0 1.4l-5.2 5.2a1 1 0 1 1-1.4-1.4L13.9 12 9.4 7.6a1 1 0 0 1 0-1.4Z"/>
+              </svg>
+            </button>
+            <button type="button" class="bookmark-icon-btn is-on" data-remove-bm="${escapeHtml(bm.id)}" aria-pressed="true" aria-label="Remove bookmark" title="Remove bookmark">★</button>
+          </div>
+          <div class="movie-q-answer" id="${ansId}" hidden>
+            <div class="movie-q-answer-inner">
+              <p class="movie-q-answer-text">${escapeHtml(bm.answer)}</p>
+              ${bm.note ? `<p class="movie-q-note">${escapeHtml(bm.note)}</p>` : ""}
+            </div>
+          </div>
+        </article>`;
+      }
+      return `
+        <article class="bm-fact-card" data-index="${i}" data-bm-id="${escapeHtml(bm.id)}" data-film="">
+          <div class="bm-fact-head">
+            <span class="bm-card-meta">#${bm.presidentNumber} ${escapeHtml(bm.presidentName)}${bm.served ? ` (${escapeHtml(bm.served)})` : ""}</span>
+            <button type="button" class="bookmark-icon-btn is-on" data-remove-bm="${escapeHtml(bm.id)}" aria-pressed="true" aria-label="Remove bookmark" title="Remove bookmark">★</button>
+          </div>
+          <p class="bm-fact-text">${escapeHtml(bm.fact)}</p>
+        </article>`;
+    })
+    .join("");
+
+  els.bookmarks.innerHTML = `
+    ${crumbsHtml(
+      [
+        { label: category.name, href: href([category.id]) },
+        { label: "Bookmarked", href: href([category.id, "bookmarks"]) },
+      ],
+      escapeHtml
+    )}
+    <h2 class="section-title">★ Bookmarked (${allItems.length})</h2>
+    <p class="lede">Review, listen to, or quiz just the ${
+      isMovies ? "questions" : "facts"
+    } you’ve bookmarked in ${escapeHtml(category.name)}.</p>
+    <div class="setup-actions bm-top-actions">
+      <button type="button" class="primary-btn quiz-cta" id="bm-start-quiz">Quiz bookmarked (${allItems.length})</button>
+      <button type="button" class="text-btn" id="bm-clear-all">Clear all</button>
+    </div>
+    ${speechPanelHtml(
+      `speech-fold-bookmarks-${escapeHtml(category.id)}`,
+      `Listen to your bookmarked ${isMovies ? "questions and answers" : "facts"} in order.`,
+      chrome,
+      "bookmarks"
+    )}
+    ${filterHtml}
+    ${
+      isMovies
+        ? `<div class="round-toolbar">
+            <button type="button" class="secondary-btn round-reveal-btn" id="bm-toggle-all">Reveal all answers</button>
+            <span class="round-reveal-count" id="bm-reveal-count">0 / ${allItems.length} shown</span>
+          </div>`
+        : ""
+    }
+    <div class="president-list movie-q-list" id="bm-list">${cardsHtml}</div>
+  `;
+
+  const filmSelect = els.bookmarks.querySelector("#bm-film-filter");
+  const quizBtn = els.bookmarks.querySelector("#bm-start-quiz");
+  const toggleAllBtn = els.bookmarks.querySelector("#bm-toggle-all");
+  const revealCountEl = els.bookmarks.querySelector("#bm-reveal-count");
+
+  const visibleEntries = () => {
+    const f = filmSelect?.value || "all";
+    return f === "all" ? allItems : allItems.filter((b) => b.film === f);
+  };
+
+  const syncRevealState = () => {
+    const cards = [...els.bookmarks.querySelectorAll(".movie-q")].filter((c) => !c.hidden);
+    const openCount = cards.filter((c) => c.classList.contains("is-open")).length;
+    const allOpen = cards.length > 0 && openCount === cards.length;
+    if (toggleAllBtn) {
+      toggleAllBtn.textContent = allOpen ? "Hide all answers" : "Reveal all answers";
+    }
+    if (revealCountEl) {
+      revealCountEl.textContent = `${openCount} / ${cards.length} shown`;
+    }
+  };
+
+  const setMovieOpen = (card, open) => {
+    const btn = card.querySelector(".movie-q-toggle");
+    const panel = card.querySelector(".movie-q-answer");
+    card.classList.toggle("is-open", open);
+    btn?.setAttribute("aria-expanded", String(open));
+    if (panel) panel.hidden = !open;
+    syncRevealState();
+  };
+
+  filmSelect?.addEventListener("change", () => {
+    const f = filmSelect.value || "all";
+    els.bookmarks.querySelectorAll("[data-bm-id]").forEach((card) => {
+      card.hidden = f !== "all" && card.dataset.film !== f;
+    });
+    const vis = visibleEntries();
+    if (quizBtn) quizBtn.textContent = `Quiz bookmarked (${vis.length})`;
+    syncRevealState();
+  });
+
+  toggleAllBtn?.addEventListener("click", () => {
+    const cards = [...els.bookmarks.querySelectorAll(".movie-q")].filter((c) => !c.hidden);
+    const allOpen = cards.length > 0 && cards.every((c) => c.classList.contains("is-open"));
+    cards.forEach((card) => setMovieOpen(card, !allOpen));
+  });
+
+  els.bookmarks.querySelectorAll(".movie-q-toggle").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const card = btn.closest(".movie-q");
+      if (!card) return;
+      setMovieOpen(card, !card.classList.contains("is-open"));
+    });
+  });
+
+  els.bookmarks.querySelectorAll("[data-remove-bm]").forEach((btn) => {
+    btn.addEventListener("click", (event) => {
+      event.stopPropagation();
+      stopAllSpeech();
+      removeBookmark(btn.dataset.removeBm);
+      void renderBookmarks(category);
+    });
+  });
+
+  els.bookmarks.querySelector("#bm-clear-all")?.addEventListener("click", () => {
+    if (confirm(`Remove all ${allItems.length} bookmarks for ${category.name}?`)) {
+      stopAllSpeech();
+      clearBookmarks(category.id);
+      void renderBookmarks(category);
+    }
+  });
+
+  quizBtn?.addEventListener("click", () => {
+    stopAllSpeech();
+    void startBookmarkedQuiz(category, visibleEntries());
+  });
+
+  bindSpeechPanel(els.bookmarks, chrome, {
+    idPrefix: "bookmarks",
+    getLines: () =>
+      visibleEntries().map((bm, idx) =>
+        bm.kind === "movie"
+          ? toMovieQuestionSpeech(
+              { question: bm.question, answer: bm.answer, note: bm.note },
+              (bm.questionIndex ?? idx) + 1
+            )
+          : toConversationalSpeech(
+              { number: bm.presidentNumber, name: bm.presidentName, served: bm.served },
+              bm.fact,
+              (bm.factIndex ?? idx) + 1
+            )
+      ),
+    getCaptions: () => {
+      const vis = visibleEntries();
+      return vis.map((bm, idx) =>
+        bm.kind === "movie"
+          ? {
+              kicker: `${bm.film ? `${bm.film} · ` : ""}${bm.batch ? `Round ${bm.batch} · ` : ""}Bookmarked ${idx + 1} of ${vis.length}`,
+              text: bm.question,
+              answer: bm.answer,
+              note: bm.note || "",
+            }
+          : {
+              kicker: `#${bm.presidentNumber} ${bm.presidentName} · Bookmarked ${idx + 1} of ${vis.length}`,
+              text: bm.fact,
+            }
+      );
+    },
+    highlight: (lineIndex) => {
+      const vis = visibleEntries();
+      const targetId = lineIndex >= 0 ? vis[lineIndex]?.id : null;
+      els.bookmarks.querySelectorAll("[data-bm-id]").forEach((card) => {
+        const on = Boolean(targetId) && card.dataset.bmId === targetId;
+        card.classList.toggle("is-speaking", on);
+        if (on) {
+          if (card.classList.contains("movie-q")) setMovieOpen(card, true);
+          card.scrollIntoView({ block: "nearest", behavior: "smooth" });
+        }
+      });
+    },
+  });
 }
 
 function renderQuizSetup(category) {
@@ -2543,9 +2985,10 @@ async function startQuiz(batchNumbers) {
     if (state.category.type === "movies") {
       const items = batches.flatMap((batch) => {
         const film = batch.film || batchFilm(state.category, batch.batch);
-        return (batch.questions || []).map((q) => ({
+        return (batch.questions || []).map((q, idx) => ({
           ...q,
           _batch: batch.batch,
+          _questionIndex: idx,
           _film: film,
         }));
       });
@@ -2691,6 +3134,15 @@ function renderQuizQuestion() {
   const answered = rotation.answered;
   const qFlagId = quizFlagId(state.category.id, question.id);
   const flagged = isFlagged(qFlagId);
+  const canBookmarkQuiz =
+    state.quiz.mode === "movies" ||
+    (state.quiz.mode === "presidents" && question.fact != null && question.presidentNumber != null);
+  const qBookmarkId = canBookmarkQuiz
+    ? state.quiz.mode === "movies"
+      ? movieBookmarkId(state.category.id, question.id)
+      : factBookmarkId(state.category.id, question.presidentNumber, question.factIndex)
+    : "";
+  const bookmarked = canBookmarkQuiz && isBookmarked(qBookmarkId);
   const promptHtml = question.kind
     ? elementQuizPromptHtml(question)
     : `<p class="quiz-prompt">${escapeHtml(question.prompt).replace(/\n/g, "<br />")}</p>`;
@@ -2723,11 +3175,22 @@ function renderQuizQuestion() {
       </div>
       <p class="quiz-kbd-hint" id="quiz-kbd-hint">Keys: A–D or 1–4 to answer</p>
       ${
-        isLocalHost()
+        canBookmarkQuiz || isLocalHost()
           ? `<div class="quiz-flag-row">
-        <button type="button" class="flag-btn ${flagged ? "is-on" : ""}" id="flag-quiz-q" aria-pressed="${flagged}">
+        ${
+          canBookmarkQuiz
+            ? `<button type="button" class="bookmark-pill-btn ${bookmarked ? "is-on" : ""}" id="bookmark-quiz-q" aria-pressed="${bookmarked}">
+          ${bookmarked ? "★ Bookmarked" : "☆ Bookmark"}
+        </button>`
+            : ""
+        }
+        ${
+          isLocalHost()
+            ? `<button type="button" class="flag-btn ${flagged ? "is-on" : ""}" id="flag-quiz-q" aria-pressed="${flagged}">
           ${flagged ? "Flagged for replacement" : "Flag question for replacement"}
-        </button>
+        </button>`
+            : ""
+        }
       </div>`
           : ""
       }
@@ -2735,6 +3198,42 @@ function renderQuizQuestion() {
       </div>
     </div>
   `;
+
+  document.getElementById("bookmark-quiz-q")?.addEventListener("click", () => {
+    const entry =
+      state.quiz.mode === "movies"
+        ? {
+            id: qBookmarkId,
+            categoryId: state.category.id,
+            kind: "movie",
+            questionId: question.id,
+            batch: question.batch,
+            questionIndex: question.questionIndex ?? 0,
+            film: question.film || "",
+            question: question.prompt,
+            answer: question.correct,
+            note: question.note || "",
+            choices: question.rawChoices || question.choices || [],
+          }
+        : {
+            id: qBookmarkId,
+            categoryId: state.category.id,
+            kind: "fact",
+            batch: question.batch,
+            presidentNumber: question.presidentNumber,
+            presidentName: question.presidentName,
+            served: question.served || "",
+            factIndex: question.factIndex,
+            fact: question.fact,
+          };
+    const now = toggleBookmark(entry);
+    const btn = document.getElementById("bookmark-quiz-q");
+    if (btn) {
+      btn.classList.toggle("is-on", now);
+      btn.setAttribute("aria-pressed", String(now));
+      btn.textContent = now ? "★ Bookmarked" : "☆ Bookmark";
+    }
+  });
 
   document.getElementById("flag-quiz-q")?.addEventListener("click", () => {
     const nowFlagged = toggleFlag({
@@ -2815,11 +3314,14 @@ function renderQuizDone() {
   const quiz = state.quiz;
   const { rotation, total } = quiz;
   const isElements = quiz.mode === "elements";
+  const fromBookmarks = Boolean(quiz.fromBookmarks);
   const scopeText = isElements
     ? `${quiz.difficulty === "easy" ? "Easy · " : "Hard · "}${
         quiz.scopeLabel || "Elements"
       }`
-    : (quiz.batchNumbers || []).map((n) => `Section ${n}`).join(", ");
+    : fromBookmarks
+      ? quiz.scopeLabel || "Bookmarked"
+      : (quiz.batchNumbers || []).map((n) => `Section ${n}`).join(", ");
   els.quizDone.innerHTML = `
     <div class="quiz-done">
       <h2 class="section-title">Rotation cleared</h2>
@@ -2829,12 +3331,12 @@ function renderQuizDone() {
         <li><strong>${rotation.correctCount}</strong> correct answers</li>
         <li><strong>${rotation.wrongCount}</strong> wrong answers</li>
         <li><strong>${rotation.kept}</strong> times kept for another pass</li>
-        <li>${isElements ? "Scope" : "Sections"}: ${escapeHtml(scopeText)}</li>
+        <li>${isElements || fromBookmarks ? "Scope" : "Sections"}: ${escapeHtml(scopeText)}</li>
       </ul>
       <div class="setup-actions">
         <button type="button" class="primary-btn quiz-cta" id="quiz-again">Quiz again</button>
         <button type="button" class="secondary-btn" id="quiz-to-hub">${
-          isElements ? "Back to table" : "Back to section"
+          isElements ? "Back to table" : fromBookmarks ? "Back to bookmarks" : "Back to section"
         }</button>
       </div>
     </div>
@@ -2852,6 +3354,10 @@ function renderQuizDone() {
       });
       return;
     }
+    if (fromBookmarks) {
+      void startBookmarkedQuiz(state.category, listBookmarks(state.category.id));
+      return;
+    }
     renderQuizSetup(state.category);
     show("quizSetup");
   });
@@ -2859,6 +3365,7 @@ function renderQuizDone() {
   document.getElementById("quiz-to-hub").addEventListener("click", () => {
     state.quiz = null;
     if (isElements) goToHash(["periodic-table"]);
+    else if (fromBookmarks) goToHash([state.category.id, "bookmarks"]);
     else goToHash([state.category.id]);
   });
 }
@@ -3055,6 +3562,13 @@ async function applyRoute() {
     setPageTitle([category.name, "Quiz"]);
     return;
   }
+  if (rest[0] === "bookmarks") {
+    show("bookmarks");
+    await renderBookmarks(category);
+    if (seq !== routeSeq) return;
+    setPageTitle([category.name, "Bookmarked"]);
+    return;
+  }
   if (rest[0] === "flags") {
     renderFlags();
     show("flags");
@@ -3082,11 +3596,17 @@ function goBack() {
   if (state.view === "quiz") {
     if (!confirmLeaveQuiz()) return;
     const wasElements = state.quiz?.mode === "elements";
+    const wasBookmarks = Boolean(state.quiz?.fromBookmarks);
     state.quiz = null;
     state.lastResult = null;
     if (wasElements) {
       void renderPeriodicTable({ els, onStartQuiz: startElementQuiz });
       show("periodicTable");
+      return;
+    }
+    if (wasBookmarks) {
+      void renderBookmarks(state.category);
+      show("bookmarks");
       return;
     }
     renderQuizSetup(state.category);

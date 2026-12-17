@@ -69,6 +69,26 @@ export function unlockNaturalAudio() {
   setTimeout(() => URL.revokeObjectURL(url), 4000);
 }
 
+export function pauseNaturalAudio() {
+  try {
+    if (audioEl && !audioEl.paused) audioEl.pause();
+  } catch {
+    /* ignore */
+  }
+}
+
+export function resumeNaturalAudio() {
+  if (!playResolve || !audioEl) return;
+  try {
+    const played = audioEl.play();
+    if (played && typeof played.catch === "function") {
+      played.catch(() => {});
+    }
+  } catch {
+    /* ignore */
+  }
+}
+
 export function stopNaturalAudio() {
   playToken += 1;
   try {

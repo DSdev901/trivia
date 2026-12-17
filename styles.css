@@ -1808,6 +1808,9 @@ a.ce-tab {
 }
 
 .quiz-flag-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
   margin-top: 0.85rem;
 }
 
@@ -7214,19 +7217,26 @@ body.has-now-playing .scroll-top-btn {
   }
 }
 
-@media (max-width: 520px) {
+@media (max-width: 560px) {
   .now-playing-bar {
-    gap: 0.45rem;
-    padding: 0.52rem 0.55rem 0.52rem 0.75rem;
+    flex-wrap: wrap;
+    border-radius: 18px;
+    gap: 0.45rem 0.55rem;
+    padding: 0.58rem 0.72rem;
+  }
+  .now-playing-actions {
+    flex: 1 0 100%;
+    justify-content: flex-end;
+    gap: 0.35rem;
   }
   .now-playing-btn {
-    padding: 0.32rem 0.55rem;
-    font-size: 0.75rem;
+    padding: 0.34rem 0.62rem;
+    font-size: 0.76rem;
     white-space: nowrap;
   }
   .now-playing-caption {
     padding: 0.75rem 0.9rem;
-    max-height: min(32vh, 13.5rem);
+    max-height: min(30vh, 12.5rem);
   }
   .now-playing-caption-text,
   .now-playing-caption-answer {
@@ -7242,4 +7252,175 @@ body.has-now-playing .scroll-top-btn {
   .scroll-top-btn {
     transition: none;
   }
+}
+
+/* Pause/Resume active state */
+.speech-btn-quiet.is-paused {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+  color: var(--accent-deep);
+}
+
+.now-playing-bar.is-paused .now-playing-dot {
+  background: #e4b12a;
+  animation: none;
+  box-shadow: none;
+}
+
+.now-playing-pause.is-paused {
+  background: rgba(56, 201, 150, 0.28);
+  border-color: rgba(142, 227, 197, 0.45);
+  color: #d6fff0;
+}
+
+/* Bookmark buttons, cards, and shortcut */
+.movie-q-row {
+  display: flex;
+  align-items: stretch;
+}
+
+.movie-q-row .movie-q-toggle {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.movie-q[hidden],
+.bm-fact-card[hidden] {
+  display: none !important;
+}
+
+.movie-q.is-bookmarked {
+  border-color: color-mix(in srgb, var(--gold) 55%, var(--stripe));
+}
+
+.bookmark-icon-btn {
+  flex: 0 0 auto;
+  width: 2.75rem;
+  min-height: 2.75rem;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-left: 1px solid color-mix(in srgb, var(--stripe) 65%, transparent);
+  background: transparent;
+  color: var(--ink-soft);
+  font-size: 1.15rem;
+  line-height: 1;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  transition: color 140ms ease, background 140ms ease;
+}
+
+.bookmark-icon-btn:hover {
+  background: rgba(184, 134, 11, 0.1);
+  color: var(--gold);
+}
+
+.bookmark-icon-btn.is-on {
+  color: var(--gold);
+  background: rgba(184, 134, 11, 0.08);
+}
+
+.bookmark-pill-btn {
+  justify-self: start;
+  font: inherit;
+  cursor: pointer;
+  border: 1px solid var(--stripe);
+  background: rgba(255, 255, 255, 0.8);
+  color: var(--ink-soft);
+  border-radius: 999px;
+  padding: 0.4rem 0.85rem;
+  font-size: 0.88rem;
+  font-weight: 700;
+  transition: border-color 140ms ease, background 140ms ease, color 140ms ease;
+}
+
+.bookmark-pill-btn:hover {
+  border-color: var(--gold);
+  color: var(--ink);
+}
+
+.bookmark-pill-btn.is-on {
+  border-color: var(--gold);
+  background: #fdf3d7;
+  color: #7a5400;
+}
+
+.facts li.is-bookmarked {
+  border-color: color-mix(in srgb, var(--gold) 55%, var(--stripe));
+}
+
+.bookmark-shortcut-row {
+  margin: 0.55rem 0 0;
+}
+
+.bookmark-shortcut-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.42rem 0.9rem;
+  border-radius: 999px;
+  border: 1px solid color-mix(in srgb, var(--gold) 55%, var(--stripe));
+  background: #fdf6e3;
+  color: #6d4b00;
+  font-size: 0.88rem;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background 140ms ease, border-color 140ms ease, transform 140ms ease;
+}
+
+.bookmark-shortcut-link:hover {
+  background: #faecc4;
+  border-color: var(--gold);
+  transform: translateY(-1px);
+}
+
+.bm-top-actions {
+  margin-bottom: 0.25rem;
+}
+
+.bm-card-meta {
+  display: block;
+  margin-bottom: 0.2rem;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.bm-fact-card {
+  padding: 0.95rem 1.05rem;
+  border: 1px solid color-mix(in srgb, var(--gold) 45%, var(--stripe));
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.72);
+  box-shadow: var(--shadow);
+  transition: border-color 160ms ease, background 160ms ease, box-shadow 160ms ease;
+}
+
+.bm-fact-card.is-speaking {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+  box-shadow: 0 0 0 2px rgba(11, 95, 75, 0.15);
+}
+
+.bm-fact-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-bottom: 0.35rem;
+}
+
+.bm-fact-head .bookmark-icon-btn {
+  width: 2.1rem;
+  min-height: 2.1rem;
+  border-left: 0;
+  border-radius: 8px;
+}
+
+.bm-fact-text {
+  margin: 0;
+  line-height: 1.5;
+  color: var(--ink);
 }

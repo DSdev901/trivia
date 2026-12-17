@@ -99,6 +99,11 @@ export function buildPresidentQuestions(presidents) {
         choices: makeChoices(p.name, distractors),
         correct: p.name,
         batch: p._batch,
+        presidentNumber: p.number,
+        presidentName: p.name,
+        served: p.served,
+        factIndex: index,
+        fact,
       });
     });
 
@@ -136,10 +141,36 @@ export function buildMovieQuestions(items) {
       id: item.id,
       prompt: item.question,
       choices: makeChoices(correct, distractors),
+      rawChoices: unique,
       correct,
       note: String(item.note || "").trim(),
       batch: item._batch,
+      questionIndex: item._questionIndex ?? item.questionIndex ?? 0,
       film: item._film || "",
+    });
+  }
+  return shuffle(questions);
+}
+
+/** Build multiple-choice questions from bookmarked president facts. */
+export function buildBookmarkedPresidentQuestions(bookmarks, allPresidents) {
+  const names = (allPresidents || []).map((p) => p.name);
+  const questions = [];
+  for (const bm of bookmarks || []) {
+    if (bm.kind !== "fact" || !bm.fact || !bm.presidentName) continue;
+    const distractors = pickDistractors(names, bm.presidentName, 3);
+    if (distractors.length < 3) continue;
+    questions.push({
+      id: `fact-${bm.presidentNumber}-${bm.factIndex}`,
+      prompt: `Which president does this describe?\n“${bm.fact}”`,
+      choices: makeChoices(bm.presidentName, distractors),
+      correct: bm.presidentName,
+      batch: bm.batch,
+      presidentNumber: bm.presidentNumber,
+      presidentName: bm.presidentName,
+      served: bm.served || "",
+      factIndex: bm.factIndex,
+      fact: bm.fact,
     });
   }
   return shuffle(questions);

@@ -2,6 +2,8 @@
 
 import {
   NATURAL_VOICE_URI,
+  pauseNaturalAudio,
+  resumeNaturalAudio,
   stopNaturalAudio,
   unlockNaturalAudio,
   speakNaturalText,
@@ -810,16 +812,22 @@ export function unlockSpeech() {
   // that follows, and a leftover pause() from Stop can stay muted until reload.
 }
 
-function setMediaSessionPlaying(playing) {
+function setMediaSessionPlaying(state) {
   if (!navigator.mediaSession) return;
+  const mode = state === true ? "playing" : state === "paused" ? "paused" : "none";
   try {
-    navigator.mediaSession.playbackState = playing ? "playing" : "none";
-    if (playing) {
+    navigator.mediaSession.playbackState = mode;
+    if (mode === "playing") {
       navigator.mediaSession.metadata = new MediaMetadata({
         title: "General Trivia",
         artist: "Reading aloud",
         album: "Study",
       });
+      navigator.mediaSession.setActionHandler?.("pause", () => pauseSpeech());
+      navigator.mediaSession.setActionHandler?.("play", () => resumeSpeech());
+    } else if (mode === "none") {
+      navigator.mediaSession.setActionHandler?.("pause", null);
+      navigator.mediaSession.setActionHandler?.("play", null);
     }
   } catch {
     /* ignore */
@@ -831,7 +839,7 @@ function stopPlaybackKeepalive() {
 }
 
 async function ensureKeepalivePlaying() {
-  if (!speechKeepaliveActive) return;
+  if (!speechKeepaliveActive || playbackPaused) return;
   if (naturalPlaybackActive) {
     setMediaSessionPlaying(true);
     return;
@@ -903,14 +911,89 @@ export function speechSupported() {
 }
 
 const playbackListeners = new Set();
+let playbackPaused = false;
+let pauseWaiters = [];
 let playbackState = {
   active: false,
+  paused: false,
   status: "",
   voiceLabel: "",
   canSkip: false,
   caption: null,
   hideCaption: false,
 };
+
+function wakePauseWaiters() {
+  const list = pauseWaiters;
+  pauseWaiters = [];
+  for (const fn of list) {
+    try {
+      fn();
+    } catch {
+      /* ignore */
+    }
+  }
+}
+
+function waitWhilePaused(session, unitToken = null) {
+  if (!playbackPaused) {
+    return Promise.resolve(
+      session === browserSpeakSession &&
+        (unitToken === null || unitToken === playlistSkipToken)
+    );
+  }
+  return new Promise((resolve) => {
+    const done = () =>
+      resolve(
+        session === browserSpeakSession &&
+          (unitToken === null || unitToken === playlistSkipToken)
+      );
+    pauseWaiters.push(done);
+  });
+}
+
+export function isSpeechPaused() {
+  return playbackPaused;
+}
+
+export function pauseSpeech() {
+  if (!playbackState.active || playbackPaused) return;
+  playbackPaused = true;
+  if (naturalPlaybackActive) {
+    pauseNaturalAudio();
+  } else if (speechSupported()) {
+    try {
+      window.speechSynthesis.pause();
+    } catch {
+      /* ignore */
+    }
+  }
+  setMediaSessionPlaying("paused");
+  emitPlayback({ paused: true });
+}
+
+export function resumeSpeech() {
+  if (!playbackState.active || !playbackPaused) return;
+  playbackPaused = false;
+  if (naturalPlaybackActive) {
+    resumeNaturalAudio();
+  } else if (speechSupported()) {
+    try {
+      window.speechSynthesis.resume();
+    } catch {
+      /* ignore */
+    }
+  }
+  setMediaSessionPlaying(true);
+  emitPlayback({ paused: false });
+  wakePauseWaiters();
+}
+
+export function toggleSpeechPause() {
+  if (playbackPaused) resumeSpeech();
+  else pauseSpeech();
+  return playbackPaused;
+}
 
 function emitPlayback(patch) {
   playbackState = { ...playbackState, ...patch };
@@ -951,8 +1034,11 @@ export function unlockAudioForTap() {
 export function stopSpeech() {
   browserSpeakSession += 1;
   naturalPlaybackActive = false;
+  playbackPaused = false;
+  wakePauseWaiters();
   emitPlayback({
     active: false,
+    paused: false,
     status: "",
     canSkip: false,
     caption: null,
@@ -989,16 +1075,24 @@ function waitAfterSynthCancel(session) {
 
 function wait(ms, session) {
   return new Promise((resolve) => {
-    const t = setTimeout(() => resolve(session === browserSpeakSession), ms);
-    // If stopped quickly, don't block long; interval check
+    let remaining = Math.max(0, ms);
+    let last = Date.now();
     const check = setInterval(() => {
       if (session !== browserSpeakSession) {
-        clearTimeout(t);
         clearInterval(check);
         resolve(false);
+        return;
       }
+      const now = Date.now();
+      if (!playbackPaused) {
+        remaining -= now - last;
+        if (remaining <= 0) {
+          clearInterval(check);
+          resolve(true);
+        }
+      }
+      last = now;
     }, 40);
-    setTimeout(() => clearInterval(check), ms + 10);
   });
 }
 
@@ -1442,12 +1536,13 @@ function speakUtterance(text, voice, rate, session, { allowVoice = true, triedFa
       finish(false);
       return;
     }
-    // iOS pauses speechSynthesis after ~15s; only resume when actually paused.
+    // iOS pauses speechSynthesis after ~15s; only resume when actually paused (not user-paused).
     const watchdog = setInterval(() => {
       if (session !== browserSpeakSession) {
         finish(false);
         return;
       }
+      if (playbackPaused) return;
       try {
         if (window.speechSynthesis.paused) window.speechSynthesis.resume();
       } catch {
@@ -1627,6 +1722,7 @@ export async function speakLines(lines, opts = {}) {
 
       for (let i = 0; i < lines.length; i += 1) {
         if (!stillThis()) break;
+        if (!(await waitWhilePaused(session))) break;
         const lineTag =
           loops > 1
             ? `Loop ${loop + 1}/${loops} · ${i + 1}/${lines.length}`
@@ -1635,6 +1731,7 @@ export async function speakLines(lines, opts = {}) {
               : "Reading aloud…";
         emitPlayback({
           active: true,
+          paused: false,
           voiceLabel,
           canSkip: false,
           hideCaption,
@@ -1645,6 +1742,7 @@ export async function speakLines(lines, opts = {}) {
         const chunks = chunkForSpeech(lines[i]);
         for (let c = 0; c < chunks.length; c += 1) {
           if (!stillThis()) break;
+          if (!(await waitWhilePaused(session))) break;
           if (usingKokoro) {
             const next = chunks[c + 1] ?? (lines[i + 1] != null ? chunkForSpeech(lines[i + 1])[0] : null);
             if (next) void prefetchKokoroClip(next, kokoroVoice.id);
@@ -1656,6 +1754,7 @@ export async function speakLines(lines, opts = {}) {
           }
           const keepGoing = await speakChunk(chunks[c], voice);
           if (!keepGoing || !stillThis()) break;
+          if (!(await waitWhilePaused(session))) break;
           if (c < chunks.length - 1) {
             const gap = backgrounded ? 40 : 140;
             const ok = await wait(gap, session);
@@ -1672,8 +1771,11 @@ export async function speakLines(lines, opts = {}) {
   } finally {
     if (usingAudio) naturalPlaybackActive = false;
     if (stillThis()) {
+      playbackPaused = false;
+      wakePauseWaiters();
       emitPlayback({
         active: false,
+        paused: false,
         status: "",
         canSkip: false,
         caption: null,
@@ -1691,6 +1793,12 @@ let playlistSkipToken = 0;
 /** Advance an active speakPlaylist() run to the next unit without stopping playback. */
 export function skipPlaylistUnit() {
   playlistSkipToken += 1;
+  if (playbackPaused) {
+    playbackPaused = false;
+    setMediaSessionPlaying(true);
+    emitPlayback({ paused: false });
+    wakePauseWaiters();
+  }
   if (naturalPlaybackActive) {
     stopNaturalAudio();
   } else if (speechSupported() && synthIsBusy()) {
@@ -1705,16 +1813,23 @@ export function skipPlaylistUnit() {
 
 function waitSkippable(ms, session, unitToken) {
   return new Promise((resolve) => {
-    const t = setTimeout(() => {
-      clearInterval(check);
-      resolve(session === browserSpeakSession && unitToken === playlistSkipToken);
-    }, ms);
+    let remaining = Math.max(0, ms);
+    let last = Date.now();
     const check = setInterval(() => {
       if (session !== browserSpeakSession || unitToken !== playlistSkipToken) {
-        clearTimeout(t);
         clearInterval(check);
         resolve(false);
+        return;
       }
+      const now = Date.now();
+      if (!playbackPaused) {
+        remaining -= now - last;
+        if (remaining <= 0) {
+          clearInterval(check);
+          resolve(true);
+        }
+      }
+      last = now;
     }, 40);
   });
 }
@@ -1897,6 +2012,7 @@ export async function speakPlaylist(units, opts = {}) {
 
           for (let i = 0; i < unit.lines.length; i += 1) {
             if (!stillUnit()) break;
+            if (!(await waitWhilePaused(session, unitToken))) break;
             const info = {
               playlistLoop: pLoop,
               playlistLoops,
@@ -1917,6 +2033,7 @@ export async function speakPlaylist(units, opts = {}) {
             const chunks = chunkForSpeech(unit.lines[i]);
             for (let c = 0; c < chunks.length; c += 1) {
               if (!stillUnit()) break;
+              if (!(await waitWhilePaused(session, unitToken))) break;
               if (usingKokoro) {
                 const next =
                   chunks[c + 1] ??
@@ -1934,6 +2051,7 @@ export async function speakPlaylist(units, opts = {}) {
 
               const keepGoing = await speakChunk(chunks[c]);
               if (!keepGoing || !stillUnit()) break;
+              if (!(await waitWhilePaused(session, unitToken))) break;
               if (c < chunks.length - 1) {
                 const gap = backgrounded ? 40 : 140;
                 const ok = await waitSkippable(gap, session, unitToken);
@@ -1968,8 +2086,11 @@ export async function speakPlaylist(units, opts = {}) {
   } finally {
     if (usingAudio) naturalPlaybackActive = false;
     if (stillThis()) {
+      playbackPaused = false;
+      wakePauseWaiters();
       emitPlayback({
         active: false,
+        paused: false,
         status: "",
         canSkip: false,
         caption: null,

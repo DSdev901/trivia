@@ -21,6 +21,8 @@ import {
   speakPlaylist,
   speechSupported,
   stopSpeech,
+  subscribeSpeechPlayback,
+  toggleSpeechPause,
   unlockAudioForTap,
   voiceQualityTip,
   voiceSelectOptionsHtml,
@@ -84,8 +86,14 @@ function stopTour() {
   pt.tourIds = [];
   pt.root?.querySelector(".pt-shell")?.classList.remove("is-speaking");
   const listen = pt.root?.querySelector("#pt-listen");
+  const pause = pt.root?.querySelector("#pt-pause");
   const skip = pt.root?.querySelector("#pt-skip");
   if (listen) listen.disabled = false;
+  if (pause) {
+    pause.disabled = true;
+    pause.textContent = "Pause";
+    pause.classList.remove("is-paused");
+  }
   if (skip) skip.disabled = true;
   highlight(pt.selectedZ, { scroll: false });
 }
@@ -561,8 +569,14 @@ async function speakTour() {
   pt.tourIds = list.map((e) => e.Z);
   pt.root?.querySelector(".pt-shell")?.classList.add("is-speaking");
   const listen = pt.root?.querySelector("#pt-listen");
+  const pause = pt.root?.querySelector("#pt-pause");
   const skip = pt.root?.querySelector("#pt-skip");
   if (listen) listen.disabled = true;
+  if (pause) {
+    pause.disabled = false;
+    pause.textContent = "Pause";
+    pause.classList.remove("is-paused");
+  }
   if (skip) skip.disabled = false;
 
   const repeatBy = pt.root?.querySelector("#pt-repeat-by")?.value || "family";
@@ -621,6 +635,11 @@ async function speakTour() {
     pt.tourIds = [];
     pt.root?.querySelector(".pt-shell")?.classList.remove("is-speaking");
     if (listen) listen.disabled = false;
+    if (pause) {
+      pause.disabled = true;
+      pause.textContent = "Pause";
+      pause.classList.remove("is-paused");
+    }
     if (skip) skip.disabled = true;
     highlight(pt.selectedZ, { scroll: false });
     setStatus(msg || voiceQualityTip(pt.voices));
@@ -811,6 +830,7 @@ function speechPanelHtml() {
         </div>
         <div class="speech-actions" role="group" aria-label="Playback">
           <button type="button" class="speech-btn speech-btn-primary" id="pt-listen">Listen</button>
+          <button type="button" class="speech-btn speech-btn-quiet" id="pt-pause" disabled>Pause</button>
           <button type="button" class="speech-btn speech-btn-quiet" id="pt-skip" disabled>Skip →</button>
           <button type="button" class="speech-btn speech-btn-quiet" id="pt-stop">Stop</button>
         </div>
@@ -991,6 +1011,18 @@ function bind() {
     savePlaylistLoops(Number(e.target.value));
     updatePtSummary();
   });
+  pt.root.querySelector("#pt-pause")?.addEventListener("click", () => {
+    toggleSpeechPause();
+  });
+  if (pt.unsubPlayback) pt.unsubPlayback();
+  pt.unsubPlayback = subscribeSpeechPlayback((st) => {
+    const btn = pt.root?.querySelector("#pt-pause");
+    if (!btn) return;
+    const on = pt.playing && Boolean(st.active);
+    btn.disabled = !on;
+    btn.textContent = on && st.paused ? "Resume" : "Pause";
+    btn.classList.toggle("is-paused", on && Boolean(st.paused));
+  });
   pt.root.querySelector("#pt-skip")?.addEventListener("click", () => {
     skipPlaylistUnit();
   });
@@ -1063,5 +1095,7 @@ export async function renderPeriodicTable({ els, onStartQuiz = null }) {
 
 export function cleanupPeriodicTable() {
   unbindDetailSwipe();
+  pt.unsubPlayback?.();
+  pt.unsubPlayback = null;
   stopTour();
 }
