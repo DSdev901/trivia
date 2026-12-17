@@ -25,22 +25,30 @@ import {
   getDefaultBrowserVoiceUri,
   getSavedItemDelay,
   getSavedLoops,
+  getSavedPlaylistLoops,
   getSavedRate,
+  getSavedUnitLoops,
   getSavedVoiceUri,
   isUsableVoiceUri,
   itemDelayOptionsHtml,
   listEnglishVoices,
+  loopOptionsHtml,
   prepareSpokenLine,
   saveItemDelay,
   saveLoops,
+  savePlaylistLoops,
   saveRate,
+  saveUnitLoops,
   saveVoiceUri,
+  skipPlaylistUnit,
   speakLines,
+  speakPlaylist,
   speechSupported,
   stopSpeech,
   toConversationalSpeech,
   toMovieQuestionSpeech,
   toPresidentRosterSpeech,
+  unlockAudioForTap,
   unlockSpeech,
   voiceQualityTip,
   voiceSelectOptionsHtml,
@@ -793,13 +801,86 @@ function startElementQuiz({
   show("quiz");
 }
 
-function renderBatches(category) {
-  const unit = category.type === "movies" ? "Round" : "Section";
+function batchScopeOptions(category) {
+  const isMovies = category.type === "movies";
+  const unit = isMovies ? "Round" : "Section";
+  const opts = [
+    {
+      value: "all",
+      label: isMovies
+        ? `All ${category.batchCount} rounds`
+        : `All ${category.batchCount} sections (1–47)`,
+      batches: Array.from({ length: category.batchCount }, (_, i) => i + 1),
+    },
+  ];
+  if (isMovies) {
+    const byFilm = new Map();
+    for (let i = 0; i < category.batchCount; i += 1) {
+      const n = i + 1;
+      const film = batchFilm(category, n);
+      if (!film) continue;
+      if (!byFilm.has(film)) byFilm.set(film, []);
+      byFilm.get(film).push(n);
+    }
+    for (const [film, nums] of byFilm) {
+      const span =
+        nums.length > 1
+          ? `Rounds ${nums[0]}–${nums[nums.length - 1]}`
+          : `Round ${nums[0]}`;
+      opts.push({
+        value: `film:${film}`,
+        label: `${film} (${span})`,
+        batches: nums,
+      });
+    }
+  } else {
+    for (let i = 0; i < category.batchCount; i += 1) {
+      const n = i + 1;
+      opts.push({
+        value: `batch:${n}`,
+        label: `${unit} ${n}: ${batchLabel(category, n)}`,
+        batches: [n],
+      });
+    }
+  }
+  return opts;
+}
+
+async function renderBatches(category) {
+  const isMovies = category.type === "movies";
+  const unit = isMovies ? "Round" : "Section";
+  const chrome = await getSpeechChrome();
+  if (state.category !== category) return;
+
+  const scopes = batchScopeOptions(category);
+  const unitLoops = getSavedUnitLoops();
+  const playlistLoops = getSavedPlaylistLoops();
+  const scopeSelectHtml = scopes
+    .map(
+      (s) => `<option value="${escapeHtml(s.value)}">${escapeHtml(s.label)}</option>`
+    )
+    .join("");
+  const modeFieldHtml = !isMovies
+    ? `
+            <label class="voice-field">
+              <span>Read</span>
+              <select id="batches-mode">
+                <option value="roster">Names &amp; years</option>
+                <option value="facts">All 10 trivia facts</option>
+              </select>
+            </label>`
+    : "";
+  const unitLoopLabel = isMovies ? "Each round" : "Each section";
+  const allLoopLabel = isMovies ? "All rounds" : "All sections";
+  const lede = isMovies
+    ? "Play every round (or a single movie) hands-free — repeat each round X times and the full playlist Y times."
+    : "Play names & years or every president’s 10 trivia facts across sections — repeat each section X times and all sections Y times.";
+
   const cards = Array.from({ length: category.batchCount }, (_, i) => {
     const n = i + 1;
     const film = batchFilm(category, n);
     return `
-      <a class="batch-card" href="${href([category.id, "study", String(n)])}">
+      <a class="batch-card" data-batch="${n}" href="${href([category.id, "study", String(n)])}">
         ${film ? `<span class="batch-film">${escapeHtml(film)}</span>` : ""}
         <h2>${unit} ${n}</h2>
         <p>${batchLabel(category, n)}</p>
@@ -816,8 +897,202 @@ function renderBatches(category) {
       escapeHtml
     )}
     <h2 class="section-title">Choose a ${unit.toLowerCase()}</h2>
+    <section class="speech-panel" aria-label="Listen across ${unit.toLowerCase()}s">
+      <input type="checkbox" class="speech-fold" id="speech-fold-batches-${escapeHtml(category.id)}" aria-label="Show read-aloud options" />
+      <div class="speech-panel-head">
+        <label class="speech-fold-label" for="speech-fold-batches-${escapeHtml(category.id)}">Read aloud</label>
+        <div class="speech-copy">
+          <p class="speech-kicker speech-kicker-wide">Hands-free playlist</p>
+          <p class="speech-lede speech-lede-wide">${lede}</p>
+        </div>
+        <div class="speech-actions" role="group" aria-label="Playback">
+          <button type="button" class="speech-btn speech-btn-primary" id="batches-listen">Listen</button>
+          <button type="button" class="speech-btn speech-btn-quiet" id="batches-skip" disabled>Skip →</button>
+          <button type="button" class="speech-btn speech-btn-quiet" id="batches-stop" disabled>Stop</button>
+        </div>
+      </div>
+      <div class="speech-panel-body">
+        <p class="speech-lede speech-lede-mobile">${lede}</p>
+        <div class="speech-settings">
+          <label class="voice-field">
+            <span>Scope</span>
+            <select id="batches-scope">${scopeSelectHtml}</select>
+          </label>
+          ${modeFieldHtml}
+          <label class="voice-field">
+            <span id="batches-unit-loop-label">${unitLoopLabel}</span>
+            <select id="batches-unit-loops">${loopOptionsHtml(unitLoops)}</select>
+          </label>
+          <label class="voice-field">
+            <span>${allLoopLabel}</span>
+            <select id="batches-playlist-loops">${loopOptionsHtml(playlistLoops)}</select>
+          </label>
+          <label class="voice-field">
+            <span>Voice</span>
+            <select id="batches-voice" ${chrome.canSpeak ? "" : "disabled"}>
+              ${
+                chrome.canSpeak
+                  ? voiceSelectOptionsHtml(chrome.rankedVoices, chrome.selectedUri)
+                  : `<option>No voices found</option>`
+              }
+            </select>
+          </label>
+          <label class="voice-field">
+            <span>Speed</span>
+            <select id="batches-rate">
+              <option value="0.8" ${chrome.savedRate === 0.8 ? "selected" : ""}>Slower</option>
+              <option value="0.9" ${chrome.savedRate === 0.9 ? "selected" : ""}>Natural</option>
+              <option value="1" ${chrome.savedRate === 1 ? "selected" : ""}>Faster</option>
+            </select>
+          </label>
+          <label class="voice-field">
+            <span>Between items</span>
+            <select id="batches-delay">${itemDelayOptionsHtml(chrome.savedItemDelay)}</select>
+          </label>
+        </div>
+        <p class="speech-status" id="batches-status">${escapeHtml(chrome.tip)}</p>
+      </div>
+    </section>
     <div class="batch-grid">${cards}</div>
   `;
+
+  const panel = els.batches.querySelector(".speech-panel");
+  const listenBtn = els.batches.querySelector("#batches-listen");
+  const skipBtn = els.batches.querySelector("#batches-skip");
+  const stopBtn = els.batches.querySelector("#batches-stop");
+  const scopeSelect = els.batches.querySelector("#batches-scope");
+  const modeSelect = els.batches.querySelector("#batches-mode");
+  const unitLoopLabelEl = els.batches.querySelector("#batches-unit-loop-label");
+  const unitLoopSelect = els.batches.querySelector("#batches-unit-loops");
+  const playlistLoopSelect = els.batches.querySelector("#batches-playlist-loops");
+  const voiceSelect = els.batches.querySelector("#batches-voice");
+  const rateSelect = els.batches.querySelector("#batches-rate");
+  const delaySelect = els.batches.querySelector("#batches-delay");
+  const statusEl = els.batches.querySelector("#batches-status");
+
+  const highlightBatch = (batchNum) => {
+    els.batches.querySelectorAll(".batch-card").forEach((card) => {
+      const on = Number(card.dataset.batch) === batchNum;
+      card.classList.toggle("is-speaking", on);
+      if (on) card.scrollIntoView({ block: "nearest", behavior: "smooth" });
+    });
+  };
+
+  const setUI = (active, msg = "") => {
+    if (listenBtn) {
+      listenBtn.disabled = active;
+      listenBtn.classList.toggle("is-playing", active);
+    }
+    if (skipBtn) skipBtn.disabled = !active;
+    if (stopBtn) {
+      stopBtn.disabled = !active;
+      stopBtn.classList.toggle("is-active-stop", active);
+    }
+    panel?.classList.toggle("is-live", active);
+    if (statusEl) statusEl.textContent = msg || chrome.tip;
+    if (!active) highlightBatch(-1);
+  };
+
+  modeSelect?.addEventListener("change", () => {
+    if (unitLoopLabelEl) {
+      unitLoopLabelEl.textContent =
+        modeSelect.value === "facts" ? "Each president" : "Each section";
+    }
+  });
+  unitLoopSelect?.addEventListener("change", () => {
+    saveUnitLoops(Number(unitLoopSelect.value));
+  });
+  playlistLoopSelect?.addEventListener("change", () => {
+    savePlaylistLoops(Number(playlistLoopSelect.value));
+  });
+  voiceSelect?.addEventListener("change", () => {
+    saveVoiceUri(voiceSelect.value);
+    stopAllSpeech();
+    setUI(false, `Voice set to “${voiceSelect.selectedOptions[0]?.text || "selected"}”.`);
+  });
+  rateSelect?.addEventListener("change", () => {
+    saveRate(Number(rateSelect.value));
+  });
+  delaySelect?.addEventListener("change", () => {
+    saveItemDelay(Number(delaySelect.value));
+  });
+
+  listenBtn?.addEventListener("click", async () => {
+    if (!chrome.canSpeak) {
+      setUI(false, "Browser speech isn’t available on this device.");
+      return;
+    }
+    unlockAudioForTap();
+    const chosen = scopes.find((s) => s.value === scopeSelect?.value) || scopes[0];
+    const batchNums = chosen?.batches || [];
+    if (!batchNums.length) return;
+    setUI(true, "Loading playlist…");
+    try {
+      const loaded = await Promise.all(
+        batchNums.map((n) => loadBatch(category, n))
+      );
+      if (state.category !== category || state.view !== "batches") {
+        setUI(false, "");
+        return;
+      }
+      const mode = modeSelect?.value || "roster";
+      const units = [];
+      if (isMovies) {
+        for (const b of loaded) {
+          units.push({
+            label: `Round ${b.batch}: ${b.title || b.range || batchLabel(category, b.batch)}`,
+            lines: (b.questions || []).map((q, idx) =>
+              toMovieQuestionSpeech(q, idx + 1)
+            ),
+            meta: { batch: b.batch },
+          });
+        }
+      } else if (mode === "facts") {
+        for (const b of loaded) {
+          for (const p of b.presidents || []) {
+            units.push({
+              label: `#${p.number} ${p.name}`,
+              lines: (p.trivia || []).map((fact, idx) =>
+                toConversationalSpeech(p, fact, idx + 1)
+              ),
+              meta: { batch: b.batch },
+            });
+          }
+        }
+      } else {
+        for (const b of loaded) {
+          units.push({
+            label: `Section ${b.batch} (${b.range})`,
+            lines: (b.presidents || []).map((p) => toPresidentRosterSpeech(p)),
+            meta: { batch: b.batch },
+          });
+        }
+      }
+      await speakPlaylist(units, {
+        voiceUri: voiceSelect?.value || chrome.selectedUri,
+        rate: Number(rateSelect?.value || chrome.savedRate),
+        unitLoops: Number(unitLoopSelect?.value || unitLoops) || 1,
+        playlistLoops: Number(playlistLoopSelect?.value || playlistLoops) || 1,
+        itemDelaySec: Number(delaySelect?.value ?? chrome.savedItemDelay),
+        onStartUnit: ({ unit }) => highlightBatch(unit.meta?.batch ?? -1),
+        onStatus: (msg) => {
+          if (statusEl) statusEl.textContent = msg;
+        },
+        onEnd: () => setUI(false, ""),
+      });
+    } catch (err) {
+      setUI(false, err.message);
+    }
+  });
+
+  skipBtn?.addEventListener("click", () => {
+    skipPlaylistUnit();
+  });
+
+  stopBtn?.addEventListener("click", () => {
+    stopAllSpeech();
+    setUI(false, "");
+  });
 }
 
 async function openBatch(batchNumber) {
@@ -870,6 +1145,8 @@ async function renderPresidents(batch) {
   const category = state.category;
   const chrome = await getSpeechChrome();
   if (state.batch !== batch) return;
+  const unitLoops = getSavedUnitLoops();
+  const playlistLoops = getSavedPlaylistLoops();
 
   els.presidents.innerHTML = `
     ${crumbsHtml(
@@ -884,14 +1161,66 @@ async function renderPresidents(batch) {
       escapeHtml
     )}
     <h2 class="section-title">Section ${batch.batch}: Presidents ${batch.range}</h2>
-    <p class="lede">Tap a president for facts, or listen to names and years served.</p>
+    <p class="lede">Tap a president for facts, or listen to names &amp; years or all 10 trivia facts per president.</p>
     ${mnemonicHtml(batch)}
-    ${speechPanelHtml(
-      `speech-fold-presidents-${batch.batch}`,
-      "Hear each president’s name and years served in order.",
-      chrome,
-      "presidents-roster"
-    )}
+    <section class="speech-panel" aria-label="Read aloud">
+      <input type="checkbox" class="speech-fold" id="speech-fold-presidents-${batch.batch}" aria-label="Show read-aloud options" />
+      <div class="speech-panel-head">
+        <label class="speech-fold-label" for="speech-fold-presidents-${batch.batch}">Read aloud</label>
+        <div class="speech-copy">
+          <p class="speech-kicker speech-kicker-wide">Read aloud</p>
+          <p class="speech-lede speech-lede-wide">Repeat each president X times and the whole section Y times — names &amp; years or all 10 trivia facts.</p>
+        </div>
+        <div class="speech-actions" role="group" aria-label="Playback">
+          <button type="button" class="speech-btn speech-btn-primary" id="pres-sec-listen">Listen</button>
+          <button type="button" class="speech-btn speech-btn-quiet" id="pres-sec-skip" disabled>Skip →</button>
+          <button type="button" class="speech-btn speech-btn-quiet" id="pres-sec-stop" disabled>Stop</button>
+        </div>
+      </div>
+      <div class="speech-panel-body">
+        <p class="speech-lede speech-lede-mobile">Repeat each president X times and the whole section Y times — names &amp; years or all 10 trivia facts.</p>
+        <div class="speech-settings">
+          <label class="voice-field">
+            <span>Read</span>
+            <select id="pres-sec-mode">
+              <option value="roster">Names &amp; years</option>
+              <option value="facts">All 10 trivia facts</option>
+            </select>
+          </label>
+          <label class="voice-field">
+            <span>Each president</span>
+            <select id="pres-sec-unit-loops">${loopOptionsHtml(unitLoops)}</select>
+          </label>
+          <label class="voice-field">
+            <span>Whole section</span>
+            <select id="pres-sec-all-loops">${loopOptionsHtml(playlistLoops)}</select>
+          </label>
+          <label class="voice-field">
+            <span>Voice</span>
+            <select id="pres-sec-voice" ${chrome.canSpeak ? "" : "disabled"}>
+              ${
+                chrome.canSpeak
+                  ? voiceSelectOptionsHtml(chrome.rankedVoices, chrome.selectedUri)
+                  : `<option>No voices found</option>`
+              }
+            </select>
+          </label>
+          <label class="voice-field">
+            <span>Speed</span>
+            <select id="pres-sec-rate">
+              <option value="0.8" ${chrome.savedRate === 0.8 ? "selected" : ""}>Slower</option>
+              <option value="0.9" ${chrome.savedRate === 0.9 ? "selected" : ""}>Natural</option>
+              <option value="1" ${chrome.savedRate === 1 ? "selected" : ""}>Faster</option>
+            </select>
+          </label>
+          <label class="voice-field">
+            <span>Between items</span>
+            <select id="pres-sec-delay">${itemDelayOptionsHtml(chrome.savedItemDelay)}</select>
+          </label>
+        </div>
+        <p class="speech-status" id="pres-sec-status">${escapeHtml(chrome.tip)}</p>
+      </div>
+    </section>
     <div class="president-list">
       ${batch.presidents
         .map(
@@ -907,16 +1236,91 @@ async function renderPresidents(batch) {
     ${nextStudyNavHtml(category, batch.batch)}
   `;
 
-  bindSpeechPanel(els.presidents, chrome, {
-    idPrefix: "presidents-roster",
-    getLines: () => batch.presidents.map((p) => toPresidentRosterSpeech(p)),
-    highlight: (lineIndex) => {
-      els.presidents.querySelectorAll(".president-btn").forEach((btn) => {
-        const on = Number(btn.dataset.index) === lineIndex;
-        btn.classList.toggle("is-speaking", on);
-        if (on) btn.scrollIntoView({ block: "nearest", behavior: "smooth" });
+  const panel = els.presidents.querySelector(".speech-panel");
+  const listenBtn = els.presidents.querySelector("#pres-sec-listen");
+  const skipBtn = els.presidents.querySelector("#pres-sec-skip");
+  const stopBtn = els.presidents.querySelector("#pres-sec-stop");
+  const modeSelect = els.presidents.querySelector("#pres-sec-mode");
+  const unitLoopSelect = els.presidents.querySelector("#pres-sec-unit-loops");
+  const allLoopSelect = els.presidents.querySelector("#pres-sec-all-loops");
+  const voiceSelect = els.presidents.querySelector("#pres-sec-voice");
+  const rateSelect = els.presidents.querySelector("#pres-sec-rate");
+  const delaySelect = els.presidents.querySelector("#pres-sec-delay");
+  const statusEl = els.presidents.querySelector("#pres-sec-status");
+
+  const highlightPres = (idx) => {
+    els.presidents.querySelectorAll(".president-btn").forEach((btn) => {
+      const on = Number(btn.dataset.index) === idx;
+      btn.classList.toggle("is-speaking", on);
+      if (on) btn.scrollIntoView({ block: "nearest", behavior: "smooth" });
+    });
+  };
+
+  const setUI = (active, msg = "") => {
+    if (listenBtn) {
+      listenBtn.disabled = active;
+      listenBtn.classList.toggle("is-playing", active);
+    }
+    if (skipBtn) skipBtn.disabled = !active;
+    if (stopBtn) {
+      stopBtn.disabled = !active;
+      stopBtn.classList.toggle("is-active-stop", active);
+    }
+    panel?.classList.toggle("is-live", active);
+    if (statusEl) statusEl.textContent = msg || chrome.tip;
+    if (!active) highlightPres(-1);
+  };
+
+  unitLoopSelect?.addEventListener("change", () => saveUnitLoops(Number(unitLoopSelect.value)));
+  allLoopSelect?.addEventListener("change", () => savePlaylistLoops(Number(allLoopSelect.value)));
+  voiceSelect?.addEventListener("change", () => {
+    saveVoiceUri(voiceSelect.value);
+    stopAllSpeech();
+    setUI(false, `Voice set to “${voiceSelect.selectedOptions[0]?.text || "selected"}”.`);
+  });
+  rateSelect?.addEventListener("change", () => saveRate(Number(rateSelect.value)));
+  delaySelect?.addEventListener("change", () => saveItemDelay(Number(delaySelect.value)));
+
+  listenBtn?.addEventListener("click", async () => {
+    if (!chrome.canSpeak) {
+      setUI(false, "Browser speech isn’t available on this device.");
+      return;
+    }
+    unlockAudioForTap();
+    const isFacts = modeSelect?.value === "facts";
+    const units = batch.presidents.map((p, idx) => ({
+      label: `#${p.number} ${p.name}`,
+      lines: isFacts
+        ? (p.trivia || []).map((fact, fIdx) =>
+            toConversationalSpeech(p, fact, fIdx + 1)
+          )
+        : [toPresidentRosterSpeech(p)],
+      meta: { index: idx },
+    }));
+    setUI(true, "Starting…");
+    try {
+      await speakPlaylist(units, {
+        voiceUri: voiceSelect?.value || chrome.selectedUri,
+        rate: Number(rateSelect?.value || chrome.savedRate),
+        unitLoops: Number(unitLoopSelect?.value || unitLoops) || 1,
+        playlistLoops: Number(allLoopSelect?.value || playlistLoops) || 1,
+        itemDelaySec: Number(delaySelect?.value ?? chrome.savedItemDelay),
+        unitPadMs: isFacts ? 2500 : 1200,
+        onStartUnit: ({ unit }) => highlightPres(unit.meta?.index ?? -1),
+        onStatus: (msg) => {
+          if (statusEl) statusEl.textContent = msg;
+        },
+        onEnd: () => setUI(false, ""),
       });
-    },
+    } catch (err) {
+      setUI(false, err.message);
+    }
+  });
+
+  skipBtn?.addEventListener("click", () => skipPlaylistUnit());
+  stopBtn?.addEventListener("click", () => {
+    stopAllSpeech();
+    setUI(false, "");
   });
 
   els.presidents.querySelectorAll(".president-btn").forEach((btn) => {
@@ -2113,8 +2517,9 @@ async function applyRoute() {
       return;
     }
     state.batch = null;
-    renderBatches(category);
     show("batches");
+    await renderBatches(category);
+    if (seq !== routeSeq) return;
     setPageTitle([category.name, "Study"]);
     return;
   }

@@ -8,8 +8,11 @@ import {
   playRecordedClip,
 } from "./natural-tts.js";
 import {
+  KOKORO_VOICES,
   KOKORO_VOICE_URI,
   KOKORO_VOICE_LABEL,
+  isKokoroVoiceUri,
+  kokoroVoiceByUri,
   kokoroClipBlob,
   kokoroHasAllClips,
   kokoroHasAllClipsNow,
@@ -20,12 +23,14 @@ import {
 const VOICE_KEY = "trivia-helper-voice-uri";
 const RATE_KEY = "trivia-helper-voice-rate";
 const LOOP_KEY = "trivia-helper-fact-loops";
+const UNIT_LOOP_KEY = "trivia-helper-unit-loops";
+const PLAYLIST_LOOP_KEY = "trivia-helper-playlist-loops";
 const ITEM_DELAY_KEY = "trivia-helper-item-delay-sec";
 const DANIEL_DEFAULT_FLAG = "trivia-helper-default-daniel-v1";
 // Set once we move a device off the auto-picked Daniel to a premium voice.
 const PREMIUM_DEFAULT_FLAG = "trivia-helper-default-premium-v1";
 export const ON_DEVICE_VOICE_URI = "on-device";
-export { NATURAL_VOICE_URI, KOKORO_VOICE_URI };
+export { NATURAL_VOICE_URI, KOKORO_VOICES, KOKORO_VOICE_URI, isKokoroVoiceUri };
 // Set once we make the recorded Heart voice this device's default.
 const KOKORO_DEFAULT_FLAG = "trivia-helper-default-kokoro-v1";
 
@@ -134,7 +139,7 @@ function rankedEnglishNow() {
 }
 
 export async function listEnglishVoices() {
-  void loadKokoroManifest();
+  for (const v of KOKORO_VOICES) void loadKokoroManifest(v.id);
   await loadVoices();
   return rankedEnglishNow();
 }
@@ -190,6 +195,51 @@ export function saveLoops(loops) {
   } catch {
     /* ignore */
   }
+}
+
+export function getSavedUnitLoops() {
+  try {
+    const n = Number(localStorage.getItem(UNIT_LOOP_KEY));
+    if (Number.isInteger(n) && n >= 1 && n <= 20) return n;
+  } catch {
+    /* ignore */
+  }
+  return 1;
+}
+
+export function saveUnitLoops(loops) {
+  try {
+    localStorage.setItem(UNIT_LOOP_KEY, String(loops));
+  } catch {
+    /* ignore */
+  }
+}
+
+export function getSavedPlaylistLoops() {
+  try {
+    const n = Number(localStorage.getItem(PLAYLIST_LOOP_KEY));
+    if (Number.isInteger(n) && n >= 1 && n <= 20) return n;
+  } catch {
+    /* ignore */
+  }
+  return 1;
+}
+
+export function savePlaylistLoops(loops) {
+  try {
+    localStorage.setItem(PLAYLIST_LOOP_KEY, String(loops));
+  } catch {
+    /* ignore */
+  }
+}
+
+export function loopOptionsHtml(selected = 1, max = 10) {
+  return Array.from({ length: max }, (_, i) => {
+    const n = i + 1;
+    return `<option value="${n}" ${selected === n ? "selected" : ""}>${n}×${
+      n === 1 ? " (default)" : ""
+    }</option>`;
+  }).join("");
 }
 
 function snapItemDelaySec(sec) {
@@ -283,7 +333,7 @@ function systemDefaultVoice() {
 
 function listedVoiceOrDefault(ranked, preferredUri) {
   if (preferredUri === NATURAL_VOICE_URI) return null;
-  if (preferredUri === KOKORO_VOICE_URI) return bestDefaultVoice(ranked)?.voice || null;
+  if (isKokoroVoiceUri(preferredUri)) return bestDefaultVoice(ranked)?.voice || null;
   if (preferredUri === ON_DEVICE_VOICE_URI) return systemDefaultVoice();
   if (!ranked.length) return null;
   return (matchRankedVoice(ranked, preferredUri) || bestDefaultVoice(ranked)).voice;
@@ -345,7 +395,7 @@ export async function getDefaultBrowserVoiceUri() {
 
 export function isUsableVoiceUri(ranked, uri) {
   if (!uri) return false;
-  if (uri === ON_DEVICE_VOICE_URI || uri === NATURAL_VOICE_URI || uri === KOKORO_VOICE_URI)
+  if (uri === ON_DEVICE_VOICE_URI || uri === NATURAL_VOICE_URI || isKokoroVoiceUri(uri))
     return true;
   return ranked.some((v) => v.uri === uri);
 }
@@ -361,12 +411,10 @@ function escapeOption(value) {
 export function voiceSelectOptionsHtml(ranked, selectedUri) {
   const best = bestDefaultVoice(ranked);
   const others = ranked.filter((v) => v !== best);
-  const choices = [
-    {
-      uri: KOKORO_VOICE_URI,
-      label: `${KOKORO_VOICE_LABEL} (default; recorded sections only)`,
-    },
-  ];
+  const choices = KOKORO_VOICES.map((v, idx) => ({
+    uri: v.uri,
+    label: idx === 0 ? `${v.label} (default)` : v.label,
+  }));
   if (best) {
     choices.push({ uri: best.uri, label: best.name });
   }
@@ -852,6 +900,11 @@ if (typeof document !== "undefined") {
 
 export function speechSupported() {
   return typeof window !== "undefined" && "speechSynthesis" in window && "SpeechSynthesisUtterance" in window;
+}
+
+export function unlockAudioForTap() {
+  unlockNaturalAudio();
+  unlockSpeech();
 }
 
 export function stopSpeech() {
@@ -1371,21 +1424,22 @@ export async function speakLines(lines, opts = {}) {
   stopSpeech();
   const session = browserSpeakSession;
   let preferred = opts.voiceUri || getSavedVoiceUri();
-  const wantsKokoro = preferred === KOKORO_VOICE_URI;
-  // Recorded Heart clips play only when this whole section is recorded;
+  const kokoroVoice = kokoroVoiceByUri(preferred);
+  // Recorded Kokoro clips play only when this whole section is recorded;
   // otherwise use the device's best voice for the section.
   let usingKokoro = false;
-  if (wantsKokoro) {
-    let covered = kokoroHasAllClipsNow(spokenChunksForLines(lines));
+  if (kokoroVoice) {
+    const allChunks = spokenChunksForLines(lines);
+    let covered = kokoroHasAllClipsNow(allChunks, kokoroVoice.id);
     if (covered === null && !isIOSWebKit()) {
-      covered = await kokoroHasAllClips(spokenChunksForLines(lines));
+      covered = await kokoroHasAllClips(allChunks, kokoroVoice.id);
     }
     usingKokoro = covered === true;
     if (!usingKokoro) {
       const best = bestDefaultVoice(rankedEnglishNow());
       preferred = best?.uri || ON_DEVICE_VOICE_URI;
       opts.onStatus?.(
-        `${KOKORO_VOICE_LABEL} isn’t recorded for this section yet. Using ${best?.name || "this device’s voice"}.`
+        `${kokoroVoice.label} isn’t recorded for this section yet. Using ${best?.name || "this device’s voice"}.`
       );
     }
   }
@@ -1459,7 +1513,7 @@ export async function speakLines(lines, opts = {}) {
 
     const speakChunk = usingKokoro
       ? async (text) =>
-          playRecordedClip(await kokoroClipBlob(text), {
+          playRecordedClip(await kokoroClipBlob(text, kokoroVoice.id), {
             rate,
             shouldContinue: stillThis,
           })
@@ -1496,7 +1550,7 @@ export async function speakLines(lines, opts = {}) {
           if (!stillThis()) break;
           if (usingKokoro) {
             const next = chunks[c + 1] ?? (lines[i + 1] != null ? chunkForSpeech(lines[i + 1])[0] : null);
-            if (next) void prefetchKokoroClip(next);
+            if (next) void prefetchKokoroClip(next, kokoroVoice.id);
           }
           const backgrounded =
             typeof document !== "undefined" && document.visibilityState === "hidden";
@@ -1526,9 +1580,258 @@ export async function speakLines(lines, opts = {}) {
   }
 }
 
+let playlistSkipToken = 0;
+
+/** Advance an active speakPlaylist() run to the next unit without stopping playback. */
+export function skipPlaylistUnit() {
+  playlistSkipToken += 1;
+  if (naturalPlaybackActive) {
+    stopNaturalAudio();
+  } else if (speechSupported() && synthIsBusy()) {
+    try {
+      window.speechSynthesis.cancel();
+      lastSynthCancelAt = typeof performance !== "undefined" ? performance.now() : Date.now();
+    } catch {
+      /* ignore */
+    }
+  }
+}
+
+function waitSkippable(ms, session, unitToken) {
+  return new Promise((resolve) => {
+    const t = setTimeout(() => {
+      clearInterval(check);
+      resolve(session === browserSpeakSession && unitToken === playlistSkipToken);
+    }, ms);
+    const check = setInterval(() => {
+      if (session !== browserSpeakSession || unitToken !== playlistSkipToken) {
+        clearTimeout(t);
+        clearInterval(check);
+        resolve(false);
+      }
+    }, 40);
+  });
+}
+
+/**
+ * Speak a playlist of units with nested loops:
+ *   playlistLoops passes over all units, repeating each unit `unitLoops` times.
+ * Reuses a single continuous audio session (wake lock + MediaSession + Kokoro
+ * clip prefetching) across units and supports live `skipPlaylistUnit()`.
+ */
+export async function speakPlaylist(units, opts = {}) {
+  if (!speechSupported()) {
+    throw new Error("Speech is not supported in this browser.");
+  }
+  const cleanUnits = (units || [])
+    .map((u) => ({
+      ...u,
+      lines: (u.lines || []).map((l) => prepareSpokenLine(l)).filter(Boolean),
+    }))
+    .filter((u) => u.lines.length > 0);
+  if (!cleanUnits.length) {
+    opts.onEnd?.();
+    return;
+  }
+
+  stopSpeech();
+  const session = browserSpeakSession;
+  let preferred = opts.voiceUri || getSavedVoiceUri();
+  const kokoroVoice = kokoroVoiceByUri(preferred);
+  const allLines = cleanUnits.flatMap((u) => u.lines);
+
+  let usingKokoro = false;
+  if (kokoroVoice) {
+    const allChunks = spokenChunksForLines(allLines);
+    let covered = kokoroHasAllClipsNow(allChunks, kokoroVoice.id);
+    if (covered === null && !isIOSWebKit()) {
+      covered = await kokoroHasAllClips(allChunks, kokoroVoice.id);
+    }
+    usingKokoro = covered === true;
+    if (!usingKokoro) {
+      const best = bestDefaultVoice(rankedEnglishNow());
+      preferred = best?.uri || ON_DEVICE_VOICE_URI;
+      opts.onStatus?.(
+        `${kokoroVoice.label} isn’t recorded for all selected items. Using ${best?.name || "this device’s voice"}.`
+      );
+    }
+  }
+
+  const usingNatural = preferred === NATURAL_VOICE_URI;
+  const usingAudio = usingNatural || usingKokoro;
+  if (usingAudio) unlockNaturalAudio();
+  else unlockSpeech();
+
+  naturalPlaybackActive = usingAudio;
+  speechKeepaliveActive = true;
+  speechKeepaliveOwner = session;
+  void acquireWakeLock(session);
+  setMediaSessionPlaying(true);
+
+  const rate = opts.rate ?? getSavedRate();
+  const unitLoops = Math.max(1, Math.min(20, Number(opts.unitLoops) || 1));
+  const playlistLoops = Math.max(1, Math.min(20, Number(opts.playlistLoops) || 1));
+  const unitPadMs = opts.unitPadMs ?? 2500;
+  const playlistPadMs = opts.playlistPadMs ?? 5000;
+  const itemDelayMs = Math.round(
+    snapItemDelaySec(opts.itemDelaySec ?? getSavedItemDelay()) * 1000
+  );
+  const stillThis = () => session === browserSpeakSession;
+
+  if (!usingAudio && window.speechSynthesis.paused) window.speechSynthesis.resume();
+
+  let voice = null;
+  if (!usingAudio) {
+    voice = pickVoiceNow(preferred);
+    if (!isIOSWebKit() && !voice) {
+      voice = await resolveVoice(preferred);
+    }
+    if (!stillThis()) {
+      opts.onEnd?.();
+      return;
+    }
+    if (!isIOSWebKit()) {
+      const ok = await waitAfterSynthCancel(session);
+      if (!ok) {
+        opts.onEnd?.();
+        return;
+      }
+    }
+  }
+
+  const formatProgress = (pLoop, uIdx, uLoop, lineIdx, unit) => {
+    const bits = [];
+    if (playlistLoops > 1) bits.push(`Pass ${pLoop + 1}/${playlistLoops}`);
+    const uTag = unitLoops > 1 ? `${unit.label} (${uLoop + 1}/${unitLoops})` : unit.label;
+    bits.push(uTag);
+    if (unit.lines.length > 1) bits.push(`${lineIdx + 1}/${unit.lines.length}`);
+    return bits.join(" · ");
+  };
+
+  try {
+    for (let pLoop = 0; pLoop < playlistLoops; pLoop += 1) {
+      if (!stillThis()) break;
+      if (pLoop > 0 && playlistPadMs > 0) {
+        const tok = playlistSkipToken;
+        opts.onStatus?.(
+          `Pass ${pLoop} of ${playlistLoops} complete. Starting pass ${pLoop + 1}…`
+        );
+        await waitSkippable(playlistPadMs, session, tok);
+        if (!stillThis()) break;
+      }
+
+      for (let uIdx = 0; uIdx < cleanUnits.length; uIdx += 1) {
+        if (!stillThis()) break;
+        const unit = cleanUnits[uIdx];
+        const unitToken = playlistSkipToken;
+        const stillUnit = () => stillThis() && unitToken === playlistSkipToken;
+
+        const speakChunk = usingKokoro
+          ? async (text) =>
+              playRecordedClip(await kokoroClipBlob(text, kokoroVoice.id), {
+                rate,
+                shouldContinue: stillUnit,
+              })
+          : usingNatural
+          ? (text) =>
+              speakNaturalText(text, {
+                rate,
+                shouldContinue: stillUnit,
+                onStatus: opts.onStatus,
+              })
+          : (text) => speakUtterance(text, voice, rate, session);
+
+        for (let uLoop = 0; uLoop < unitLoops; uLoop += 1) {
+          if (!stillUnit()) break;
+          if (uLoop > 0 && unitPadMs > 0) {
+            opts.onStatus?.(
+              `${unit.label}: repeating (${uLoop + 1}/${unitLoops})…`
+            );
+            const ok = await waitSkippable(unitPadMs, session, unitToken);
+            if (!ok) break;
+          }
+
+          opts.onStartUnit?.({
+            playlistLoop: pLoop,
+            playlistLoops,
+            unitIndex: uIdx,
+            unitCount: cleanUnits.length,
+            unitLoop: uLoop,
+            unitLoops,
+            unit,
+          });
+
+          for (let i = 0; i < unit.lines.length; i += 1) {
+            if (!stillUnit()) break;
+            const info = {
+              playlistLoop: pLoop,
+              playlistLoops,
+              unitIndex: uIdx,
+              unitCount: cleanUnits.length,
+              unitLoop: uLoop,
+              unitLoops,
+              lineIndex: i,
+              lineCount: unit.lines.length,
+              unit,
+            };
+            opts.onStartLine?.(info);
+            opts.onStatus?.(formatProgress(pLoop, uIdx, uLoop, i, unit));
+
+            const chunks = chunkForSpeech(unit.lines[i]);
+            for (let c = 0; c < chunks.length; c += 1) {
+              if (!stillUnit()) break;
+              if (usingKokoro) {
+                const next =
+                  chunks[c + 1] ??
+                  (unit.lines[i + 1] != null
+                    ? chunkForSpeech(unit.lines[i + 1])[0]
+                    : cleanUnits[uIdx + 1]?.lines?.[0]
+                      ? chunkForSpeech(cleanUnits[uIdx + 1].lines[0])[0]
+                      : null);
+                if (next) void prefetchKokoroClip(next, kokoroVoice.id);
+              }
+              const backgrounded =
+                typeof document !== "undefined" &&
+                document.visibilityState === "hidden";
+              if (backgrounded) void ensureKeepalivePlaying();
+
+              const keepGoing = await speakChunk(chunks[c]);
+              if (!keepGoing || !stillUnit()) break;
+              if (c < chunks.length - 1) {
+                const gap = backgrounded ? 40 : 140;
+                const ok = await waitSkippable(gap, session, unitToken);
+                if (!ok) break;
+              }
+            }
+            if (!stillUnit()) break;
+            if (i < unit.lines.length - 1 && itemDelayMs > 0) {
+              const ok = await waitSkippable(itemDelayMs, session, unitToken);
+              if (!ok) break;
+            }
+          }
+        }
+
+        if (!stillThis()) break;
+        if (uIdx < cleanUnits.length - 1 && unitPadMs > 0 && unitToken === playlistSkipToken) {
+          await waitSkippable(unitPadMs, session, unitToken);
+        }
+      }
+    }
+  } finally {
+    if (usingAudio) naturalPlaybackActive = false;
+    opts.onEnd?.();
+    await endSpeechKeepalive(session);
+    if (usingAudio) stopNaturalAudio();
+  }
+}
+
 export function voiceQualityTip(rankedVoices) {
-  if (getSavedVoiceUri() === KOKORO_VOICE_URI) {
-    return `${KOKORO_VOICE_LABEL} plays recorded clips where available (Lord of the Rings Movies, Presidential Knowledge and the Periodic Table so far); other sections use this device’s best voice.`;
+  const savedKokoro = kokoroVoiceByUri(getSavedVoiceUri());
+  if (savedKokoro) {
+    if (savedKokoro.id === "bm_george") {
+      return `${savedKokoro.label} plays recorded clips for Hunger Games Movies, Presidential Knowledge, and the Periodic Table; other sections use this device’s best voice.`;
+    }
+    return `${savedKokoro.label} plays recorded clips for Hunger Games, Lord of the Rings, Presidential Knowledge, and the Periodic Table; other sections use this device’s best voice.`;
   }
   if (getSavedVoiceUri() === NATURAL_VOICE_URI) {
     return isIOSWebKit()

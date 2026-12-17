@@ -1,14 +1,42 @@
 /**
- * Pre-recorded Kokoro voice clips ("Heart"). Clips are generated offline by
- * scripts/kokoro/generate-clips.mjs, one MP3 per spoken chunk, named by a
- * hash of the voice and the exact chunk text. The browser only plays files;
- * it never runs the model.
+ * Pre-recorded Kokoro voice clips ("Heart" and "George"). Clips are generated
+ * offline by scripts/kokoro/generate-clips.mjs, one MP3 per spoken chunk,
+ * named by a hash of the voice and the exact chunk text. The browser only
+ * plays files; it never runs the model.
  */
 
-export const KOKORO_VOICE_URI = "kokoro:af_heart";
-export const KOKORO_VOICE_LABEL = "Heart (natural voice)";
-const KOKORO_VOICE_ID = "af_heart";
-const CLIP_DIR = `data/audio/kokoro/${KOKORO_VOICE_ID}`;
+export const KOKORO_VOICES = [
+  {
+    id: "af_heart",
+    uri: "kokoro:af_heart",
+    label: "Heart (natural female voice)",
+  },
+  {
+    id: "bm_george",
+    uri: "kokoro:bm_george",
+    label: "George (natural male voice)",
+  },
+];
+
+export const KOKORO_VOICE_URI = KOKORO_VOICES[0].uri;
+export const KOKORO_VOICE_LABEL = KOKORO_VOICES[0].label;
+const DEFAULT_VOICE_ID = KOKORO_VOICES[0].id;
+
+export function kokoroVoiceByUri(uri) {
+  return KOKORO_VOICES.find((v) => v.uri === uri) || null;
+}
+
+export function isKokoroVoiceUri(uri) {
+  return Boolean(kokoroVoiceByUri(uri));
+}
+
+export function kokoroVoiceIdFromUri(uri) {
+  return kokoroVoiceByUri(uri)?.id || DEFAULT_VOICE_ID;
+}
+
+function clipDir(voiceId = DEFAULT_VOICE_ID) {
+  return `data/audio/kokoro/${voiceId}`;
+}
 
 /** cyrb53: small, fast, deterministic string hash (same in Node and browser). */
 function cyrb53(str, seed = 0) {
@@ -25,50 +53,53 @@ function cyrb53(str, seed = 0) {
 }
 
 /** File key for one spoken chunk. */
-export function kokoroClipKey(text, voiceId = KOKORO_VOICE_ID) {
+export function kokoroClipKey(text, voiceId = DEFAULT_VOICE_ID) {
   return cyrb53(`${voiceId}\n${String(text)}`);
 }
 
-export function kokoroClipUrl(text) {
-  return `${CLIP_DIR}/${kokoroClipKey(text)}.mp3`;
+export function kokoroClipUrl(text, voiceId = DEFAULT_VOICE_ID) {
+  return `${clipDir(voiceId)}/${kokoroClipKey(text, voiceId)}.mp3`;
 }
 
-let manifest = null; // Set of clip keys
-let manifestLoading = null;
+const manifests = new Map(); // voiceId -> Set<string>
+const manifestLoading = new Map(); // voiceId -> Promise<Set<string>>
 
-/** Load the list of recorded clips (cheap; safe to call often). */
-export function loadKokoroManifest() {
-  if (manifest) return Promise.resolve(manifest);
-  if (manifestLoading) return manifestLoading;
-  manifestLoading = fetch(`${CLIP_DIR}/manifest.json`, { cache: "no-cache" })
+/** Load the list of recorded clips for a voice (cheap; safe to call often). */
+export function loadKokoroManifest(voiceId = DEFAULT_VOICE_ID) {
+  if (manifests.has(voiceId)) return Promise.resolve(manifests.get(voiceId));
+  if (manifestLoading.has(voiceId)) return manifestLoading.get(voiceId);
+  const p = fetch(`${clipDir(voiceId)}/manifest.json`, { cache: "no-cache" })
     .then((r) => (r.ok ? r.json() : { keys: [] }))
     .catch(() => ({ keys: [] }))
     .then((data) => {
-      manifest = new Set(Array.isArray(data?.keys) ? data.keys : []);
-      return manifest;
+      const set = new Set(Array.isArray(data?.keys) ? data.keys : []);
+      manifests.set(voiceId, set);
+      return set;
     })
     .finally(() => {
-      manifestLoading = null;
+      manifestLoading.delete(voiceId);
     });
-  return manifestLoading;
+  manifestLoading.set(voiceId, p);
+  return p;
 }
 
 /** true/false once the manifest is loaded; null if it has not loaded yet. */
-export function kokoroHasAllClipsNow(chunks) {
-  if (!manifest) return null;
-  return chunks.length > 0 && chunks.every((c) => manifest.has(kokoroClipKey(c)));
+export function kokoroHasAllClipsNow(chunks, voiceId = DEFAULT_VOICE_ID) {
+  const set = manifests.get(voiceId);
+  if (!set) return null;
+  return chunks.length > 0 && chunks.every((c) => set.has(kokoroClipKey(c, voiceId)));
 }
 
-export async function kokoroHasAllClips(chunks) {
-  await loadKokoroManifest();
-  return kokoroHasAllClipsNow(chunks);
+export async function kokoroHasAllClips(chunks, voiceId = DEFAULT_VOICE_ID) {
+  await loadKokoroManifest(voiceId);
+  return kokoroHasAllClipsNow(chunks, voiceId);
 }
 
 /* Fetch-ahead so the next clip is ready the moment the current one ends. */
 const prefetched = new Map(); // url -> Promise<Blob|null>
 
-export function prefetchKokoroClip(text) {
-  const url = kokoroClipUrl(text);
+export function prefetchKokoroClip(text, voiceId = DEFAULT_VOICE_ID) {
+  const url = kokoroClipUrl(text, voiceId);
   if (!prefetched.has(url)) {
     prefetched.set(
       url,
@@ -76,14 +107,14 @@ export function prefetchKokoroClip(text) {
         .then((r) => (r.ok ? r.blob() : null))
         .catch(() => null)
     );
-    if (prefetched.size > 12) prefetched.delete(prefetched.keys().next().value);
+    if (prefetched.size > 16) prefetched.delete(prefetched.keys().next().value);
   }
   return prefetched.get(url);
 }
 
-export async function kokoroClipBlob(text) {
-  const url = kokoroClipUrl(text);
-  const blob = await prefetchKokoroClip(text);
+export async function kokoroClipBlob(text, voiceId = DEFAULT_VOICE_ID) {
+  const url = kokoroClipUrl(text, voiceId);
+  const blob = await prefetchKokoroClip(text, voiceId);
   prefetched.delete(url);
   return blob;
 }

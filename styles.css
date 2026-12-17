@@ -398,6 +398,12 @@ body:not(.is-home) .top:focus-within {
   background: #fff;
 }
 
+.batch-card.is-speaking {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+  box-shadow: 0 0 0 2px color-mix(in srgb, var(--accent) 30%, transparent), var(--shadow);
+}
+
 .category-card h2,
 .batch-card h2,
 .detail h1 {

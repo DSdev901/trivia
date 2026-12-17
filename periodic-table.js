@@ -2,20 +2,25 @@
 
 import {
   getSavedItemDelay,
-  getSavedLoops,
+  getSavedPlaylistLoops,
   getSavedRate,
+  getSavedUnitLoops,
   getSavedVoiceUri,
   itemDelayOptionsHtml,
   listEnglishVoices,
+  loopOptionsHtml,
   prepareSpokenLine,
   saveItemDelay,
-  saveLoops,
+  savePlaylistLoops,
   saveRate,
+  saveUnitLoops,
   saveVoiceUri,
+  skipPlaylistUnit,
   speakLines,
+  speakPlaylist,
   speechSupported,
   stopSpeech,
-  unlockSpeech,
+  unlockAudioForTap,
   voiceQualityTip,
   voiceSelectOptionsHtml,
 } from "./speech.js";
@@ -78,7 +83,9 @@ function stopTour() {
   pt.tourIds = [];
   pt.root?.querySelector(".pt-shell")?.classList.remove("is-speaking");
   const listen = pt.root?.querySelector("#pt-listen");
+  const skip = pt.root?.querySelector("#pt-skip");
   if (listen) listen.disabled = false;
+  if (skip) skip.disabled = true;
   highlight(pt.selectedZ, { scroll: false });
 }
 
@@ -552,71 +559,98 @@ async function speakTour() {
   pt.tourIds = list.map((e) => e.Z);
   pt.root?.querySelector(".pt-shell")?.classList.add("is-speaking");
   const listen = pt.root?.querySelector("#pt-listen");
+  const skip = pt.root?.querySelector("#pt-skip");
   if (listen) listen.disabled = true;
+  if (skip) skip.disabled = false;
 
-  const loops = Math.max(
+  const repeatBy = pt.root?.querySelector("#pt-repeat-by")?.value || "family";
+  const unitLoops = Math.max(
     1,
     Math.min(
       20,
-      Number(pt.root?.querySelector("#pt-loop-select")?.value || getSavedLoops()) || 1
+      Number(pt.root?.querySelector("#pt-unit-loop-select")?.value || getSavedUnitLoops()) || 1
+    )
+  );
+  const playlistLoops = Math.max(
+    1,
+    Math.min(
+      20,
+      Number(pt.root?.querySelector("#pt-playlist-loop-select")?.value || getSavedPlaylistLoops()) || 1
     )
   );
   const itemDelaySec = Number(
     pt.root?.querySelector("#pt-item-delay-select")?.value ?? getSavedItemDelay()
   );
-  // One line per element so the whole tour can be buffered for lock-screen play.
-  const lines = list.map((el) => spokenScript(el).join(" "));
-  setStatus(
-    loops > 1
-      ? `Touring ${scopeLabel()} (${list.length}) · ${loops} loops…`
-      : `Touring ${scopeLabel()} (${list.length})…`
-  );
+
+  // Build playlist units either by family (in CATEGORY_ORDER) or per individual element.
+  let units = [];
+  if (repeatBy === "element") {
+    units = list.map((el) => ({
+      label: `${el.name} (#${el.Z})`,
+      lines: [spokenScript(el).join(" ")],
+      meta: { elements: [el] },
+    }));
+  } else {
+    const byCat = new Map();
+    for (const el of list) {
+      const cat = el.category || "other";
+      if (!byCat.has(cat)) byCat.set(cat, []);
+      byCat.get(cat).push(el);
+    }
+    const orderedCats = [
+      ...CATEGORY_ORDER.filter((c) => byCat.has(c)),
+      ...[...byCat.keys()].filter((c) => !CATEGORY_ORDER.includes(c)),
+    ];
+    units = orderedCats.map((cat) => {
+      const els = byCat.get(cat);
+      return {
+        label: labelFor(cat),
+        lines: els.map((el) => spokenScript(el).join(" ")),
+        meta: { elements: els },
+      };
+    });
+  }
+
+  setStatus(`Touring ${scopeLabel()} (${list.length})…`);
+
+  const finishTourUI = (msg = "") => {
+    if (session !== pt.tourSession) return;
+    pt.playing = false;
+    pt.tourIds = [];
+    pt.root?.querySelector(".pt-shell")?.classList.remove("is-speaking");
+    if (listen) listen.disabled = false;
+    if (skip) skip.disabled = true;
+    highlight(pt.selectedZ, { scroll: false });
+    setStatus(msg || voiceQualityTip(pt.voices));
+  };
 
   try {
-    await speakLines(lines, {
+    await speakPlaylist(units, {
       voiceUri: getSavedVoiceUri(),
       rate: getSavedRate(),
-      loops,
-      loopPadMs: 7000,
+      unitLoops,
+      playlistLoops,
       itemDelaySec,
-      onStartLine: (lineIndex) => {
+      unitPadMs: repeatBy === "element" ? 1400 : 2500,
+      onStartLine: ({ unit, lineIndex }) => {
         if (!pt.playing || session !== pt.tourSession) return;
-        const el = list[lineIndex];
+        const el = unit.meta?.elements?.[lineIndex];
         if (!el) return;
         pt.selectedZ = el.Z;
         highlight(el.Z);
         renderDetail();
         bindDetailSpeech();
         if (getSavedListenFocus() === "panel") scrollListenFocus(el.Z);
-        setStatus(`Reading ${el.name} (${lineIndex + 1} of ${list.length})…`);
       },
       onStatus: setStatus,
-      onEnd: () => {
-        if (session !== pt.tourSession) return;
-        pt.playing = false;
-        pt.tourIds = [];
-        pt.root?.querySelector(".pt-shell")?.classList.remove("is-speaking");
-        if (listen) listen.disabled = false;
-        highlight(pt.selectedZ, { scroll: false });
-        setStatus(voiceQualityTip(pt.voices));
-      },
+      onEnd: () => finishTourUI(),
     });
   } catch (err) {
-    if (session === pt.tourSession) {
-      pt.playing = false;
-      pt.tourIds = [];
-      pt.root?.querySelector(".pt-shell")?.classList.remove("is-speaking");
-      if (listen) listen.disabled = false;
-      setStatus(err.message);
-    }
+    finishTourUI(err.message);
   }
 
   if (session === pt.tourSession && pt.playing) {
-    pt.playing = false;
-    pt.tourIds = [];
-    pt.root?.querySelector(".pt-shell")?.classList.remove("is-speaking");
-    if (listen) listen.disabled = false;
-    highlight(pt.selectedZ, { scroll: false });
+    finishTourUI();
   }
 }
 
@@ -734,7 +768,7 @@ function renderDetail(slide = 0) {
 
 function bindDetailSpeech() {
   pt.root?.querySelector("#pt-read-one")?.addEventListener("click", () => {
-    unlockSpeech();
+    unlockAudioForTap();
     const el = byZ(pt.selectedZ);
     if (el) void speakElement(el);
   });
@@ -755,15 +789,10 @@ function speechPanelHtml() {
   }
   const savedRate = getSavedRate();
   const savedUri = getSavedVoiceUri();
-  const savedLoops = getSavedLoops();
+  const savedUnitLoops = getSavedUnitLoops();
+  const savedPlaylistLoops = getSavedPlaylistLoops();
   const savedItemDelay = getSavedItemDelay();
   const savedFocus = getSavedListenFocus();
-  const loopOptions = Array.from({ length: 10 }, (_, i) => {
-    const n = i + 1;
-    return `<option value="${n}" ${savedLoops === n ? "selected" : ""}>${n}${
-      n === 1 ? " (default)" : ""
-    }</option>`;
-  }).join("");
   return `
     <section class="speech-panel pt-speech" aria-label="Read aloud">
       <input type="checkbox" class="speech-fold" id="speech-fold-pt" aria-label="Show read-aloud options" />
@@ -771,16 +800,32 @@ function speechPanelHtml() {
         <label class="speech-fold-label" for="speech-fold-pt">Read aloud</label>
         <div class="speech-copy">
           <p class="speech-kicker speech-kicker-wide">Read aloud</p>
-          <p class="speech-lede speech-lede-wide">Hear each element’s number, name, discovery, and facts — tours follow the family filter below (one or more groups, or All). On phones, the screen stays awake while listening when allowed, and the app tries to keep reading if you lock the screen (works best on Android; iOS often still pauses).</p>
+          <p class="speech-lede speech-lede-wide">Hear each element’s number, name, discovery, and facts — tours follow the family filter below. Repeat each family or element X times and the full tour Y times.</p>
         </div>
         <div class="speech-actions" role="group" aria-label="Playback">
           <button type="button" class="speech-btn speech-btn-primary" id="pt-listen">Listen</button>
+          <button type="button" class="speech-btn speech-btn-quiet" id="pt-skip" disabled>Skip →</button>
           <button type="button" class="speech-btn speech-btn-quiet" id="pt-stop">Stop</button>
         </div>
       </div>
       <div class="speech-panel-body">
-        <p class="speech-lede speech-lede-mobile">Hear each element’s number, name, discovery, and facts — tours follow the family filter below. The screen stays awake while listening when allowed (works best on Android; iOS often still pauses).</p>
+        <p class="speech-lede speech-lede-mobile">Hear each element’s number, name, discovery, and facts — repeat each family or element X times and the full tour Y times.</p>
         <div class="speech-settings">
+        <label class="voice-field">
+          <span>Repeat by</span>
+          <select id="pt-repeat-by">
+            <option value="family">Each family</option>
+            <option value="element">Each element</option>
+          </select>
+        </label>
+        <label class="voice-field">
+          <span id="pt-unit-loop-label">Each family</span>
+          <select id="pt-unit-loop-select">${loopOptionsHtml(savedUnitLoops)}</select>
+        </label>
+        <label class="voice-field">
+          <span>Full tour</span>
+          <select id="pt-playlist-loop-select">${loopOptionsHtml(savedPlaylistLoops)}</select>
+        </label>
         <label class="voice-field">
           <span>Voice</span>
           <select id="pt-voice-select" ${pt.canSpeak ? "" : "disabled"}>
@@ -798,10 +843,6 @@ function speechPanelHtml() {
             <option value="0.9" ${savedRate === 0.9 ? "selected" : ""}>Natural</option>
             <option value="1" ${savedRate === 1 ? "selected" : ""}>Faster</option>
           </select>
-        </label>
-        <label class="voice-field">
-          <span>Loops</span>
-          <select id="pt-loop-select">${loopOptions}</select>
         </label>
         <label class="voice-field">
           <span>Between items</span>
@@ -913,14 +954,25 @@ function bind() {
     });
   });
 
+  pt.root.querySelector("#pt-repeat-by")?.addEventListener("change", (e) => {
+    const lbl = pt.root?.querySelector("#pt-unit-loop-label");
+    if (lbl) lbl.textContent = e.target.value === "element" ? "Each element" : "Each family";
+  });
   pt.root.querySelector("#pt-voice-select")?.addEventListener("change", (e) => {
     saveVoiceUri(e.target.value);
+    setStatus(voiceQualityTip(pt.voices));
   });
   pt.root.querySelector("#pt-rate-select")?.addEventListener("change", (e) => {
     saveRate(Number(e.target.value));
   });
-  pt.root.querySelector("#pt-loop-select")?.addEventListener("change", (e) => {
-    saveLoops(Number(e.target.value));
+  pt.root.querySelector("#pt-unit-loop-select")?.addEventListener("change", (e) => {
+    saveUnitLoops(Number(e.target.value));
+  });
+  pt.root.querySelector("#pt-playlist-loop-select")?.addEventListener("change", (e) => {
+    savePlaylistLoops(Number(e.target.value));
+  });
+  pt.root.querySelector("#pt-skip")?.addEventListener("click", () => {
+    skipPlaylistUnit();
   });
   pt.root.querySelector("#pt-item-delay-select")?.addEventListener("change", (e) => {
     saveItemDelay(Number(e.target.value));
@@ -931,7 +983,7 @@ function bind() {
   });
 
   pt.root.querySelector("#pt-listen")?.addEventListener("click", () => {
-    unlockSpeech();
+    unlockAudioForTap();
     void speakTour();
   });
 
