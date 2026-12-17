@@ -138,6 +138,7 @@ export function buildMovieQuestions(items) {
       choices: makeChoices(correct, distractors),
       correct,
       batch: item._batch,
+      film: item._film || "",
     });
   }
   return shuffle(questions);

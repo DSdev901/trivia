@@ -139,6 +139,11 @@ function batchLabel(category, n) {
   return `Section ${n}`;
 }
 
+function batchFilm(category, n) {
+  const meta = category?.batches?.find((b) => b.n === n);
+  return meta?.film || "";
+}
+
 function nextStudyNavHtml(category, batchNumber) {
   const unit = category.type === "movies" ? "round" : "section";
   const total = category.batchCount;
@@ -699,8 +704,10 @@ function renderBatches(category) {
   const unit = category.type === "movies" ? "Round" : "Section";
   const cards = Array.from({ length: category.batchCount }, (_, i) => {
     const n = i + 1;
+    const film = batchFilm(category, n);
     return `
       <a class="batch-card" href="${href([category.id, "study", String(n)])}">
+        ${film ? `<span class="batch-film">${escapeHtml(film)}</span>` : ""}
         <h2>${unit} ${n}</h2>
         <p>${batchLabel(category, n)}</p>
         <span class="meta">Study mode</span>
@@ -1030,6 +1037,8 @@ async function renderMovieRound(batch) {
   if (state.batch !== batch) return;
   const canFlag = isLocalHost();
 
+  const film = batch.film || batchFilm(category, batch.batch);
+
   els.presidents.innerHTML = `
     ${crumbsHtml(
       [
@@ -1042,6 +1051,7 @@ async function renderMovieRound(batch) {
       ],
       escapeHtml
     )}
+    ${film ? `<p class="round-film">${escapeHtml(film)}</p>` : ""}
     <h2 class="section-title">Round ${batch.batch}: ${escapeHtml(title)}</h2>
     <p class="lede">Ten pub-quiz questions. Expand a card for the answer, or listen to the whole round.</p>
     ${speechPanelHtml("speech-fold-movies-round", "Hear this round’s questions and answers in order.", chrome, "movies-round")}
@@ -1438,10 +1448,12 @@ function renderQuizSetup(category) {
   const unit = category.type === "movies" ? "Round" : "Section";
   const options = Array.from({ length: category.batchCount }, (_, i) => {
     const n = i + 1;
+    const film = batchFilm(category, n);
     return `
       <label class="batch-check">
         <input type="checkbox" name="quiz-batch" value="${n}" checked />
         <span class="batch-check-body">
+          ${film ? `<span class="batch-check-film">${escapeHtml(film)}</span>` : ""}
           <strong>${unit} ${n}</strong>
           <span>${batchLabel(category, n)}</span>
         </span>
@@ -1510,9 +1522,14 @@ async function startQuiz(batchNumbers) {
 
     let questions;
     if (state.category.type === "movies") {
-      const items = batches.flatMap((batch) =>
-        (batch.questions || []).map((q) => ({ ...q, _batch: batch.batch }))
-      );
+      const items = batches.flatMap((batch) => {
+        const film = batch.film || batchFilm(state.category, batch.batch);
+        return (batch.questions || []).map((q) => ({
+          ...q,
+          _batch: batch.batch,
+          _film: film,
+        }));
+      });
       questions = buildMovieQuestions(items);
     } else if (state.category.id === "presidents") {
       const presidents = batches.flatMap((batch) =>
@@ -1666,6 +1683,7 @@ function renderQuizQuestion() {
         <span>${progressRemoved} / ${total} cleared</span>
         <span>${answered} answered</span>
       </div>
+      ${question.film ? `<p class="quiz-film">${escapeHtml(question.film)}</p>` : ""}
       ${promptHtml}
       <div class="quiz-answer-dock">
       <div class="choice-list" id="choice-list">
