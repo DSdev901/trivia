@@ -1,34 +1,122 @@
 /**
- * Shared Copilot CLI runner with automatic model fallback.
- * Prevents a retired or renamed model slug (e.g. "claude-haiku-4.5") from
- * silently breaking Tuesday briefings or Netflix blurbs.
+ * Shared AI runner for Tuesday briefing curation and Netflix blurbs.
+ *
+ * 1. Tries GitHub Models REST API (https://models.github.ai/inference/chat/completions)
+ *    first — works for free on GitHub Actions with `permissions: models: read`
+ *    and the built-in GITHUB_TOKEN (no Copilot Pro seat required).
+ * 2. Falls back to the `@github/copilot` CLI with an automatic model fallback chain.
  */
 
 import { spawnSync } from "node:child_process";
 
-const DEFAULT_FALLBACK_MODELS = [
+const GH_MODELS_ENDPOINT = "https://models.github.ai/inference/chat/completions";
+const GH_MODELS_FALLBACK = [
+  "openai/gpt-4.1-mini",
+  "openai/gpt-4o-mini",
+  "openai/gpt-4.1",
+  "openai/gpt-4o",
+];
+
+const CLI_FALLBACK_MODELS = [
   "gpt-5-mini",
   "gpt-4.1",
   "claude-sonnet-4.5",
   "", // omit --model so Copilot CLI uses its active default model
 ];
 
-let resolvedModel = null;
+let resolvedGhModel = null;
+let resolvedCliModel = null;
 
-function candidateModels(preferred) {
+function ghModelCandidates(preferred) {
+  const list = [];
+  const push = (m) => {
+    const val = String(m || "").trim();
+    if (val && !list.includes(val)) list.push(val);
+  };
+  if (resolvedGhModel) push(resolvedGhModel);
+  if (preferred && preferred.includes("/")) push(preferred);
+  for (const m of GH_MODELS_FALLBACK) push(m);
+  return list;
+}
+
+async function tryGitHubModels(promptText, { preferredModel, jsonMode = true } = {}) {
+  const token = String(
+    process.env.GITHUB_TOKEN || process.env.COPILOT_BILLING_TOKEN || ""
+  ).trim();
+  if (!token) return null;
+
+  for (const model of ghModelCandidates(preferredModel)) {
+    const ctrl = new AbortController();
+    const timer = setTimeout(() => ctrl.abort(), 120000);
+    try {
+      const body = {
+        model,
+        messages: [{ role: "user", content: promptText }],
+        temperature: 0.2,
+        ...(jsonMode ? { response_format: { type: "json_object" } } : {}),
+      };
+      const res = await fetch(GH_MODELS_ENDPOINT, {
+        method: "POST",
+        signal: ctrl.signal,
+        headers: {
+          Authorization: `Bearer ${token}`,
+          "Content-Type": "application/json",
+          Accept: "application/vnd.github+json",
+          "X-GitHub-Api-Version": "2022-11-28",
+        },
+        body: JSON.stringify(body),
+      });
+      const text = await res.text();
+      if (!res.ok) {
+        console.log(
+          `  [models] ${model} HTTP ${res.status}: ${text.replace(/\s+/g, " ").slice(0, 140)}`
+        );
+        continue;
+      }
+      let json = null;
+      try {
+        json = JSON.parse(text);
+      } catch {
+        console.log(`  [models] ${model} returned non-JSON body — skipping`);
+        continue;
+      }
+      const content = String(json?.choices?.[0]?.message?.content || "").trim();
+      if (content) {
+        resolvedGhModel = model;
+        return { status: 0, stdout: content, stderr: "", model };
+      }
+    } catch (err) {
+      console.log(`  [models] ${model} failed: ${err.message}`);
+    } finally {
+      clearTimeout(timer);
+    }
+  }
+  return null;
+}
+
+function cliCandidates(preferred) {
   const list = [];
   const push = (m) => {
     const val = m == null ? "" : String(m).trim();
     if (!list.includes(val)) list.push(val);
   };
-  if (resolvedModel !== null) push(resolvedModel);
-  if (preferred) push(preferred);
-  for (const m of DEFAULT_FALLBACK_MODELS) push(m);
+  if (resolvedCliModel !== null) push(resolvedCliModel);
+  if (preferred && !preferred.includes("/")) push(preferred);
+  for (const m of CLI_FALLBACK_MODELS) push(m);
   return list;
 }
 
-export function runCopilotWithFallback(promptText, { cwd, preferredModel } = {}) {
-  const models = candidateModels(preferredModel);
+export async function runCopilotWithFallback(
+  promptText,
+  { cwd, preferredModel, jsonMode = true } = {}
+) {
+  const viaModels = await tryGitHubModels(promptText, {
+    preferredModel,
+    jsonMode,
+  });
+  if (viaModels) return viaModels;
+
+  const models = cliCandidates(preferredModel);
   let last = null;
 
   for (const model of models) {
@@ -56,7 +144,7 @@ export function runCopilotWithFallback(promptText, { cwd, preferredModel } = {})
         `${stderr}\n${stdout}`
       );
     if (res.status === 0 && stdout && !unavailable) {
-      resolvedModel = model;
+      resolvedCliModel = model;
       return last;
     }
     if (unavailable) {
@@ -71,5 +159,12 @@ export function runCopilotWithFallback(promptText, { cwd, preferredModel } = {})
     if (stdout) return last;
   }
 
-  return last || { status: 1, stdout: "", stderr: "copilot failed", model: preferredModel || "default" };
+  return (
+    last || {
+      status: 1,
+      stdout: "",
+      stderr: "AI curation failed",
+      model: preferredModel || "default",
+    }
+  );
 }

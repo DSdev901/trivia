@@ -102,7 +102,7 @@ const promptText = `${instructions}\n\nINPUT:\n${JSON.stringify(promptInput, nul
 console.log(
   `  [briefing] Copilot curating top 25–30 + weekly quiz from ${candidates.length} balanced candidates (preferred: ${MODEL})`
 );
-const copilot = runCopilotWithFallback(promptText, {
+const copilot = await runCopilotWithFallback(promptText, {
   cwd: ROOT,
   preferredModel: MODEL,
 });

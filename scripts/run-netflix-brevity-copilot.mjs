@@ -30,7 +30,7 @@ function runNode(script, args, extraEnv, stdio) {
   });
 }
 
-function runCopilot(promptText) {
+async function runCopilot(promptText) {
   return runCopilotWithFallback(promptText, {
     cwd: ROOT,
     preferredModel: MODEL,
@@ -69,7 +69,7 @@ for (let offset = 0; offset < withCopy.length; offset += CHUNK) {
     continue;
   }
 
-  const copilot = runCopilot(prompt.stdout);
+  const copilot = await runCopilot(prompt.stdout);
   const outPath = `/tmp/netflix.copilot.${offset}.txt`;
   await writeFile(outPath, copilot.stdout || "");
   if (!copilot.stdout) {

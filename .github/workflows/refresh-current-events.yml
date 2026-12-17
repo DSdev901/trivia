@@ -17,7 +17,8 @@ on:
 permissions:
   contents: write # needed to push the refreshed data commit
   issues: write # Netflix review checklist (when issues are enabled)
-  copilot-requests: write # Copilot CLI rewrites briefing stories and Netflix briefs
+  models: read # GitHub Models REST API for briefing curation & Netflix briefs
+  copilot-requests: write # fallback Copilot CLI access
 
 concurrency:
   group: current-events-data-writer
@@ -74,7 +75,7 @@ jobs:
           COPILOT_BILLING_TOKEN: ${{ secrets.COPILOT_BILLING_TOKEN }}
           COPILOT_BILLING_USER: DSdev901
           COPILOT_MONTHLY_CREDITS: "1500"
-          BRIEFING_MODEL_FULL: gpt-5-mini
+          BRIEFING_MODEL_FULL: openai/gpt-4.1-mini
         run: |
           cp data/current-events/briefing.json /tmp/briefing.fallback.json
           node scripts/briefing-copilot-budget.mjs
