@@ -902,6 +902,40 @@ export function speechSupported() {
   return typeof window !== "undefined" && "speechSynthesis" in window && "SpeechSynthesisUtterance" in window;
 }
 
+const playbackListeners = new Set();
+let playbackState = { active: false, status: "", voiceLabel: "", canSkip: false };
+
+function emitPlayback(patch) {
+  playbackState = { ...playbackState, ...patch };
+  for (const fn of playbackListeners) {
+    try {
+      fn(playbackState);
+    } catch {
+      /* ignore */
+    }
+  }
+}
+
+export function subscribeSpeechPlayback(fn) {
+  playbackListeners.add(fn);
+  try {
+    fn(playbackState);
+  } catch {
+    /* ignore */
+  }
+  return () => playbackListeners.delete(fn);
+}
+
+export function shortVoiceName(uri, ranked = []) {
+  const k = kokoroVoiceByUri(uri);
+  if (k) return k.id === "bm_george" ? "George" : "Heart";
+  if (uri === NATURAL_VOICE_URI) return "Natural";
+  if (uri === ON_DEVICE_VOICE_URI) return "On-device";
+  const found = (ranked || []).find((v) => v.uri === uri);
+  if (found?.name) return found.name.replace(/\s*\(.*?\)\s*/g, "").trim();
+  return "Voice";
+}
+
 export function unlockAudioForTap() {
   unlockNaturalAudio();
   unlockSpeech();
@@ -910,6 +944,7 @@ export function unlockAudioForTap() {
 export function stopSpeech() {
   browserSpeakSession += 1;
   naturalPlaybackActive = false;
+  emitPlayback({ active: false, status: "", canSkip: false });
   stopNaturalAudio();
   void endSpeechKeepalive();
   if (!speechSupported()) return;
@@ -1526,11 +1561,23 @@ export async function speakLines(lines, opts = {}) {
           })
       : (text, voiceArg) => speakUtterance(text, voiceArg, rate, session);
 
+    const reportStatus = (msg) => {
+      if (stillThis()) emitPlayback({ active: true, status: msg });
+      opts.onStatus?.(msg);
+    };
+    const voiceLabel = shortVoiceName(preferred, rankedEnglishNow());
+    emitPlayback({
+      active: true,
+      voiceLabel,
+      canSkip: false,
+      status: lines.length > 1 ? `1 / ${lines.length}` : "Reading aloud…",
+    });
+
     for (let loop = 0; loop < loops; loop += 1) {
       if (!stillThis()) break;
 
       if (loop > 0) {
-        opts.onStatus?.(
+        reportStatus(
           `Loop ${loop} finished. Waiting 7 seconds before loop ${loop + 1} of ${loops}…`
         );
         const ok = await wait(loopPadMs, session);
@@ -1539,11 +1586,18 @@ export async function speakLines(lines, opts = {}) {
 
       opts.onLoopStart?.(loop, loops);
       if (loops > 1) {
-        opts.onStatus?.(`Playing loop ${loop + 1} of ${loops}…`);
+        reportStatus(`Playing loop ${loop + 1} of ${loops}…`);
       }
 
       for (let i = 0; i < lines.length; i += 1) {
         if (!stillThis()) break;
+        const lineTag =
+          loops > 1
+            ? `Loop ${loop + 1}/${loops} · ${i + 1}/${lines.length}`
+            : lines.length > 1
+              ? `Item ${i + 1} of ${lines.length}`
+              : "Reading aloud…";
+        emitPlayback({ active: true, voiceLabel, canSkip: false, status: lineTag });
         opts.onStartLine?.(i);
         const chunks = chunkForSpeech(lines[i]);
         for (let c = 0; c < chunks.length; c += 1) {
@@ -1574,6 +1628,7 @@ export async function speakLines(lines, opts = {}) {
     }
   } finally {
     if (usingAudio) naturalPlaybackActive = false;
+    if (stillThis()) emitPlayback({ active: false, status: "", canSkip: false });
     opts.onEnd?.();
     await endSpeechKeepalive(session);
     if (usingAudio) stopNaturalAudio();
@@ -1708,12 +1763,20 @@ export async function speakPlaylist(units, opts = {}) {
     return bits.join(" · ");
   };
 
+  const voiceLabel = shortVoiceName(preferred, rankedEnglishNow());
+  const canSkip = cleanUnits.length > 1;
+  const reportStatus = (msg) => {
+    if (stillThis()) emitPlayback({ active: true, voiceLabel, canSkip, status: msg });
+    opts.onStatus?.(msg);
+  };
+  emitPlayback({ active: true, voiceLabel, canSkip, status: "Starting playlist…" });
+
   try {
     for (let pLoop = 0; pLoop < playlistLoops; pLoop += 1) {
       if (!stillThis()) break;
       if (pLoop > 0 && playlistPadMs > 0) {
         const tok = playlistSkipToken;
-        opts.onStatus?.(
+        reportStatus(
           `Pass ${pLoop} of ${playlistLoops} complete. Starting pass ${pLoop + 1}…`
         );
         await waitSkippable(playlistPadMs, session, tok);
@@ -1737,14 +1800,14 @@ export async function speakPlaylist(units, opts = {}) {
               speakNaturalText(text, {
                 rate,
                 shouldContinue: stillUnit,
-                onStatus: opts.onStatus,
+                onStatus: reportStatus,
               })
           : (text) => speakUtterance(text, voice, rate, session);
 
         for (let uLoop = 0; uLoop < unitLoops; uLoop += 1) {
           if (!stillUnit()) break;
           if (uLoop > 0 && unitPadMs > 0) {
-            opts.onStatus?.(
+            reportStatus(
               `${unit.label}: repeating (${uLoop + 1}/${unitLoops})…`
             );
             const ok = await waitSkippable(unitPadMs, session, unitToken);
@@ -1775,7 +1838,7 @@ export async function speakPlaylist(units, opts = {}) {
               unit,
             };
             opts.onStartLine?.(info);
-            opts.onStatus?.(formatProgress(pLoop, uIdx, uLoop, i, unit));
+            reportStatus(formatProgress(pLoop, uIdx, uLoop, i, unit));
 
             const chunks = chunkForSpeech(unit.lines[i]);
             for (let c = 0; c < chunks.length; c += 1) {
@@ -1809,6 +1872,17 @@ export async function speakPlaylist(units, opts = {}) {
               if (!ok) break;
             }
           }
+          if (stillUnit()) {
+            opts.onFinishUnit?.({
+              playlistLoop: pLoop,
+              playlistLoops,
+              unitIndex: uIdx,
+              unitCount: cleanUnits.length,
+              unitLoop: uLoop,
+              unitLoops,
+              unit,
+            });
+          }
         }
 
         if (!stillThis()) break;
@@ -1819,6 +1893,7 @@ export async function speakPlaylist(units, opts = {}) {
     }
   } finally {
     if (usingAudio) naturalPlaybackActive = false;
+    if (stillThis()) emitPlayback({ active: false, status: "", canSkip: false });
     opts.onEnd?.();
     await endSpeechKeepalive(session);
     if (usingAudio) stopNaturalAudio();

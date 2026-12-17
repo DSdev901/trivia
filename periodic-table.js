@@ -15,6 +15,7 @@ import {
   saveRate,
   saveUnitLoops,
   saveVoiceUri,
+  shortVoiceName,
   skipPlaylistUnit,
   speakLines,
   speakPlaylist,
@@ -793,11 +794,15 @@ function speechPanelHtml() {
   const savedPlaylistLoops = getSavedPlaylistLoops();
   const savedItemDelay = getSavedItemDelay();
   const savedFocus = getSavedListenFocus();
+  const ptSummary = `${shortVoiceName(savedUri, pt.voices)} · ${savedUnitLoops}× each · ${savedPlaylistLoops}× tour`;
   return `
     <section class="speech-panel pt-speech" aria-label="Read aloud">
       <input type="checkbox" class="speech-fold" id="speech-fold-pt" aria-label="Show read-aloud options" />
       <div class="speech-panel-head">
-        <label class="speech-fold-label" for="speech-fold-pt">Read aloud</label>
+        <label class="speech-fold-label" for="speech-fold-pt">
+          <span class="speech-fold-title">Read aloud</span>
+          <span class="speech-fold-summary" id="pt-fold-summary">${escapeHtml(ptSummary)}</span>
+        </label>
         <div class="speech-copy">
           <p class="speech-kicker speech-kicker-wide">Read aloud</p>
           <p class="speech-lede speech-lede-wide">Hear each element’s number, name, discovery, and facts — tours follow the family filter below. Repeat each family or element X times and the full tour Y times.</p>
@@ -954,22 +959,35 @@ function bind() {
     });
   });
 
+  const updatePtSummary = () => {
+    const el = pt.root?.querySelector("#pt-fold-summary");
+    if (!el) return;
+    const v = pt.root?.querySelector("#pt-voice-select")?.value || getSavedVoiceUri();
+    const u = Number(pt.root?.querySelector("#pt-unit-loop-select")?.value || getSavedUnitLoops()) || 1;
+    const p = Number(pt.root?.querySelector("#pt-playlist-loop-select")?.value || getSavedPlaylistLoops()) || 1;
+    el.textContent = `${shortVoiceName(v, pt.voices)} · ${u}× each · ${p}× tour`;
+  };
+
   pt.root.querySelector("#pt-repeat-by")?.addEventListener("change", (e) => {
     const lbl = pt.root?.querySelector("#pt-unit-loop-label");
     if (lbl) lbl.textContent = e.target.value === "element" ? "Each element" : "Each family";
+    updatePtSummary();
   });
   pt.root.querySelector("#pt-voice-select")?.addEventListener("change", (e) => {
     saveVoiceUri(e.target.value);
     setStatus(voiceQualityTip(pt.voices));
+    updatePtSummary();
   });
   pt.root.querySelector("#pt-rate-select")?.addEventListener("change", (e) => {
     saveRate(Number(e.target.value));
   });
   pt.root.querySelector("#pt-unit-loop-select")?.addEventListener("change", (e) => {
     saveUnitLoops(Number(e.target.value));
+    updatePtSummary();
   });
   pt.root.querySelector("#pt-playlist-loop-select")?.addEventListener("change", (e) => {
     savePlaylistLoops(Number(e.target.value));
+    updatePtSummary();
   });
   pt.root.querySelector("#pt-skip")?.addEventListener("click", () => {
     skipPlaylistUnit();

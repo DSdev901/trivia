@@ -40,11 +40,13 @@ import {
   saveRate,
   saveUnitLoops,
   saveVoiceUri,
+  shortVoiceName,
   skipPlaylistUnit,
   speakLines,
   speakPlaylist,
   speechSupported,
   stopSpeech,
+  subscribeSpeechPlayback,
   toConversationalSpeech,
   toMovieQuestionSpeech,
   toPresidentRosterSpeech,
@@ -215,6 +217,125 @@ function initAutoHideNav() {
   });
 }
 
+const STUDIED_KEY = "trivia-studied-v1";
+
+function loadStudiedMap() {
+  try {
+    const raw = JSON.parse(localStorage.getItem(STUDIED_KEY) || "{}");
+    return raw && typeof raw === "object" ? raw : {};
+  } catch {
+    return {};
+  }
+}
+
+function getStudiedBatches(categoryId) {
+  const arr = loadStudiedMap()[categoryId];
+  return new Set(Array.isArray(arr) ? arr.map(Number) : []);
+}
+
+function markBatchStudied(categoryId, batchNum) {
+  if (!categoryId || !batchNum) return;
+  try {
+    const map = loadStudiedMap();
+    const set = new Set(Array.isArray(map[categoryId]) ? map[categoryId].map(Number) : []);
+    set.add(Number(batchNum));
+    map[categoryId] = [...set].sort((a, b) => a - b);
+    localStorage.setItem(STUDIED_KEY, JSON.stringify(map));
+  } catch {
+    /* ignore storage errors */
+  }
+}
+
+function clearStudiedBatches(categoryId) {
+  if (!categoryId) return;
+  try {
+    const map = loadStudiedMap();
+    delete map[categoryId];
+    localStorage.setItem(STUDIED_KEY, JSON.stringify(map));
+  } catch {
+    /* ignore storage errors */
+  }
+}
+
+function initFloatingChrome() {
+  const bar = document.getElementById("now-playing-bar");
+  const voiceEl = document.getElementById("now-playing-voice");
+  const statusEl = document.getElementById("now-playing-status");
+  const skipBtn = document.getElementById("now-playing-skip");
+  const stopBtn = document.getElementById("now-playing-stop");
+
+  if (bar) {
+    subscribeSpeechPlayback((st) => {
+      const showBar = Boolean(st.active) && !document.body.classList.contains("is-home");
+      bar.hidden = !showBar;
+      document.body.classList.toggle("has-now-playing", showBar);
+      if (voiceEl) voiceEl.textContent = st.voiceLabel || "Audio";
+      if (statusEl) statusEl.textContent = st.status || "Reading aloud…";
+      if (skipBtn) skipBtn.hidden = !st.canSkip;
+    });
+    skipBtn?.addEventListener("click", () => skipPlaylistUnit());
+    stopBtn?.addEventListener("click", () => stopAllSpeech());
+  }
+
+  const topBtn = document.getElementById("scroll-top-btn");
+  if (topBtn) {
+    let raf = 0;
+    const syncTopBtn = () => {
+      raf = 0;
+      const isHome = document.body.classList.contains("is-home");
+      const showBtn = !isHome && (window.scrollY || 0) > 520;
+      topBtn.hidden = !showBtn;
+    };
+    window.addEventListener(
+      "scroll",
+      () => {
+        if (!raf) raf = requestAnimationFrame(syncTopBtn);
+      },
+      { passive: true }
+    );
+    window.addEventListener("hashchange", () => requestAnimationFrame(syncTopBtn));
+    topBtn.addEventListener("click", () => {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+    syncTopBtn();
+  }
+}
+
+function initQuizKeyboardShortcuts() {
+  window.addEventListener("keydown", (event) => {
+    if (state.view !== "quiz" || !state.quiz) return;
+    if (event.metaKey || event.ctrlKey || event.altKey) return;
+    if (allowsCaretFocus(document.activeElement)) return;
+    const key = event.key.toLowerCase();
+
+    if (!state.lastResult) {
+      const idxMap = { a: 0, b: 1, c: 2, d: 3, "1": 0, "2": 1, "3": 2, "4": 3 };
+      if (key in idxMap) {
+        const btn = els.quiz.querySelector(`.choice-btn[data-index="${idxMap[key]}"]`);
+        if (btn && !btn.disabled) {
+          event.preventDefault();
+          btn.click();
+        }
+      }
+      return;
+    }
+
+    if (key === "k") {
+      const keep = document.getElementById("keep-q");
+      if (keep) {
+        event.preventDefault();
+        keep.click();
+      }
+    } else if (key === "r" || key === "enter") {
+      const rem = document.getElementById("remove-q");
+      if (rem) {
+        event.preventDefault();
+        rem.click();
+      }
+    }
+  });
+}
+
 function show(view) {
   const changed = state.view !== view;
   state.view = view;
@@ -229,6 +350,13 @@ function show(view) {
   if (view !== "detail") unbindPresidentPin?.();
   if (changed) scrollPageTop();
   resetTopNav();
+  const topBtn = document.getElementById("scroll-top-btn");
+  if (topBtn && view === "categories") topBtn.hidden = true;
+  if (view === "categories") {
+    const bar = document.getElementById("now-playing-bar");
+    if (bar) bar.hidden = true;
+    document.body.classList.remove("has-now-playing");
+  }
 }
 
 function batchLabel(category, n) {
@@ -855,6 +983,20 @@ async function renderBatches(category) {
   const scopes = batchScopeOptions(category);
   const unitLoops = getSavedUnitLoops();
   const playlistLoops = getSavedPlaylistLoops();
+  const studied = getStudiedBatches(category.id);
+  const filmGroups = [];
+  if (isMovies) {
+    const byFilm = new Map();
+    for (let i = 0; i < category.batchCount; i += 1) {
+      const n = i + 1;
+      const film = batchFilm(category, n);
+      if (!film) continue;
+      if (!byFilm.has(film)) byFilm.set(film, []);
+      byFilm.get(film).push(n);
+    }
+    for (const [film, nums] of byFilm) filmGroups.push({ film, nums });
+  }
+  const initialSummary = `${shortVoiceName(chrome.selectedUri, chrome.rankedVoices)} · ${unitLoops}× each · ${playlistLoops}× all`;
   const scopeSelectHtml = scopes
     .map(
       (s) => `<option value="${escapeHtml(s.value)}">${escapeHtml(s.label)}</option>`
@@ -879,14 +1021,38 @@ async function renderBatches(category) {
   const cards = Array.from({ length: category.batchCount }, (_, i) => {
     const n = i + 1;
     const film = batchFilm(category, n);
+    const done = studied.has(n);
     return `
-      <a class="batch-card" data-batch="${n}" href="${href([category.id, "study", String(n)])}">
-        ${film ? `<span class="batch-film">${escapeHtml(film)}</span>` : ""}
+      <a class="batch-card${done ? " is-studied" : ""}" data-batch="${n}" data-film="${escapeHtml(film)}" href="${href([category.id, "study", String(n)])}">
+        <div class="batch-card-top">
+          ${film ? `<span class="batch-film">${escapeHtml(film)}</span>` : "<span></span>"}
+          <span class="batch-studied-badge" ${done ? "" : "hidden"}>Studied ✓</span>
+        </div>
         <h2>${unit} ${n}</h2>
         <p>${batchLabel(category, n)}</p>
         <span class="meta">Study mode</span>
       </a>`;
   }).join("");
+
+  const filmFilterHtml =
+    filmGroups.length > 1
+      ? `
+    <div class="film-filter-bar" role="group" aria-label="Filter rounds by movie">
+      <button type="button" class="film-chip is-on" data-film="all" aria-pressed="true">All (${category.batchCount})</button>
+      ${filmGroups
+        .map(
+          ({ film, nums }) =>
+            `<button type="button" class="film-chip" data-film="${escapeHtml(film)}" aria-pressed="false">${escapeHtml(film)} <span class="film-chip-count">${nums.length}</span></button>`
+        )
+        .join("")}
+    </div>`
+      : "";
+
+  const studiedBarHtml = `
+    <div class="studied-bar" id="batches-studied-bar" ${studied.size ? "" : "hidden"}>
+      <span id="batches-studied-count">${studied.size} of ${category.batchCount} ${unit.toLowerCase()}s studied</span>
+      <button type="button" class="text-btn studied-reset" id="batches-studied-reset">Clear progress</button>
+    </div>`;
 
   els.batches.innerHTML = `
     ${crumbsHtml(
@@ -900,7 +1066,10 @@ async function renderBatches(category) {
     <section class="speech-panel" aria-label="Listen across ${unit.toLowerCase()}s">
       <input type="checkbox" class="speech-fold" id="speech-fold-batches-${escapeHtml(category.id)}" aria-label="Show read-aloud options" />
       <div class="speech-panel-head">
-        <label class="speech-fold-label" for="speech-fold-batches-${escapeHtml(category.id)}">Read aloud</label>
+        <label class="speech-fold-label" for="speech-fold-batches-${escapeHtml(category.id)}">
+          <span class="speech-fold-title">Read aloud</span>
+          <span class="speech-fold-summary" id="batches-fold-summary">${escapeHtml(initialSummary)}</span>
+        </label>
         <div class="speech-copy">
           <p class="speech-kicker speech-kicker-wide">Hands-free playlist</p>
           <p class="speech-lede speech-lede-wide">${lede}</p>
@@ -953,6 +1122,8 @@ async function renderBatches(category) {
         <p class="speech-status" id="batches-status">${escapeHtml(chrome.tip)}</p>
       </div>
     </section>
+    ${filmFilterHtml}
+    ${studiedBarHtml}
     <div class="batch-grid">${cards}</div>
   `;
 
@@ -969,12 +1140,63 @@ async function renderBatches(category) {
   const rateSelect = els.batches.querySelector("#batches-rate");
   const delaySelect = els.batches.querySelector("#batches-delay");
   const statusEl = els.batches.querySelector("#batches-status");
+  const summaryEl = els.batches.querySelector("#batches-fold-summary");
+  const studiedBar = els.batches.querySelector("#batches-studied-bar");
+  const studiedCountEl = els.batches.querySelector("#batches-studied-count");
+  const studiedResetBtn = els.batches.querySelector("#batches-studied-reset");
+
+  const updateBatchesSummary = () => {
+    if (!summaryEl) return;
+    const v = shortVoiceName(voiceSelect?.value || chrome.selectedUri, chrome.rankedVoices);
+    const u = Number(unitLoopSelect?.value || unitLoops) || 1;
+    const p = Number(playlistLoopSelect?.value || playlistLoops) || 1;
+    summaryEl.textContent = `${v} · ${u}× each · ${p}× all`;
+  };
+
+  const syncStudiedUI = () => {
+    const nowSet = getStudiedBatches(category.id);
+    els.batches.querySelectorAll(".batch-card").forEach((card) => {
+      const done = nowSet.has(Number(card.dataset.batch));
+      card.classList.toggle("is-studied", done);
+      const badge = card.querySelector(".batch-studied-badge");
+      if (badge) badge.hidden = !done;
+    });
+    if (studiedBar) studiedBar.hidden = nowSet.size === 0;
+    if (studiedCountEl) {
+      studiedCountEl.textContent = `${nowSet.size} of ${category.batchCount} ${unit.toLowerCase()}s studied`;
+    }
+  };
+
+  studiedResetBtn?.addEventListener("click", () => {
+    clearStudiedBatches(category.id);
+    syncStudiedUI();
+  });
+
+  els.batches.querySelectorAll(".film-chip").forEach((chip) => {
+    chip.addEventListener("click", () => {
+      const film = chip.dataset.film || "all";
+      els.batches.querySelectorAll(".film-chip").forEach((c) => {
+        const on = c === chip;
+        c.classList.toggle("is-on", on);
+        c.setAttribute("aria-pressed", String(on));
+      });
+      els.batches.querySelectorAll(".batch-card").forEach((card) => {
+        card.hidden = film !== "all" && card.dataset.film !== film;
+      });
+      if (scopeSelect) {
+        const targetVal = film === "all" ? "all" : `film:${film}`;
+        if ([...scopeSelect.options].some((o) => o.value === targetVal)) {
+          scopeSelect.value = targetVal;
+        }
+      }
+    });
+  });
 
   const highlightBatch = (batchNum) => {
     els.batches.querySelectorAll(".batch-card").forEach((card) => {
       const on = Number(card.dataset.batch) === batchNum;
       card.classList.toggle("is-speaking", on);
-      if (on) card.scrollIntoView({ block: "nearest", behavior: "smooth" });
+      if (on && !card.hidden) card.scrollIntoView({ block: "nearest", behavior: "smooth" });
     });
   };
 
@@ -998,16 +1220,20 @@ async function renderBatches(category) {
       unitLoopLabelEl.textContent =
         modeSelect.value === "facts" ? "Each president" : "Each section";
     }
+    updateBatchesSummary();
   });
   unitLoopSelect?.addEventListener("change", () => {
     saveUnitLoops(Number(unitLoopSelect.value));
+    updateBatchesSummary();
   });
   playlistLoopSelect?.addEventListener("change", () => {
     savePlaylistLoops(Number(playlistLoopSelect.value));
+    updateBatchesSummary();
   });
   voiceSelect?.addEventListener("change", () => {
     saveVoiceUri(voiceSelect.value);
     stopAllSpeech();
+    updateBatchesSummary();
     setUI(false, `Voice set to “${voiceSelect.selectedOptions[0]?.text || "selected"}”.`);
   });
   rateSelect?.addEventListener("change", () => {
@@ -1075,6 +1301,12 @@ async function renderBatches(category) {
         playlistLoops: Number(playlistLoopSelect?.value || playlistLoops) || 1,
         itemDelaySec: Number(delaySelect?.value ?? chrome.savedItemDelay),
         onStartUnit: ({ unit }) => highlightBatch(unit.meta?.batch ?? -1),
+        onFinishUnit: ({ unit }) => {
+          if (unit.meta?.batch) {
+            markBatchStudied(category.id, unit.meta.batch);
+            syncStudiedUI();
+          }
+        },
         onStatus: (msg) => {
           if (statusEl) statusEl.textContent = msg;
         },
@@ -1143,10 +1375,12 @@ function mnemonicHtml(batch) {
 
 async function renderPresidents(batch) {
   const category = state.category;
+  markBatchStudied(category.id, batch.batch);
   const chrome = await getSpeechChrome();
   if (state.batch !== batch) return;
   const unitLoops = getSavedUnitLoops();
   const playlistLoops = getSavedPlaylistLoops();
+  const presSummary = `${shortVoiceName(chrome.selectedUri, chrome.rankedVoices)} · ${unitLoops}× each · ${playlistLoops}× section`;
 
   els.presidents.innerHTML = `
     ${crumbsHtml(
@@ -1166,7 +1400,10 @@ async function renderPresidents(batch) {
     <section class="speech-panel" aria-label="Read aloud">
       <input type="checkbox" class="speech-fold" id="speech-fold-presidents-${batch.batch}" aria-label="Show read-aloud options" />
       <div class="speech-panel-head">
-        <label class="speech-fold-label" for="speech-fold-presidents-${batch.batch}">Read aloud</label>
+        <label class="speech-fold-label" for="speech-fold-presidents-${batch.batch}">
+          <span class="speech-fold-title">Read aloud</span>
+          <span class="speech-fold-summary" id="pres-sec-fold-summary">${escapeHtml(presSummary)}</span>
+        </label>
         <div class="speech-copy">
           <p class="speech-kicker speech-kicker-wide">Read aloud</p>
           <p class="speech-lede speech-lede-wide">Repeat each president X times and the whole section Y times — names &amp; years or all 10 trivia facts.</p>
@@ -1247,6 +1484,15 @@ async function renderPresidents(batch) {
   const rateSelect = els.presidents.querySelector("#pres-sec-rate");
   const delaySelect = els.presidents.querySelector("#pres-sec-delay");
   const statusEl = els.presidents.querySelector("#pres-sec-status");
+  const summaryEl = els.presidents.querySelector("#pres-sec-fold-summary");
+
+  const updatePresSummary = () => {
+    if (!summaryEl) return;
+    const v = shortVoiceName(voiceSelect?.value || chrome.selectedUri, chrome.rankedVoices);
+    const u = Number(unitLoopSelect?.value || unitLoops) || 1;
+    const p = Number(allLoopSelect?.value || playlistLoops) || 1;
+    summaryEl.textContent = `${v} · ${u}× each · ${p}× section`;
+  };
 
   const highlightPres = (idx) => {
     els.presidents.querySelectorAll(".president-btn").forEach((btn) => {
@@ -1271,11 +1517,18 @@ async function renderPresidents(batch) {
     if (!active) highlightPres(-1);
   };
 
-  unitLoopSelect?.addEventListener("change", () => saveUnitLoops(Number(unitLoopSelect.value)));
-  allLoopSelect?.addEventListener("change", () => savePlaylistLoops(Number(allLoopSelect.value)));
+  unitLoopSelect?.addEventListener("change", () => {
+    saveUnitLoops(Number(unitLoopSelect.value));
+    updatePresSummary();
+  });
+  allLoopSelect?.addEventListener("change", () => {
+    savePlaylistLoops(Number(allLoopSelect.value));
+    updatePresSummary();
+  });
   voiceSelect?.addEventListener("change", () => {
     saveVoiceUri(voiceSelect.value);
     stopAllSpeech();
+    updatePresSummary();
     setUI(false, `Voice set to “${voiceSelect.selectedOptions[0]?.text || "selected"}”.`);
   });
   rateSelect?.addEventListener("change", () => saveRate(Number(rateSelect.value)));
@@ -1382,6 +1635,8 @@ function speechPanelHtml(foldId, lede, chrome, idPrefix = "speech") {
     tip,
   } = chrome;
   const ids = speechControlIds(idPrefix);
+  const summaryId = `${idPrefix || "speech"}-fold-summary`;
+  const summaryText = `${shortVoiceName(selectedUri, rankedVoices)}${savedLoops > 1 ? ` · ${savedLoops}×` : ""}`;
   const loopOptions = Array.from({ length: 10 }, (_, i) => {
     const n = i + 1;
     return `<option value="${n}" ${savedLoops === n ? "selected" : ""}>${n}${
@@ -1392,7 +1647,10 @@ function speechPanelHtml(foldId, lede, chrome, idPrefix = "speech") {
         <section class="speech-panel" aria-label="Read aloud">
           <input type="checkbox" class="speech-fold" id="${foldId}" aria-label="Show read-aloud options" />
           <div class="speech-panel-head">
-            <label class="speech-fold-label" for="${foldId}">Read aloud</label>
+            <label class="speech-fold-label" for="${foldId}">
+              <span class="speech-fold-title">Read aloud</span>
+              <span class="speech-fold-summary" id="${summaryId}">${escapeHtml(summaryText)}</span>
+            </label>
             <div class="speech-copy">
               <p class="speech-kicker speech-kicker-wide">Read aloud</p>
               <p class="speech-lede speech-lede-wide">${lede}</p>
@@ -1449,6 +1707,14 @@ function bindSpeechPanel(root, chrome, { getLines, highlight, idPrefix = "speech
   const itemDelaySelect = root.querySelector(`#${ids.delay}`);
   const listenBtn = root.querySelector(`#${ids.listen}`);
   const speechPanel = root.querySelector(".speech-panel");
+  const summaryEl = root.querySelector(`#${idPrefix || "speech"}-fold-summary`);
+
+  const updateSummary = () => {
+    if (!summaryEl) return;
+    const v = shortVoiceName(voiceSelect?.value || selectedUri, chrome.rankedVoices);
+    const l = Number(loopSelect?.value || savedLoops) || 1;
+    summaryEl.textContent = `${v}${l > 1 ? ` · ${l}×` : ""}`;
+  };
 
   function currentTip() {
     return canSpeak
@@ -1506,6 +1772,7 @@ function bindSpeechPanel(root, chrome, { getLines, highlight, idPrefix = "speech
   voiceSelect?.addEventListener("change", () => {
     saveVoiceUri(voiceSelect.value);
     stopAllSpeech();
+    updateSummary();
     setSpeakingUI(false, `Voice set to “${voiceSelect.selectedOptions[0]?.text || "selected"}”.`);
   });
   rateSelect?.addEventListener("change", () => {
@@ -1513,12 +1780,13 @@ function bindSpeechPanel(root, chrome, { getLines, highlight, idPrefix = "speech
   });
   loopSelect?.addEventListener("change", () => {
     saveLoops(Number(loopSelect.value));
+    updateSummary();
   });
   itemDelaySelect?.addEventListener("change", () => {
     saveItemDelay(Number(itemDelaySelect.value));
   });
   listenBtn?.addEventListener("click", () => {
-    unlockSpeech();
+    unlockAudioForTap();
     playAll();
   });
   stopBtn?.addEventListener("click", () => {
@@ -1529,6 +1797,7 @@ function bindSpeechPanel(root, chrome, { getLines, highlight, idPrefix = "speech
 
 async function renderMovieRound(batch) {
   const category = state.category;
+  markBatchStudied(category.id, batch.batch);
   const title = batch.title || batch.range || batchLabel(category, batch.batch);
   const chrome = await getSpeechChrome();
   if (state.batch !== batch) return;
@@ -1552,6 +1821,10 @@ async function renderMovieRound(batch) {
     <h2 class="section-title">Round ${batch.batch}: ${escapeHtml(title)}</h2>
     <p class="lede">Ten pub-quiz questions. Expand a card for the answer, or listen to the whole round.</p>
     ${speechPanelHtml("speech-fold-movies-round", "Hear this round’s questions and answers in order.", chrome, "movies-round")}
+    <div class="round-toolbar">
+      <button type="button" class="secondary-btn round-reveal-btn" id="movie-toggle-all">Reveal all answers</button>
+      <span class="round-reveal-count" id="movie-reveal-count">0 / ${batch.questions.length} shown</span>
+    </div>
     <div class="president-list movie-q-list">
       ${batch.questions
         .map((q, i) => {
@@ -1587,13 +1860,35 @@ async function renderMovieRound(batch) {
     ${nextStudyNavHtml(category, batch.batch)}
   `;
 
+  const toggleAllBtn = els.presidents.querySelector("#movie-toggle-all");
+  const revealCountEl = els.presidents.querySelector("#movie-reveal-count");
+
+  function syncRevealState() {
+    const cards = [...els.presidents.querySelectorAll(".movie-q")];
+    const openCount = cards.filter((c) => c.classList.contains("is-open")).length;
+    const allOpen = cards.length > 0 && openCount === cards.length;
+    if (toggleAllBtn) {
+      toggleAllBtn.textContent = allOpen ? "Hide all answers" : "Reveal all answers";
+    }
+    if (revealCountEl) {
+      revealCountEl.textContent = `${openCount} / ${cards.length} shown`;
+    }
+  }
+
   function setMovieOpen(card, open) {
     const btn = card.querySelector(".movie-q-toggle");
     const panel = card.querySelector(".movie-q-answer");
     card.classList.toggle("is-open", open);
     btn?.setAttribute("aria-expanded", String(open));
     if (panel) panel.hidden = !open;
+    syncRevealState();
   }
+
+  toggleAllBtn?.addEventListener("click", () => {
+    const cards = [...els.presidents.querySelectorAll(".movie-q")];
+    const allOpen = cards.length > 0 && cards.every((c) => c.classList.contains("is-open"));
+    cards.forEach((card) => setMovieOpen(card, !allOpen));
+  });
 
   bindSpeechPanel(els.presidents, chrome, {
     idPrefix: "movies-round",
@@ -1948,13 +2243,27 @@ function renderFlags() {
 }
 
 function renderQuizSetup(category) {
-  const unit = category.type === "movies" ? "Round" : "Section";
+  const isMovies = category.type === "movies";
+  const unit = isMovies ? "Round" : "Section";
+  const filmGroups = [];
+  if (isMovies) {
+    const byFilm = new Map();
+    for (let i = 0; i < category.batchCount; i += 1) {
+      const n = i + 1;
+      const film = batchFilm(category, n);
+      if (!film) continue;
+      if (!byFilm.has(film)) byFilm.set(film, []);
+      byFilm.get(film).push(n);
+    }
+    for (const [film, nums] of byFilm) filmGroups.push({ film, nums });
+  }
+
   const options = Array.from({ length: category.batchCount }, (_, i) => {
     const n = i + 1;
     const film = batchFilm(category, n);
     return `
       <label class="batch-check">
-        <input type="checkbox" name="quiz-batch" value="${n}" checked />
+        <input type="checkbox" name="quiz-batch" value="${n}" data-film="${escapeHtml(film)}" checked />
         <span class="batch-check-body">
           ${film ? `<span class="batch-check-film">${escapeHtml(film)}</span>` : ""}
           <strong>${unit} ${n}</strong>
@@ -1962,6 +2271,19 @@ function renderQuizSetup(category) {
         </span>
       </label>`;
   }).join("");
+
+  const filmQuickHtml =
+    filmGroups.length > 1
+      ? `
+    <div class="film-filter-bar film-quick-select" role="group" aria-label="Quick-toggle rounds by movie">
+      ${filmGroups
+        .map(
+          ({ film, nums }) =>
+            `<button type="button" class="film-chip is-on" data-film="${escapeHtml(film)}" aria-pressed="true">${escapeHtml(film)} <span class="film-chip-count">${nums.length}</span></button>`
+        )
+        .join("")}
+    </div>`
+      : "";
 
   els.quizSetup.innerHTML = `
     ${crumbsHtml(
@@ -1973,12 +2295,13 @@ function renderQuizSetup(category) {
     )}
     <h2 class="section-title">Quiz setup</h2>
     <p class="lede">Select the ${
-      category.type === "movies" ? "rounds" : "sections"
+      isMovies ? "rounds" : "sections"
     } to include. After each answer you’ll see if you were right, then choose whether to keep that question in rotation.</p>
     <div class="setup-actions quiz-select-actions">
       <button type="button" class="text-btn" id="select-all">Select all</button>
       <button type="button" class="text-btn" id="select-none">Select none</button>
     </div>
+    ${filmQuickHtml}
     <div class="batch-check-list" id="quiz-batch-list">${options}</div>
     <div class="setup-actions">
       <button type="button" class="primary-btn quiz-cta" id="start-quiz">Start quiz</button>
@@ -1987,20 +2310,67 @@ function renderQuizSetup(category) {
   `;
 
   const inputs = () => [...els.quizSetup.querySelectorAll('input[name="quiz-batch"]')];
+  const startBtn = document.getElementById("start-quiz");
+
+  const syncSetupState = () => {
+    const all = inputs();
+    const checked = all.filter((i) => i.checked);
+    if (startBtn) {
+      startBtn.disabled = checked.length === 0;
+      if (checked.length === 0) {
+        startBtn.textContent = "Select at least one";
+      } else if (isMovies) {
+        const qCount = checked.length * 10;
+        startBtn.textContent = `Start quiz (${qCount} questions)`;
+      } else {
+        startBtn.textContent = `Start quiz (${checked.length} ${checked.length === 1 ? "section" : "sections"})`;
+      }
+    }
+    els.quizSetup.querySelectorAll(".film-quick-select .film-chip").forEach((chip) => {
+      const film = chip.dataset.film;
+      const group = all.filter((i) => i.dataset.film === film);
+      const count = group.filter((i) => i.checked).length;
+      const allOn = group.length > 0 && count === group.length;
+      const partial = count > 0 && count < group.length;
+      chip.classList.toggle("is-on", allOn);
+      chip.classList.toggle("is-partial", partial);
+      chip.setAttribute("aria-pressed", allOn ? "true" : partial ? "mixed" : "false");
+    });
+  };
+
+  inputs().forEach((input) => {
+    input.addEventListener("change", syncSetupState);
+  });
+
+  els.quizSetup.querySelectorAll(".film-quick-select .film-chip").forEach((chip) => {
+    chip.addEventListener("click", () => {
+      const film = chip.dataset.film;
+      const group = inputs().filter((i) => i.dataset.film === film);
+      const allOn = group.length > 0 && group.every((i) => i.checked);
+      group.forEach((i) => {
+        i.checked = !allOn;
+      });
+      syncSetupState();
+    });
+  });
 
   document.getElementById("select-all").addEventListener("click", () => {
     inputs().forEach((input) => {
       input.checked = true;
     });
+    syncSetupState();
   });
 
   document.getElementById("select-none").addEventListener("click", () => {
     inputs().forEach((input) => {
       input.checked = false;
     });
+    syncSetupState();
   });
 
-  document.getElementById("start-quiz").addEventListener("click", () => {
+  syncSetupState();
+
+  startBtn.addEventListener("click", () => {
     const selected = inputs()
       .filter((input) => input.checked)
       .map((input) => Number(input.value));
@@ -2179,12 +2549,17 @@ function renderQuizQuestion() {
     ? elementQuizPromptHtml(question)
     : `<p class="quiz-prompt">${escapeHtml(question.prompt).replace(/\n/g, "<br />")}</p>`;
 
+  const pct = total > 0 ? Math.round((progressRemoved / total) * 100) : 0;
+
   els.quiz.innerHTML = `
     <div class="quiz-shell">
       <div class="quiz-progress" aria-live="polite">
         <span>${remaining} in rotation</span>
         <span>${progressRemoved} / ${total} cleared</span>
         <span>${answered} answered</span>
+      </div>
+      <div class="quiz-progress-bar" role="progressbar" aria-valuemin="0" aria-valuemax="${total}" aria-valuenow="${progressRemoved}">
+        <span class="quiz-progress-fill" style="width:${pct}%"></span>
       </div>
       ${question.film ? `<p class="quiz-film">${escapeHtml(question.film)}</p>` : ""}
       ${promptHtml}
@@ -2200,6 +2575,7 @@ function renderQuizQuestion() {
           )
           .join("")}
       </div>
+      <p class="quiz-kbd-hint" id="quiz-kbd-hint">Keys: A–D or 1–4 to answer</p>
       ${
         isLocalHost()
           ? `<div class="quiz-flag-row">
@@ -2257,6 +2633,8 @@ function onAnswer(choice) {
 
   const feedback = document.getElementById("quiz-feedback");
   feedback.hidden = false;
+  const kbdHint = document.getElementById("quiz-kbd-hint");
+  if (kbdHint) kbdHint.textContent = "Keys: K keep in rotation · R or Enter clear & next";
   feedback.innerHTML = `
     <div class="feedback-banner ${isCorrect ? "feedback-correct" : "feedback-wrong"}">
       <strong>${isCorrect ? "Correct" : "Wrong"}</strong>
@@ -2265,6 +2643,7 @@ function onAnswer(choice) {
           ? "<span>Nice work.</span>"
           : `<span>The right answer is <em>${escapeHtml(question.correct)}</em>.</span>`
       }
+      ${question.note ? `<p class="feedback-note">${escapeHtml(question.note)}</p>` : ""}
     </div>
     <p class="feedback-ask">Keep this question in rotation, or clear it?</p>
     <div class="feedback-actions">
@@ -2862,3 +3241,5 @@ window.addEventListener(
 );
 
 initAutoHideNav();
+initFloatingChrome();
+initQuizKeyboardShortcuts();

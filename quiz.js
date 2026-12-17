@@ -137,6 +137,7 @@ export function buildMovieQuestions(items) {
       prompt: item.question,
       choices: makeChoices(correct, distractors),
       correct,
+      note: String(item.note || "").trim(),
       batch: item._batch,
       film: item._film || "",
     });

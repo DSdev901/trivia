@@ -88,6 +88,38 @@
         <section id="view-geography" class="view" hidden></section>
       </main>
     </div>
+    <button
+      type="button"
+      id="scroll-top-btn"
+      class="scroll-top-btn"
+      aria-label="Back to top"
+      title="Back to top"
+      hidden
+    >
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+        <path
+          fill="currentColor"
+          d="M12 5.4a1 1 0 0 1 .7.3l6.2 6.2a1 1 0 1 1-1.4 1.4L13 8.8V19a1 1 0 1 1-2 0V8.8l-4.5 4.5a1 1 0 0 1-1.4-1.4l6.2-6.2a1 1 0 0 1 .7-.3Z"
+        />
+      </svg>
+    </button>
+    <aside
+      id="now-playing-bar"
+      class="now-playing-bar"
+      aria-label="Now playing"
+      aria-live="polite"
+      hidden
+    >
+      <span class="now-playing-dot" aria-hidden="true"></span>
+      <div class="now-playing-copy">
+        <span class="now-playing-voice" id="now-playing-voice"></span>
+        <span class="now-playing-status" id="now-playing-status"></span>
+      </div>
+      <div class="now-playing-actions">
+        <button type="button" class="now-playing-btn" id="now-playing-skip" hidden>Skip →</button>
+        <button type="button" class="now-playing-btn now-playing-stop" id="now-playing-stop">Stop</button>
+      </div>
+    </aside>
     <script src="app.js" type="module"></script>
   </body>
 </html>
