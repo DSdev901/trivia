@@ -831,7 +831,7 @@ function speechPanelHtml() {
         <div class="speech-actions" role="group" aria-label="Playback">
           <button type="button" class="speech-btn speech-btn-primary" id="pt-listen">Listen</button>
           <button type="button" class="speech-btn speech-btn-quiet" id="pt-pause" disabled>Pause</button>
-          <button type="button" class="speech-btn speech-btn-quiet" id="pt-skip" disabled>Skip →</button>
+          <button type="button" class="speech-btn speech-btn-quiet" id="pt-skip" disabled>Skip</button>
           <button type="button" class="speech-btn speech-btn-quiet" id="pt-stop">Stop</button>
         </div>
       </div>

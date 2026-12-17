@@ -1282,7 +1282,7 @@ async function renderBatches(category) {
         <div class="speech-actions" role="group" aria-label="Playback">
           <button type="button" class="speech-btn speech-btn-primary" id="batches-listen">Listen</button>
           <button type="button" class="speech-btn speech-btn-quiet" id="batches-pause" data-speech-pause-btn disabled>Pause</button>
-          <button type="button" class="speech-btn speech-btn-quiet" id="batches-skip" disabled>Skip →</button>
+          <button type="button" class="speech-btn speech-btn-quiet" id="batches-skip" disabled>Skip</button>
           <button type="button" class="speech-btn speech-btn-quiet" id="batches-stop" disabled>Stop</button>
         </div>
       </div>
@@ -1676,7 +1676,7 @@ async function renderPresidents(batch) {
         <div class="speech-actions" role="group" aria-label="Playback">
           <button type="button" class="speech-btn speech-btn-primary" id="pres-sec-listen">Listen</button>
           <button type="button" class="speech-btn speech-btn-quiet" id="pres-sec-pause" data-speech-pause-btn disabled>Pause</button>
-          <button type="button" class="speech-btn speech-btn-quiet" id="pres-sec-skip" disabled>Skip →</button>
+          <button type="button" class="speech-btn speech-btn-quiet" id="pres-sec-skip" disabled>Skip</button>
           <button type="button" class="speech-btn speech-btn-quiet" id="pres-sec-stop" disabled>Stop</button>
         </div>
       </div>
