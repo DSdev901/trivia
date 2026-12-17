@@ -1115,14 +1115,19 @@ async function renderBatches(category) {
   const filmFilterHtml =
     filmGroups.length > 1
       ? `
-    <div class="film-filter-bar" role="group" aria-label="Filter rounds by movie">
-      <button type="button" class="film-chip is-on" data-film="all" aria-pressed="true">All (${category.batchCount})</button>
-      ${filmGroups
-        .map(
-          ({ film, nums }) =>
-            `<button type="button" class="film-chip" data-film="${escapeHtml(film)}" aria-pressed="false">${escapeHtml(film)} <span class="film-chip-count">${nums.length}</span></button>`
-        )
-        .join("")}
+    <div class="film-filter-row">
+      <label class="film-filter-field" for="batches-film-filter">
+        <span>Movie</span>
+        <select id="batches-film-filter">
+          <option value="all">All movies (${category.batchCount} rounds)</option>
+          ${filmGroups
+            .map(
+              ({ film, nums }) =>
+                `<option value="${escapeHtml(film)}">${escapeHtml(film)} (${nums.length} ${nums.length === 1 ? "round" : "rounds"})</option>`
+            )
+            .join("")}
+        </select>
+      </label>
     </div>`
       : "";
 
@@ -1250,24 +1255,30 @@ async function renderBatches(category) {
     syncStudiedUI();
   });
 
-  els.batches.querySelectorAll(".film-chip").forEach((chip) => {
-    chip.addEventListener("click", () => {
-      const film = chip.dataset.film || "all";
-      els.batches.querySelectorAll(".film-chip").forEach((c) => {
-        const on = c === chip;
-        c.classList.toggle("is-on", on);
-        c.setAttribute("aria-pressed", String(on));
-      });
-      els.batches.querySelectorAll(".batch-card").forEach((card) => {
-        card.hidden = film !== "all" && card.dataset.film !== film;
-      });
-      if (scopeSelect) {
-        const targetVal = film === "all" ? "all" : `film:${film}`;
-        if ([...scopeSelect.options].some((o) => o.value === targetVal)) {
-          scopeSelect.value = targetVal;
-        }
-      }
+  const filmFilterSelect = els.batches.querySelector("#batches-film-filter");
+  const applyFilmFilter = (film) => {
+    els.batches.querySelectorAll(".batch-card").forEach((card) => {
+      card.hidden = film !== "all" && card.dataset.film !== film;
     });
+  };
+  filmFilterSelect?.addEventListener("change", () => {
+    const film = filmFilterSelect.value || "all";
+    applyFilmFilter(film);
+    if (scopeSelect) {
+      const targetVal = film === "all" ? "all" : `film:${film}`;
+      if ([...scopeSelect.options].some((o) => o.value === targetVal)) {
+        scopeSelect.value = targetVal;
+      }
+    }
+  });
+  scopeSelect?.addEventListener("change", () => {
+    if (!filmFilterSelect) return;
+    const val = scopeSelect.value || "all";
+    const film = val.startsWith("film:") ? val.slice(5) : "all";
+    if ([...filmFilterSelect.options].some((o) => o.value === film)) {
+      filmFilterSelect.value = film;
+      applyFilmFilter(film);
+    }
   });
 
   const highlightBatch = (batchNum) => {
@@ -2379,32 +2390,44 @@ function renderQuizSetup(category) {
     for (const [film, nums] of byFilm) filmGroups.push({ film, nums });
   }
 
-  const options = Array.from({ length: category.batchCount }, (_, i) => {
-    const n = i + 1;
+  const renderCheckCard = (n, showFilmTag = true) => {
     const film = batchFilm(category, n);
     return `
       <label class="batch-check">
         <input type="checkbox" name="quiz-batch" value="${n}" data-film="${escapeHtml(film)}" checked />
         <span class="batch-check-body">
-          ${film ? `<span class="batch-check-film">${escapeHtml(film)}</span>` : ""}
+          ${showFilmTag && film ? `<span class="batch-check-film">${escapeHtml(film)}</span>` : ""}
           <strong>${unit} ${n}</strong>
           <span>${batchLabel(category, n)}</span>
         </span>
       </label>`;
-  }).join("");
+  };
 
-  const filmQuickHtml =
+  const listHtml =
     filmGroups.length > 1
-      ? `
-    <div class="film-filter-bar film-quick-select" role="group" aria-label="Quick-toggle rounds by movie">
-      ${filmGroups
-        .map(
-          ({ film, nums }) =>
-            `<button type="button" class="film-chip is-on" data-film="${escapeHtml(film)}" aria-pressed="true">${escapeHtml(film)} <span class="film-chip-count">${nums.length}</span></button>`
-        )
-        .join("")}
-    </div>`
-      : "";
+      ? `<div class="quiz-film-groups" id="quiz-batch-list">
+          ${filmGroups
+            .map(
+              ({ film, nums }, idx) => `
+            <section class="quiz-film-group" data-film="${escapeHtml(film)}">
+              <div class="quiz-film-head">
+                <label class="quiz-film-toggle" for="quiz-film-cb-${idx}">
+                  <input type="checkbox" id="quiz-film-cb-${idx}" class="quiz-film-cb" data-film="${escapeHtml(film)}" checked />
+                  <span class="quiz-film-name">${escapeHtml(film)}</span>
+                </label>
+                <span class="quiz-film-count" data-film-count="${escapeHtml(film)}">${nums.length} / ${nums.length}</span>
+              </div>
+              <div class="batch-check-list quiz-film-items">
+                ${nums.map((n) => renderCheckCard(n, false)).join("")}
+              </div>
+            </section>`
+            )
+            .join("")}
+        </div>`
+      : `<div class="batch-check-list" id="quiz-batch-list">${Array.from(
+          { length: category.batchCount },
+          (_, i) => renderCheckCard(i + 1, true)
+        ).join("")}</div>`;
 
   els.quizSetup.innerHTML = `
     ${crumbsHtml(
@@ -2422,8 +2445,7 @@ function renderQuizSetup(category) {
       <button type="button" class="text-btn" id="select-all">Select all</button>
       <button type="button" class="text-btn" id="select-none">Select none</button>
     </div>
-    ${filmQuickHtml}
-    <div class="batch-check-list" id="quiz-batch-list">${options}</div>
+    ${listHtml}
     <div class="setup-actions">
       <button type="button" class="primary-btn quiz-cta" id="start-quiz">Start quiz</button>
     </div>
@@ -2447,15 +2469,17 @@ function renderQuizSetup(category) {
         startBtn.textContent = `Start quiz (${checked.length} ${checked.length === 1 ? "section" : "sections"})`;
       }
     }
-    els.quizSetup.querySelectorAll(".film-quick-select .film-chip").forEach((chip) => {
-      const film = chip.dataset.film;
-      const group = all.filter((i) => i.dataset.film === film);
-      const count = group.filter((i) => i.checked).length;
-      const allOn = group.length > 0 && count === group.length;
-      const partial = count > 0 && count < group.length;
-      chip.classList.toggle("is-on", allOn);
-      chip.classList.toggle("is-partial", partial);
-      chip.setAttribute("aria-pressed", allOn ? "true" : partial ? "mixed" : "false");
+    els.quizSetup.querySelectorAll(".quiz-film-group").forEach((groupEl) => {
+      const film = groupEl.dataset.film;
+      const groupInputs = all.filter((i) => i.dataset.film === film);
+      const count = groupInputs.filter((i) => i.checked).length;
+      const cb = groupEl.querySelector(".quiz-film-cb");
+      if (cb) {
+        cb.checked = groupInputs.length > 0 && count === groupInputs.length;
+        cb.indeterminate = count > 0 && count < groupInputs.length;
+      }
+      const badge = groupEl.querySelector(".quiz-film-count");
+      if (badge) badge.textContent = `${count} / ${groupInputs.length}`;
     });
   };
 
@@ -2463,14 +2487,15 @@ function renderQuizSetup(category) {
     input.addEventListener("change", syncSetupState);
   });
 
-  els.quizSetup.querySelectorAll(".film-quick-select .film-chip").forEach((chip) => {
-    chip.addEventListener("click", () => {
-      const film = chip.dataset.film;
-      const group = inputs().filter((i) => i.dataset.film === film);
-      const allOn = group.length > 0 && group.every((i) => i.checked);
-      group.forEach((i) => {
-        i.checked = !allOn;
-      });
+  els.quizSetup.querySelectorAll(".quiz-film-cb").forEach((cb) => {
+    cb.addEventListener("change", () => {
+      const film = cb.dataset.film;
+      const on = cb.checked;
+      inputs()
+        .filter((i) => i.dataset.film === film)
+        .forEach((i) => {
+          i.checked = on;
+        });
       syncSetupState();
     });
   });

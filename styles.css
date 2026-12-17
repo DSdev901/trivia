@@ -6746,68 +6746,107 @@ body:has(.view:not([hidden]) .geo-play--study) .top {
   max-width: 15rem;
 }
 
-/* Movie filter / quick-select chips */
-.film-filter-bar {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.45rem;
+/* Study rounds movie dropdown filter */
+.film-filter-row {
   margin: 0 0 0.85rem;
 }
 
-.film-quick-select {
-  margin: 0.35rem 0 0.85rem;
-}
-
-.film-chip {
-  display: inline-flex;
+.film-filter-field {
+  display: flex;
   align-items: center;
-  gap: 0.38rem;
-  font: inherit;
-  font-size: 0.84rem;
-  font-weight: 700;
-  color: var(--ink-soft);
-  background: rgba(255, 255, 255, 0.78);
-  border: 1px solid var(--stripe);
-  border-radius: 999px;
-  padding: 0.38rem 0.78rem;
-  cursor: pointer;
-  transition: background 150ms ease, border-color 150ms ease, color 150ms ease, transform 150ms ease;
+  gap: 0.65rem;
+  min-width: 0;
 }
 
-.film-chip:hover {
-  border-color: var(--accent);
+.film-filter-field span {
+  flex: 0 0 auto;
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+}
+
+.film-filter-field select {
+  flex: 1 1 auto;
+  min-width: 0;
+  max-width: 26rem;
+  font: inherit;
+  font-weight: 600;
   color: var(--ink);
+  border: 1px solid var(--stripe);
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.88);
+  padding: 0.58rem 0.8rem;
+}
+
+.film-filter-field select:hover,
+.film-filter-field select:focus {
+  border-color: var(--accent);
+  outline: none;
   background: #fff;
 }
 
-.film-chip.is-on {
-  background: var(--accent);
-  border-color: var(--accent-deep);
-  color: #fff;
+/* Quiz setup grouped movie headers */
+.quiz-film-groups {
+  display: grid;
+  gap: 1.15rem;
+  margin-bottom: 1.25rem;
 }
 
-.film-chip.is-partial {
-  background: var(--accent-soft);
-  border-color: var(--accent);
-  color: var(--accent-deep);
+.quiz-film-group {
+  display: grid;
+  gap: 0.55rem;
 }
 
-.film-chip-count {
-  display: inline-grid;
-  place-items: center;
-  min-width: 1.2rem;
-  height: 1.2rem;
-  padding: 0 0.3rem;
-  border-radius: 999px;
-  background: rgba(26, 35, 50, 0.08);
-  font-size: 0.72rem;
+.quiz-film-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.5rem 0.75rem;
+  border-radius: 11px;
+  background: rgba(255, 255, 255, 0.72);
+  border: 1px solid var(--stripe);
+}
+
+.quiz-film-toggle {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  min-width: 0;
+  cursor: pointer;
+}
+
+.quiz-film-cb {
+  width: 1.05rem;
+  height: 1.05rem;
+  accent-color: var(--accent);
+  flex: 0 0 auto;
+  cursor: pointer;
+}
+
+.quiz-film-name {
+  font-family: var(--font-display);
+  font-size: 0.98rem;
   font-weight: 700;
-  line-height: 1;
+  color: var(--ink);
+  line-height: 1.25;
 }
 
-.film-chip.is-on .film-chip-count {
-  background: rgba(255, 255, 255, 0.22);
-  color: #fff;
+.quiz-film-count {
+  flex: 0 0 auto;
+  padding: 0.14rem 0.5rem;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: var(--accent-deep);
+  font-size: 0.76rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.quiz-film-items {
+  margin-bottom: 0;
 }
 
 /* Studied progress strip & card badge */
