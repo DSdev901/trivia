@@ -6991,7 +6991,7 @@ body.has-now-playing-caption:not(.is-home) .app {
   display: flex;
   flex-direction: column;
   gap: 0.5rem;
-  width: min(40rem, calc(100vw - 1.25rem));
+  width: min(44rem, calc(100vw - 1.25rem));
   animation: rise 180ms ease;
 }
 
@@ -7001,17 +7001,16 @@ body.is-home .now-playing-dock {
 }
 
 .now-playing-caption {
-  padding: 0.85rem 1.05rem 0.9rem;
+  padding: 0.9rem 1.1rem 0.95rem;
   border-radius: 16px;
-  background: rgba(255, 255, 255, 0.96);
+  background: rgba(255, 255, 255, 0.97);
   color: var(--ink);
   border: 1px solid color-mix(in srgb, var(--accent) 30%, var(--stripe));
   border-left: 4px solid var(--accent);
   box-shadow: 0 12px 32px rgba(10, 18, 28, 0.2);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
-  max-height: min(34vh, 15rem);
-  overflow-y: auto;
+  overflow: visible;
   user-select: text;
   -webkit-user-select: text;
 }
@@ -7263,8 +7262,7 @@ body.has-now-playing .scroll-top-btn {
     white-space: nowrap;
   }
   .now-playing-caption {
-    padding: 0.75rem 0.9rem;
-    max-height: min(30vh, 12.5rem);
+    padding: 0.8rem 0.95rem;
   }
   .now-playing-caption-text,
   .now-playing-caption-answer {
