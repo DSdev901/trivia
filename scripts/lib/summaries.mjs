@@ -436,7 +436,9 @@ export async function enrichThinSummaries(items, opts = {}) {
   const usePage = opts.page !== false;
   const useWiki = opts.wiki !== false;
   const missingOnly = opts.missingOnly === true;
+  const maxFetches = Number.isFinite(opts.maxFetches) ? opts.maxFetches : Infinity;
   let enriched = 0;
+  let fetches = 0;
 
   for (const item of items) {
     const thin = missingOnly
@@ -447,10 +449,12 @@ export async function enrichThinSummaries(items, opts = {}) {
     if (!thin && !missingFacts && !missingWho) continue;
     let brief = "";
     let fetched = false;
+    const allowFetch = fetches < maxFetches;
     try {
-      if (missingWho) {
+      if (allowFetch && missingWho) {
         const named = await searchNamedHeadline(item.headline, item.date);
         fetched = true;
+        fetches += 1;
         if (named && named !== item.headline) {
           const who = peopleIn(named)[0] || "";
           const last = who.split(/\s+/).pop();
@@ -473,17 +477,20 @@ export async function enrichThinSummaries(items, opts = {}) {
           continue;
         }
       }
-      if (useEspn && /espn\.com/i.test(item.url || "")) {
+      if (allowFetch && useEspn && /espn\.com/i.test(item.url || "")) {
         brief = await fetchEspnStoryBrief(item.url);
         fetched = true;
+        fetches += 1;
       }
-      if (!brief && usePage && item.url && !/news\.google\.com/i.test(item.url)) {
+      if (allowFetch && !brief && usePage && item.url && !/news\.google\.com/i.test(item.url)) {
         brief = await fetchPageBrief(item.url);
         fetched = true;
+        fetches += 1;
       }
-      if (!brief && useWiki && thin && !missingFacts && !missingWho && item.headline) {
+      if (allowFetch && !brief && useWiki && thin && !missingFacts && !missingWho && item.headline) {
         brief = await fetchWikiBrief(item.headline);
         fetched = true;
+        fetches += 1;
       }
       if (thin && !brief) {
         const source = /^Reported by\s+(.+)\.?$/i.exec(

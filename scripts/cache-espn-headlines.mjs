@@ -190,6 +190,7 @@ async function main() {
     espn: true,
     page: true,
     wiki: false,
+    maxFetches: 35,
   });
 
   const feed = {

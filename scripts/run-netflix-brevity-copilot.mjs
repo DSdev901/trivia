@@ -8,6 +8,7 @@ import { spawnSync } from "node:child_process";
 import { copyFile, readFile, writeFile } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
 import path from "node:path";
+import { runCopilotWithFallback } from "./lib/copilot-cli.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const FILE = path.join(ROOT, "data", "current-events", "netflix.json");
@@ -17,7 +18,7 @@ const VALIDATE = path.join(ROOT, "scripts", "validate-netflix-briefs.mjs");
 const FALLBACK = process.env.NETFLIX_FALLBACK || "/tmp/netflix.fallback.json";
 const INPUT = process.env.NETFLIX_INPUT || "/tmp/netflix.input.json";
 const CHUNK = Math.max(20, Number(process.env.NETFLIX_CHUNK_SIZE || 80));
-const MODEL = process.env.COPILOT_MODEL || "claude-haiku-4.5";
+const MODEL = process.env.COPILOT_MODEL || "gpt-5-mini";
 
 function runNode(script, args, extraEnv, stdio) {
   return spawnSync(process.execPath, [script, ...args], {
@@ -30,25 +31,10 @@ function runNode(script, args, extraEnv, stdio) {
 }
 
 function runCopilot(promptText) {
-  return spawnSync(
-    "copilot",
-    [
-      `--model=${MODEL}`,
-      "-s",
-      "--no-ask-user",
-      "--available-tools=view",
-      "--excluded-tools=create,edit,apply_patch,bash,powershell",
-      "--deny-tool=write",
-      "--deny-tool=shell",
-    ],
-    {
-      cwd: ROOT,
-      input: promptText,
-      encoding: "utf8",
-      maxBuffer: 32 * 1024 * 1024,
-      stdio: ["pipe", "pipe", "inherit"],
-    }
-  );
+  return runCopilotWithFallback(promptText, {
+    cwd: ROOT,
+    preferredModel: MODEL,
+  });
 }
 
 const original = JSON.parse(await readFile(FILE, "utf8"));

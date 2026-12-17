@@ -20,7 +20,7 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const FILE = path.join(ROOT, "data", "current-events", "briefing.json");
 const USER = process.env.COPILOT_BILLING_USER || "DSdev901";
 const MONTHLY = Math.max(1, Number(process.env.COPILOT_MONTHLY_CREDITS || 1500));
-const MODEL = process.env.BRIEFING_MODEL_FULL || "claude-haiku-4.5";
+const MODEL = process.env.BRIEFING_MODEL_FULL || "gpt-5-mini";
 
 function currentMonth() {
   const now = new Date();

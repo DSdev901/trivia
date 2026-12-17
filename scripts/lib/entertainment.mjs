@@ -400,7 +400,8 @@ export async function publishEntertainmentFeed({
     minLen: 80,
     espn: false,
     page: true,
-    wiki: true,
+    wiki: false,
+    maxFetches: 35,
   });
   const feed = {
     section: "entertainment",

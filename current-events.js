@@ -19,13 +19,22 @@ import {
   voiceSelectOptionsHtml,
 } from "./speech.js";
 import { isLocalHost } from "./env.js";
-import { buildBriefing, highlightPeople, highlightQuizFacts, BRIEFING_FEATURED, rankBriefingItems } from "./briefing.js";
+import {
+  buildBriefing,
+  buildFallbackNewsQuiz,
+  highlightPeople,
+  highlightQuizFacts,
+  BRIEFING_FEATURED,
+  BRIEFING_WEEK_DAYS,
+} from "./briefing.js";
+import { buildMovieQuestions } from "./quiz.js";
 import { crumbsHtml, href } from "./routes.js";
 
 const NEWS_SECTIONS = [
+  { id: "world", label: "World", path: "data/current-events/world.json" },
+  { id: "deaths", label: "Deaths", path: "data/current-events/deaths.json", optional: true },
   { id: "sports", label: "Sports", path: "data/current-events/sports.json" },
   { id: "entertainment", label: "Entertainment", path: "data/current-events/entertainment.json" },
-  { id: "world", label: "World", path: "data/current-events/world.json" },
 ];
 const NETFLIX_SECTION = {
   id: "netflix",
@@ -35,16 +44,19 @@ const NETFLIX_SECTION = {
 
 function visibleTabs() {
   if (ce.mode === "netflix") return [];
-  return [
-    { id: "briefing", label: "Briefing" },
-    { id: "feed", label: "Live feed" },
-  ];
+  const tabs = [{ id: "briefing", label: "Briefing" }];
+  if (briefingQuizItems().length) {
+    tabs.push({ id: "quiz", label: "Weekly quiz" });
+  }
+  tabs.push({ id: "feed", label: "Live feed" });
+  return tabs;
 }
 const BRIEFING_FILTERS = [
   { id: "all", label: "All" },
+  { id: "world", label: "World" },
+  { id: "deaths", label: "Deaths" },
   { id: "sports", label: "Sports" },
   { id: "entertainment", label: "Entertainment" },
-  { id: "world", label: "World" },
 ];
 
 const NETFLIX_BREVITY_KEY = "trivia-netflix-brevity";
@@ -70,10 +82,12 @@ const ce = {
   briefing: null,
   mode: "news", // "news" | "netflix"
   tab: "briefing",
-  briefingFilter: "all", // "all" | "sports" | "entertainment" | "world"
+  briefingFilter: "all", // "all" | "world" | "deaths" | "sports" | "entertainment"
+  briefingWindow: "week", // "week" (last 10 days) | "all" (full 3 weeks)
   briefingSportFilter: "all", // "all" | sport tag e.g. "NFL"
   briefingShowAll: false,
-  feedFilter: "all", // "all" | "sports" | "entertainment" | "world"
+  newsQuiz: null, // { questions, index, score, answered, picked }
+  feedFilter: "all", // "all" | "world" | "deaths" | "sports" | "entertainment"
   netflixFilter: "all", // "all" | "shows" | "movies"
   netflixTop10: false,
   netflixBrevity: readNetflixBrevity(),
@@ -249,7 +263,14 @@ async function loadForMode(bust = false) {
     return;
   }
   const entries = await Promise.all(
-    NEWS_SECTIONS.map(async (s) => [s.id, await fetchSection(s, bust)])
+    NEWS_SECTIONS.map(async (s) => {
+      try {
+        return [s.id, await fetchSection(s, bust)];
+      } catch (err) {
+        if (s.optional) return [s.id, null];
+        throw err;
+      }
+    })
   );
   Object.assign(ce.data, Object.fromEntries(entries));
   try {
@@ -265,39 +286,70 @@ async function loadForMode(bust = false) {
 
 function latestGeneratedAt() {
   if (ce.mode === "netflix") return ce.data.netflix?.generatedAt || "";
-  return [ce.briefing?.generatedAt, ce.data.sports?.generatedAt, ce.data.entertainment?.generatedAt, ce.data.world?.generatedAt]
+  return [
+    ce.briefing?.generatedAt,
+    ce.data.sports?.generatedAt,
+    ce.data.entertainment?.generatedAt,
+    ce.data.world?.generatedAt,
+    ce.data.deaths?.generatedAt,
+  ]
     .filter(Boolean)
     .sort()
     .pop();
 }
 
+function daysSince(iso) {
+  const t = new Date(`${iso}T12:00:00`).getTime();
+  if (!t) return 99;
+  return Math.max(0, (Date.now() - t) / 86400000);
+}
+
+function fmtViews(n) {
+  const v = Number(n) || 0;
+  if (v >= 1000000) return `${(v / 1000000).toFixed(1)}M views`;
+  if (v >= 1000) return `${Math.round(v / 1000)}k views`;
+  return "";
+}
+
 function briefingPayload() {
-  const base = ce.briefing?.items?.length
-    ? ce.briefing
-    : { ...buildBriefing(ce.data), source: "heuristic", model: null };
-  const hasWorld = (base.items || []).some((i) => i.section === "world");
-  let items = [...(base.items || [])];
-  if (!hasWorld && ce.data.world?.items?.length) {
-    const worldOnly = buildBriefing({ world: ce.data.world });
-    items = [...items, ...(worldOnly.items || [])];
+  if (ce.briefing?.items?.length) {
+    // Respect pre-ranked balanced buckets & Copilot curated order.
+    const hasDeaths = ce.briefing.items.some((i) => i.section === "deaths");
+    if (!hasDeaths && ce.data.deaths?.items?.length) {
+      return { ...buildBriefing(ce.data), source: "heuristic", model: null };
+    }
+    return ce.briefing;
   }
-  return {
-    ...base,
-    items: rankBriefingItems(items),
-  };
+  return { ...buildBriefing(ce.data), source: "heuristic", model: null };
+}
+
+function briefingQuizItems() {
+  const payload = briefingPayload();
+  if (Array.isArray(payload.quiz) && payload.quiz.length) return payload.quiz;
+  return buildFallbackNewsQuiz(payload.items || []);
 }
 
 function sportTag(item) {
   return item.sport || item.tag || "Sports";
 }
 
+function briefingWindowItems(allItems) {
+  if (ce.briefingWindow !== "week") return allItems;
+  const recent = allItems.filter(
+    (i) =>
+      daysSince(i.date) <= BRIEFING_WEEK_DAYS ||
+      (i.section === "deaths" && (Number(i.pageviews) || 0) >= 400000)
+  );
+  return recent.length >= 10 ? recent : allItems;
+}
+
 function briefingItems() {
-  const items = briefingPayload().items || [];
-  items.forEach((item, i) => {
-    if (!item._rank) item._rank = i + 1;
+  const windowed = briefingWindowItems(briefingPayload().items || []);
+  windowed.forEach((item, i) => {
+    item._rank = i + 1;
   });
-  if (ce.briefingFilter === "all") return items;
-  const sectioned = items.filter((i) => i.section === ce.briefingFilter);
+  if (ce.briefingFilter === "all") return windowed;
+  const sectioned = windowed.filter((i) => i.section === ce.briefingFilter);
   if (
     ce.briefingFilter === "sports" &&
     ce.briefingSportFilter !== "all"
@@ -320,7 +372,11 @@ function combinedLiveItems() {
     ...item,
     section: "world",
   }));
-  return [...sports, ...entertainment, ...world].sort((a, b) =>
+  const deaths = (ce.data.deaths?.items || []).map((item) => ({
+    ...item,
+    section: "deaths",
+  }));
+  return [...world, ...deaths, ...sports, ...entertainment].sort((a, b) =>
     (b.date || "").localeCompare(a.date || "")
   );
 }
@@ -336,6 +392,8 @@ function liveFeedItems() {
     items = items.filter((i) => i.section === "entertainment");
   } else if (ce.feedFilter === "world") {
     items = items.filter((i) => i.section === "world");
+  } else if (ce.feedFilter === "deaths") {
+    items = items.filter((i) => i.section === "deaths");
   }
   return items;
 }
@@ -450,20 +508,30 @@ function sectionLabel(id) {
   if (id === "sports") return "Sports";
   if (id === "entertainment") return "Entertainment";
   if (id === "world") return "World";
+  if (id === "deaths") return "Deaths";
   if (id === "briefing") return "Briefing";
+  if (id === "quiz") return "Weekly quiz";
   if (id === "netflix") return "Netflix";
   return id;
 }
 
 function briefingCard(item, idx) {
   const coverage = Number(item.coverage) || 1;
+  const linkLabel =
+    item.section === "deaths" && /wikipedia\.org/i.test(item.url || "")
+      ? "Wikipedia bio →"
+      : "Read the full story →";
   const link = item.url
-    ? `<a class="ce-link" href="${escapeHtml(item.url)}" target="_blank" rel="noopener noreferrer">Read the full story →</a>`
+    ? `<a class="ce-link" href="${escapeHtml(item.url)}" target="_blank" rel="noopener noreferrer">${linkLabel}</a>`
     : "";
-  const times =
-    coverage > 1
+  const viewsText = item.pageviews ? fmtViews(item.pageviews) : "";
+  const signal = viewsText
+    ? `<span class="ce-coverage" aria-label="${escapeHtml(viewsText)}">${escapeHtml(viewsText)}</span>`
+    : coverage > 1
       ? `<span class="ce-coverage" aria-label="Mentioned ${coverage} times">${coverage}x</span>`
-      : "";
+      : item.wikiCurated
+        ? `<span class="ce-coverage">Wiki curated</span>`
+        : "";
   return `
     <article class="ce-card ce-story-card" data-idx="${idx}">
       <div class="ce-meta">
@@ -488,15 +556,15 @@ function briefingCard(item, idx) {
       <h3>${highlightQuizFacts(item.headline, item)}</h3>
       <p>${highlightQuizFacts(item.summary, item)}</p>
       ${
-        link || times
-          ? `<div class="ce-card-foot">${link}${times}</div>`
+        link || signal
+          ? `<div class="ce-card-foot">${link}${signal}</div>`
           : ""
       }
     </article>`;
 }
 
 function briefingFilterBar(allItems) {
-  const counts = { all: allItems.length, sports: 0, entertainment: 0, world: 0 };
+  const counts = { all: allItems.length, world: 0, deaths: 0, sports: 0, entertainment: 0 };
   for (const i of allItems) {
     if (counts[i.section] != null) counts[i.section] += 1;
   }
@@ -510,6 +578,14 @@ function briefingFilterBar(allItems) {
           counts[f.id]
         }</span></button>`
       ).join("")}
+      <div class="ce-filter-toggles">
+        <button type="button" class="ce-filter-chip ${
+          ce.briefingWindow === "week" ? "is-on" : ""
+        }" data-bwindow="week">This week</button>
+        <button type="button" class="ce-filter-chip ${
+          ce.briefingWindow === "all" ? "is-on" : ""
+        }" data-bwindow="all">3 weeks</button>
+      </div>
     </div>`;
 }
 
@@ -557,7 +633,7 @@ function briefingListHtml(items, allItems) {
 }
 
 function groupedCardsHtml(items, idxOf, cardFn) {
-  const order = ["sports", "entertainment", "world"];
+  const order = ["world", "deaths", "sports", "entertainment"];
   const groups = new Map(order.map((id) => [id, []]));
   for (const item of items) {
     const key = order.includes(item.section) ? item.section : "world";
@@ -579,7 +655,7 @@ function groupedCardsHtml(items, idxOf, cardFn) {
 }
 
 function feedFilterBar(allItems) {
-  const counts = { all: allItems.length, sports: 0, entertainment: 0, world: 0 };
+  const counts = { all: allItems.length, world: 0, deaths: 0, sports: 0, entertainment: 0 };
   for (const i of allItems) {
     if (counts[i.section] != null) counts[i.section] += 1;
   }
@@ -681,20 +757,113 @@ function sportFilterBar(allItems) {
     </div>`;
 }
 
+function ensureNewsQuiz() {
+  const source = briefingQuizItems();
+  if (!source.length) return null;
+  if (!ce.newsQuiz || !ce.newsQuiz.questions?.length) {
+    const built = buildMovieQuestions(
+      source.map((q) => ({ ...q, _batch: 1, _film: sectionLabel(q.section) }))
+    );
+    const notesById = new Map(source.map((q) => [q.id, q.note || ""]));
+    ce.newsQuiz = {
+      questions: built.map((q) => ({ ...q, note: notesById.get(q.id) || "" })),
+      index: 0,
+      score: 0,
+      answered: 0,
+      picked: null,
+    };
+  }
+  return ce.newsQuiz;
+}
+
+function renderNewsQuizBody() {
+  const qState = ensureNewsQuiz();
+  if (!qState || !qState.questions.length) {
+    return `<p class="lede">No weekly quiz questions are ready yet.</p>`;
+  }
+  const total = qState.questions.length;
+  if (qState.index >= total) {
+    const pct = Math.round((qState.score / total) * 100);
+    return `
+      <div class="quiz-shell ce-news-quiz-done">
+        <p class="quiz-film">Weekly news quiz complete</p>
+        <p class="quiz-prompt">You got ${qState.score} of ${total} (${pct}%).</p>
+        <div class="setup-actions">
+          <button type="button" class="primary-btn" id="ce-quiz-restart">Quiz again</button>
+          <a class="secondary-btn" href="${href(["current-events"])}">Back to briefing</a>
+        </div>
+      </div>`;
+  }
+  const q = qState.questions[qState.index];
+  const picked = qState.picked;
+  const isCorrect = picked !== null && q.choices[picked] === q.correct;
+  const choicesHtml = q.choices
+    .map((choice, i) => {
+      let cls = "choice-btn";
+      if (picked !== null) {
+        if (choice === q.correct) cls += " is-correct";
+        else if (i === picked) cls += " is-wrong";
+      }
+      return `
+        <button type="button" class="${cls}" data-ce-choice="${i}" ${
+          picked !== null ? "disabled" : ""
+        }>
+          <span class="choice-letter">${String.fromCharCode(65 + i)}</span>
+          <span class="choice-text">${escapeHtml(choice)}</span>
+        </button>`;
+    })
+    .join("");
+  const feedbackHtml =
+    picked !== null
+      ? `
+        <div class="quiz-feedback ${isCorrect ? "is-correct" : "is-wrong"}">
+          <p class="feedback-verdict">${
+            isCorrect ? "Correct!" : `Answer: ${escapeHtml(q.correct)}`
+          }</p>
+          ${q.note ? `<p class="feedback-detail">${escapeHtml(q.note)}</p>` : ""}
+          <div class="feedback-actions">
+            <button type="button" class="primary-btn" id="ce-quiz-next">${
+              qState.index + 1 < total ? "Next question" : "See score"
+            }</button>
+          </div>
+        </div>`
+      : "";
+  return `
+    <div class="quiz-shell ce-news-quiz">
+      <div class="quiz-progress" aria-live="polite">
+        <span>Question ${qState.index + 1} / ${total}</span>
+        <span>Score: ${qState.score} / ${qState.answered}</span>
+      </div>
+      ${q.film ? `<p class="quiz-film">${escapeHtml(q.film)}</p>` : ""}
+      <p class="quiz-prompt">${escapeHtml(q.prompt)}</p>
+      <div class="quiz-answer-dock">
+        <div class="choice-list">${choicesHtml}</div>
+        ${feedbackHtml}
+      </div>
+    </div>`;
+}
+
 function renderBody() {
+  if (ce.tab === "quiz") {
+    return renderNewsQuizBody();
+  }
   if (ce.tab === "briefing") {
     const payload = briefingPayload();
-    const allItems = payload.items || [];
+    const allItems = briefingWindowItems(payload.items || []);
     const items = briefingItems();
     const rankedBy =
-      payload.source === "copilot-auto"
-        ? "Ranked by coverage, story weight, recency, and quizability. Top stories are summarized by Copilot AI."
-        : "Ranked by coverage, story weight, recency, and quizability.";
+      payload.curated
+        ? "Curated for Tuesday pub trivia across world, deaths, sports, and entertainment."
+        : "Balanced across world, notable deaths, sports, and entertainment.";
     const runDay = fmtBriefingRunDay(payload.generatedAt || ce.briefing?.generatedAt);
+    const quizCount = briefingQuizItems().length;
+    const quizBtn = quizCount
+      ? ` <a class="ce-inline-quiz" href="${href(["current-events", "quiz"])}">Quiz this week’s news (${quizCount}) →</a>`
+      : "";
     const runNote = runDay
       ? `<p class="ce-briefing-ran">Briefing last ran <strong>${escapeHtml(
           runDay
-        )}</strong> — the most notable sports, entertainment, and world stories in the window below.</p>`
+        )}</strong> — the most likely Tuesday trivia stories across world, deaths, sports, and pop culture.${quizBtn}</p>`
       : "";
     const sportBar =
       ce.briefingFilter === "sports" ? briefingSportFilterBar(allItems) : "";
@@ -702,8 +871,9 @@ function renderBody() {
     if (!items.length) {
       return `${runNote}${filters}<p class="lede">Nothing found for this filter in the current window.</p>`;
     }
-    const featured = items.slice(0, BRIEFING_FEATURED);
-    const rest = items.slice(BRIEFING_FEATURED);
+    const featuredCap = payload.curatedCount || BRIEFING_FEATURED;
+    const featured = items.slice(0, featuredCap);
+    const rest = items.slice(featuredCap);
     const archive = rest.length
       ? ce.briefingShowAll
         ? `<section class="ce-archive">
@@ -714,7 +884,7 @@ function renderBody() {
         ${briefingListHtml(rest, items)}
       </section>`
         : `<p class="ce-archive-more">
-        <button type="button" class="secondary-btn" id="ce-briefing-toggle">Show all ranked stories (${items.length})</button>
+        <button type="button" class="secondary-btn" id="ce-briefing-toggle">Show more stories (${items.length})</button>
       </p>`
       : "";
     const scope = `Top ${featured.length} of ${items.length} stories`;
@@ -836,7 +1006,7 @@ function speechPanelHtml() {
 
 function render() {
   if (!ce.root) return;
-  if (ce.mode !== "netflix" && ce.tab !== "briefing" && ce.tab !== "feed") {
+  if (ce.mode !== "netflix" && ce.tab !== "briefing" && ce.tab !== "feed" && ce.tab !== "quiz") {
     ce.tab = "briefing";
   }
   const updated = latestGeneratedAt();
@@ -849,7 +1019,9 @@ function render() {
             { label: "News Feed", href: href(["current-events"]) },
             ...(ce.tab === "feed"
               ? [{ label: "Live feed", href: href(["current-events", "feed"]) }]
-              : []),
+              : ce.tab === "quiz"
+                ? [{ label: "Weekly quiz", href: href(["current-events", "quiz"]) }]
+                : []),
           ],
       escapeHtml
     )}
@@ -859,7 +1031,7 @@ function render() {
         <p class="lede">${
           ce.mode === "netflix"
             ? "Netflix originals from the last four weeks. Filter by shows or movies."
-            : "Briefing ranks the most notable sports, entertainment, and world stories from the covering window. Live feed is the rolling headlines that update every few hours."
+            : "Briefing surfaces the most likely Tuesday trivia stories across world news, notable deaths, sports milestones, and entertainment. Live feed is the rolling headlines."
         }</p>
       </div>
       <div class="ce-refresh-wrap">
@@ -875,7 +1047,7 @@ function render() {
       </div>
     </div>
     ${ce.notice ? `<p class="ce-notice">${escapeHtml(ce.notice)}</p>` : ""}
-    ${speechPanelHtml()}
+    ${ce.tab === "quiz" ? "" : speechPanelHtml()}
     ${
       ce.mode === "netflix"
         ? ""
@@ -885,7 +1057,9 @@ function render() {
           const tabHref =
             s.id === "feed"
               ? href(["current-events", "feed"])
-              : href(["current-events"]);
+              : s.id === "quiz"
+                ? href(["current-events", "quiz"])
+                : href(["current-events"]);
           return `
         <a role="tab" class="ce-tab ${s.id === ce.tab ? "is-active" : ""}"
           href="${tabHref}" data-tab="${s.id}" aria-selected="${s.id === ce.tab}">${s.label}</a>`;
@@ -926,6 +1100,10 @@ function render() {
         ce.briefingSportFilter = "all";
         ce.briefingShowAll = false;
       }
+      if (btn.dataset.bwindow) {
+        ce.briefingWindow = btn.dataset.bwindow;
+        ce.briefingShowAll = false;
+      }
       if (btn.dataset.ffilter) {
         ce.feedFilter = btn.dataset.ffilter;
         if (btn.dataset.ffilter !== "sports") ce.sportFilter = "all";
@@ -943,6 +1121,33 @@ function render() {
   document.getElementById("ce-briefing-toggle")?.addEventListener("click", () => {
     stopPlayback();
     ce.briefingShowAll = !ce.briefingShowAll;
+    render();
+  });
+
+  ce.root.querySelectorAll("[data-ce-choice]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const qState = ce.newsQuiz;
+      if (!qState || qState.picked !== null) return;
+      const idx = Number(btn.dataset.ceChoice);
+      const q = qState.questions[qState.index];
+      qState.picked = idx;
+      qState.answered += 1;
+      if (q.choices[idx] === q.correct) qState.score += 1;
+      render();
+    });
+  });
+
+  document.getElementById("ce-quiz-next")?.addEventListener("click", () => {
+    if (!ce.newsQuiz) return;
+    ce.newsQuiz.index += 1;
+    ce.newsQuiz.picked = null;
+    window.scrollTo(0, 0);
+    render();
+  });
+
+  document.getElementById("ce-quiz-restart")?.addEventListener("click", () => {
+    ce.newsQuiz = null;
+    window.scrollTo(0, 0);
     render();
   });
 
@@ -1088,8 +1293,10 @@ async function refreshData() {
       sports: payload.sports ?? ce.data.sports,
       entertainment: payload.entertainment ?? ce.data.entertainment,
       world: payload.world ?? ce.data.world,
+      deaths: payload.deaths ?? ce.data.deaths,
     };
     ce.briefing = payload.briefing || ce.briefing;
+    ce.newsQuiz = null;
     ce.notice = "Live data pulled just now.";
   } catch {
     await loadForMode(true);
@@ -1106,8 +1313,17 @@ async function refreshData() {
 export async function renderCurrentEvents({ els, mode = "news", tab } = {}) {
   const nextMode = mode === "netflix" ? "netflix" : "news";
   const nextTab =
-    nextMode === "netflix" ? "netflix" : tab === "feed" ? "feed" : "briefing";
-  if (ce.mode !== nextMode || ce.tab !== nextTab) stopPlayback();
+    nextMode === "netflix"
+      ? "netflix"
+      : tab === "feed"
+        ? "feed"
+        : tab === "quiz"
+          ? "quiz"
+          : "briefing";
+  if (ce.mode !== nextMode || ce.tab !== nextTab) {
+    stopPlayback();
+    if (nextTab === "quiz") ce.newsQuiz = null;
+  }
   ce.root = els.currentEvents;
   ce.mode = nextMode;
   ce.tab = nextTab;

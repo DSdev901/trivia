@@ -115,6 +115,98 @@ function scrollPageTop() {
   window.scrollTo(0, 0);
 }
 
+const topHeader = document.querySelector(".top");
+let lastScrollY = 0;
+let navRetracted = false;
+let navScrolled = false;
+let navRaf = 0;
+const navListeners = new Set();
+
+function notifyNavState() {
+  for (const fn of navListeners) fn();
+}
+
+function resetTopNav() {
+  lastScrollY = Math.max(0, window.scrollY || 0);
+  navRetracted = false;
+  navScrolled = lastScrollY > 8;
+  if (!topHeader) return;
+  topHeader.classList.remove("is-retracted");
+  topHeader.classList.toggle("is-scrolled", navScrolled);
+  notifyNavState();
+}
+
+function initAutoHideNav() {
+  if (!topHeader) return;
+  const DELTA = 8;
+
+  const update = () => {
+    navRaf = 0;
+    if (document.body.classList.contains("is-home")) {
+      if (navRetracted || navScrolled) resetTopNav();
+      return;
+    }
+    const y = Math.max(0, window.scrollY || 0);
+    const maxY = Math.max(
+      0,
+      document.documentElement.scrollHeight - window.innerHeight
+    );
+    const headerH = topHeader.offsetHeight || 64;
+
+    const scrolled = y > 8;
+    if (scrolled !== navScrolled) {
+      navScrolled = scrolled;
+      topHeader.classList.toggle("is-scrolled", scrolled);
+    }
+
+    // Always show near the top of the page.
+    if (y <= Math.max(16, headerH * 0.5)) {
+      if (navRetracted) {
+        navRetracted = false;
+        topHeader.classList.remove("is-retracted");
+        notifyNavState();
+      }
+      lastScrollY = y;
+      return;
+    }
+
+    // Ignore bottom rubber-band overscroll so bouncing doesn't flash the nav.
+    if (maxY > 0 && y >= maxY - 4) {
+      lastScrollY = y;
+      return;
+    }
+
+    const diff = y - lastScrollY;
+    if (Math.abs(diff) < DELTA) return;
+
+    if (diff > 0 && y > headerH) {
+      if (!navRetracted) {
+        navRetracted = true;
+        topHeader.classList.add("is-retracted");
+        notifyNavState();
+      }
+    } else if (diff < 0) {
+      if (navRetracted) {
+        navRetracted = false;
+        topHeader.classList.remove("is-retracted");
+        notifyNavState();
+      }
+    }
+    lastScrollY = y;
+  };
+
+  window.addEventListener(
+    "scroll",
+    () => {
+      if (!navRaf) navRaf = requestAnimationFrame(update);
+    },
+    { passive: true }
+  );
+  window.addEventListener("resize", () => {
+    if (!navRaf) navRaf = requestAnimationFrame(update);
+  });
+}
+
 function show(view) {
   const changed = state.view !== view;
   state.view = view;
@@ -128,6 +220,7 @@ function show(view) {
   document.body.classList.toggle("is-home", view === "categories");
   if (view !== "detail") unbindPresidentPin?.();
   if (changed) scrollPageTop();
+  resetTopNav();
 }
 
 function batchLabel(category, n) {
@@ -1228,7 +1321,11 @@ function bindPresidentPin() {
 
   const mq = window.matchMedia("(max-width: 860px)");
   const apply = () => {
-    const navBottom = topEl ? Math.max(0, topEl.getBoundingClientRect().bottom) : 0;
+    const navVisible =
+      topEl &&
+      !topEl.classList.contains("is-retracted") &&
+      topEl.offsetHeight > 0;
+    const navBottom = navVisible ? topEl.offsetHeight : 0;
     identity.style.top = `max(${navBottom}px, env(safe-area-inset-top, 0px))`;
     if (mq.matches) {
       identity.style.left = "";
@@ -1242,12 +1339,14 @@ function bindPresidentPin() {
   };
 
   apply();
+  navListeners.add(apply);
   window.addEventListener("scroll", apply, { passive: true });
   window.addEventListener("resize", apply);
   window.visualViewport?.addEventListener("resize", apply);
   window.visualViewport?.addEventListener("scroll", apply);
   mq.addEventListener("change", apply);
   unbindPresidentPin = () => {
+    navListeners.delete(apply);
     window.removeEventListener("scroll", apply);
     window.removeEventListener("resize", apply);
     window.visualViewport?.removeEventListener("resize", apply);
@@ -1934,7 +2033,12 @@ async function applyRoute() {
     show("currentEvents");
     await renderCurrentEvents({ els, mode: "news", tab: rest[0] });
     if (seq !== routeSeq) return;
-    const bits = rest[0] === "feed" ? [category.name, "Live feed"] : [category.name];
+    const bits =
+      rest[0] === "feed"
+        ? [category.name, "Live feed"]
+        : rest[0] === "quiz"
+          ? [category.name, "Weekly quiz"]
+          : [category.name];
     setPageTitle(bits);
     return;
   }
@@ -2351,3 +2455,5 @@ window.addEventListener(
   },
   { passive: true }
 );
+
+initAutoHideNav();

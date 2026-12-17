@@ -28,6 +28,7 @@
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 import { createHash } from "node:crypto";
 import { writeBriefingFile } from "./write-briefing.mjs";
+import { refreshDeathsFeed } from "./cache-deaths.mjs";
 import {
   briefIsUsable,
   compressBrief,
@@ -245,6 +246,7 @@ async function buildSports() {
     espn: true,
     page: true,
     wiki: false,
+    maxFetches: 35,
   });
   if (n) console.log(`  [sports] enriched ${n} thin summaries`);
   return items;
@@ -2486,19 +2488,24 @@ async function main() {
     if (!ok) process.exitCode = 1;
     return;
   }
-  const [sports, entertainment, world, netflix] = await Promise.all([
+  const [sports, entertainment, world, netflix, deaths] = await Promise.all([
     buildSports(),
     buildEntertainment(),
     buildWorld(),
     buildNetflix(),
+    refreshDeathsFeed().catch((err) => {
+      console.warn(`  [deaths] refresh failed: ${err.message}`);
+      return null;
+    }),
   ]);
   const results = await Promise.all([
     writeSection("sports", sports, 5),
-    // Entertainment is published by buildEntertainment() into the 21-day archive.
+    // Entertainment, world, and deaths are published directly by their builders.
     Promise.resolve(entertainment.length >= 5),
     Promise.resolve(world.length >= 5),
     writeSection("netflix", netflix, 5, netflixWin),
   ]);
+  void deaths;
   await syncNetflixStamp();
   if (results[3]) await writeNetflixReview(netflix);
   const ok = results.filter(Boolean).length;

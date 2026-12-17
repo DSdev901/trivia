@@ -1,7 +1,9 @@
 /** Rank current-events headlines by story weight and pick the people to bold. */
 
-/** Top of the ranked list shown as the briefing; Haiku rewrites these. */
-export const BRIEFING_FEATURED = 40;
+/** Top of the ranked list shown as the briefing; Copilot curates these. */
+export const BRIEFING_FEATURED = 30;
+/** Primary trivia recency window (days) shown by default ("This week"). */
+export const BRIEFING_WEEK_DAYS = 10;
 
 const MONTHS = new Set([
   "January", "February", "March", "April", "May", "June", "July",
@@ -161,20 +163,24 @@ const CITIES = new Set([
 ]);
 
 const HIGH_WEIGHT = [
-  [/\b(dies at|died at|dies:|died:|has died|dead at|killed|murder(?:ed)?|assassinated|death of)\b/i, 16],
-  [/\b(merger|acquisition|antitrust|sold at|valuation)\b/i, 36],
-  [/\b\$?\d+(?:\.\d+)?\s*(billion|trillion)\b/i, 34],
-  [/\b\$?\d+(?:\.\d+)?\s*million\b.{0,40}\b(?:box office|ticket|sale|deal|contract|gross|settlement)\b/i, 18],
-  [/\b(record-breaking|breaks? (?:a |the )?record|fastest .+ to|highest-grossing|milestone|surpass(?:es|ed)?)\b/i, 28],
-  [/\b(retir(?:e|ed|es|ement)|steps? away)\b/i, 24],
-  [/\b(sentenced|indicted|lawsuit|sued|prison|solitary|fraud|defraud)\b/i, 24],
-  [/\b(super bowl|world series|world cup|nba finals|stanley cup|championship game|march madness|us open|wimbledon|french open|australian open|the masters|pga championship|ryder cup)\b/i, 30],
-  [/\b(tommy john|season-ending|out for (?:the )?season|acl|achilles)\b/i, 22],
-  [/\b(traded? to|sign(?:s|ed)? (?:a )?(?:max |supermax |\$))/i, 16],
-  [/\b(impeach|elected|inaugur|executive order|white house)\b/i, 20],
-  [/\b(plane crash|killed in|mass shooting)\b/i, 36],
-  [/\b(oscar|academy award|grammy|emmy|tony award|golden globe|nobel|pulitzer)\b/i, 16],
+  [/\b(dies at|died at|dies:|died:|has died|dead at|killed|murder(?:ed)?|assassinated|death of)\b/i, 18],
+  [/\b(war|warfare|airstrike|missile|invasion|ceasefire|nuclear|regime|coup|sanctions|drone strike|tankers?.*explos|nato|un security council)\b/i, 32],
+  [/\b(prime minister|president|pope|cardinal|supreme court|landmark ruling|elected|re-?elected|resigns|impeach|inaugur|executive order|white house|tariff|free trade|treaty|summit|g7|g20|convicted)\b/i, 24],
+  [/\b(earthquake|hurricane|typhoon|volcano|tsunami|wildfire|pandemic|outbreak|plane crash|mass shooting|mine collapse)\b/i, 28],
+  [/\b(nasa|spacex|artemis|moon|mars|asteroid|comet|eclipse|rocket|spacecraft|space station|nobel|new species|fossil|archaeolog|fda approves|gene therapy)\b/i, 26],
+  [/\b(breaks? (?:a |the |all-time )?record|sets? (?:a |the |new )?record|record-breaking|all-time (?:leader|record|scoring|hits|home run)|first player (?:in|to)|500th|600th|700th|1,000th|no-hitter|perfect game|heisman|cy young|ballon d'or|mvp|hall of fame)\b/i, 32],
+  [/\b(super bowl|world series|world cup|nba finals|stanley cup|championship game|march madness|us open|wimbledon|french open|australian open|the masters|pga championship|ryder cup|olympics|kentucky derby|indy 500|daytona 500)\b/i, 32],
+  [/\b(traded? to|blockbuster trade|acquires?|signs? (?:a )?(?:max |supermax |\$|\d+-year)|free agent|retir(?:e|ed|es|ement)|steps? away)\b/i, 26],
+  [/\b(oscar|academy award|grammy|emmy|tony award|golden globe|pulitzer)\b/i, 22],
+  [/\b(sentenced|indicted|verdict|guilty|prison|fraud)\b/i, 18],
+  [/\b(tommy john|season-ending|out for (?:the )?season|acl|achilles)\b/i, 16],
+  [/\b(merger|acquisition|antitrust|sold at|valuation)\b/i, 14],
+  [/\b\$?\d+(?:\.\d+)?\s*(billion|trillion)\b/i, 16],
+  [/\b\$?\d+(?:\.\d+)?\s*million\b.{0,40}\b(?:box office|ticket|sale|deal|contract|gross|settlement)\b/i, 12],
 ];
+
+const TRADE_JUNK_RE =
+  /\b(unveils leadership|executives? to depart|named chief|tapped as (?:president|chief|head|svp|evp)|promotes? .{0,25} to|upfronts|read the screenplay|for your consideration|\bfyc\b|first look at|in talks to star|eyes role|addressable audience|riyals|vietnam(?:'s|’s)? box office|saudi box office|china box office|korean box office|inactive against|questionable for|doubtful for|injury report|power rankings|mock draft|trade grades|depth chart|fantasy|starting lineup|everything to know|what to know|morning briefing|live updates?:|slump analysis|goes big on fashion|collabs?\b|dealing with .{0,25}(?:sprain|strain|soreness))\b|\.\s+And,\s+/i;
 
 const LOW_WEIGHT = [
   [/\boffseason recap|season preview|betting preview\b/i, 28],
@@ -185,6 +191,7 @@ const LOW_WEIGHT = [
   [/\brumors?, news\b/i, 16],
   [/\bred carpet|what she wore\b/i, 32],
   [/\band more\b|\bmore top stories\b/i, 22],
+  [/\bsues?\b.{0,30}\bfire\b|\balleges?\b.{0,30}\bfire\b/i, 24],
 ];
 
 const US_SPORT_TAGS = new Set([
@@ -574,20 +581,22 @@ const DEATH_RE =
 /** Copy that makes an obit quizable, not just named. */
 const NOTABLE_DEATH_HOOK = [
   /\b(oscar|academy award|grammy|emmy|tony award|golden globe|nobel|pulitzer|hall of fame)\b/i,
-  /\b(super bowl|world series|world cup|nba finals|stanley cup|championship|winningest|namesake)\b/i,
+  /\b(super bowl|world series|world cup|nba finals|stanley cup|championship|winningest|namesake|olympic)\b/i,
   /\b(hits? including|hit songs?|co-wrote|no\.?\s*1\b|number[- ]one|chart-topp|platinum)\b/i,
   /\b(known for|star of|starring (?:in|as)|leading (?:lady|man)|behind hits)\b/i,
   /\bstar\b.{0,48}\bof [A-Z]/,
   /\b(?:lead )?(?:singer|drummer|guitarist|frontman|bassist) (?:of|for|in)\b/i,
+  /\b(billionaire|richest|berkshire|former president|prime minister|senator|governor|pope|supreme court|comic book|bestselling|astronaut)\b/i,
 ];
 
-const NOTABLE_DEATH_COVERAGE = 20;
+const NOTABLE_DEATH_COVERAGE = 12;
 
 function isDeathCopy(text) {
   return DEATH_RE.test(text);
 }
 
 function notableDeath(item, text) {
+  if (item.section === "deaths" && (Number(item.pageviews) || 0) >= 50000) return true;
   const coverage = Math.max(1, Number(item.coverage) || 1);
   if (coverage >= NOTABLE_DEATH_COVERAGE) return true;
   return NOTABLE_DEATH_HOOK.some((re) => re.test(text));
@@ -660,7 +669,7 @@ function hasTriviaHook(text) {
 /** US trivia desk: boost US leagues; demote overseas sports as a class. */
 function sportsAudienceAdjust(item, text) {
   const tag = item.tag || "";
-  if (item.section === "entertainment" || item.section === "world") return 0;
+  if (item.section !== "sports") return 0;
   let n = 0;
   if (US_SPORT_TAGS.has(tag)) n += 12;
   if (tag === "MMA") n += 4;
@@ -684,20 +693,33 @@ function storyWeight(item, now = Date.now()) {
   const text = `${item.headline} ${item.summary}`;
   let score = 12;
   if (item.top) score += 6;
+  if (item.wikiCurated) score += 14;
+  if (item.section === "deaths") {
+    const pv = Math.max(0, Number(item.pageviews) || 0);
+    if (pv >= 15000) {
+      // 50k -> ~28, 500k -> ~48, 1.5M -> ~57, 5M -> ~68
+      score += Math.min(72, Math.round(20 * Math.log10(pv / 2000)));
+    }
+  }
   if (
     item.tag === "Milestone" &&
     !/\bbirthday|red carpet\b/i.test(text) &&
-    !isProcessNews(text)
+    !isProcessNews(text) &&
+    !TRADE_JUNK_RE.test(text)
   ) {
-    score += 26;
+    score += 12;
   }
   if (item.section === "netflix") score -= 8;
-  else {
+  else if (item.section !== "deaths") {
+    let highPts = 0;
     for (const [re, pts] of HIGH_WEIGHT) {
-      if (re.test(text)) score += pts;
+      if (re.test(text)) highPts += pts;
     }
+    // Cap stacked regex hits so trade/box-office articles cannot stack +130 pts.
+    score += Math.min(highPts, 54);
   }
   if ((item.people || []).length) score += 4;
+  if (TRADE_JUNK_RE.test(text)) score -= 55;
   for (const [re, pts] of LOW_WEIGHT) {
     if (re.test(text)) score -= pts;
   }
@@ -719,11 +741,14 @@ function clusterRankScore(item, now = Date.now()) {
     coverage = Math.min(coverage, 4);
   }
   const quality = Number(item.quality ?? item.score) || 0;
-  const mention = 26 * Math.log2(coverage + 1);
+  // Cap coverage so a 170-item entertainment cluster cannot bury wars or major deaths.
+  const mention = 16 * Math.log2(Math.min(coverage, 24) + 1);
+  // Stronger recency tilt for "This Week" pub trivia relevance (0..26 pts).
+  const recency = recencyPoints(item.date, now, 26, 2.2);
   return (
     quality +
     mention +
-    recencyPoints(item.date, now, 22, 1.35) +
+    recency +
     quizability(item)
   );
 }
@@ -1257,6 +1282,8 @@ function mergeGroup(group) {
     if (bBest !== aBest) return bBest - aBest;
     return mentionCount(ranked, b) - mentionCount(ranked, a) || b.length - a.length;
   });
+  const maxPageviews = Math.max(0, ...group.map((i) => Number(i.pageviews) || 0));
+  const wikiCurated = group.some((i) => i.wikiCurated);
   return {
     section: best.section,
     headline: best.headline,
@@ -1272,6 +1299,8 @@ function mergeGroup(group) {
     coverage,
     quality: best.quality ?? best.score,
     score: best.score,
+    ...(maxPageviews ? { pageviews: maxPageviews } : {}),
+    ...(wikiCurated ? { wikiCurated: true } : {}),
     ...(angles.length ? { angles } : {}),
   };
 }
@@ -1314,8 +1343,12 @@ function normalizeItem(section, raw) {
     starring: raw.starring || [],
     image: raw.image || "",
     type: raw.type || "",
+    ...(raw.pageviews ? { pageviews: Number(raw.pageviews) } : {}),
+    ...(raw.wikiCurated ? { wikiCurated: true } : {}),
   };
-  item.people = extractPeople(item);
+  item.people = Array.isArray(raw.people) && raw.people.length
+    ? raw.people
+    : extractPeople(item);
   return item;
 }
 
@@ -1330,28 +1363,229 @@ function collectItems(data) {
   for (const item of data.world?.items || []) {
     out.push(normalizeItem("world", item));
   }
+  for (const item of data.deaths?.items || []) {
+    out.push(normalizeItem("deaths", item));
+  }
   return out;
 }
 
 /**
- * Rank clustered current-events headlines. Related stories are merged.
- * Rank blends coverage, story weight, recency, a US-trivia audience prior,
- * and quizability so sticky answers outrank process news. Deaths need
- * coverage or a household hook (hit, title, award, championship) to climb.
- * `data` is { sports, entertainment, world } payloads from the JSON feeds.
+ * Fold duplicate obituary articles from entertainment/world/sports into the
+ * matching Wikipedia Notable Deaths card so a person never appears twice.
+ */
+function foldDeathsDuplicates(items) {
+  const deaths = items.filter((i) => i.section === "deaths");
+  if (!deaths.length) return items;
+  const deathByPerson = deaths.map((d) => ({
+    item: d,
+    names: (d.people || [])
+      .map((n) => n.replace(/^(?:Sir|Dame|Dr\.?|Lord|Lady)\s+/i, "").trim().toLowerCase())
+      .filter(Boolean),
+  }));
+
+  const kept = [];
+  for (const item of items) {
+    if (item.section === "deaths") {
+      kept.push(item);
+      continue;
+    }
+    const text = `${item.headline || ""} ${item.summary || ""}`;
+    if (!isDeathCopy(text)) {
+      kept.push(item);
+      continue;
+    }
+    const lowerText = text.toLowerCase();
+    const match = deathByPerson.find((entry) =>
+      entry.names.some((name) => name.length >= 5 && lowerText.includes(name))
+    );
+    if (match) {
+      match.item.coverage = (match.item.coverage || 1) + (item.coverage || 1);
+      continue;
+    }
+    // Keep high-profile breaking deaths not yet in Wikipedia's Top-1000 under `deaths`.
+    if (notableDeath(item, text)) {
+      item.section = "deaths";
+      item.tag = "Notable Death";
+    }
+    kept.push(item);
+  }
+  return kept;
+}
+
+const BUCKET_QUOTAS = {
+  world: 10,
+  sports: 8,
+  deaths: 6,
+  entertainment: 6,
+};
+
+/**
+ * Reorder ranked items so the top `count` featured stories represent a balanced
+ * Tuesday pub-trivia mix across World/US/Science, Sports, Notable Deaths, and
+ * Entertainment, prioritizing the last `weekDays` days.
+ */
+export function selectBalancedBriefing(
+  items,
+  { count = BRIEFING_FEATURED, weekDays = BRIEFING_WEEK_DAYS, now = Date.now() } = {}
+) {
+  const bySection = { world: [], sports: [], deaths: [], entertainment: [] };
+  for (const item of items) {
+    if (bySection[item.section]) bySection[item.section].push(item);
+  }
+
+  const picked = [];
+  const pickedSet = new Set();
+
+  const pickForSection = (section, quota) => {
+    const list = bySection[section] || [];
+    // Prioritize stories in the last `weekDays` days; allow huge 2-3 week deaths (>400k views) too.
+    const primary = list.filter(
+      (i) =>
+        daysAgo(i.date, now) <= weekDays ||
+        (section === "deaths" && (Number(i.pageviews) || 0) >= 400000)
+    );
+    const ordered = [...primary, ...list.filter((i) => !primary.includes(i))];
+    let taken = 0;
+    for (const item of ordered) {
+      if (taken >= quota) break;
+      if (pickedSet.has(item)) continue;
+      pickedSet.add(item);
+      picked.push(item);
+      taken += 1;
+    }
+  };
+
+  for (const [sec, quota] of Object.entries(BUCKET_QUOTAS)) {
+    pickForSection(sec, quota);
+  }
+
+  // Fill any leftover slots up to `count` from highest-scoring remaining items.
+  for (const item of items) {
+    if (picked.length >= count) break;
+    if (pickedSet.has(item)) continue;
+    pickedSet.add(item);
+    picked.push(item);
+  }
+
+  // Sort the featured slice fairly by combined score so the biggest overall story leads.
+  picked.sort(
+    (a, b) =>
+      clusterRankScore(b, now) - clusterRankScore(a, now) ||
+      (b.date || "").localeCompare(a.date || "")
+  );
+
+  const rest = items.filter((i) => !pickedSet.has(i));
+  return [...picked, ...rest];
+}
+
+/**
+ * Build a balanced ~100-item candidate shortlist for LLM curation so the model
+ * sees top World/US/Science, Sports, Notable Deaths, and Entertainment stories
+ * instead of an entertainment-dominated heuristic slice.
+ */
+export function buildCandidatePool(items, { now = Date.now() } = {}) {
+  const caps = { world: 30, sports: 26, deaths: 18, entertainment: 24 };
+  const out = [];
+  const seen = new Set();
+  for (const [section, limit] of Object.entries(caps)) {
+    const secItems = items.filter((i) => i.section === section);
+    const recent = secItems.filter(
+      (i) =>
+        daysAgo(i.date, now) <= BRIEFING_WEEK_DAYS ||
+        (section === "deaths" && (Number(i.pageviews) || 0) >= 250000)
+    );
+    const ordered = [...recent, ...secItems.filter((i) => !recent.includes(i))];
+    let added = 0;
+    for (const item of ordered) {
+      if (added >= limit) break;
+      if (seen.has(item)) continue;
+      seen.add(item);
+      out.push(item);
+      added += 1;
+    }
+  }
+  return out;
+}
+
+/**
+ * Build zero-hallucination fallback multiple-choice quiz questions from the
+ * weekly briefing (primarily Notable Deaths with exact Wikipedia bios & ages)
+ * so "Quiz this week's news" works even before Copilot generates multi-section
+ * questions.
+ */
+export function buildFallbackNewsQuiz(items, maxQuestions = 12) {
+  const deaths = (items || []).filter(
+    (i) => i.section === "deaths" && i.people?.length && i.summary
+  );
+  if (deaths.length < 4) return [];
+
+  const allNames = [];
+  for (const d of deaths) {
+    const name = String(d.people[0] || "").trim();
+    if (name && !allNames.includes(name)) allNames.push(name);
+  }
+  if (allNames.length < 4) return [];
+
+  const questions = [];
+  for (const d of deaths.slice(0, maxQuestions)) {
+    const answer = String(d.people[0] || "").trim();
+    if (!answer) continue;
+    // Strip the person's name and leading age from the Wikipedia bio summary.
+    const escaped = escapeRegExp(answer);
+    let clue = String(d.summary || "")
+      .replace(new RegExp(`^${escaped}\\s*,\\s*`, "i"), "")
+      .replace(/^\d{1,3}(?:[–-]\d{1,3})?\s*,\s*/, "")
+      .replace(/\.$/, "")
+      .trim();
+    if (clue.length < 18 || clue.toLowerCase().includes(answer.toLowerCase())) {
+      continue;
+    }
+    if (clue.length > 150) {
+      clue = `${clue.slice(0, 146).replace(/\s+\S*$/, "")}…`;
+    }
+    const ageMatch = String(d.headline || "").match(/\bat (\d{1,3})\b/);
+    const agePhrase = ageMatch ? ` at age ${ageMatch[1]}` : "";
+    const distractors = allNames.filter((n) => n !== answer).slice(0, 3);
+    if (distractors.length < 3) continue;
+    questions.push({
+      id: `news-death-${String(questions.length + 1).padStart(2, "0")}`,
+      question: `Which notable figure died recently${agePhrase}: ${clue}?`,
+      answer,
+      choices: [answer, ...distractors],
+      note: d.summary,
+      section: "deaths",
+      date: d.date || "",
+    });
+  }
+  return questions;
+}
+
+/**
+ * Rank clustered current-events headlines into a balanced pub-trivia briefing.
+ * `data` is { sports, entertainment, world, deaths } payloads from the JSON feeds.
  */
 export function buildBriefing(data, now = Date.now()) {
   const items = collectItems(data);
   for (const item of items) item.score = storyWeight(item, now);
-  const clustered = clusterStories(items);
-  for (const item of clustered) attachHooks(item);
-  const ranked = sortByClusterRank(clustered, now);
-  const windows = [data.sports, data.entertainment, data.world]
+  // Keep Wikipedia Deaths out of mechanical token clustering so a random article
+  // mentioning a deceased person can never absorb their multi-million pageviews.
+  const deathItems = items.filter((i) => i.section === "deaths");
+  const newsItems = items.filter((i) => i.section !== "deaths");
+  const clusteredNews = clusterStories(newsItems);
+  const combined = foldDeathsDuplicates([...deathItems, ...clusteredNews]);
+  for (const item of combined) attachHooks(item);
+  const ranked = selectBalancedBriefing(sortByClusterRank(combined, now), { now });
+  const windows = [data.sports, data.entertainment, data.world, data.deaths]
     .filter(Boolean)
     .map((d) => [d.windowStart, d.windowEnd]);
   const windowStart = windows.map((w) => w[0]).sort()[0] || "";
   const windowEnd = windows.map((w) => w[1]).sort().pop() || "";
-  return { windowStart, windowEnd, items: ranked };
+  return {
+    windowStart,
+    windowEnd,
+    items: ranked,
+    quiz: buildFallbackNewsQuiz(ranked),
+  };
 }
 
 export function highlightPeople(text, people) {

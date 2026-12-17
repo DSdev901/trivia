@@ -1,11 +1,11 @@
 {
-  "source": "Google News World",
-  "generatedAt": "2026-12-17T12:39:00.785Z",
+  "source": "Google News World/US/Science + Wikipedia Current Events",
+  "generatedAt": "2026-12-17T14:52:47.632Z",
   "retentionDays": 21,
   "windowStart": "2026-11-26",
   "windowEnd": "2026-12-17",
   "snapshotIntervalHours": 3,
-  "count": 2118,
+  "count": 2303,
   "items": [
     {
       "headline": "Putin Joined the G20 by Video. Then His Phantom Haunted the Summit.",
@@ -28,14 +28,46 @@
       "firstSeen": "2026-12-17T03:38:16.916Z"
     },
     {
-      "headline": "Sara Duterte ousted as Philippines vice-president and banned from politics",
+      "headline": "Vice President of the Philippines Sara Duterte is convicted for betrayal of public trust and culpable violation of the…",
+      "date": "2026-12-17",
+      "bucket": "Politics",
+      "summary": "Impeachment trial of Sara Duterte: Vice President of the Philippines Sara Duterte is convicted for betrayal of public trust and culpable violation of the Constitution of the Philippines, removed from her position, and perpetually disqualified from holding public office.",
+      "url": "https://www.afp.com/en/senate-votes-oust-philippine-vp-duterte-office",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-17T06:45:21.263Z"
+    },
+    {
+      "headline": "U.K. leader Andy Burnham announces plan to abolish House of Lords",
       "date": "2026-12-17",
       "bucket": "World",
-      "summary": "The Senate impeachment court convicts the 48-year-old of unexplained wealth.",
-      "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
-      "firstSeen": "2026-12-17T06:45:21.263Z",
+      "summary": "Reported by CBS News.",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPaHJ2V0RlOXhIU0h1S3hGTmgwaERBN2dTUGd5NEVhTGlySERhdlRWNnpOLTN5OWVQbHhWbW5leGhuRHFSbEdZekw0YWVRRk1kdUE0WDhKRWdZTVFFWVR5b2tQeXBaWmR3T3VkQ2VLMWI1a3hWUFU4Vi1KLVhHa0ZadUVKODI0bTE1aEo5X09sMDVZYmpqcDdvM2k4RDJkSHM?oc=5",
       "top": true,
-      "bestRank": 1
+      "bestRank": 1,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "\"Disgust\": Republicans rage over Trump's Epstein act veto",
+      "date": "2026-12-17",
+      "bucket": "Politics",
+      "summary": "Reported by WSJ.",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1QYlRYNlFjcXlVNTBJaV9EN3J3WjBnOWUycC1fMEt5OEV0TTNsV2F6VHNlbFhuSnZQMDlDTUQ3c0FJT0l6VVMwY2l3TnBlXzdRTTE1Wjh1NF9hTDJ0SHo5UWt0ejhtb190eDIyYktyTEdXeUVkVkNqa2plRUhTQTg?oc=5",
+      "top": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "South Korean airline Asiana Airlines merges with Korean Air after taking its final flight",
+      "date": "2026-12-17",
+      "bucket": "Economy",
+      "summary": "South Korean airline Asiana Airlines merges with Korean Air after taking its final flight.",
+      "url": "https://m-en.yna.co.kr/view/AEN20261216002551320",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
     },
     {
       "headline": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
@@ -68,6 +100,26 @@
       "firstSeen": "2026-12-16T15:35:21.908Z"
     },
     {
+      "headline": "Lutnick says Alice Huang, Chinese businesswoman in Nvidia scandal, will soon be indicted",
+      "date": "2026-12-17",
+      "bucket": "Politics",
+      "summary": "Reported by AP News.",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWWwyYkNQZ1lTNmN0cENRQ0RyWXJ2dnZLdVl1SG45U29XMWloMDNZNjJycWlqbnhpY0c4c0F5elBjb09LT2FDNFRSZ3VtOEctZU1feWZPUlhQYVBBOGJqWGhscEN3UEFxdXgwSkVuaFBjakNZZWhXdGZ3dDJwRmlpNmp4cWFDSVA1TEpoRWlqcU1SR2N5clM3cXFiaVhKaW1NS2lSck1hZw?oc=5",
+      "top": true,
+      "bestRank": 2,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "Richard Glossip spent nearly 30 years on death row. Prosecutors want him back in prison",
+      "date": "2026-12-17",
+      "bucket": "Politics",
+      "summary": "Reported by NBC News.",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQjFDZ3hsLUstLTJfNWw2MW1zSWhaZ1lxdU9kUFFtbHA0eEZLXzl5QzgxZjVEZnQyV3NlQlVfTGIxQzI4cEpqOTVaYkN6ZDBHYjNLX0RzWUN3OUc2U3d2YkIwY1cxajlXbUtOOHg5eDNpNWZCYjQydlVTcXA5T1VDYlFDSlQ1dzZmUkZNc3dVcFdITFFpdThaMURSUGFaQmM?oc=5",
+      "top": true,
+      "bestRank": 3,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
       "headline": "Burnham Vows to Scrap U.K. House of Lords and Replace With Elected Senate",
       "date": "2026-12-17",
       "bucket": "Politics",
@@ -78,14 +130,54 @@
       "firstSeen": "2026-12-17T12:39:00.785Z"
     },
     {
-      "headline": "France: Le Pen's far-right RN party rejects calls to skip memorial for Holocaust survivor Ginette Kolinka",
+      "headline": "‘I’m Going to Kill You’: Dashcam Video Captures Slain Driver’s Rage",
+      "date": "2026-12-17",
+      "bucket": "Politics",
+      "summary": "Reported by Mission Local.",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQeG9hdFl6TnNCcWlYa3c3WW9TYUVKNm8xTFMzOTFZRG01OU1nUE4tazJJS1ZtSEtyLWZMQVpwT1JlVVVORVhjWkwydVIya0xTTjRMejRPUjA5X3BCaXlxeDBGVW5SNXlTUXFLY2Z4c1pvY0FuaFJUWmpHYXEzTVRRVWtuY3VydzRqQlpuWEVRd3ZUYWZNeXVldldveXhOZ3RPS0E?oc=5",
+      "top": true,
+      "bestRank": 4,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "Ebola Inches Toward a Megacity, and a Nightmare Scenario Looms",
       "date": "2026-12-17",
       "bucket": "World",
-      "summary": "Reported by DW.com.",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSlZvOWxncy01dDQ2anVQajAtQUdiQllnUkJxYTFzTTFWQVlmRUxsYjZNZ2Q0NHRnNWQ0UmpFRDBYVGw2NzI2WmNZanJBeW5Wa1RxeEVpS3N3U2dpUlBQVVJucFN0SnlpTjNFVF9nWm1fUzN0OWNGVWhjQTZ2MGhjejNzTEhDNTFMSmNvVUZsRFhUaWw4UHM3clhmOWNZa21WZXfSAaIBQVVfeXFMTzNvUzkzZS15dENzTEl6RVlDUGJvVk9KdEhkLWp1enpibHlzb3RwYVp4TXRzQjlpZjhQNW5mRjJYUGNwc3BEMzdmQXdXbXZQdFdxVmFKbWhYSEdPYklXRFRObzNoRkVfelV1WThRU3FyV2w3eVFNNGpuYlV4Q2hlaTFDampBS2lzcmR3cG0wRGFleTFMdG5FYWh4UVJtRXR5YkN3?oc=5",
+      "summary": "Reported by The New York Times.",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQYV9YeEJaeVdEUHpuaHpXMmVoZzg0QllmMXpVU205RGxqMmZ5X1NiWDJ3dFhnTktoY3BadVk5VUNpWHpSWkxHN3d1d1B6bFN2azNKdW9Oc0J6SXVIRWxJOGlRRkZjNmpuckhlaWI1WTFreUxYWW45NmNjS0xaMXhhWmRfUUtxVGhUeFh1a18tbTVlWHZ1T1B0NEkwSWNUbzFyYTdwQURoOWluRmV4Vms5Y0pGR2E?oc=5",
+      "top": true,
+      "bestRank": 5,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "House Rejects Defense Bill and Reaches Deal on FISA Extension",
+      "date": "2026-12-17",
+      "bucket": "Politics",
+      "summary": "Reported by Al Jazeera.",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWWNEdURkWE5KSUhjZ0xYSFFaS0pydllwU05UdmNiWDAyQy10TDFtNFo5TERINUxFdkpNMkFwQUhZcTVIMEF2QnpmYnlxRDJERE9BY0Z3QWppUHJ1M1VyNHpUcXhZcU0zR2NBdFBCYmgzR2NLQkpmb2x0MjNQRG5jWWlzT085MjlDbnFUUzhMWVVIcVVMaThIWnA1aXRSMklMMkHSAacBQVVfeXFMT1JRTlFZbzhDNEZjakVIYWRqNVlDRENIU3l2YWZYN1ZnSmd1RE9BZ0RISVhhQU9VZGlFUGRuWlFtdHF4TV9YU2hCRGxFc01HNVFDZlRKeVJfc3RJNTJHNXBPSVctSXJ6R0VKVmhDN0kwSTZSQzF0WWIzOC1MeUUzUHNnSmYxOVl5RVpxd3JOQXo4aVZYRGplRUxZMUowcnN3dWdVTFpfTTA?oc=5",
+      "top": true,
+      "bestRank": 5,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "PM Modi, Zelensky Discuss India's 3-Part Russia-Ukraine Peace Proposal: Sources",
+      "date": "2026-12-17",
+      "bucket": "World",
+      "summary": "Reported by The Times of India.",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNbjJiczFHZFp4M3AwMjJZNEdLU1VnZ2JSOVg3V1ZsYlN4TGhVeWNtZHVrbEU4RzJhZzFFWGVYbjZZYjA2OTF6QW9RdWM4VXpoeFYxZFpxU3Q1RW5JeVNFQzNoOTBseGhwbm9uN2VLRS1oeGE2ZnFvRk9zaFZVQm50TktGZGZ0UVk0cXNiYlJiU0tUT3BLaE1teVN5QXMxVnZpTXVZQWFVeVhsSzhlWkNqV2lIcDc0eFFla193ajFRRnJnZTdnX0Y4cm1ESXRzRVlBMlBoajdSSTNuZUFf?oc=5",
       "top": true,
       "bestRank": 6,
-      "firstSeen": "2026-12-17T12:39:00.785Z"
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "Stolen Nvidia chips worth $200M recovered in California cargo-theft bust",
+      "date": "2026-12-17",
+      "bucket": "Politics",
+      "summary": "Reported by The Washington Post.",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVF9HeFVPTlFXRmtOWWZrMTFITjZFWnpEbmdrYmcyZEFnLXpDMm1Pb2VCZUEwdW4zX3JJQUVLOTdYR2NBV2JHRWJHTm44S2wwbHRzTDh0WmhHaFVRdTQ0dzBFMy1NX2k5X2xRenpHbWhFRXpnalkyRExDUkR5aFlJNlRIMGxDckZlSW1NX3EwVlYwblRtcmJ4RzhmM2lKWXd2d29WMnhuYW1XWUY1QXNXaEVnaGxOQlBG?oc=5",
+      "top": true,
+      "bestRank": 6,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
     },
     {
       "headline": "Security Council fails to break deadlock over next UN secretary-general",
@@ -108,6 +200,46 @@
       "firstSeen": "2026-12-17T12:39:00.785Z"
     },
     {
+      "headline": "Iran Is Using Billions in Gold to Elude Trump’s ‘Stranglehold’",
+      "date": "2026-12-17",
+      "bucket": "World",
+      "summary": "Reported by The New York Times.",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQXd0dWlWWjV5YnZLRU9HY1JTRzhOLUlUR1V4VWlLQ1JhUzZZUk5VMTNCcnl4eXB6c1F1b2VYQ3pYQ0loMGdoVjBmSHlVemh3TlhBcmNYbkZQSzNrdU5lRGZORS1kLVJ1UHFZcjFnQUtVRG9obUUwOV9zYm5BNWh6WTBHNlRjaXF3S1VZUmdQYUtFelJKa1BVVjN3SDQxUQ?oc=5",
+      "top": true,
+      "bestRank": 7,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "Lutnick Seen to Have Stalled Chip Smuggling Crackdowns Before Nvidia Scandal",
+      "date": "2026-12-17",
+      "bucket": "Politics",
+      "summary": "Reported by The New York Times.",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPX2FMMkJYa0w1TlRBaHpnQ2daM1lRQVZMSDVSaFVNZGFiZmxScXdUV2szMGpNY1B3eExWUnRJZ0gwQU9qd1NsOGpGR0h6b0p1Ylh1ZU9PYWQzc0NCSjFubXpxM0VjdGVjeG4tdzREb010M25FWEhjV2UyVTZtejl6SWJsSmRQMS1Lc0ZNZ0FyVlJ3UQ?oc=5",
+      "top": true,
+      "bestRank": 7,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "Physicists Discover a Flaw in a 125-Year-Old Theory of How Light Reflects Off Metal",
+      "date": "2026-12-17",
+      "bucket": "Science",
+      "summary": "Reported by ScienceAlert.",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRDlWZHpMN1ZNSzNIampSOFBPTzcxdGJkcDlIUnRRY0ZJTGxNS3lMa0wzdkJwZkQyai01bGFDeV9zR2dBSmROak5UYjBkbmg0MkVmOHBwdHVVNEJ1ZlgtQ2dabDNIM3ZIYUtKZWhJU0hpcGVkUjJqajdubHdhSkQzNTZwQl9xeUtaLWQzX2d4Q1ZLR0pXalUtclM4VWFTRjhrN0ZWUjRGRTJLV3dL?oc=5",
+      "top": true,
+      "bestRank": 8,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "Ex-Venezuelan President Nicolás Maduro returns to court to press sovereign immunity claims",
+      "date": "2026-12-17",
+      "bucket": "Politics",
+      "summary": "Reported by AP News.",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTk9nWkJVSnE3aVFoSDZycHFqRDBqNlZkUTFBOGtWUzV5WTk5TTNGb1Y4X19oMG9IMVEtVmR3QTZ0VTI2b1B1QTFGNDhUbHA0SlAwd20wd0ZsSS0tdmhaQnhSSXJTd3hPYzMydWZrTXNmOUE1NDJ2Yml1b0dHVWdKSFk0Sl81RnNmMEExZmgxcW9IZ3g3?oc=5",
+      "top": true,
+      "bestRank": 8,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
       "headline": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
       "date": "2026-12-17",
       "bucket": "Economy",
@@ -118,6 +250,176 @@
       "bestRank": 9
     },
     {
+      "headline": "Congress Clears Veterans Bill After Bitter Funding Fight",
+      "date": "2026-12-17",
+      "bucket": "Politics",
+      "summary": "Reported by Politico.",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcnRvY21RcTVJaHFfcjBadkNGRk4tLXVyeFpHdHZkb3lpNlBoc2VmTk1sZTVZOHEtWUJnamdrMUtJcVpaTVBOcXN6dlhTdFlTUzVHZW0xRXRxSndBckNIUnJwdGFmRllmdTNCODBVV3d4MmUwRjEtbVJrUEVXOWowRWtHWEJYTzZZTXJucnJudjJfR3lFRW5V?oc=5",
+      "top": true,
+      "bestRank": 9,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "Nature Retracts Chinese Gene-Editing Study Linked to Child’s Death",
+      "date": "2026-12-17",
+      "bucket": "Science",
+      "summary": "Reported by Nature.",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5pUXVHdkYtX2FXTHhXT1A3UV9KcUJvUno1cjBfbC11ZGg1NU95bnh0SnRJQnNNMmFIUDNuM0dvNUItQlppZTdubFQ0UnljR3EycnpvVDVlcEE1aGNGVG9F?oc=5",
+      "top": true,
+      "bestRank": 10,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "‘No innocent people in Gaza’: Israel’s new ministers, in their own words",
+      "date": "2026-12-17",
+      "bucket": "World",
+      "summary": "Reported by Al Jazeera.",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNzZZQ0lJUkJXNWk2bzRHT1otdzY5REFsTXpqX3hOUHptdUNPSFU4dFA1UjV6ejNmX1pabnEtWmFHZGhTUFNiQXh1SloxajFBSWZWX1FSZEw0UjVBUWF2aDNUWnQzT0t6LWtraWZoSkZraE1hYkFBQVBHMEZFRzlMZXVLMHVvZzh3bFlJTFRVY1NSbVNOVjVEVUpJZktDakR5OEh6RWNWZWJncHcyaWVfZkF3d9IBuAFBVV95cUxOVG9RVHB5WElLYm1URmtsVDBjWVU3VFNQZlRaR1VyVndHb05yOXJPSktOYmNRMkxhVWJmWDg3Um9IZkxkVWt0elg1VHB0cEFxeUtrb1RfQWllRkY3MmxHMGRONFhQVkJqTkxIZ1pYc0lvb2t5NFUyZEluQVp3UHl1QkFLXy01RVhqMWI0cDBDQnBRUDVwSEJDdnl0endPdWhRVkF1amRFdFZpRnlkUnc3SmZUTFFzdWpF?oc=5",
+      "top": true,
+      "bestRank": 10,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "Speaker Johnson strikes last-minute deal with Democrats on US spy powers",
+      "date": "2026-12-17",
+      "bucket": "Politics",
+      "summary": "Reported by CNN.",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1jeVZPekI3akVkLWdwYnVxQ0VoU3ZSNFUzYjd4ZXZCMGh6LXNKX3FOdWdHNkcxVnNpaGJwODJ1bm5yRTA2UGZpRGphcEtTMXhBRDEweFlxUkxGbzdEbERkcjg3ZjZQUQ?oc=5",
+      "top": true,
+      "bestRank": 10,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "Japanese police arrest 5 men over alleged assault of army lieutenant who later died",
+      "date": "2026-12-17",
+      "bucket": "World",
+      "summary": "Reported by AP News.",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZnEwNkpNRTgxTkdreG1oaUNia1gzSEx5YlRJa2V4aUgwdklZSjZjcjJST3FXemVpeDgyRm95VVZtamMwaUE4dU5wWFFiVUQ5cjVlanZkWU8ybVhwQ3dtYnA4WEU2Q3ZtaDJ5UVZkZ3JlZUswV25tWEQ1ZTl5OW5tdEVBam5CRnVTY1dMaFMtUWk0UkFvU0lGaHR3?oc=5",
+      "top": true,
+      "bestRank": 11,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "Learjet Pilots Changed Course to Avoid Weather Before Crash",
+      "date": "2026-12-17",
+      "bucket": "Politics",
+      "summary": "Reported by WSJ.",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWnpjU2RaVUhHUUtDV3k3eXFpTGk0cG1KVFdtNktjeTlxN3ZVN3lXdzU5bW54Wm1OQzNJR1Q3UXU0TWZBM1VzRHhaSnpvN05DMXNqMnprZ0dVUzhxc2tCc3VhcHhHV1l2TEMtbHpyOTFoSmh3MjJfS2RWWTlVbnRmMlpHc2JqSWhDZ1pEdi1DeXdUUXRSekxpbzFkcHE?oc=5",
+      "top": true,
+      "bestRank": 11,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "Mitch McConnell portrait unveiled as veteran senator bows out of politics",
+      "date": "2026-12-17",
+      "bucket": "World",
+      "summary": "The 84-year-old has wielded power in the US Senate since 1985, but has battled health issues in recent years.",
+      "url": "https://www.bbc.co.uk/news/articles/cwvg229jekv9o?at_medium=RSS&at_campaign=rss",
+      "firstSeen": "2026-12-17T14:52:47.632Z",
+      "top": true,
+      "bestRank": 13
+    },
+    {
+      "headline": "India-EU Investment Protection Agreement Negotiations in ‘Final Stages’: Goyal",
+      "date": "2026-12-17",
+      "bucket": "World",
+      "summary": "Reported by Euronews.com.",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPazh5YXU3UWhCTkUzY3ZWd0JWTi1SVGh5RG02b2pJNk5WZ25EVWpBZkNKOUp6YVpuMlVSOFhNRFlkM28wVzFIbC1JNWtHbmh2UnpwOS15S3pNRWp0WnlVZ0lmbXNtTEF3alhXSVloRXZCV3RlTXBvdU9IMmR3aFlrLU9mODRNWWtna2JPandGU2Z0anV1NzctMUszdw?oc=5",
+      "top": true,
+      "bestRank": 14,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "Prosecutors Use Federal Law to Intervene in Subway Attacks, Following Jacky Liang’s Death",
+      "date": "2026-12-17",
+      "bucket": "Politics",
+      "summary": "Reported by The New York Times.",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZEpyY1RvVWZVT1N4MnNaYWpkS2xSa1kweFR1anMwSXlMRUtUOHJrZ01aem5ibkhDMnFQYjVQb2dUaUp3N2Y4WmFHazJvdHRWMDdYZHFVLV92SUZGRWdOUjBMTm5VT2VyYk9jTVNISjRWYTBkeFRxN201Y1lSb3dnQmxLZDJkZFNSSC1OMQ?oc=5",
+      "top": true,
+      "bestRank": 14,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "Security Alert: U.S. Mission to Saudi Arabia",
+      "date": "2026-12-17",
+      "bucket": "World",
+      "summary": "Reported by New York Post.",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTjlZaHQ2Y2tzTkx2VU5mc0RIeGlCaS00eUxCaHlwby04SF9pSW9QeFpYV0hKeUFoRnZoRDhlaDJFZFZPMW9FMW16VFFrdmhrVFVnWkMweXJUNGQ2Q3k1a0RiQ3RQZUdtTndOYjhEdHBNdnpVQWN4SEViVU5QbDJtdWJZRzZhSkZ1N2hNTXRDdXU5ZzVIcGhJZ0hwamRmV0tzY2NCbnhrMVJEVFZJc1ZqOGV5d0poczhpZTZzb1MtMEc?oc=5",
+      "top": true,
+      "bestRank": 15,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "Seattle Public Schools releases updated school merger list for fall 2027",
+      "date": "2026-12-17",
+      "bucket": "Politics",
+      "summary": "Reported by KOMO.",
+      "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxOdVk5SzZ4RG8yX2EzWFZ4czBxX0tMOGEwUXEtckJNWkp4cTNmbVBXcTdTRFZhT0lwRzVsckVFNHFQRzJ4bEhoQjNadmdwWGlSS3psb1haM2JVejVHTXR1WjFLRnZabVFhNVY1V082dk1TNDJCekFYR2pqQ0wzeHJ0eC1zcVNQVWQyeExMdXhQQ0NNUThQRWsyVWt3WF85VFBBa3RCcTBfby1tYWNyMG1WTUdMZWhOd0hlMmlnRDJmOUdheUF4eVRQTHJVbktaRGZSc0JxM3hUSjVTRnhLT3RRU09ZcnRZOUVSOGh5SDFuNnVCV3FZZ2RtM3h1UGJMajgwNmhuT3RWeUczdDhKWHJOMHA3TEl1QVVBeDZJR2VFQTR4bDZhSWtXVg?oc=5",
+      "top": true,
+      "bestRank": 15,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "Pilot of missing plane believed to no longer be in United States, NH officials say",
+      "date": "2026-12-17",
+      "bucket": "Politics",
+      "summary": "Reported by WMUR.",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1GdnJYMVl3Vlc0VUNCdU83eUpQSDdSTEttOHBwbHRCM1VBMXlZZFE0QnJWMWI0SzcwMmFEQmdxbURyUmJJVzNwZHh1U3JkVkhuNUxtTE4wTk05WXhNY0NMU0JKRWtQWHQ5cU4tV3ZlTW95TDhPV1JOVVl5bw?oc=5",
+      "top": true,
+      "bestRank": 17,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "Trump tells Reuters he is open to AI safeguards if China agrees; trade truce uncertain",
+      "date": "2026-12-17",
+      "bucket": "Politics",
+      "summary": "Reported by Reuters.",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPY194WGZXYklnU2dUekwzNWZhSHc2RlN5cFdHbXYxOTcwMFNJR0RDbnBSSkd0dXpmdnIyZWcza1A4MEFSRmxjdHFqNWItSFhMQ2phZFNKNXg3ZGhKZTlSeGRVN2tYT3REU3JtUUJMUFVzVDk0Zy16WU8yUHJ3ZElPQkM2Y01sQXp6RnhlWVVObzR3eWpGYkR3Y2NNLWQ?oc=5",
+      "top": true,
+      "bestRank": 18,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "Spanberger, Nelson County declare States of Emergency to deal with rockslide aftermath",
+      "date": "2026-12-17",
+      "bucket": "Politics",
+      "summary": "Reported by WDBJ7.",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObWFHY2JqSHIwN3ZUZFRIbnFmTWdCcHZxMlY3cUE3X21jTUZJdjJwSFhwaHMxdEQ2WVdTS19hTHdZVk1KNlpsMXRDdkt4RDJnS2E4UHlNblBYSV9wRzRaUTBxd1NBajRFM1NNeG56YUJoNFdfdTA4QjJmNEl0dUlXaWI3a2VYYndLRWxJMlpHX0Vsd3NlREJXOWRINzVaMC1zUEF1MtIBuAFBVV95cUxPajBWc1hfanYwTGU5RUtnNU5WaXBYckVvaDNzQm9BNDVkem9GZU1rWnJKZFcyWnlXZm5JSGg0M3R1VGU4QjNoTFRjeXNTckhoWm9mVF9QbEItZDl3TW9GbXJKZTZ3UEIzRWtfcnZKZzQtNFlJcGtEX05fd25wd2xUYkxjaUszVnlVQVB3QlEwUk5Za0ZqNzFNM3Y2bGZLZHBSMGNZQjY2NnpPeVNBVll2VDRfU3ZKZ1lu?oc=5",
+      "top": true,
+      "bestRank": 19,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "Seven missing after fire breaks out on tanker off Djibouti's coast",
+      "date": "2026-12-17",
+      "bucket": "World",
+      "summary": "Djibouti says the cause of the fire on the tanker is unknown, but India says it was attacked and two Indian seafarers are among those missing.",
+      "url": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss",
+      "firstSeen": "2026-12-17T12:39:00.785Z",
+      "top": true,
+      "bestRank": 21
+    },
+    {
+      "headline": "Accumulating snowfall arrives tonight",
+      "date": "2026-12-17",
+      "bucket": "Politics",
+      "summary": "Reported by WKOW.",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWjg2V0k1OFIxaG56NHgxdFQwQ3RsTUszX2NfRDU0Q0FJblFuYl8xQ3BLazBXanVHdVVrUjBiN0tqaWl1U0NsY2R3V1pSZ1BuS1BkeUlsV0lQaTRYemhkQkg3Skh6QjMzOTY0b05PMEJIV2dXMzd2NHF6MzF6T2VnbUk3REtWRDlIb0F3b1VETmRiWDlXVkZ6cnR5Q1UzR3NNOTd2bEtjd2ZpdEhCWWNZZU04cDJsQTI0X0dkc2pHZmlOX2s?oc=5",
+      "top": true,
+      "bestRank": 21,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "Incoming US House Speaker Jeffries backs mandatory AI safety tests",
+      "date": "2026-12-17",
+      "bucket": "Politics",
+      "summary": "Reported by The Washington Post.",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQelZ5cXNFbDlCRWFVbXBOY3hFSzdDMm5WTDRvUkswSGwxdUVRa2JpdFl0ZWh1ZkpBNVh6OEM2YlhSSk9HeTBVaC1IMnE1WXJKYXQ5ZWs2LWN0RlF1bWltc2xnUzN3MC1JVXFIT0lhSVZDZkxRVTBXTzJiT3hIRlVKOFZEV0wzMzNIOG1vME5PRDUtbEV3cDBB?oc=5",
+      "top": true,
+      "bestRank": 22,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
       "headline": "Drones attack Russia's Ryazan, possibly hitting substation supplying electricity to railway",
       "date": "2026-12-17",
       "bucket": "World",
@@ -126,16 +428,6 @@
       "top": true,
       "bestRank": 24,
       "firstSeen": "2026-12-17T12:39:00.785Z"
-    },
-    {
-      "headline": "Tanker Sinks With Four Seafarers Missing After Attack in the Red Sea",
-      "date": "2026-12-17",
-      "bucket": "World",
-      "summary": "Reported by Al Jazeera.",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObHBvMC1LWGRPeHY5UmdQODlRSzRjc0lOU1pjVVpqMzlLOEJYOEkyOU4yb3YyNEQ5WDJzSFprSy1NN3NWSk9adXl6alM2ZGFFM0hFTmxvbTdRZ3NrQmtSR1YtVWlxOHhZTzVOd2tjN2NMLXZSZjh5VGVyTzVaRlR6SHc4OUhLNF9MZEFlRWFaekNHLU1pVm1IXzVGSG5HQ3hmSTJN0gGoAUFVX3lxTE8wYmIyYW1JNnJZbUdwaWF1ckxIbXE4cm43RC1PaTZkMTZVcUR2Wk9Va3E2bWxsRUtiZ2JMTE1JUzJZdkxYOWRKWlZOWTRSOVc3WXFEaVdsbFdiV0FMOUdwMThnRkdHSVFFM3dNdl9BNEdqNUNKSXpYU1JuM2lTc056RHc4N2kxdjRqN25zZXdKTHlzOE5kcV9OYVVLZ1pYQUpuTVVRcDFPRQ?oc=5",
-      "top": true,
-      "bestRank": 25,
-      "firstSeen": "2026-12-17T09:36:54.931Z"
     },
     {
       "headline": "EU’s summit-lite leaves all the tough stuff for next year",
@@ -226,12 +518,30 @@
       "firstSeen": "2026-12-17T09:36:54.931Z"
     },
     {
-      "headline": "Congress to vote on overriding Trump after he vetoes new Epstein bill",
+      "headline": "Teacher fined for taping children's mouths in Swedish preschool class",
       "date": "2026-12-17",
-      "bucket": "Politics",
-      "summary": "The president blocked the bill at the last minute, but lawmakers look poised to defy him on Thursday.",
-      "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
-      "firstSeen": "2026-12-17T12:39:00.785Z"
+      "bucket": "World",
+      "summary": "The teacher was also found to have placed sticky notes on two of the children’s foreheads.",
+      "url": "https://www.bbc.co.uk/news/articles/c6vg229zdqk1o?at_medium=RSS&at_campaign=rss",
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "Israel's new government condemned for advancing plans for 3,000 settler homes",
+      "date": "2026-12-17",
+      "bucket": "World",
+      "summary": "Palestinians and Israeli peace groups criticise Israel's new defence minister, who says the government is \"committed to strengthening settlements”.",
+      "url": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss",
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "Trump vetoes Epstein bill. And, SCOTUS to hear DOJ's appeal of E. Jean Carroll's case",
+      "date": "2026-12-17",
+      "bucket": "World",
+      "summary": "President Trump's veto came just before the transparency bill would have become law. And, Trump says the U.S. should replace him as the lawsuit's defendant because he made the statements as president.",
+      "url": "https://www.npr.org/2026/12/17/g-s1-159899/up-first-newsletter-jeffrey-epstein-transparency-bill-trump-e-jean-carroll-howard-lutnick",
+      "firstSeen": "2026-12-17T12:39:00.785Z",
+      "top": false,
+      "bestRank": null
     },
     {
       "headline": "What's in the new Epstein bill and why is Trump trying to block it?",
@@ -239,15 +549,9 @@
       "bucket": "World",
       "summary": "US lawmakers are battling to compel the release of more files related to Epstein, the late convicted sex offender.",
       "url": "https://www.bbc.co.uk/news/articles/cme399v0xq9ro?at_medium=RSS&at_campaign=rss",
-      "firstSeen": "2026-12-17T12:39:00.785Z"
-    },
-    {
-      "headline": "Seven missing after fire breaks out on tanker off Djibouti's coast",
-      "date": "2026-12-17",
-      "bucket": "World",
-      "summary": "Djibouti says the cause of the fire on the tanker Lilac is unknown, but a British maritime agency reports that it was hit by a projectile.",
-      "url": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss",
-      "firstSeen": "2026-12-17T12:39:00.785Z"
+      "firstSeen": "2026-12-17T12:39:00.785Z",
+      "top": false,
+      "bestRank": null
     },
     {
       "headline": "TikTok fined €1.9bn and told to stop 'addictive features'",
@@ -255,7 +559,9 @@
       "bucket": "World",
       "summary": "The social media platform said it strongly disagreed with the decision and would be appealing.",
       "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
-      "firstSeen": "2026-12-17T12:39:00.785Z"
+      "firstSeen": "2026-12-17T12:39:00.785Z",
+      "top": false,
+      "bestRank": null
     },
     {
       "headline": "Former fighter pilot extradited from Australia to face charges in US",
@@ -263,7 +569,9 @@
       "bucket": "World",
       "summary": "The Australian citizen is accused of breaking US arms-control laws by training Chinese fighter pilots.",
       "url": "https://www.bbc.co.uk/news/articles/cqlykk99401eo?at_medium=RSS&at_campaign=rss",
-      "firstSeen": "2026-12-17T12:39:00.785Z"
+      "firstSeen": "2026-12-17T12:39:00.785Z",
+      "top": false,
+      "bestRank": null
     },
     {
       "headline": "Philippine senators find Sara Duterte guilty of having unexplained wealth",
@@ -271,7 +579,9 @@
       "bucket": "World",
       "summary": "Philippine senators, acting as impeachment judges, on Thursday found Vice President Sara Duterte guilty of amassing unexplained wealth in a verdict punishable by her expulsion from her post and permanent ban from public office.",
       "url": "https://www.npr.org/2026/12/17/nx-s1-6082614/philippines-sara-duterte-guilty-impeachment-trial",
-      "firstSeen": "2026-12-17T12:39:00.785Z"
+      "firstSeen": "2026-12-17T12:39:00.785Z",
+      "top": false,
+      "bestRank": null
     },
     {
       "headline": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
@@ -394,14 +704,15 @@
       "bestRank": null
     },
     {
-      "headline": "Trump vetoes Epstein bill. And, SCOTUS to hear DOJ's appeal of E. Jean Carroll's case",
-      "date": "2026-12-17",
-      "bucket": "World",
-      "summary": "President Trump's veto came just before the transparency bill would have become law. And, Trump says the U.S. should replace him as the lawsuit's defendant because he made the statements as president.",
-      "url": "https://www.npr.org/2026/12/17/g-s1-159899/up-first-newsletter-jeffrey-epstein-transparency-bill-trump-e-jean-carroll-howard-lutnick",
-      "firstSeen": "2026-12-16T15:35:21.908Z",
-      "top": false,
-      "bestRank": null
+      "headline": "Four seafarers go missing when a Dominica-flagged tanker sinks off Djibouti, near the Strait of Bab al-Mandab, due to an…",
+      "date": "2026-12-16",
+      "bucket": "Conflict",
+      "summary": "Middle Eastern crisis — Red Sea crisis: Four seafarers go missing when a Dominica-flagged tanker sinks off Djibouti, near the Strait of Bab al-Mandab, due to an attack attributed to the Houthis. A search and rescue operation is being coordinated by the Djiboutian Coast Guard.",
+      "url": "https://aje.news/5xvref?update=5252276",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-17T09:36:54.931Z"
     },
     {
       "headline": "Jensen Huang, Nvidia CEO, Admitted Sex With More Foreign Women, Prompting Concerns",
@@ -454,6 +765,137 @@
       "firstSeen": "2026-12-13T21:36:41.925Z"
     },
     {
+      "headline": "Four Nepalese United Nations (UN) peacekeepers are killed and 15 are wounded after an Israeli artillery shell strikes a…",
+      "date": "2026-12-16",
+      "bucket": "Conflict",
+      "summary": "Middle Eastern crisis — Israeli invasion of Syria: Four Nepalese United Nations (UN) peacekeepers are killed and 15 are wounded after an Israeli artillery shell strikes a UN post near Mount Hermon.",
+      "url": "https://www.ynetnews.com/article/hyej11xez7g",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-16T18:35:48.560Z"
+    },
+    {
+      "headline": "Italy bans social media accounts for those younger than 13, and those aged 13 and 14 must use accounts linked to their…",
+      "date": "2026-12-16",
+      "bucket": "Law",
+      "summary": "Italy bans social media accounts for those younger than 13, and those aged 13 and 14 must use accounts linked to their parents to access social media. Within nine months, social media companies must implement age verification to continue operating in Italy.",
+      "url": "https://www.straitstimes.com/world/europe/italy-joins-global-crackdown-on-childrens-social-media-use",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-17T09:36:54.931Z"
+    },
+    {
+      "headline": "Iran's Islamic Revolutionary Guard Corps Navy says that four tankers experienced explosions in the Strait of Hormuz after…",
+      "date": "2026-12-16",
+      "bucket": "Conflict",
+      "summary": "Middle Eastern crisis — 2026 Iran war — 2026 Strait of Hormuz crisis: Iran's Islamic Revolutionary Guard Corps Navy says that four tankers experienced explosions in the Strait of Hormuz after hitting naval mines.",
+      "url": "https://aje.news/5xvref?update=5252207",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-11-24T09:38:05.521Z"
+    },
+    {
+      "headline": "Gary Whitehill earns bronze at world jiu-jitsu championship",
+      "date": "2026-12-16",
+      "bucket": "Science",
+      "summary": "Reported by TribLIVE.com.",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNM2w0anRyd1J3TW1uTFpOUzhGTHFBUnNiWTc2a0Q0cnhDaU5KWS1tWW5wWGRHZ3JvUnd2bmxIUmpsRUNDWlA1VEh4c0R5aVFmSjZGbExJVUFMWnMwcldUbWlRbnMwRmxGX1I4TjBKOUpQRG9qeXgyNmhnZTY2STlmS194M0g2Mmp0U01nZHlWNGpuUlJKQmF5UEx5WmR1Z2lNaGF5T3ZXd0NkbEVLZkIzZjUwN2U?oc=5",
+      "top": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "At least 15 workers are injured after an armed group attacks a road construction site in Lama Upazila, Bandarban…",
+      "date": "2026-12-16",
+      "bucket": "Conflict",
+      "summary": "Chittagong Hill Tracts conflict: At least 15 workers are injured after an armed group attacks a road construction site in Lama Upazila, Bandarban District, Bangladesh.",
+      "url": "https://www.tbsnews.net/bangladesh/least-15-workers-injured-armed-attack-bandarbans-lama-1634976",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "At least ten civilians and a soldier are killed, and three others are injured, when Balochistan Liberation Front…",
+      "date": "2026-12-16",
+      "bucket": "Conflict",
+      "summary": "Insurgency in Balochistan: At least ten civilians and a soldier are killed, and three others are injured, when Balochistan Liberation Front militants attack security forces and open fire on vehicles along the Makran Coastal Highway near Pasni, Gwadar District, Balochistan, Pakistan, with six militants killed in subsequent clashes.",
+      "url": "https://www.aljazeera.com/news/2026/12/16/separatists-attack-highway-in-pakistans-balochistan-killing-10-civilians",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "India and the European Union sign a free trade agreement in Brussels, Belgium, following nearly two decades of negotiations",
+      "date": "2026-12-16",
+      "bucket": "Economy",
+      "summary": "India–European Union relations: India and the European Union sign a free trade agreement in Brussels, Belgium, following nearly two decades of negotiations.",
+      "url": "https://www.france24.com/en/live-news/20261216-eu-india-formally-sign-mother-of-all-trade-deals",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "The British government announces that the £180 television licence fee will be replaced with a universal £150 levy on all…",
+      "date": "2026-12-16",
+      "bucket": "Economy",
+      "summary": "Television licensing in the United Kingdom: The British government announces that the £180 television licence fee will be replaced with a universal £150 levy on all households, whether they own a television or not. The new fee, to be brought in from 2028, will be known as the \"National Media Licence\", according to culture secretary Lisa Nandy.",
+      "url": "https://www.theguardian.com/media/2026/dec/16/bbc-licence-fee-all-households-universal-levy-cut-150-burnham?googsrc=ai-uk",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "The death toll from a mine collapse in Penhalonga, Manicaland Province, Zimbabwe, last week increases to nine following a…",
+      "date": "2026-12-16",
+      "bucket": "Disaster",
+      "summary": "The death toll from a mine collapse in Penhalonga, Manicaland Province, Zimbabwe, last week increases to nine following a weeklong search.",
+      "url": "https://apnews.com/article/zimbabwe-mine-collapse-death-toll-rises-8d445854dc8bd03bdad37d6d7dcca7f1",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "Kenyan health officials report that at least five people have died and 23 others have been hospitalized after consuming…",
+      "date": "2026-12-16",
+      "bucket": "Science",
+      "summary": "Kenyan health officials report that at least five people have died and 23 others have been hospitalized after consuming anthrax-contaminated hippopotamus meat, with approximately 1,456 people exposed to the disease.",
+      "url": "https://www.afp.com/en/five-die-kenya-after-eating-anthrax-infected-hippo-meat",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "Dominicans vote to elect 21 members of the House of Assembly",
+      "date": "2026-12-16",
+      "bucket": "Politics",
+      "summary": "2026 Dominican general election: Dominicans vote to elect 21 members of the House of Assembly. Incumbent prime minister Roosevelt Skerrit wins a seventh term in office following a sixth consecutive Labour victory.",
+      "url": "https://www.caribbeannationalweekly.com/posts/roosevelt-skerrits-ruling-party-wins-general-election-in-dominica",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "The National Assembly of Republika Srpska, the Serb-majority region in Bosnia and Herzegovina, votes 56–13 with three…",
+      "date": "2026-12-16",
+      "bucket": "Politics",
+      "summary": "2026 Republika Srpska general election: The National Assembly of Republika Srpska, the Serb-majority region in Bosnia and Herzegovina, votes 56–13 with three abstensions to elect Igor Dodik as the new prime minister to succeed Savo Minić, who became President following the general election.",
+      "url": "https://apnews.com/article/bosnia-elect-prime-minister-dodik-serb-entity-487a6e6e78e87d1f121db618170d1aac",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
       "headline": "Putin gets a platform, Trump comes under scrutiny over G20 at Doral",
       "date": "2026-12-16",
       "bucket": "World",
@@ -464,16 +906,6 @@
       "firstSeen": "2026-12-16T15:35:21.908Z"
     },
     {
-      "headline": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
-      "date": "2026-12-16",
-      "bucket": "World",
-      "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
-      "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
-      "firstSeen": "2026-12-16T18:35:48.560Z",
-      "top": true,
-      "bestRank": 2
-    },
-    {
       "headline": "Five dead after eating anthrax-infected hippo meat in Kenya",
       "date": "2026-12-16",
       "bucket": "World",
@@ -482,6 +914,16 @@
       "firstSeen": "2026-12-16T12:41:04.769Z",
       "top": true,
       "bestRank": 2
+    },
+    {
+      "headline": "Priapulids polarize the recurring genomic evolution of Ecdysozoa",
+      "date": "2026-12-16",
+      "bucket": "Science",
+      "summary": "Reported by Nature.",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9ELUhzVnQ4amNlcHpWVGhKMjl6T3N2enZRM1B3UUJ5MjRvTnk3ZUJ3TGVXaXVtcV9DbW1yTm85akFmdUVFWjBkenE5S3BReC1UM1hBemd5aklwY2c4My04?oc=5",
+      "top": true,
+      "bestRank": 2,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
     },
     {
       "headline": "Macron rebukes Trump over his Ukraine remarks as Zelenskyy seeks missile defense help in Paris",
@@ -564,6 +1006,16 @@
       "firstSeen": "2026-12-17T09:36:54.931Z"
     },
     {
+      "headline": "OSIRIS-APEX Sees Earth from a Distance",
+      "date": "2026-12-16",
+      "bucket": "Science",
+      "summary": "Reported by ScienceAlert.",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOeVR2ejNLWWdEa3dtRmRRbFp3OXIyTUQ4Ml84RzIwdHhITHd0OGJrdUhhd0REZGRjMlpuckhDZ2pHb2g5ekFES3FrVGxEX0FUMkN6Q0JxWFlsejE2MGZCS2hQaS1MNkJYS1hSR3lFSndxdkUxMkJyMm50SHVOQk1UN2VJdDVnclhDZ0dGQlZ4YWIxUWFCUzNTSDhYcnNTZm5jX2ZtbkR1YkpveEMweXN5ZDlJVGpMaVNaWW1VeFhUaXo?oc=5",
+      "top": true,
+      "bestRank": 4,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
       "headline": "Baloch Separatists Say They Killed 46 Pakistani Troops Days After Reko Diq Bombing",
       "date": "2026-12-16",
       "bucket": "Conflict",
@@ -594,6 +1046,16 @@
       "firstSeen": "2026-12-16T18:35:48.560Z"
     },
     {
+      "headline": "France’s Far Right Joins Memorial to Holocaust Survivor, Spurring Furor",
+      "date": "2026-12-16",
+      "bucket": "World",
+      "summary": "Reported by France 24.",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQZWJaSFdXUkhYR0diX0Zid2tWMnh3eXZnVmVCb29BN3YwRDVYcGpsYnNTVTNRUzZZRWU1TWM4c09wU1AwQmtwSzZvcy1lTjVjb0pWUEsxdmhmc0gwcktyS1c1VDhZZVZ1TFd0VTNxTEVaX2JGMWhGelFTcjFfaERGOWhaQ2liVjVIUDBnNjJnQWhtVWh5bEFrdVJZb01EV0FiZGJMMmk0YTBNSkdzSGllRE9ndGU5RGh0cjZBaDNmcGhoWHJheW5CMm1vQnpvdGdiSFV6d05lVUtMSFptRk83SFFn?oc=5",
+      "top": true,
+      "bestRank": 6,
+      "firstSeen": "2026-12-17T12:39:00.785Z"
+    },
+    {
       "headline": "Greetings from India's Himalayan village dotted with 'ghost houses'",
       "date": "2026-12-16",
       "bucket": "World",
@@ -612,6 +1074,16 @@
       "top": true,
       "bestRank": 6,
       "firstSeen": "2026-12-16T03:38:52.627Z"
+    },
+    {
+      "headline": "NASA administrator says new telescope is just the beginning of new age of exploration",
+      "date": "2026-12-16",
+      "bucket": "Science",
+      "summary": "Reported by Fox News.",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOeHBoNVlYdmxqT0xXTE9LSUxDajZKMWhYWExhd2dSVVdMcGt1UU1abTBWSVoxS2hHWndCcG50ZngyZmszeS1EdDl2VkRoZUlQaHZqUkJZTU4tWWk0VkcyU3kybWxUS1NJZ0t4R0UydjZGUVZCUFNORlNZai11MEt5bGhmWDFUdi1iTUhweng5MWY4cF9RRi1vbFdCdHZMT2R4M1pLZtIBqgFBVV95cUxPMXJmdXlhVDRDSy1ScUh6cFZMOUtlRHpMandjWnlBTG1sVXZIa1huTnFxVVV3LURlVzBIVEUyY2x0RlQ4UHhxaVpzZk8yS1dBeDJaajd2TXR3MTN1dUs1TGxoc1VoUUVDT0dBZ0ZUckoxal8wb3B2eTVWUVFEUDFvVlpMVWo2VERCWVRBbVQtWmQ5eExFNEU1b0VidWlUMHRGYTQ2RXNTa2twdw?oc=5",
+      "top": true,
+      "bestRank": 6,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
     },
     {
       "headline": "China Jails Korean Engineer for Eight Years in Chip Leak Case",
@@ -674,6 +1146,16 @@
       "firstSeen": "2026-12-17T06:45:21.263Z"
     },
     {
+      "headline": "EU Leaders Commit to ‘Substantially Reduce’ Russian Visas",
+      "date": "2026-12-16",
+      "bucket": "World",
+      "summary": "Reported by Bloomberg.com.",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQWhWZEFLTk0wcFcxNWRDZ2Zja1JTV3ZXZ1RMdFNfdjF3Z3NDNDZCNW1HT3JWa09XTzNPa2J0dS1ZTDYxSFpOUUJRMktKS3hPcTVIOHJvSEwyZFk5RmFVTld4ajMyYTB4aFBDeWp4SDVlMjJYdUNzNW9HcFV5ckZDVWQ2TnJic1hDUjdHLV9tS3FXcGlZQkszRnBVUi1fU0FseVBOZWxWVXlGeVdodjJBOA?oc=5",
+      "top": true,
+      "bestRank": 9,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
       "headline": "How Europe Frustrated Trump and Putin",
       "date": "2026-12-16",
       "bucket": "World",
@@ -734,6 +1216,16 @@
       "firstSeen": "2026-11-27T21:34:48.366Z"
     },
     {
+      "headline": "Building blocks of life found in samples of asteroid Bennu that NASA returned to Earth",
+      "date": "2026-12-16",
+      "bucket": "Science",
+      "summary": "Reported by Space.",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOR2w0aWRXdUhMX3RjWk5fTW1RMVpULW1RY1BKNFRsak5wc1NENURSNk03NDFpZWVCZFc3cnZWMmFTTkFZMmxhRTVSb08wXzBzM3Y3SVM5UGJGV3VMSW9ybF85STJnYkw1Y2w2V1A5WkhCbUtlUDlUdlRGR3o3bkRBd3AtZ3dMbkVpZnk0dlpLUXV3emZnMnk0bW5oN1BDV2M1WmJMNzNoR2toSDBUSnZHdkNuWGYxZHUzZWp5VHRHYjYzRmZVWTREaDBuY2NlQm9VcDlzV2VNdVNrUGwtUzdWTUV6R1BYdjJSS2JTWVVwR0FhcVdkS2c?oc=5",
+      "top": true,
+      "bestRank": 11,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
       "headline": "The Times: Serbian plant exploded two days before shipping 16 tonnes of explosives to company that supplies weapons to Ukraine",
       "date": "2026-12-16",
       "bucket": "World",
@@ -742,6 +1234,26 @@
       "top": true,
       "bestRank": 12,
       "firstSeen": "2026-12-17T09:36:54.931Z"
+    },
+    {
+      "headline": "Officer charged with murder in death of Alex Pretti. And, takeaways from G20",
+      "date": "2026-12-16",
+      "bucket": "World",
+      "summary": "This is the first time a federal agent has faced criminal charges for the killing of Alex Pretti. And, after the G20 summit ended, one leader stayed behind: China's president.",
+      "url": "https://www.npr.org/2026/12/16/g-s1-159548/up-first-newsletter-jesus-ochoa-alex-pretti-g20-russia-ukraine-howard-lutnick",
+      "firstSeen": "2026-12-16T12:41:04.769Z",
+      "top": true,
+      "bestRank": 12
+    },
+    {
+      "headline": "Dune Part Three: fictional world of Arrakis helps us understand what allows planets to support life",
+      "date": "2026-12-16",
+      "bucket": "Science",
+      "summary": "Reported by Phys.org.",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9QWC1NYjdveTZOZ3AwMXotdDBtNXhTdnNEaUp3WW0weENYSTl4UHJLWEY4UVNPZWd1eWZFejVGUGJjbGF0Q0pTX0pvQXdhRkp2alFabHZGTzNWZ0YzMHFreFJRbUhZRlZSdFR5VE5Wdm5wM0x5dFBmeg?oc=5",
+      "top": true,
+      "bestRank": 12,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
     },
     {
       "headline": "Manslaughter Charges Filed in New Zealand Coal Mine Tragedy, 16 Years Later",
@@ -762,6 +1274,16 @@
       "top": true,
       "bestRank": 13,
       "firstSeen": "2026-12-16T18:35:48.560Z"
+    },
+    {
+      "headline": "Vera Rubin Observatory spots 66 superfast asteroids defying spin limits",
+      "date": "2026-12-16",
+      "bucket": "Science",
+      "summary": "Reported by Quanta Magazine.",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQLVdYY0d2QUdFdkxvOFJuNUU0T1NsTzNxOWU0VFhDZ21RU1dPX0preERjWEdubHVWbENKSGhCQVNKcHhyblpEUmhfOWF6Z21FVDF1Q182WjFyM0Q5NUN1cFB1Y2pFcmdYeFZScFNrMkotYy1PNXloa0w0UlR4U2R3Q3JHZWxTRV9KUEdIX1BTRnFhMmRVVUZyTEJSYzNxMjBlS1FDaVNRd3NUcmFlQzIzYUJ5VFNuSGM4?oc=5",
+      "top": true,
+      "bestRank": 13,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
     },
     {
       "headline": "Andy Burnham to ban children from owning smartphones in his 'plan for Britain' | ITV News",
@@ -792,6 +1314,16 @@
       "top": true,
       "bestRank": 15,
       "firstSeen": "2026-12-17T09:36:54.931Z"
+    },
+    {
+      "headline": "Machine Learning Helps Reveal A New Family Of Superconductors At 2.98 Kelvin",
+      "date": "2026-12-16",
+      "bucket": "Science",
+      "summary": "Reported by Nature.",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1LYU1ZbmtWMTZVMnRsT3ZNSFJsWDMyRGtvVnZuWEFBV1dUS2xnSWEwNmUxRi00X2hvUGd5Zm1iX2lna0RjVkpoVS1OdTNZdHNzLW52Um5FYmdpUkZ1TEFn?oc=5",
+      "top": true,
+      "bestRank": 15,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
     },
     {
       "headline": "Trump-hosted G20 summit wraps up",
@@ -834,6 +1366,16 @@
       "firstSeen": "2026-12-17T12:39:00.785Z"
     },
     {
+      "headline": "NASA Probe Reveals A Heliosphere Structure We've Never Seen Before",
+      "date": "2026-12-16",
+      "bucket": "Science",
+      "summary": "Reported by Engadget.",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE05d0plM3dILW9NQ1JWSVdndTBzOEV1TW9sVTlnZHVsekdiM084azVfcC0xcXZmN0k5WUJmbVU4YUx4VWE5UGdFNEtCaWxoMTNjNFhMeUdzd2N4cUYydTNyVy1lWDJyTEF2VEF1N3BuVXkxV0FhaUdMa3JhUDc?oc=5",
+      "top": true,
+      "bestRank": 16,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
       "headline": "Eskimo Curlew Is Now Declared Globally Extinct, a First for Canadian Birds in Over a Century",
       "date": "2026-12-16",
       "bucket": "World",
@@ -852,6 +1394,26 @@
       "top": true,
       "bestRank": 19,
       "firstSeen": "2026-12-16T15:35:21.908Z"
+    },
+    {
+      "headline": "Ancient Milky Way merger may explain a star cluster's strange orbit",
+      "date": "2026-12-16",
+      "bucket": "Science",
+      "summary": "Reported by Phys.org.",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZG1LOUZMcTlmbkstT1o1NDloUE5BNVlYZ2cwakh2TFd0MnJlY1hlbW9oMGlEWlR2Wm0zNFc2RVlROEdBSDFsWW5WLTB4NWlpZGtNTWdlOEhsVHk0OFlMdHVRNUlpTWdRdnNUelFkb1psOHRMLWdzODJJU3B4TUhDU19n?oc=5",
+      "top": true,
+      "bestRank": 19,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "Trump told Xi US ‘willing to export more chips to China,’ Beijing says",
+      "date": "2026-12-16",
+      "bucket": "Politics",
+      "summary": "Reported by The Hill.",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdXBLNmVSZF9LYkNnQlE5T1NwMjFTQy1vcEFMWkZjbzdCVzNSdVB5emlmako3TWs4X3VOMkw0blFVQ1Y0Y2I5cDA3eGVWRWdnbkU0VkhBeHRURmFyRUdtMEpFX01RSUNmVGJ4bTluejlyemt0cmVGWFFyTTg5WVlrWFlLRlZ5QUJn0gGOAUFVX3lxTFBWQ3QwLUN4OHdrY0FvWWIwZ3lXMnFEenJ1bVJhdUMxQWR2UUh0Tm1ISEJ5X01QdG44ZXRDZGsxdGcxV1BwcEEyMDItVUNWaHJKU3h1cGdrUmYxcWpyd1Z2QlRjVnRpdFJuRjd4ZlBobUpNaUxJZHVITGdIQWF1OC1qODdWY2RpSG43d3N3eUE?oc=5",
+      "top": true,
+      "bestRank": 20,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
     },
     {
       "headline": "Greer says Brazil-Canada-Mexico pact will not sway US",
@@ -874,6 +1436,16 @@
       "firstSeen": "2026-12-17T12:39:00.785Z"
     },
     {
+      "headline": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+      "date": "2026-12-16",
+      "bucket": "Conflict",
+      "summary": "The two-day summit hosted at Trump's golf resort in Miami ends with the war in Ukraine dominating discussions, while yielding little progress on AI regulation.",
+      "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+      "firstSeen": "2026-12-16T03:38:52.627Z",
+      "top": true,
+      "bestRank": 23
+    },
+    {
       "headline": "Masked Robbers Tie Up Italian Influencer During Workout, Steal More Than $1 Million",
       "date": "2026-12-16",
       "bucket": "World",
@@ -894,6 +1466,26 @@
       "firstSeen": "2026-12-17T03:38:16.916Z"
     },
     {
+      "headline": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
+      "date": "2026-12-16",
+      "bucket": "Politics",
+      "summary": "Reported by CNBC.",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeUsxT2dRYzFMOG9SWTZZWXZUVFl5d0trOG1Xa2F3eU9SVUhOWld5cEdCNmpOVXlobXlNOFhPSFc1RVVvMzdfSFJVbDR2MndHNkowekh3VkpMRzNnNkpfSEowYU1CcWRkV2tLZ2s0eWNCekg1eFlybE5HQl91TnNXejlRNFpWY3dPb2VmeWhreXRUektqRVdHOdIBngFBVV95cUxPMV9YYVlwaC1nYWlrdFppVFdqWWVHc3lEdEIxblNJRERxTVVXRnJ1dENISDFSeTRlWmd4MUxDYXR0b0J5M0hEM2NNcWNaVHF5TUphMGp5WUtWdFk1SEpnTHdHckU5SHlKbDVnbm1aeVVjSEdlZ1ZMWUFWZ01pYU5aVzNHLTZQdWh1NmVZNVlIak1Wb3ZxczhLcEJDbGV0QQ?oc=5",
+      "top": true,
+      "bestRank": 24,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "Jacky Liang’s Murder and the Calls for Child Punishment",
+      "date": "2026-12-16",
+      "bucket": "Politics",
+      "summary": "Reported by Hell Gate.",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8wWERZLWpJbjBweTRuZmtONFVoYWNuY0RDN0pzV3Vva1VtQmtrTlRhQjVEWnJtMVJZSnNoTGpHT2h0R3k5M0g5cDFxUUREanlLaFUtR3hzeTIyTHk4dUVJZWR3aTlzbWd6M1FjWUk4NEs1Q0U?oc=5",
+      "top": true,
+      "bestRank": 25,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
       "headline": "France’s top court rejects Marine Le Pen’s graft case challenge",
       "date": "2026-12-16",
       "bucket": "World",
@@ -912,6 +1504,16 @@
       "top": true,
       "bestRank": 26,
       "firstSeen": "2026-12-17T09:36:54.931Z"
+    },
+    {
+      "headline": "BBC White Paper Analyzed: Household Levy, iPlayer & Leaving London",
+      "date": "2026-12-16",
+      "bucket": "World",
+      "summary": "Reported by Deadline.",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdHoyQ2FCYm1NbFk4akNvMEtlTTBEZnA5bmYtN0VYU2dNdjRCZm5IYi16cXBETW9OQjNDYmM5MUZ1NTYtd2JPeXJ3Q2NSRmpIMXBSeC1tU05fZUlXX3RoWXlHbWNib0o5Q1U2UjBteU1rb2N3Zld5NjBtb2w2R0dpYTFrOUNMV3Q2RFBCb2dTSWYwbEFwVEtiNlRfeW5ZYUtt?oc=5",
+      "top": true,
+      "bestRank": 26,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
     },
     {
       "headline": "Canada Issues Digital Disruption Checklist–Should Americans Prepare?",
@@ -952,16 +1554,6 @@
       "top": true,
       "bestRank": 33,
       "firstSeen": "2026-12-17T03:38:16.916Z"
-    },
-    {
-      "headline": "Italy joins global crackdown on children's social media use",
-      "date": "2026-12-16",
-      "bucket": "World",
-      "summary": "Reported by Yahoo.",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQLUhSZkJ5UUd0al82WlZvWlI3ck1oQkRYWEtDX2k0MW9xaHAzd3FjdFpPZzdsRFE2WFhHNUxBaVZhMllPUjAwT0FwUTBIUkJNT1VnWDJMdzR2dkNNS25KVzFjaGZWbFFPekw5R2gtYVFnWEYxdkV3Z2lNd2RCOVB6TVlJRldPdjVPY19YU21fbU9RME5yLTlLcXVmSQ?oc=5",
-      "top": true,
-      "bestRank": 33,
-      "firstSeen": "2026-12-17T09:36:54.931Z"
     },
     {
       "headline": "Conflicts Converge as Ethiopia, Sudan Risk War",
@@ -1088,16 +1680,6 @@
       "bestRank": null
     },
     {
-      "headline": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
-      "date": "2026-12-16",
-      "bucket": "Conflict",
-      "summary": "The two-day summit hosted at Trump's golf resort in Miami ends with the war in Ukraine dominating discussions, while yielding little progress on AI regulation.",
-      "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
-      "firstSeen": "2026-12-16T03:38:52.627Z",
-      "top": false,
-      "bestRank": null
-    },
-    {
       "headline": "Unrest challenges Lebanese government's pledge to disarm Hezbollah",
       "date": "2026-12-16",
       "bucket": "World",
@@ -1188,6 +1770,42 @@
       "bestRank": null
     },
     {
+      "headline": "Cuba says it is releasing more than 700 prisoners ahead of Christmas",
+      "date": "2026-12-16",
+      "bucket": "World",
+      "summary": "Only a handful are reported by opposition media to have so far been released, including some political prisoners.",
+      "url": "https://www.bbc.co.uk/news/articles/cqvg200n0877o?at_medium=RSS&at_campaign=rss",
+      "firstSeen": "2026-12-16T18:35:48.560Z",
+      "top": false,
+      "bestRank": null
+    },
+    {
+      "headline": "Doomsday for Doomsday: Critics pan Marvel's Avengers reunion",
+      "date": "2026-12-16",
+      "bucket": "World",
+      "summary": "Critics have questioned if Marvel's multiverse crossover blockbuster is the worst ever film from the franchise.",
+      "url": "https://www.bbc.co.uk/news/articles/cvkg5k91lj10o?at_medium=RSS&at_campaign=rss",
+      "firstSeen": "2026-12-16T06:44:15.155Z",
+      "top": false,
+      "bestRank": null
+    },
+    {
+      "headline": "Science has debunked the so-called 'curse of the drummer'",
+      "date": "2026-12-16",
+      "bucket": "Science",
+      "summary": "In the 1984 movie <em>This Is Spinal Tap</em>, the band's drummers die mysterious, premature deaths. Scientists took a look at whether the \"curse of the drummer\" holds up in real-world metal bands.",
+      "url": "https://www.npr.org/2026/12/15/nx-s1-6075936/science-has-debunked-the-so-called-curse-of-the-drummer",
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "US Supreme Court to review E Jean Carroll judgement against Trump",
+      "date": "2026-12-16",
+      "bucket": "Politics",
+      "summary": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.",
+      "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
       "headline": "BBC Verify breaks down CCTV footage showing moments before deadly New York subway attack",
       "date": "2026-12-16",
       "bucket": "World",
@@ -1218,42 +1836,12 @@
       "bestRank": null
     },
     {
-      "headline": "Cuba says it is releasing more than 700 prisoners ahead of Christmas",
-      "date": "2026-12-16",
-      "bucket": "World",
-      "summary": "Only a handful are reported by opposition media to have so far been released, including some political prisoners.",
-      "url": "https://www.bbc.co.uk/news/articles/cqvg200n0877o?at_medium=RSS&at_campaign=rss",
-      "firstSeen": "2026-12-16T18:35:48.560Z",
-      "top": false,
-      "bestRank": null
-    },
-    {
-      "headline": "Officer charged with murder in death of Alex Pretti. And, takeaways from G20",
-      "date": "2026-12-16",
-      "bucket": "World",
-      "summary": "This is the first time a federal agent has faced criminal charges for the killing of Alex Pretti. And, after the G20 summit ended, one leader stayed behind: China's president.",
-      "url": "https://www.npr.org/2026/12/16/g-s1-159548/up-first-newsletter-jesus-ochoa-alex-pretti-g20-russia-ukraine-howard-lutnick",
-      "firstSeen": "2026-12-16T12:41:04.769Z",
-      "top": false,
-      "bestRank": null
-    },
-    {
       "headline": "Russia and Ukraine say they've exchanged 500 prisoners from each side",
       "date": "2026-12-16",
       "bucket": "Conflict",
       "summary": "Ukraine and Russia exchanged 500 prisoners of war from each side on Tuesday, in the first stage of what is expected to be the largest such swap of captives in the nearly 5-year-old war.",
       "url": "https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap",
       "firstSeen": "2026-12-16T09:35:28.581Z",
-      "top": false,
-      "bestRank": null
-    },
-    {
-      "headline": "Doomsday for Doomsday: Critics pan Marvel's Avengers reunion",
-      "date": "2026-12-16",
-      "bucket": "World",
-      "summary": "Critics have questioned if Marvel's multiverse crossover blockbuster is the worst ever film from the franchise.",
-      "url": "https://www.bbc.co.uk/news/articles/cvkg5k91lj10o?at_medium=RSS&at_campaign=rss",
-      "firstSeen": "2026-12-16T06:44:15.155Z",
       "top": false,
       "bestRank": null
     },
@@ -1306,6 +1894,127 @@
       "top": true,
       "bestRank": 1,
       "firstSeen": "2026-12-15T21:38:38.406Z"
+    },
+    {
+      "headline": "Seven bodies are recovered from a coal mine in Asansol, West Bengal, India, bringing the death toll from the Sunday…",
+      "date": "2026-12-15",
+      "bucket": "Disaster",
+      "summary": "Seven bodies are recovered from a coal mine in Asansol, West Bengal, India, bringing the death toll from the Sunday explosion to eight. Rescue operation is ongoing for more than 50 miners remained trapped.",
+      "url": "https://www.reuters.com/world/asia-pacific/india-coal-mine-blast-death-toll-rises-8-army-joins-rescue-effort-2026-12-16/",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-16T09:35:28.581Z"
+    },
+    {
+      "headline": "Russia and Ukraine conduct a prisoner exchange of 500 prisoners of war in Gomel, Belarus, as part of the first stage of…",
+      "date": "2026-12-15",
+      "bucket": "Conflict",
+      "summary": "Russo-Ukrainian war — Prisoners of war in the Russo-Ukrainian war: Russia and Ukraine conduct a prisoner exchange of 500 prisoners of war in Gomel, Belarus, as part of the first stage of the largest prisoner exchange in the war's history, involving 3,404 prisoners in total.",
+      "url": "https://apnews.com/article/russia-ukraine-belarus-prisoner-exchange-80cd80e16240f05f9f13f17ba5768142",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "Officials in Sudan report that military drone strikes hit a training camp of the Rapid Support Forces outside Nyala,…",
+      "date": "2026-12-15",
+      "bucket": "Conflict",
+      "summary": "Sudanese civil war — Darfur campaign: Officials in Sudan report that military drone strikes hit a training camp of the Rapid Support Forces outside Nyala, South Darfur, on weekend, killing at least 160 people and injuring about 200 others.",
+      "url": "https://apnews.com/article/sudan-military-drone-strikes-paramilitary-camp-darfur-c1a1013a6eb0f48e6e70d7c9fe85d3e2",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "Three petrol bombs are hurled at the ancestral home of Bangladesh Nationalist Party MP S",
+      "date": "2026-12-15",
+      "bucket": "Conflict",
+      "summary": "2026 Bangladesh political violence: Three petrol bombs are hurled at the ancestral home of Bangladesh Nationalist Party MP S. M. Rafiqul Islam in Sreepur Upazila, Gazipur District, Bangladesh.",
+      "url": "https://www.tbsnews.net/bangladesh/petrol-bombs-hurled-gazipur-3-mps-ancestral-home-1633966",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "The ancestral home of National Citizen Party leader Sarjis Alam is set on fire using petrol and gunpowder in Atwari…",
+      "date": "2026-12-15",
+      "bucket": "Conflict",
+      "summary": "2026 Bangladesh political violence: The ancestral home of National Citizen Party leader Sarjis Alam is set on fire using petrol and gunpowder in Atwari Upazila, Panchagarh District.",
+      "url": "https://www.tbsnews.net/bangladesh/arson-attack-targets-ncp-leader-sarjis-alams-family-home-panchagarh-1633716",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "Seven suspected migrants, including six Ethiopians and a Zambian, are found drowned in the Zambezi River in Kazungula,…",
+      "date": "2026-12-15",
+      "bucket": "Disaster",
+      "summary": "Intra-African migration: Seven suspected migrants, including six Ethiopians and a Zambian, are found drowned in the Zambezi River in Kazungula, Zambia, near the border with Botswana.",
+      "url": "https://www.independent.co.uk/news/world/africa/zambia-border-botswana-migrants-deaths-b3103203.html",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "Twenty-eight people are injured, including two critically, in a fire at a high-rise apartment building in Jerusalem, Israel",
+      "date": "2026-12-15",
+      "bucket": "Disaster",
+      "summary": "Twenty-eight people are injured, including two critically, in a fire at a high-rise apartment building in Jerusalem, Israel.",
+      "url": "https://www.timesofisrael.com/blaze-erupts-at-jerusalem-high-rise-trapping-dozens-inside-2-people-seriously-hurt/",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "The Philippine anti-graft court convicts detained businesswoman Janet Lim-Napoles, four of her employees, and four former…",
+      "date": "2026-12-15",
+      "bucket": "Law",
+      "summary": "Corruption in the Philippines: The Philippine anti-graft court convicts detained businesswoman Janet Lim-Napoles, four of her employees, and four former officials of the Department of Agrarian Reform of 97 counts of malversation and 97 counts of graft, and sentences them to prison terms of up to 40 years in relation to the illegal disbursement of Malampaya funds in 2009.",
+      "url": "https://www.gmanetwork.com/news/topstories/nation/1012725/napoles-8-others-found-guilty-in-p900-m-malampaya-fund-misuse/story/",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "The Cuban government announces presidential pardons for 709 prisoners under an agreement with Vatican City",
+      "date": "2026-12-15",
+      "bucket": "Law",
+      "summary": "Human rights in Cuba, Cuba–Holy See relations: The Cuban government announces presidential pardons for 709 prisoners under an agreement with Vatican City. Human rights organization Cubalex confirms the release of 14 people imprisoned for political reasons or participation in anti-government demonstrations.",
+      "url": "https://www.afp.com/en/cuba-pardons-over-700-prisoners-including-political-detainees",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "Prosecutors in the U.S",
+      "date": "2026-12-15",
+      "bucket": "Law",
+      "summary": "Killing of Alex Pretti: Prosecutors in the U.S. state of Minnesota charge the U.S. Customs and Border Protection officer accused of killing Alex Pretti in Minneapolis.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/15/alex-pretti-jesus-ochoa-charge-murder",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "A Romanian immigrant residing in Norway is arrested in connection to the killing of 62-year-old Norwegian politician and…",
+      "date": "2026-12-15",
+      "bucket": "Law",
+      "summary": "Killing of Leif Tore Haukås: A Romanian immigrant residing in Norway is arrested in connection to the killing of 62-year-old Norwegian politician and local councillor Leif Tore Haukås, who was a member of the anti-immigration Progress Party.",
+      "url": "https://www.aftenposten.no/norge/i/QrxxW8/leif-tore-haukaas-62-ble-drept-i-sveio-bekrefter-politiet/",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
     },
     {
       "headline": "EXCLUSIVE: Japan to delay replacing Aegis destroyers as budget pressures bite, sources say",
@@ -1456,6 +2165,16 @@
       "top": true,
       "bestRank": 5,
       "firstSeen": "2026-12-15T11:23:35.656Z"
+    },
+    {
+      "headline": "First new US land mammal in 80 years discovered in Colorado",
+      "date": "2026-12-15",
+      "bucket": "Science",
+      "summary": "Reported by Yahoo.",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNbU43aUlzLTdPdXFXRllvMzZYZEx1bnNhTnZxdnd5bU80dTh3VHZkdWtsZGFJZXk0eExtSXlXZC02MEc1OTNaZVZZNGZpX08zV0pUZHdmWEtFdGQwRVVrUnB2SmlScUU1dDdQWTRnWGVYdjhHR0U2NDVqcUxocDhPdFVXanZhMzEzYkE?oc=5",
+      "top": true,
+      "bestRank": 5,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
     },
     {
       "headline": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
@@ -1618,6 +2337,16 @@
       "firstSeen": "2026-12-16T15:35:21.908Z"
     },
     {
+      "headline": "2027 science to watch, plus 2026's biggest stories : Short Wave",
+      "date": "2026-12-15",
+      "bucket": "Science",
+      "summary": "Reported by Fierce Biotech.",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE51WjVGa3NaUkRVc2N6Z0Y2eTJCYl82MXFJWHVBRlJIR3F4cFZ1aUxBd0JXNUl1MFZKdVRpVkpWWGNIQnEweExIZlV6Sk82ckNmcU9mY1FqRk5wS092V2JWTmlEaUdXaDF1OVJJWl8taGllMTNOcGg2UEtR?oc=5",
+      "top": true,
+      "bestRank": 9,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
       "headline": "District of Idaho | U.S. And Foreign Partners Disrupt One Of The World’s Largest Ransomware Networks",
       "date": "2026-12-15",
       "bucket": "World",
@@ -1678,16 +2407,6 @@
       "bestRank": 12
     },
     {
-      "headline": "India Coal Mine Death Toll Rises as Rescuers Battle Toxic Gases",
-      "date": "2026-12-15",
-      "bucket": "World",
-      "summary": "Reported by AP News.",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWk1sZmpuLWdMV1BYZk5mTEhWX0Fla2Y1Rk5ySTF1TGdfaEtXQ2h0MmVqZmNoLURZcm9mQzllWmFEX1B5c3MxRnVpazUzU2VHSXc0QWktbERJVURTdDVIZ25KdGk5VHVaMFVPaXVUbnpnVnVHbFQ3QnRwSFFkWkx2dDh3S3U5bS1lbGQzT28yMDRyZTlzb1VyVDg2ZFA4NUJhTElZMWZn?oc=5",
-      "top": true,
-      "bestRank": 13,
-      "firstSeen": "2026-12-16T09:35:28.581Z"
-    },
-    {
       "headline": "Conference Room Paper of the Commission of Inquiry on Ukraine to the 64th regular session of the Human rights Council (A/HRC/64/CRP.4)",
       "date": "2026-12-15",
       "bucket": "World",
@@ -1746,6 +2465,16 @@
       "firstSeen": "2026-12-13T03:43:14.513Z",
       "top": true,
       "bestRank": 18
+    },
+    {
+      "headline": "Slime Molds, the Brainless Single Cells That Solve Mazes and Map Efficient Networks",
+      "date": "2026-12-15",
+      "bucket": "Science",
+      "summary": "Reported by ZME Science.",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQMGVCbXgwOWdNNVItUF9kXzJzb3FWWEhERWV0ZkVwUXNnTW1tSVlWeVl6bmlaNlZPV05aT19NWDdhVlNMZm1aRW05bG0zODRaNkl3Q3NrdUJsSXlUNFVQbjNrS25GRVlJUWpwaHJUQnJPbVN6WjFrcFl2dUlMb0ViYW9Rc29IczlLVzRoWTl4UXljZGhlRHNXTGVuM1Q3WDJUdk93ZGNOMUxsZFNWSlVYTHNRS3hkcFdLVmdYSzR2RGw2elFBZi01QnB2VFAwRFppMm9TU1g3WEpORlh5alE?oc=5",
+      "top": true,
+      "bestRank": 18,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
     },
     {
       "headline": "Hirschorn Examines Silicon Valley's Growing Media Influence",
@@ -2408,6 +3137,14 @@
       "bestRank": null
     },
     {
+      "headline": "'Very random': Trump's Truth Social venture is merging with a nuclear fusion company",
+      "date": "2026-12-15",
+      "bucket": "Conflict",
+      "summary": "Trump Media, which runs Truth Social, is merging with a nuclear fusion company called TAE Technologies. It's a deal that not many – in Wall Street or in nuclear fusion – seem to understand.",
+      "url": "https://www.npr.org/2026/12/15/nx-s1-6078608/truth-social-trump-media-tmtg-merger-tae-technologies-nuclear-fusion",
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
       "headline": "Saddam Hussein's interrogator reveals intimate details about the fallen dictator",
       "date": "2026-12-15",
       "bucket": "World",
@@ -2488,16 +3225,6 @@
       "firstSeen": "2026-12-13T15:36:01.667Z"
     },
     {
-      "headline": "Trump to meet Israel's Prime Minister Gadi Eisenkot",
-      "date": "2026-12-14",
-      "bucket": "Politics",
-      "summary": "Israeli Prime Minister Gadi Eisenkot will travel to Mar-a-Lago next week to meet with President Trump.",
-      "url": "https://www.npr.org/2026/12/14/nx-s1-6075965/trump-to-meet-israels-prime-minister-gadi-eisenkot",
-      "firstSeen": "2026-12-02T01:05:45.934Z",
-      "top": true,
-      "bestRank": 1
-    },
-    {
       "headline": "Trump to host G20 global summit in Doral",
       "date": "2026-12-14",
       "bucket": "World",
@@ -2506,6 +3233,105 @@
       "firstSeen": "2026-12-14T09:44:10.324Z",
       "top": true,
       "bestRank": 1
+    },
+    {
+      "headline": "The Tokyo District Court in Japan convicts and sentences to death the ringleader of a syndicate who remotely orchestrated…",
+      "date": "2026-12-14",
+      "bucket": "Law",
+      "summary": "Luffy robberies: The Tokyo District Court in Japan convicts and sentences to death the ringleader of a syndicate who remotely orchestrated a series of robberies, one of which resulted in the death of a victim, while detained at an immigration facility in the Philippines. The ruling is reportedly the first time the death penalty has been given for a robbery with a single fatality.",
+      "url": "https://www.bbc.com/news/articles/cqx2xzx1lx9ro",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-14T15:39:41.215Z"
+    },
+    {
+      "headline": "King Mohammed VI of Morocco appoints career diplomat Zineb Bentahila as the country's first ambassador to Israel, six…",
+      "date": "2026-12-14",
+      "bucket": "World",
+      "summary": "Israel–Morocco relations: King Mohammed VI of Morocco appoints career diplomat Zineb Bentahila as the country's first ambassador to Israel, six years after bilateral relations normalized.",
+      "url": "https://www.reuters.com/world/middle-east/moroccos-king-appoints-envoy-israel-2026-12-14/",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-15T00:55:46.683Z"
+    },
+    {
+      "headline": "In the Philippines, Romblon governor Trina Firmalo-Fabic reports that at least 85 sea turtles were found dead along the…",
+      "date": "2026-12-14",
+      "bucket": "Science",
+      "summary": "In the Philippines, Romblon governor Trina Firmalo-Fabic reports that at least 85 sea turtles were found dead along the province's coastline between November 27 and December 13, marking the country's largest recorded mass mortality of sea turtles.",
+      "url": "https://www.france24.com/en/live-news/20261214-dozens-of-sea-turtles-wash-up-dead-on-philippine-shores",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "Indian prime minister Narendra Modi and United States president Donald Trump announce the signing of a US$500 billion…",
+      "date": "2026-12-14",
+      "bucket": "Economy",
+      "summary": "2026 G20 Miami summit, India–United States relations: Indian prime minister Narendra Modi and United States president Donald Trump announce the signing of a US$500 billion trade deal between India and the U.S. during the G20 summit in Doral, Florida.",
+      "url": "https://www.reuters.com/world/india/india-us-likely-sign-trade-deal-monday-afternoon-ani-reports-2026-12-14/",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "Australian company Lindian Resources opens the first rare earth mine in Malawi, the Kangankunde mine in Balaka District,…",
+      "date": "2026-12-14",
+      "bucket": "Economy",
+      "summary": "Mining industry of Malawi: Australian company Lindian Resources opens the first rare earth mine in Malawi, the Kangankunde mine in Balaka District, with initial exports of monazite concentrate to Kazakhstan scheduled for January 2027.",
+      "url": "https://www.france24.com/en/live-news/20261215-malawi-s-first-rare-earth-mine-begins-production",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "A survey selects a new design for the Euro banknote that features birds and rivers",
+      "date": "2026-12-14",
+      "bucket": "Economy",
+      "summary": "Third series euro redesign: A survey selects a new design for the Euro banknote that features birds and rivers. It is expected to enter circulation by 2030–2031.",
+      "url": "https://www.theguardian.com/environment/2026/dec/14/storks-kingfishers-european-wildlife-redesigned-new-euro-banknotes",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "Six people are killed and two others are injured after a fire razes a residential area in Santa Rosa, Nueva Ecija, Philippines",
+      "date": "2026-12-14",
+      "bucket": "Disaster",
+      "summary": "Six people are killed and two others are injured after a fire razes a residential area in Santa Rosa, Nueva Ecija, Philippines.",
+      "url": "https://newsinfo.inquirer.net/2357632/6-including-7-year-old-boy-dead-in-nueva-ecija-fire/",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "The Peruvian health ministry declares a 90-day nationwide public health emergency following an increase in dengue…",
+      "date": "2026-12-14",
+      "bucket": "Science",
+      "summary": "2026–2027 El Niño event: The Peruvian health ministry declares a 90-day nationwide public health emergency following an increase in dengue infections associated with El Niño, having recorded 154,415 cases and 193 deaths in 2026 as of December 10.",
+      "url": "https://www.afp.com/en/peru-declares-90-day-health-emergency-over-dengue",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "Dubai crown prince Hamdan bin Mohammed Al Maktoum announces that Dubai, United Arab Emirates, has completed its first…",
+      "date": "2026-12-14",
+      "bucket": "Science",
+      "summary": "Dubai crown prince Hamdan bin Mohammed Al Maktoum announces that Dubai, United Arab Emirates, has completed its first test flight of its electric flying taxi from Dubai International Airport to Dubai Marina.",
+      "url": "https://www.khaleejtimes.com/uae/transport/dubai-air-taxi-flies-airport-to-dubai-marina-route-in-trial-flight-2",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
     },
     {
       "headline": "14 dead in earthquake in north-west China",
@@ -2656,16 +3482,6 @@
       "top": true,
       "bestRank": 5,
       "firstSeen": "2026-12-14T09:44:10.324Z"
-    },
-    {
-      "headline": "Crime boss who remotely orchestrated violent robberies sentenced to death in Japan",
-      "date": "2026-12-14",
-      "bucket": "World",
-      "summary": "Reported by CBS News.",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNkxHUjdid1EtaXFlcU9DakJfNFU5YmZETm83Y2xQUldjdDZZMHNrdEhNX2NpX0RmQUd6ODloMTdhOF90V0xZRXJmMXRuSVJXdV8zbmM2cGlhNVk0UkZ5MEdaLXUyOHg5OUJKYXM5aHpDaGF6X1dLZWNIdkhldjZIaQ?oc=5",
-      "top": true,
-      "bestRank": 5,
-      "firstSeen": "2026-12-14T15:39:41.215Z"
     },
     {
       "headline": "‘Highly likely’ Russia will intensify pressure on Ukraine and increase hybrid attacks on NATO allies, UK intelligence says",
@@ -3228,16 +4044,6 @@
       "firstSeen": "2026-12-14T18:42:09.665Z"
     },
     {
-      "headline": "Morocco appoints first ambassador to Israel after Eisenkot becomes PM",
-      "date": "2026-12-14",
-      "bucket": "World",
-      "summary": "King Mohammed VI expresses hope that the new Israeli PM, who has Moroccan Jewish roots, would mend ties with the Arab world.",
-      "url": "https://www.bbc.co.uk/news/articles/c820q7g14q55o?at_medium=RSS&at_campaign=rss",
-      "firstSeen": "2026-12-15T00:55:46.683Z",
-      "top": true,
-      "bestRank": 29
-    },
-    {
       "headline": "Unable to Debate Putin, Merz Bluntly Spoke His Mind to Lavrov",
       "date": "2026-12-14",
       "bucket": "World",
@@ -3612,6 +4418,14 @@
       "bestRank": null
     },
     {
+      "headline": "A North Carolina county uses a dog to smell for water pollution",
+      "date": "2026-12-14",
+      "bucket": "Science",
+      "summary": "Waste water pollution can be hard to detect. In one North Carolina county, a dog is helping out.",
+      "url": "https://www.npr.org/2026/12/14/nx-s1-6068176/a-dog-is-used-to-smell-for-water-pollution-by-a-north-carolina-county",
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
       "headline": "Serbia explosion death toll rises to 14 as thousands still displaced",
       "date": "2026-12-13",
       "bucket": "World",
@@ -3650,6 +4464,105 @@
       "top": true,
       "bestRank": 1,
       "firstSeen": "2026-12-08T03:36:58.012Z"
+    },
+    {
+      "headline": "Moldova's unrecognized separatist region of Transnistria holds presidential elections",
+      "date": "2026-12-13",
+      "bucket": "Politics",
+      "summary": "2026 Transnistrian presidential election: Moldova's unrecognized separatist region of Transnistria holds presidential elections. The only two approved candidates are deputy prime minister Vitali Neagu and parliament member Vadim Kravchuk.",
+      "url": "https://www.reuters.com/world/separatist-moldovan-region-voting-new-leader-2026-12-13/",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "At least 12 people, including an Ansar member, are injured after over 200 crude bombs explode during clashes between…",
+      "date": "2026-12-13",
+      "bucket": "Conflict",
+      "summary": "2026 Bangladesh political violence: At least 12 people, including an Ansar member, are injured after over 200 crude bombs explode during clashes between Bangladesh Nationalist Party and Awami League supporters in Madaripur and Shariatpur District, Bangladesh.",
+      "url": "https://en.prothomalo.com/bangladesh/politics/a416ucnb6d",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "A drone attack kills six soldiers and injures four others in Ábrego, Norte de Santander Department, Colombia",
+      "date": "2026-12-13",
+      "bucket": "Conflict",
+      "summary": "Colombian conflict: A drone attack kills six soldiers and injures four others in Ábrego, Norte de Santander Department, Colombia. Separate attacks in Bolívar and Nariño departments injure eleven additional people, including five civilians.",
+      "url": "https://www.afp.com/en/six-soldiers-killed-drone-attack-colombia-army",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "At least nineteen people are killed after an under construction building collapsed in Bukavu, Democratic Republic of the Congo",
+      "date": "2026-12-13",
+      "bucket": "Disaster",
+      "summary": "At least nineteen people are killed after an under construction building collapsed in Bukavu, Democratic Republic of the Congo.",
+      "url": "https://english.news.cn/20261214/afcb2c4020cb4db9b3998cdb9ea9c917/c.html",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "Twelve people are killed and two others are seriously injured after a minibus collides head-on with a bus on the…",
+      "date": "2026-12-13",
+      "bucket": "Disaster",
+      "summary": "Twelve people are killed and two others are seriously injured after a minibus collides head-on with a bus on the Mombasa–Nairobi Expressway, Kenya.",
+      "url": "https://english.news.cn/20261213/ba6c7b5bd0bb49dea4454b6b8ce28adb/c.html",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "An Indonesian Bell-412EP military helicopter crashes during a training exercise, killing six soldiers and injuring one other",
+      "date": "2026-12-13",
+      "bucket": "Disaster",
+      "summary": "An Indonesian Bell-412EP military helicopter crashes during a training exercise, killing six soldiers and injuring one other.",
+      "url": "https://www.channelnewsasia.com/asia/indonesia-helicopter-crash-military-kills-six-6713311",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "An explosion at an underground coal mine in Kulti in West Bengal, India, leaves either one or two workers dead",
+      "date": "2026-12-13",
+      "bucket": "Disaster",
+      "summary": "An explosion at an underground coal mine in Kulti in West Bengal, India, leaves either one or two workers dead. More than 50 others are believed trapped.",
+      "url": "https://apnews.com/article/india-coal-mine-blast-workers-trapped-bengal-304b8e98350fbb9a80dd95726b3e0b69",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "The government of Ecuador declares a 90-day nationwide state of emergency in relation to widespread flooding associated…",
+      "date": "2026-12-13",
+      "bucket": "Science",
+      "summary": "2026–2027 El Niño event: The government of Ecuador declares a 90-day nationwide state of emergency in relation to widespread flooding associated with El Niño. Meanwhile, education officials announce the moving of the 2027 end of the school year from February to January 8.",
+      "url": "https://www.euronews.com/2026/12/14/ecuador-declares-90-day-national-emergency-over-el-nino-related-storm-damage",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "Fourteen people are killed and eleven others are injured in an attack by gunmen at a residence in Padilla, Cauca…",
+      "date": "2026-12-13",
+      "bucket": "Law",
+      "summary": "Fourteen people are killed and eleven others are injured in an attack by gunmen at a residence in Padilla, Cauca Department, Colombia. No group has claimed responsibility for the massacre.",
+      "url": "https://www.afp.com/en/surging-guerrilla-violence-leaves-20-dead-colombia",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
     },
     {
       "headline": "30 arrested as right-wing protest blocks Tel Aviv highway for 5 hours; Netanyahu: ‘We’re just getting started’",
@@ -4580,6 +5493,94 @@
       "bestRank": 1
     },
     {
+      "headline": "King Philippe accepts the resignation of Belgian prime minister Bart De Wever following budget negotiations failure",
+      "date": "2026-12-12",
+      "bucket": "Politics",
+      "summary": "King Philippe accepts the resignation of Belgian prime minister Bart De Wever following budget negotiations failure. De Wever assumes a caretaker position until a new prime minister is appointed.",
+      "url": "https://apnews.com/article/belgium-prime-minister-resigns-budget-economy-7387c2c0395712eb8b83150719cc2684",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-12T18:40:38.112Z"
+    },
+    {
+      "headline": "At least two people are killed and more than 50 others are injured in clashes between two rival groups over local…",
+      "date": "2026-12-12",
+      "bucket": "Conflict",
+      "summary": "2026 Bangladesh political violence: At least two people are killed and more than 50 others are injured in clashes between two rival groups over local dominance and control of a village mosque committee in Nabiganj Upazila, Habiganj District, Bangladesh, triggering further arson and vandalism.",
+      "url": "https://www.thedailystar.net/news/news/another-man-dies-after-mosque-committee-control-dispute-habiganj-4362371",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "A series of explosions at the Prva Iskra munitions factory in Barič, Belgrade, Serbia, kills at least 11 people, wounds…",
+      "date": "2026-12-12",
+      "bucket": "Disaster",
+      "summary": "2026 Barič explosions: A series of explosions at the Prva Iskra munitions factory in Barič, Belgrade, Serbia, kills at least 11 people, wounds over 1,600 others, and causes damage to several nearby buildings.",
+      "url": "https://apnews.com/article/serbia-explosion-arms-factory-baric-e6940789caa2282d1989085cf315694d",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "The Iranian Islamic Revolutionary Guard Corps says that a supertanker carrying more than two million barrels of crude oil…",
+      "date": "2026-12-12",
+      "bucket": "Conflict",
+      "summary": "Middle Eastern crisis — 2026 Iran war — 2026 Strait of Hormuz crisis: The Iranian Islamic Revolutionary Guard Corps says that a supertanker carrying more than two million barrels of crude oil struck a naval mine and caught fire in the southern Strait of Hormuz after taking an unauthorized route, leaving the vessel abandoned with heavy engine room damage.",
+      "url": "https://www.dawn.com/news/2050884/supertanker-with-2m-barrel-oil-explodes-in-hormuz",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "Israeli attacks across the Gaza Strip kill at least six Palestinians, including a pregnant woman and her husband in…",
+      "date": "2026-12-12",
+      "bucket": "Conflict",
+      "summary": "Middle Eastern crisis — Gaza war: Israeli attacks across the Gaza Strip kill at least six Palestinians, including a pregnant woman and her husband in al-Mawasi, Khan Younis, and several in Jabalia.",
+      "url": "https://www.aljazeera.com/news/2026/12/12/pregnant-woman-and-husband-among-five-killed-in-israeli-attacks-on-gaza",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "The Bangladesh Air Force shoots down an unidentified flying object at an altitude of 22,000 feet inside Bangladeshi airspace",
+      "date": "2026-12-12",
+      "bucket": "Conflict",
+      "summary": "The Bangladesh Air Force shoots down an unidentified flying object at an altitude of 22,000 feet inside Bangladeshi airspace.",
+      "url": "https://www.daily-sun.com/bangladesh/914449/air-force-downs-unidentified-flying-object-ispr",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "One child is killed and two civilians are injured after bomb-like objects explode at five locations in Faridpur District,…",
+      "date": "2026-12-12",
+      "bucket": "Disaster",
+      "summary": "One child is killed and two civilians are injured after bomb-like objects explode at five locations in Faridpur District, Bangladesh, with locals alleging that a low-flying helicopter dropped unidentified objects in the area.",
+      "url": "https://www.dhakatribune.com/bangladesh/nation/427370/child-killed-two-injured-in-faridpur-explosions?hl=en-US",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "At least nine people are injured when a 14-vehicle collision causes a fire in the Carlin Tunnel in Elko County, Nevada,…",
+      "date": "2026-12-12",
+      "bucket": "Disaster",
+      "summary": "At least nine people are injured when a 14-vehicle collision causes a fire in the Carlin Tunnel in Elko County, Nevada, United States. State governor Joe Lombardo subsequently declares a state of emergency due to the blockage of the I-80 and US 93 highways.",
+      "url": "https://www.2news.com/news/local/gov-lombardo-declares-state-of-emergency-after-carlin-tunnel-crash-westbound-80-reopens/article_1699c5fa-df15-427d-ac59-b6c267f8473b.html",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
       "headline": "Moroccan, Tunisian and Libyan Jewish heritage in Israel’s new cabinet",
       "date": "2026-12-12",
       "bucket": "World",
@@ -4648,6 +5649,16 @@
       "top": true,
       "bestRank": 3,
       "firstSeen": "2026-12-09T21:35:03.334Z"
+    },
+    {
+      "headline": "One of the biggest meteor showers of the year peaks Sunday. Here's how to see it",
+      "date": "2026-12-12",
+      "bucket": "Science",
+      "summary": "Stargazers can expect to see around 50 to 150 Geminid meteors per hour under the best conditions, according to NASA.",
+      "url": "https://www.npr.org/2026/12/12/nx-s1-6076837/geminids-meteor-shower-peaks",
+      "firstSeen": "2026-12-17T14:52:47.632Z",
+      "top": true,
+      "bestRank": 3
     },
     {
       "headline": "Strike on Yemen Prison Kills More Than 50, Houthi Health Ministry Says",
@@ -4758,16 +5769,6 @@
       "top": true,
       "bestRank": 9,
       "firstSeen": "2026-12-12T21:39:16.218Z"
-    },
-    {
-      "headline": "Belgium's prime minister resigns after failed budget negotiations",
-      "date": "2026-12-12",
-      "bucket": "Politics",
-      "summary": "Bart De Wever quits after months of failed negotiations over the country's budget.",
-      "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
-      "firstSeen": "2026-12-12T18:40:38.112Z",
-      "top": true,
-      "bestRank": 10
     },
     {
       "headline": "UK's Prime Minister Burnham prepared for Putin confrontation at G20",
@@ -5260,6 +6261,94 @@
       "firstSeen": "2026-12-11T21:36:24.567Z"
     },
     {
+      "headline": "A car bomb in Kyiv, Ukraine, explodes and kills four people, including three high ranking officers in the Ukrainian Army",
+      "date": "2026-12-11",
+      "bucket": "Conflict",
+      "summary": "Russo-Ukrainian war: A car bomb in Kyiv, Ukraine, explodes and kills four people, including three high ranking officers in the Ukrainian Army.",
+      "url": "https://www.bbc.com/news/videos/cqp86rd69d7ko",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-11T12:45:26.999Z"
+    },
+    {
+      "headline": "Indonesian agricultural minister Andi Amran Sulaiman is elected as vice president by the People's Consultative Assembly",
+      "date": "2026-12-11",
+      "bucket": "Politics",
+      "summary": "2026 Indonesian vice-presidential election: Indonesian agricultural minister Andi Amran Sulaiman is elected as vice president by the People's Consultative Assembly.",
+      "url": "https://apnews.com/article/indonesia-prabowo-widodo-parliament-raka-943d5190d8b067e78798542813d91e45",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-11T18:41:32.087Z"
+    },
+    {
+      "headline": "Russian airstrikes on two buses kill 25 people in Zaporizhzhia, Ukraine",
+      "date": "2026-12-11",
+      "bucket": "Conflict",
+      "summary": "Russo-Ukrainian war — Zaporizhzhia strikes, Russian attacks on civilians in the Russo-Ukrainian war: Russian airstrikes on two buses kill 25 people in Zaporizhzhia, Ukraine.",
+      "url": "https://www.bbc.com/news/articles/cm782y0v445do",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "The American military launches a missile strike on a small boat allegedly linked to drug smuggling in the Pacific Ocean,…",
+      "date": "2026-12-11",
+      "bucket": "Conflict",
+      "summary": "Operation Southern Spear — United States strikes on alleged drug traffickers during Operation Southern Spear: The American military launches a missile strike on a small boat allegedly linked to drug smuggling in the Pacific Ocean, killing the two people on board.",
+      "url": "https://apnews.com/article/drug-traffickers-trump-military-strikes-boat-smuggling-171e6c11ec4aa4860a022bc265879d5f",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "Israeli military attacks kill eight people and injure 18 others in Gaza",
+      "date": "2026-12-11",
+      "bucket": "Conflict",
+      "summary": "Gaza war: Israeli military attacks kill eight people and injure 18 others in Gaza.",
+      "url": "https://aje.news/vryjwf?update=5235178",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "A Somali Armed Forces helicopter crashes near Baidoa, South West State, Somalia, killing thirteen people",
+      "date": "2026-12-11",
+      "bucket": "Disaster",
+      "summary": "A Somali Armed Forces helicopter crashes near Baidoa, South West State, Somalia, killing thirteen people.",
+      "url": "https://www.reuters.com/world/africa/thirteen-people-die-somalia-after-helicopter-crash-defence-ministry-says-2026-12-11/",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "The Peruvian health ministry reports 154,415 dengue cases and 193 deaths in 2026, more than triple the 2025 figures",
+      "date": "2026-12-11",
+      "bucket": "Science",
+      "summary": "The Peruvian health ministry reports 154,415 dengue cases and 193 deaths in 2026, more than triple the 2025 figures. The government plans to declare a public health emergency.",
+      "url": "https://www.afp.com/en/peru-dengue-deaths-surge-amid-el-nino-fueled-heat-and-rain",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "A neo-Nazi opens fire at an Islamic center in Milwaukee, Wisconsin, United States, killing a 21-year-old man and injuring…",
+      "date": "2026-12-11",
+      "bucket": "Law",
+      "summary": "2026 Milwaukee mosque shooting: A neo-Nazi opens fire at an Islamic center in Milwaukee, Wisconsin, United States, killing a 21-year-old man and injuring another person. The perpetrator, a 19-year-old man, is shot dead by an armed civilian.",
+      "url": "https://www.aljazeera.com/news/2026/12/11/police-responding-to-reported-shooting-at-milwaukee-islamic-centre",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
       "headline": "Anthony Albanese reassures Australians after high profile cyber attacks",
       "date": "2026-12-11",
       "bucket": "Politics",
@@ -5338,16 +6427,6 @@
       "top": true,
       "bestRank": 3,
       "firstSeen": "2026-12-11T09:39:25.553Z"
-    },
-    {
-      "headline": "Car bomb kills three senior Ukrainian military figures in centre of Kyiv",
-      "date": "2026-12-11",
-      "bucket": "World",
-      "summary": "Brig Gen Serhiy Sirchenko is the highest-ranking Ukrainian soldier figure killed for 12 years, in a series of deadly attacks on Ukraine.",
-      "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
-      "firstSeen": "2026-12-11T12:45:26.999Z",
-      "top": true,
-      "bestRank": 3
     },
     {
       "headline": "'No siren, no warning': At scene of Kyiv car bomb attack",
@@ -5478,16 +6557,6 @@
       "top": true,
       "bestRank": 7,
       "firstSeen": "2026-12-11T15:38:22.873Z"
-    },
-    {
-      "headline": "Indonesia Picks Agri Minister Amran as Prabowo’s Vice President",
-      "date": "2026-12-11",
-      "bucket": "World",
-      "summary": "Reported by Financial Times.",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPekFEeEQtWWxoZHYzVGctblhKamE5NVBmeEFGTmg1QlpkVVoxc3gzWnBXSjl4YjFGY1pseHlDTzRPMVR3WWlhbUJlRURXME1CT1lLc1ZsTlFkVEdjUkZYTVgyYlNmSGo1RzRxMTNXN3Y0Q21laFoxME5lWGdTVjlGZk1pVHU?oc=5",
-      "top": true,
-      "bestRank": 7,
-      "firstSeen": "2026-12-11T18:41:32.087Z"
     },
     {
       "headline": "Little Marco’s Secret Exit Plan Is Leaked",
@@ -5670,6 +6739,16 @@
       "firstSeen": "2026-12-12T06:46:58.372Z"
     },
     {
+      "headline": "Eisenkot becomes Israel's new PM. And, why Diane Rehm wants a physician-assisted death",
+      "date": "2026-12-11",
+      "bucket": "World",
+      "summary": "Israel approved a new government, but Netanyahu has vowed to take it down. And, Diane Rehm explains her decision after a terminal cancer diagnosis and shares how she wants to cherish her remaining time.",
+      "url": "https://www.npr.org/2026/12/11/g-s1-158867/up-first-newsletter-gadi-eisenkot-israel-jensen-huang-stock-market-ai-inflation",
+      "firstSeen": "2026-12-11T12:45:26.999Z",
+      "top": true,
+      "bestRank": 16
+    },
+    {
       "headline": "A find in Ethiopia shows early human relatives butchered an elephant for food 2.6 million years ago",
       "date": "2026-12-11",
       "bucket": "World",
@@ -5688,6 +6767,16 @@
       "top": true,
       "bestRank": 17,
       "firstSeen": "2026-12-12T03:41:34.900Z"
+    },
+    {
+      "headline": "NASA’s Voyager 1 Sending Data to Earth Again",
+      "date": "2026-12-11",
+      "bucket": "Science",
+      "summary": "Reported by Ars Technica.",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdkUtNHRXSFhFUXJHaUNQbUJVMTJKLW9ZaGtKb0pJYWN2UGp2MG5XUEFtYm9JY3k2bnJJS3ExNERLcVZnYXAyS3M3THZVU3FQNTcwMnZUa0RiOV9La2dzRlU2dFEtRF9sQ0pMaVdVRWhzUFJ1TnJkeENHR2hPbVI3SlNLSGJvbW9rS3ctRmZUd1l4b3ZlR1pJUEpQVGlJTkdiRjdabGFCT3BVZHdHWjdHR0VB?oc=5",
+      "top": true,
+      "bestRank": 17,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
     },
     {
       "headline": "Former Ukraine Army Chief Says the West Is Unready for Peril From Russia",
@@ -6238,16 +7327,6 @@
       "bestRank": null
     },
     {
-      "headline": "Eisenkot becomes Israel's new PM. And, why Diane Rehm wants a physician-assisted death",
-      "date": "2026-12-11",
-      "bucket": "World",
-      "summary": "Israel approved a new government, but Netanyahu has vowed to take it down. And, Diane Rehm explains her decision after a terminal cancer diagnosis and shares how she wants to cherish her remaining time.",
-      "url": "https://www.npr.org/2026/12/11/g-s1-158867/up-first-newsletter-gadi-eisenkot-israel-jensen-huang-stock-market-ai-inflation",
-      "firstSeen": "2026-12-11T12:45:26.999Z",
-      "top": false,
-      "bestRank": null
-    },
-    {
       "headline": "Napoleon sword sells for €3.16m but must remain permanently in France",
       "date": "2026-12-11",
       "bucket": "World",
@@ -6368,6 +7447,17 @@
       "bestRank": null
     },
     {
+      "headline": "The Knesset votes 58–50 with 11 abstentions and one present vote to confirm Gadi Eisenkot as prime minister of Israel,…",
+      "date": "2026-12-10",
+      "bucket": "Politics",
+      "summary": "2026 Israeli legislative election: The Knesset votes 58–50 with 11 abstentions and one present vote to confirm Gadi Eisenkot as prime minister of Israel, ousting Benjamin Netanyahu.",
+      "url": "https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates/",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-02T01:05:45.934Z"
+    },
+    {
       "headline": "Israel’s Parliament to Vote on New Government That Would Oust Netanyahu: Live Updates",
       "date": "2026-12-10",
       "bucket": "Politics",
@@ -6406,6 +7496,61 @@
       "top": true,
       "bestRank": 1,
       "firstSeen": "2026-12-09T12:45:47.909Z"
+    },
+    {
+      "headline": "Canadian prime minister Mark Carney announces the establishment of Canada's first foreign intelligence service, expanding…",
+      "date": "2026-12-10",
+      "bucket": "Politics",
+      "summary": "Canadian prime minister Mark Carney announces the establishment of Canada's first foreign intelligence service, expanding the Canadian Security Intelligence Service's mandate to gather intelligence abroad on geopolitical and economic matters and reduce dependence on the United States' Central Intelligence Agency.",
+      "url": "https://www.afp.com/en/canada-launch-foreign-intel-service-carney-says",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-11T03:42:11.062Z"
+    },
+    {
+      "headline": "The South Korean National Assembly votes 169–4 to impeach the Chief Justice of the Supreme Court Cho Hee-dae due to…",
+      "date": "2026-12-10",
+      "bucket": "Politics",
+      "summary": "The South Korean National Assembly votes 169–4 to impeach the Chief Justice of the Supreme Court Cho Hee-dae due to various allegations such as failure to safeguard judicial independence during the 2024 martial law crisis and alleged irregularities regarding the handling of an election law case against then-presidential candidate and incumbent president Lee Jae Myung.",
+      "url": "https://www.rfi.fr/en/international-news/20261210-south-korea-lawmakers-impeach-chief-justice-in-historic-first",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-10T15:36:09.425Z"
+    },
+    {
+      "headline": "A Jubodal leader is shot dead, while several vehicles and four houses belonging to Bangladesh Jamaat-e-Islami leaders are…",
+      "date": "2026-12-10",
+      "bucket": "Conflict",
+      "summary": "2026 Bangladesh political violence: A Jubodal leader is shot dead, while several vehicles and four houses belonging to Bangladesh Jamaat-e-Islami leaders are looted and set on fire in Ishwardi Upazila, Pabna District, Bangladesh, following a gunfight over the local sand business between Bangladesh Nationalist Party, Jamaat-e-Islami, and Awami League-backed groups.",
+      "url": "https://observerbd.com/news/612590",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "The Brazilian state of Mato Grosso establishes the jaguar wildlife reserve in the Pantanal wetlands, connecting existing…",
+      "date": "2026-12-10",
+      "bucket": "Science",
+      "summary": "The Brazilian state of Mato Grosso establishes the jaguar wildlife reserve in the Pantanal wetlands, connecting existing protected areas to form a 3.5-million-hectare wildlife corridor between Bolivia and Brazil.",
+      "url": "https://www.afp.com/en/new-brazil-jaguar-reserve-secures-key-wildlife-corridor-bolivia",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "British home secretary Shabana Mahmood bans Eritrean nationals from entering the UK after the Eritrean government refused…",
+      "date": "2026-12-10",
+      "bucket": "World",
+      "summary": "Eritrea–United Kingdom relations, English Channel illegal migrant crossings: British home secretary Shabana Mahmood bans Eritrean nationals from entering the UK after the Eritrean government refused to take back failed asylum seekers.",
+      "url": "https://www.bbc.co.uk/news/articles/cw772ynrdl03o",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
     },
     {
       "headline": "Nobel Peace Prize winner Navi Pillay says the international legal order she helped build will endure",
@@ -6486,16 +7631,6 @@
       "top": true,
       "bestRank": 3,
       "firstSeen": "2026-12-11T00:59:34.539Z"
-    },
-    {
-      "headline": "Canada has been quietly building its first ever foreign spy service, Carney says",
-      "date": "2026-12-10",
-      "bucket": "World",
-      "summary": "Canada is the only G7 nation without its own dedicate foreign spy service like the CIA or MI6, and has relied on intelligence collected from allies.",
-      "url": "https://www.bbc.co.uk/news/articles/cmqj51yddq10o?at_medium=RSS&at_campaign=rss",
-      "firstSeen": "2026-12-11T03:42:11.062Z",
-      "top": true,
-      "bestRank": 3
     },
     {
       "headline": "Genta Koja, Governor of Okinawa: \"We Do Not Want to Become a Battlefield Again\"",
@@ -6818,6 +7953,16 @@
       "firstSeen": "2026-12-12T12:42:37.793Z"
     },
     {
+      "headline": "Close Black Hole Pair Confirmed by Chandra",
+      "date": "2026-12-10",
+      "bucket": "Science",
+      "summary": "Reported by CNN.",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNem5wNzZGVWtmczhZQjktendwOHMzb0pla0lBaHFScnVhc1JBMDkzbXp0MTdYLThoX3AzT1drLTNndGtudF91ckZ2N3Voc0lKZFh3OUlaUFRKWnFVeEJNNjhURU5HbzhQY0ktVjRJMkl3SXI3U0lyTTBxQ3ZxaUlOY1FMQUx6anBnOTZfeHNIQUpwcFE?oc=5",
+      "top": true,
+      "bestRank": 20,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
       "headline": "Zelensky Calls for Stronger Air Defense After Deadly Chernihiv Mall Strike",
       "date": "2026-12-10",
       "bucket": "World",
@@ -6866,16 +8011,6 @@
       "top": true,
       "bestRank": 22,
       "firstSeen": "2026-12-11T21:36:24.567Z"
-    },
-    {
-      "headline": "​In a First, South Korea’s Supreme Court Chief Justice Is Impeached",
-      "date": "2026-12-10",
-      "bucket": "World",
-      "summary": "Reported by Korea JoongAng Daily.",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWkhxQWVhX2cxOFptQVN5cDA2eDZHZXpSbUt0V0JZaGlCX0dadHdFTlc0b0NmX3JLTjZJSUNpTGVJaWxtNHNHajJ4R0VTOEdNMXBwQlh1RTlkQ0tvbHdIdDlXekF3a19lRGFOS25sUFFEbkVzWklMaXNWbnd4Ry00OUhCcHNrTmNENkRBYTE1Q2psenpOQ1RBVVJpMnZvVFBSOGxacGgyMjQ1Ukl3ejZHVElSX2hlT0Mx?oc=5",
-      "top": true,
-      "bestRank": 23,
-      "firstSeen": "2026-12-10T15:36:09.425Z"
     },
     {
       "headline": "Russian Shahed Drone Hits Chernihiv Shopping Center, Injuring 25, Including Seven Children",
@@ -7228,16 +8363,6 @@
       "bestRank": null
     },
     {
-      "headline": "Colombian president says his helicopter was targeted in fatal drone attack",
-      "date": "2026-12-10",
-      "bucket": "World",
-      "summary": "A woman was killed when a drone crashed into a house in what President Abelardo de la Espriella called a \"terrorist attack\".",
-      "url": "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo?at_medium=RSS&at_campaign=rss",
-      "firstSeen": "2026-12-10T09:43:07.328Z",
-      "top": false,
-      "bestRank": null
-    },
-    {
       "headline": "Indian state races to fight spread of deadly Nipah virus",
       "date": "2026-12-10",
       "bucket": "World",
@@ -7418,6 +8543,17 @@
       "bestRank": null
     },
     {
+      "headline": "One person is killed and another injured in an attempted drone attack on the helicopter of Colombian president Abelardo…",
+      "date": "2026-12-09",
+      "bucket": "Conflict",
+      "summary": "Colombian conflict: One person is killed and another injured in an attempted drone attack on the helicopter of Colombian president Abelardo de la Espriella in Pasto, Nariño Department. The president is unharmed.",
+      "url": "https://www.reuters.com/world/americas/colombia-president-says-he-was-target-attack-which-killed-one-person-2026-12-09",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-10T09:43:07.328Z"
+    },
+    {
       "headline": "AfD's Weidel sets sights on federal power after Saxony-Anhalt win",
       "date": "2026-12-09",
       "bucket": "World",
@@ -7456,6 +8592,138 @@
       "top": true,
       "bestRank": 1,
       "firstSeen": "2026-12-10T01:00:03.915Z"
+    },
+    {
+      "headline": "Indonesian president Prabowo Subianto directs security forces to prevent further ethnic violence in Papua following riots…",
+      "date": "2026-12-09",
+      "bucket": "Conflict",
+      "summary": "2026 Papua riots: Indonesian president Prabowo Subianto directs security forces to prevent further ethnic violence in Papua following riots triggered by an attack on Papuan students in Kendari, Southeast Sulawesi. The military evacuates more than 5,100 people from Wamena, Jayawijaya Regency.",
+      "url": "https://www.france24.com/en/live-news/20261209-indonesia-orders-forces-to-prevent-wider-violence-in-papua",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "Three police officers are injured in a brick and stone throwing attack by Chhatra League and Awami League supporters…",
+      "date": "2026-12-09",
+      "bucket": "Conflict",
+      "summary": "2026 Bangladesh political violence: Three police officers are injured in a brick and stone throwing attack by Chhatra League and Awami League supporters during an arrest raid in Kanaighat Upazila, Sylhet District, Bangladesh.",
+      "url": "https://www.tbsnews.net/bangladesh/3-police-injured-attack-during-operation-arrest-chhatra-league-leader-sylhet-1628866",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "Samsung Electronics agrees to purchase American cooling systems manufacturer Modexus Solutions for US$14.5 billion (₩19.1…",
+      "date": "2026-12-09",
+      "bucket": "Economy",
+      "summary": "AI boom: Samsung Electronics agrees to purchase American cooling systems manufacturer Modexus Solutions for US$14.5 billion (₩19.1 trillion) to expand its AI infrastructure business, in what would be the largest overseas acquisition by a South Korean company.",
+      "url": "https://www.afp.com/en/samsung-buy-modexus-solutions-145-bln-ai-data-centre-push",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "At least eleven people are killed and widespread power outages are reported due to violent storms in Asunción, Paraguay",
+      "date": "2026-12-09",
+      "bucket": "Disaster",
+      "summary": "2026–2027 El Niño event: At least eleven people are killed and widespread power outages are reported due to violent storms in Asunción, Paraguay.",
+      "url": "https://apnews.com/article/paraguay-asuncion-storms-el-nino-extreme-weather-power-outage-alliana-a8c49ac0373811f0172a8c92c8662159",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "Attacks continue with the National Australia Bank brought offline for five hours",
+      "date": "2026-12-09",
+      "bucket": "Law",
+      "summary": "2026 Australian cyberattacks: Attacks continue with the National Australia Bank brought offline for five hours.",
+      "url": "https://www.smh.com.au/national/australia-hacks-live-updates-woolworths-australia-post-nab-all-hit-by-cyberattacks-in-same-week-as-nation-s-online-security-crisis-deepens-20261210-p61lb6.html",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "The Federal Court of Australia lifts an injunction blocking the extradition of Australian citizen and former United…",
+      "date": "2026-12-09",
+      "bucket": "Law",
+      "summary": "Australia–United States relations, Prosecution of Daniel Duggan: The Federal Court of Australia lifts an injunction blocking the extradition of Australian citizen and former United States Marine Corps pilot Daniel Duggan to the United States over allegations of providing unauthorized training to Chinese military pilots.",
+      "url": "https://www.afp.com/en/australian-court-clears-way-extradition-ex-us-marines-pilot",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "The Philippines' Sandiganbayan appellate court orders the arrest of senator Loren Legarda, her son, representative…",
+      "date": "2026-12-09",
+      "bucket": "Law",
+      "summary": "Corruption in the Philippines: The Philippines' Sandiganbayan appellate court orders the arrest of senator Loren Legarda, her son, representative Leandro Leviste, and former energy secretary Alfonso Cusi on plunder charges involving alleged irregularities in government-awarded solar energy contracts worth ₱35.8 billion (US$557 million).",
+      "url": "https://www.reuters.com/world/asia-pacific/philippine-court-orders-senators-arrest-ahead-duterte-impeachment-verdict-2026-12-09/",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "The departmental headquarters of the Justicialist Party in Rosario, Argentina, is targeted in an arson attack involving…",
+      "date": "2026-12-09",
+      "bucket": "Law",
+      "summary": "Crime in Argentina: The departmental headquarters of the Justicialist Party in Rosario, Argentina, is targeted in an arson attack involving an improvised incendiary device which damaged its entrance doors but resulted in no injuries.",
+      "url": "https://www.clarin.com/videos/ataque-incendiario-quemaron-puerta-pj-rosario_3_bIVgpwQa3o.html",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "The Crown Prosecution Service of England and Wales announces that manosphere influencer Andrew Tate has been charged with…",
+      "date": "2026-12-09",
+      "bucket": "Law",
+      "summary": "Legal affairs of the Tate brothers: The Crown Prosecution Service of England and Wales announces that manosphere influencer Andrew Tate has been charged with four counts of sexual activity with a 15-year-old girl in 2012.",
+      "url": "https://www.bbc.com/news/articles/c6jeqpj7zvwjo",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "Israeli forces rearrest Palestinian legislator and Popular Front for the Liberation of Palestine member Khalida Jarrar in…",
+      "date": "2026-12-09",
+      "bucket": "Law",
+      "summary": "Palestinians in Israeli custody: Israeli forces rearrest Palestinian legislator and Popular Front for the Liberation of Palestine member Khalida Jarrar in Ramallah, West Bank, following her release from Israeli custody in January 2025 under a Gaza ceasefire agreement.",
+      "url": "https://www.rfi.fr/en/international-news/20261209-israel-re-arrests-prominent-palestinian-leftist-academic",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "The United States Department of Education revokes the American Bar Association's status as the federally-recognized…",
+      "date": "2026-12-09",
+      "bucket": "Law",
+      "summary": "The United States Department of Education revokes the American Bar Association's status as the federally-recognized accrediting organization of law schools in the country.",
+      "url": "https://www.reuters.com/world/american-bar-association-stripped-ability-accredit-law-schools-wsj-reports-2026-12-09/",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "The United Federal Assembly of Switzerland elects Council of States member Marco Chiesa as a Federal Councillor,…",
+      "date": "2026-12-09",
+      "bucket": "Politics",
+      "summary": "2026 Swiss Federal Council election: The United Federal Assembly of Switzerland elects Council of States member Marco Chiesa as a Federal Councillor, replacing president Guy Parmelin, who is retiring from his seat at the end of the year.",
+      "url": "https://www.reuters.com/world/swiss-elect-marco-chiesa-new-right-winger-federal-cabinet-2026-12-09/",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
     },
     {
       "headline": "House panel says CIA interfered with findings about 'Havana syndrome'",
@@ -8516,6 +9784,160 @@
       "firstSeen": "2026-12-08T21:33:22.433Z"
     },
     {
+      "headline": "Australia Post announces five million customers' and 335,000 employees' details have been leaked in a cyberattack",
+      "date": "2026-12-08",
+      "bucket": "Law",
+      "summary": "2026 Australian cyberattacks: Australia Post announces five million customers' and 335,000 employees' details have been leaked in a cyberattack.",
+      "url": "https://www.theguardian.com/business/2026/dec/08/woolworths-online-shopping-shut-down-across-australia-and-new-zealand-after-second-cyberattack",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "Clashes break out in Jamalpur, Bangladesh, after Awami League members broadcast robbery alerts over loudspeakers to…",
+      "date": "2026-12-08",
+      "bucket": "Conflict",
+      "summary": "2026 Bangladesh political violence: Clashes break out in Jamalpur, Bangladesh, after Awami League members broadcast robbery alerts over loudspeakers to incite crowds, leading police to team up with Bangladesh Nationalist Party supporters and fire tear gas, rubber bullets, and stun grenades at protesters.",
+      "url": "https://www.thedailystar.net/news/crime-justice/news/6-arrested-after-clashes-between-police-al-activists-jamalpur-4355656",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "Around 2,500 garment workers across up to 25 factories in Bangladesh are dismissed or suspended, and over 30 workers and…",
+      "date": "2026-12-08",
+      "bucket": "Economy",
+      "summary": "2026 Bangladesh garment workers protests: Around 2,500 garment workers across up to 25 factories in Bangladesh are dismissed or suspended, and over 30 workers and trade union leaders are arrested, following weeks of minumum wage protests.",
+      "url": "https://www.tbsnews.net/economy/rmg/labour-leaders-say-2500-garment-workers-dismissed-suspended-after-wage-protests-1626906",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "Nine people, including five children, are killed as a boat overturns in a river in Bihar, India",
+      "date": "2026-12-08",
+      "bucket": "Disaster",
+      "summary": "Nine people, including five children, are killed as a boat overturns in a river in Bihar, India.",
+      "url": "https://english.news.cn/20261209/82487595da214ae1a2b0b27e82f72ccc/c.html",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "A passenger bus plunges into a ravine in Lower Kohistan District, Khyber Pakhtunkhwa, Pakistan, killing nine people and…",
+      "date": "2026-12-08",
+      "bucket": "Disaster",
+      "summary": "A passenger bus plunges into a ravine in Lower Kohistan District, Khyber Pakhtunkhwa, Pakistan, killing nine people and injuring three others. The vehicle was carrying a wedding party on their way to a wedding ceremony in Kohat District.",
+      "url": "https://english.news.cn/20261208/f16909463f9c40359b0460b3dfa07e30/c.html",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "The Japan Meteorological Agency reports central Tokyo's highest annual rainfall since measurements began in 1875,…",
+      "date": "2026-12-08",
+      "bucket": "Science",
+      "summary": "2026–2027 El Niño event: The Japan Meteorological Agency reports central Tokyo's highest annual rainfall since measurements began in 1875, reaching in 2026 and exceeding the previous record set in 1938.",
+      "url": "https://www.afp.com/en/central-tokyo-logs-record-annual-rainfall-japan-weather-agency",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "Australian supermarket chain Woolworths is hit by its second cyberattack in a week, bringing down its website and app",
+      "date": "2026-12-08",
+      "bucket": "Law",
+      "summary": "2026 Australian cyberattacks: Australian supermarket chain Woolworths is hit by its second cyberattack in a week, bringing down its website and app.",
+      "url": "https://www.theguardian.com/business/2026/dec/08/woolworths-online-shopping-shut-down-across-australia-and-new-zealand-after-second-cyberattack",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "Brazilian military police detain a man who threatened to blow up his car outside the Ministry of Foreign Affairs…",
+      "date": "2026-12-08",
+      "bucket": "Law",
+      "summary": "Brazilian military police detain a man who threatened to blow up his car outside the Ministry of Foreign Affairs headquarters in Brasília, prompting the evacuation of the Itamaraty Palace and the temporary closure of the Monumental Axis.",
+      "url": "https://www.channelnewsasia.com/world/man-threatens-blow-up-car-in-front-brazils-foreign-ministry-police-6641531",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "Philippine police arrests two suspects during a manhunt operation in Quezon City, in relation to an arson attack that…",
+      "date": "2026-12-08",
+      "bucket": "Law",
+      "summary": "Philippine police arrests two suspects during a manhunt operation in Quezon City, in relation to an arson attack that killed seven people in Mabalacat the previous day.",
+      "url": "https://tribune.net.ph/2026/12/08/suspected-mabalacat-arsonist-arrested-in-quezon-city",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "Several municipality officials are arrested in Istanbul, Turkey, as part of an investigation into alleged illicit…",
+      "date": "2026-12-08",
+      "bucket": "Law",
+      "summary": "Several municipality officials are arrested in Istanbul, Turkey, as part of an investigation into alleged illicit overseas transfers made via cryptocurrency platforms.",
+      "url": "https://www.hurriyetdailynews.com/istanbul-officials-detained-in-money-laundering-probe-230296",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "Students at Amirkabir University of Technology in Tehran, Iran, stage an anti-government demonstration during government…",
+      "date": "2026-12-08",
+      "bucket": "Politics",
+      "summary": "2025–2026 Iranian protests: Students at Amirkabir University of Technology in Tehran, Iran, stage an anti-government demonstration during government spokesperson Fatemeh Mohajerani's visit.",
+      "url": "https://www.france24.com/en/live-news/20261208-rare-protest-at-tehran-university-over-government-official-s-visit-reports",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "Over 350 Nepali workers protest at an electrical appliances factory in Ankara, Turkey, accusing the factory owner of…",
+      "date": "2026-12-08",
+      "bucket": "Politics",
+      "summary": "Workers' rights in Turkey: Over 350 Nepali workers protest at an electrical appliances factory in Ankara, Turkey, accusing the factory owner of underpaying them, denying overtime wages, and failing to provide benefits in their contracts.",
+      "url": "https://kathmandupost.com/national/2026/12/08/350-nepali-workers-protest-alleged-exploitation-at-turkish-factory",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "Thousands of people, led by Indigenous groups, demonstrate in Ottawa, Canada, against Prime Minister Mark Carney's bill…",
+      "date": "2026-12-08",
+      "bucket": "Politics",
+      "summary": "Thousands of people, led by Indigenous groups, demonstrate in Ottawa, Canada, against Prime Minister Mark Carney's bill that would accelerate major infrastructure project approvals, citing concerns over environmental assessments and Indigenous consultation rights.",
+      "url": "https://www.afp.com/en/thousands-protest-canada-pms-controversial-major-projects-bill",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "Ulrich Siegmund of the Alternative for Germany party is elected Minister-President of Saxony-Anhalt, becoming the first…",
+      "date": "2026-12-08",
+      "bucket": "Politics",
+      "summary": "Ulrich Siegmund of the Alternative for Germany party is elected Minister-President of Saxony-Anhalt, becoming the first far-right politician to lead a German state since World War II.",
+      "url": "https://edition.cnn.com/2026/12/08/europe/afd-leader-wins-germany-ulrich-siegmund-intl",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
       "headline": "Australian Arrested on Suspicion of Collecting Information for China",
       "date": "2026-12-08",
       "bucket": "World",
@@ -9504,6 +10926,30 @@
       "bestRank": null
     },
     {
+      "headline": "Trump cut funding for an Arctic climate report. Scientists produced it anyway",
+      "date": "2026-12-08",
+      "bucket": "Science",
+      "summary": "This year's Arctic Report Card finds climate change continues to warm the region faster than the rest of the planet. The scientific community rallied to finish the report after it lost federal funding.<br>",
+      "url": "https://www.npr.org/2026/12/08/nx-s1-6065986/trump-stopped-funding-climate-report-scientists-arctic",
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "Inside one company's plans to mass-produce nuclear power",
+      "date": "2026-12-08",
+      "bucket": "Conflict",
+      "summary": "Austin-based Aalo Atomics hopes to begin cranking out nuclear plants in a matter of years.",
+      "url": "https://www.npr.org/2026/12/08/nx-s1-5980439/small-modular-reactor-smr-nuclear-power-aalo-trump",
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "Scientists install sensors in Lake Superior to spot and study 'ghost particles'",
+      "date": "2026-12-08",
+      "bucket": "Science",
+      "summary": "Scientists are hunting for neutrinos deep in Lake Superior. The tiny packets of energy are sometimes called \"ghost particles\" because they're so difficult to spot and study.",
+      "url": "https://www.npr.org/2026/12/08/nx-s1-6052466/scientists-install-sensors-in-lake-superior-to-spot-and-study-ghost-particles",
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
       "headline": "Riyadh's iconic Faisaliah Tower struck by drone in Houthi attack",
       "date": "2026-12-07",
       "bucket": "World",
@@ -9552,6 +10998,170 @@
       "top": true,
       "bestRank": 1,
       "firstSeen": "2026-12-08T00:45:09.907Z"
+    },
+    {
+      "headline": "First images from NASA's Roman Space Telescope capture the universe like never before",
+      "date": "2026-12-07",
+      "bucket": "Science",
+      "summary": "NASA has released the first images from its Nancy Grace Roman Space Telescope during the American Geophysical Union annual meeting on Monday.",
+      "url": "https://www.npr.org/2026/12/07/nx-s1-6062505/nasa-roman-space-telescope-first-seven-images-cosmos",
+      "firstSeen": "2026-12-08T09:35:55.050Z",
+      "top": true,
+      "bestRank": 1
+    },
+    {
+      "headline": "Houthis claim that nine people were killed by Saudi airstrikes across the Dhale, Ibb, Sanaa, and Taiz governorates in…",
+      "date": "2026-12-07",
+      "bucket": "Conflict",
+      "summary": "Middle Eastern crisis — 2026 Yemen offensives: Houthis claim that nine people were killed by Saudi airstrikes across the Dhale, Ibb, Sanaa, and Taiz governorates in Yemen, in retaliation for a Houthi drone strike on Al Faisaliah Tower in Riyadh, Saudi Arabia, the day before.",
+      "url": "https://www.france24.com/en/live-news/20261207-yemen-s-houthis-say-saudi-strikes-kill-9-after-riyadh-skyscraper-hit",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "Pakistan launches airstrikes against a security outpost in Nimruz Province, Afghanistan, killing at least three security…",
+      "date": "2026-12-07",
+      "bucket": "Conflict",
+      "summary": "2026 Afghanistan–Pakistan war: Pakistan launches airstrikes against a security outpost in Nimruz Province, Afghanistan, killing at least three security personnel and injuring four others.",
+      "url": "https://www.reuters.com/world/asia-pacific/pakistani-airstrikes-kill-least-3-security-personnel-afganistans-nimroz-province-2026-12-08/",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "Bolivian police repel an attack by 32 gunmen on a hospital in Santa Cruz de la Sierra, Santa Cruz Department, aimed at…",
+      "date": "2026-12-07",
+      "bucket": "Conflict",
+      "summary": "Brazilian drug war, Bolivia–Brazil relations: Bolivian police repel an attack by 32 gunmen on a hospital in Santa Cruz de la Sierra, Santa Cruz Department, aimed at freeing Brazilian drug trafficker Engri Junior de Almeida Maia, who remains in police custody pending extradition.",
+      "url": "https://www.afp.com/en/gunmen-attack-bolivia-clinic-failed-bid-free-brazil-crime-boss",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "Clashes continue for the second consecutive day between government forces and former state president Abdiaziz…",
+      "date": "2026-12-07",
+      "bucket": "Conflict",
+      "summary": "Somali Civil War: Clashes continue for the second consecutive day between government forces and former state president Abdiaziz Laftagareen's loyalists in Baidoa, South West State, Somalia, with a total of nearly 200 fatalities confirmed.",
+      "url": "https://apnews.com/article/somalia-clashes-baidoa-shabab-19ad64e111f10a0b29a2f5e74007099e",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "Human Rights Watch reports finding evidence that the United Arab Emirates trained Colombian mercenaries and Rapid Support…",
+      "date": "2026-12-07",
+      "bucket": "Conflict",
+      "summary": "Human Rights Watch reports finding evidence that the United Arab Emirates trained Colombian mercenaries and Rapid Support Forces fighters and issued operational instructions during the Sudanese civil war.",
+      "url": "https://www.reuters.com/world/americas/uae-trained-colombian-mercenaries-rsf-fighters-sudan-war-human-rights-watch-says-2026-12-07/",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "Eight gunmen of the Los Chapito gang are killed and two more arrested during a shootout with security forces in…",
+      "date": "2026-12-07",
+      "bucket": "Conflict",
+      "summary": "Mexican drug war: Eight gunmen of the Los Chapito gang are killed and two more arrested during a shootout with security forces in Concordia, Sinaloa, Mexico.",
+      "url": "https://www.elfinanciero.com.mx/estados/2026/12/06/operativo-en-concordia-sinaloa-abaten-a-8-agresores-y-detienen-a-2-personas-ligadas-a-los-chapitos/",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "American mass media corporation The New York Times agrees to acquire the New Zealand-based online social cataloguing…",
+      "date": "2026-12-07",
+      "bucket": "Economy",
+      "summary": "American mass media corporation The New York Times agrees to acquire the New Zealand-based online social cataloguing platform Letterboxd for US$330 million (NZ$610 million). The transaction is expected to conclude in early 2027.",
+      "url": "https://www.afp.com/en/new-york-times-acquires-letterboxd-330-million",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "Ecuadorian authorities search for up to 12 missing people in San Vicente, Manabí Province, after heavy rainfall…",
+      "date": "2026-12-07",
+      "bucket": "Disaster",
+      "summary": "2026–2027 El Niño event: Ecuadorian authorities search for up to 12 missing people in San Vicente, Manabí Province, after heavy rainfall associated with El Niño caused floods and landslides that killed at least nine people nationwide, including five children.",
+      "url": "https://www.france24.com/en/live-news/20261207-a-dozen-ecuadorans-missing-in-deadly-el-nino-floods",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "An illegal gold mine collapses in Lilongwe, Malawi, killing six people, including two minors, and wounding three more",
+      "date": "2026-12-07",
+      "bucket": "Disaster",
+      "summary": "An illegal gold mine collapses in Lilongwe, Malawi, killing six people, including two minors, and wounding three more.",
+      "url": "https://english.news.cn/20261208/c8fbbd1942064c7dbcc6ad46bcec4fe6/c.html",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "Fourteen people are injured after an explosion at a coal mine in Amasra District, Bartın Province, Turkey",
+      "date": "2026-12-07",
+      "bucket": "Disaster",
+      "summary": "Fourteen people are injured after an explosion at a coal mine in Amasra District, Bartın Province, Turkey.",
+      "url": "https://www.turkiyetoday.com/nation/coal-mine-explosion-in-northern-turkiye-injures-14-rescue-operations-underway-3234048",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "The Nigerian government declares the country Ebola-free after its only confirmed patient was medically evacuated to…",
+      "date": "2026-12-07",
+      "bucket": "Science",
+      "summary": "2026 Ebola epidemic, Ebola in Nigeria: The Nigerian government declares the country Ebola-free after its only confirmed patient was medically evacuated to Switzerland in October.",
+      "url": "https://www.aljazeera.com/news/2026/12/7/government-declares-nigeria-ebola-free-after-42-days-without-infection",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "Nine suspected Indian unmanned aerial vehicles violate Bangladeshi airspace before retreating following Bangladesh Air…",
+      "date": "2026-12-07",
+      "bucket": "World",
+      "summary": "Bangladesh–India relations: Nine suspected Indian unmanned aerial vehicles violate Bangladeshi airspace before retreating following Bangladesh Air Force countermeasures.",
+      "url": "https://www.thedailystar.net/news/crime-justice/news/nine-indian-drones-violate-bangladesh-airspace-4355386",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "Results from yesterday's election in Northern Cyprus indicate that the Republican Turkish Party won 25 out of 50 seats,…",
+      "date": "2026-12-07",
+      "bucket": "Politics",
+      "summary": "2026 Northern Cypriot parliamentary election: Results from yesterday's election in Northern Cyprus indicate that the Republican Turkish Party won 25 out of 50 seats, falling one seat short of a majority. The National Unity Party goes into opposition with 18 seats.",
+      "url": "https://www.france24.com/en/europe/20261207-pro-reunification-opposition-tops-northern-cyprus-parliamentary-election",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "Brazilian researchers publish a study in Current Biology identifying what they describe as the world's largest tropical…",
+      "date": "2026-12-07",
+      "bucket": "Science",
+      "summary": "Brazilian researchers publish a study in Current Biology identifying what they describe as the world's largest tropical marine forest, an underwater ecosystem covering at least off the coasts of Bahia and Espírito Santo, Brazil.",
+      "url": "https://www.reuters.com/legal/litigation/brazil-scientists-map-worlds-largest-tropical-marine-forest-off-its-coast-2026-12-07/",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
     },
     {
       "headline": "What do Australian teenagers think of the social media ban one year on?",
@@ -10002,16 +11612,6 @@
       "top": true,
       "bestRank": 16,
       "firstSeen": "2026-12-08T09:35:55.050Z"
-    },
-    {
-      "headline": "Pakistan’s Balochistan dilemma shown up by mine bomb attack",
-      "date": "2026-12-07",
-      "bucket": "World",
-      "summary": "Reported by Al Jazeera.",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNU3JaanRlY1FHSGNraWFtZnoyTktjNl9LWlZCWmRjTXA5c1JsekV0bEljSlhTdWNxUFlzcTRkOERaRlp6V1JCZEdyZ29yc1hiVDlQRnRDc1BSd0hVbkRhVFFPczJJQ0V2WFBiMzJ0SWxETWw3RzVjdHpKak0zWWp6eGlSM3QxQnV5MW8zUHFpWGZmMW1hSmFzazdadjJyM1JZX1BZ0gGoAUFVX3lxTE9UVWdLX1Z2bDlYMU5kTkpLSWxKcXFwaWhqUEJoZnpsbW04cjVPSmljMnpIeE8tQnZENU5rWnRXSFB3dC1pUEpEbHNHLWpBRXk0REtFdUxCcjZ4OHdMWG1JaXJrckFWNUpjeG5acXN0VzZCajVTb0lxT0hxS3Q0X08wYzBaYVhYVXZmMTgzeWcwWG1YVWZSeWJySFo1U1dOY3lBc2RSLU0wVA?oc=5",
-      "top": true,
-      "bestRank": 17,
-      "firstSeen": "2026-12-07T18:37:33.862Z"
     },
     {
       "headline": "Iran-Linked Gas Tankers Struck as US Steps Up Blockade Pressure",
@@ -10592,16 +12192,6 @@
       "bestRank": null
     },
     {
-      "headline": "Nasa publishes first images of the Universe from new space telescope",
-      "date": "2026-12-07",
-      "bucket": "World",
-      "summary": "Take a look at the first photos captured by Nasa's super-powerful Nancy Grace Roman telescope of our Universe.",
-      "url": "https://www.bbc.co.uk/news/articles/cq782zn2p104o?at_medium=RSS&at_campaign=rss",
-      "firstSeen": "2026-12-08T09:35:55.050Z",
-      "top": false,
-      "bestRank": null
-    },
-    {
       "headline": "Israel is on the verge of a new government. What next?",
       "date": "2026-12-07",
       "bucket": "World",
@@ -10610,6 +12200,14 @@
       "firstSeen": "2026-12-08T09:35:55.050Z",
       "top": false,
       "bestRank": null
+    },
+    {
+      "headline": "This 'structural marvel' is likely sitting in your fridge right now",
+      "date": "2026-12-07",
+      "bucket": "Science",
+      "summary": "A new study explores a feat of evolution and engineering that most of us have in our fridge: the bird egg.",
+      "url": "https://www.npr.org/2026/12/07/nx-s1-6060824/this-structural-marvel-is-likely-sitting-in-your-fridge-right-now",
+      "firstSeen": "2026-12-17T14:52:47.632Z"
     },
     {
       "headline": "Fire breaks out in Chinese traffic tunnel, killing 26",
@@ -10652,6 +12250,159 @@
       "bestRank": 1
     },
     {
+      "headline": "A skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis",
+      "date": "2026-12-06",
+      "bucket": "Conflict",
+      "summary": "A skyscraper in Saudi Arabia's capital was hit Sunday by Iran-backed Houthis based in neighboring Yemen, in the latest high-profile attack by the rebels in the most recent front in the Iran war.",
+      "url": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis",
+      "firstSeen": "2026-12-06T18:38:01.430Z",
+      "top": true,
+      "bestRank": 1
+    },
+    {
+      "headline": "Yashar politician Gadi Eisenkot informs Israeli president Isaac Herzog that he is in a position to form a government in…",
+      "date": "2026-12-06",
+      "bucket": "Politics",
+      "summary": "2026 Israeli legislative election: Yashar politician Gadi Eisenkot informs Israeli president Isaac Herzog that he is in a position to form a government in the Knesset and become prime minister.",
+      "url": "https://www.timesnownews.com/world/middle-east/gadi-eisenkot-israel-new-pm-government-formation-confidence-vote-knesset-benjamin-netanyahu-article-156624500",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-07T00:55:52.507Z"
+    },
+    {
+      "headline": "Six Palestinians are killed, including Nafez Sabih, commander of Al-Qassam Brigades, and two children, and nine more are…",
+      "date": "2026-12-06",
+      "bucket": "Conflict",
+      "summary": "Middle Eastern crisis — Gaza war: Six Palestinians are killed, including Nafez Sabih, commander of Al-Qassam Brigades, and two children, and nine more are injured in an Israeli airstrike against a building in Gaza City. Sabih is the fifth Al-Qassam Brigades commander to be assassinated since the start of the war.",
+      "url": "https://www.aljazeera.com/news/2026/12/6/israel-kills-fifth-hamas-chief-highlighting-gazas-ceasefire-trap-zone",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "One person is killed, 20 others are injured, and several houses are vandalised as Bangladesh Nationalist Party and Awami…",
+      "date": "2026-12-06",
+      "bucket": "Conflict",
+      "summary": "2026 Bangladesh political violence: One person is killed, 20 others are injured, and several houses are vandalised as Bangladesh Nationalist Party and Awami League supporters clash with locally made weapons in a power grab over onion-cultivating farmland and local dominance in Saltha Upazila, Faridpur District, Bangladesh.",
+      "url": "https://www.tbsnews.net/bangladesh/one-killed-25-injured-clash-between-rival-members-supporters-faridpur-1624496",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "At least 20 students and teachers are injured and several are detained during clashes with police firing stun grenades…",
+      "date": "2026-12-06",
+      "bucket": "Conflict",
+      "summary": "2026 Bangladesh political violence: At least 20 students and teachers are injured and several are detained during clashes with police firing stun grenades and tear gas at Sher-e-Bangla Agricultural University in Sher-e-Bangla Nagar, Dhaka, Bangladesh, during protests against government plans to move the Bangladesh Secretariat onto university-allocated land.",
+      "url": "https://www.tbsnews.net/bangladesh/police-clash-sher-e-bangla-agricultural-university-students-dhaka-1624816",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "Masked gunmen kill at least 72 people and destroy over 1,000 homes in simultaneous attacks across Plateau State, Nigeria,…",
+      "date": "2026-12-06",
+      "bucket": "Conflict",
+      "summary": "Herder-farmer conflict in Nigeria: Masked gunmen kill at least 72 people and destroy over 1,000 homes in simultaneous attacks across Plateau State, Nigeria, with no group claiming responsibility.",
+      "url": "https://apnews.com/article/nigeria-violence-armed-groups-attacks-plateau-a27bd454afce7a198d914b284e4707c0",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "An Ilyushin Il-76TD cargo plane, reportedly belonging to the Rapid Support Forces, is destroyed after landing at Nyala Airport",
+      "date": "2026-12-06",
+      "bucket": "Conflict",
+      "summary": "Sudanese civil war: An Ilyushin Il-76TD cargo plane, reportedly belonging to the Rapid Support Forces, is destroyed after landing at Nyala Airport.",
+      "url": "https://defence-blog.com/sudan-says-it-destroyed-cargo-plane-bringing-arms-to-rsf/?amp",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "At least five children are killed in a landslide caused by heavy rains in Nuevo Israel, Santo Domingo de los Tsáchilas…",
+      "date": "2026-12-06",
+      "bucket": "Disaster",
+      "summary": "2026–2027 El Niño event: At least five children are killed in a landslide caused by heavy rains in Nuevo Israel, Santo Domingo de los Tsáchilas Province, Ecuador, amid a national alert of dangerous weather due to the super El Niño.",
+      "url": "https://apnews.com/article/ecuador-weather-rain-killed-landslide-floods-9a8270468783af0cc55ecb676e629dd6",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "At least 25 people are injured and several buildings are destroyed when a tornado makes impact in Siloam Springs,…",
+      "date": "2026-12-06",
+      "bucket": "Disaster",
+      "summary": "December 2026 North American storm complex: At least 25 people are injured and several buildings are destroyed when a tornado makes impact in Siloam Springs, Arkansas, United States.",
+      "url": "https://www.macombdaily.com/2026/12/07/arkansas-tornado-injures-25/",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "Two people are killed when a section of a market building collapses in Singosari, Malang Regency, East Java, Indonesia",
+      "date": "2026-12-06",
+      "bucket": "Disaster",
+      "summary": "Two people are killed when a section of a market building collapses in Singosari, Malang Regency, East Java, Indonesia.",
+      "url": "https://apnews.com/article/indonesia-malang-market-collapse-dfdc4c4d8009dd37ae5d5cd070f2fe23",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "United States media outlets report that a Canadian pilot, who distributed leaflets advocating political change over…",
+      "date": "2026-12-06",
+      "bucket": "Disaster",
+      "summary": "United States media outlets report that a Canadian pilot, who distributed leaflets advocating political change over Havana, Cuba, on December 4, is missing after his aircraft crashed in Everglades National Park, Florida.",
+      "url": "https://www.afp.com/en/pilot-who-dropped-leaflets-over-cuba-missing-after-crash-us-media",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "Sri Lankan police arrest 120 foreign nationals, including 39 Chinese nationals, 79 Vietnamese nationals, and two…",
+      "date": "2026-12-06",
+      "bucket": "Law",
+      "summary": "Sri Lankan police arrest 120 foreign nationals, including 39 Chinese nationals, 79 Vietnamese nationals, and two Cambodians, in a raid on a suspected scam center in Colombo.",
+      "url": "https://www.arabnews.com/world/sri-lanka-arrests-120-in-chinese-backed-scam-crackdown-3015406",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "The electoral commission in the Gambia declares that incumbent president and National People’s Party leader Adama Barrow…",
+      "date": "2026-12-06",
+      "bucket": "Politics",
+      "summary": "2026 Gambian presidential election: The electoral commission in the Gambia declares that incumbent president and National People’s Party leader Adama Barrow has won a third term in office, defeating United Democratic Party leader Ousainou Darboe.",
+      "url": "https://apnews.com/article/gambia-election-bb0f65c7554772af2c37189d6b6f079f",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "Turkish Cypriots in Northern Cyprus vote in early elections for 50 seats of their regional assembly, brought forward due…",
+      "date": "2026-12-06",
+      "bucket": "Politics",
+      "summary": "2026 Northern Cypriot parliamentary election: Turkish Cypriots in Northern Cyprus vote in early elections for 50 seats of their regional assembly, brought forward due to instability within a coalition government following the sinking of the Filo Jet on 30 August.",
+      "url": "https://ilkha.com/english/world/trnc-voters-to-head-to-polls-for-parliamentary-and-local-elections-580337",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
       "headline": "Israeli strike kills Hamas military chief in Gaza",
       "date": "2026-12-06",
       "bucket": "World",
@@ -10660,26 +12411,6 @@
       "firstSeen": "2026-11-26T06:46:03.680Z",
       "top": true,
       "bestRank": 2
-    },
-    {
-      "headline": "A skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis",
-      "date": "2026-12-06",
-      "bucket": "Conflict",
-      "summary": "A skyscraper in Saudi Arabia's capital was hit Sunday by Iran-backed Houthis based in neighboring Yemen, in the latest high-profile attack by the rebels in the most recent front in the Iran war.",
-      "url": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis",
-      "firstSeen": "2026-12-06T18:38:01.430Z",
-      "top": true,
-      "bestRank": 2
-    },
-    {
-      "headline": "Iran's Revolutionary Guards say they hit 5 tankers in Strait of Hormuz",
-      "date": "2026-12-06",
-      "bucket": "World",
-      "summary": "Reported by Interesting Engineering.",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRHA0aV9PNERrek9wcnRTMkV2SjlXYVJNbWJ4M2hDeDFrNkJqSUVoTXRVWUpwdndQWmlrckZYM1ZMNzEzWEMtcWFnYUdDRk9KcUhTY3hnS3NGUHRzX2xFSlZIWVlZeTJyeGI0VHVBeE9KNGJhbjhLRVcwZ0FZX2N0YjY4T0g2dnpy?oc=5",
-      "top": true,
-      "bestRank": 2,
-      "firstSeen": "2026-11-24T09:38:05.521Z"
     },
     {
       "headline": "Ukraine Army Chief Says Deaths and Missing Troops Are Down 25%",
@@ -11420,16 +13151,6 @@
       "bestRank": null
     },
     {
-      "headline": "Eisenkot says he's ready to form Israeli government",
-      "date": "2026-12-06",
-      "bucket": "World",
-      "summary": "His declaration puts him a step closer to replacing Benjamin Netanyahu on a path to a minority government.",
-      "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
-      "firstSeen": "2026-12-07T00:55:52.507Z",
-      "top": false,
-      "bestRank": null
-    },
-    {
       "headline": "Runner hurt in Colombia crash improving, say team",
       "date": "2026-12-06",
       "bucket": "World",
@@ -11550,6 +13271,17 @@
       "bestRank": null
     },
     {
+      "headline": "Balochistan Liberation Front gunmen open fire and take hostages at the Rikodiq Mine in Balochistan, Pakistan, killing…",
+      "date": "2026-12-05",
+      "bucket": "Conflict",
+      "summary": "Balochistan insurgency — 2026 Reko Diq mine attack: Balochistan Liberation Front gunmen open fire and take hostages at the Rikodiq Mine in Balochistan, Pakistan, killing eight people, including three foreigners, and wounding 14 more. All the seven attackers and a soldier are also killed in the ensuing shootout.",
+      "url": "https://www.bbc.com/news/articles/cm782xw1dw56o",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-07T18:37:33.862Z"
+    },
+    {
       "headline": "Global Conflicts Are Merging, Making Them Harder to End, U.K. Spy Chief Says",
       "date": "2026-12-05",
       "bucket": "World",
@@ -11620,6 +13352,39 @@
       "firstSeen": "2026-12-04T18:38:47.065Z"
     },
     {
+      "headline": "Nidal Hasan is executed by a United States Army firing squad for his perpetration of a mass shooting at Fort Hood near…",
+      "date": "2026-12-05",
+      "bucket": "Conflict",
+      "summary": "2009 Fort Hood shooting: Nidal Hasan is executed by a United States Army firing squad for his perpetration of a mass shooting at Fort Hood near Killeen, Texas, U.S., which killed 13 people and injured 32 others.",
+      "url": "https://www.bbc.com/news/articles/cv8e0507432jo/",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "Nauru introduces compulsory HIV screening for travellers from Fiji following Fiji's declaration of a public health…",
+      "date": "2026-12-05",
+      "bucket": "Science",
+      "summary": "Nauru introduces compulsory HIV screening for travellers from Fiji following Fiji's declaration of a public health emergency over rising HIV infections. Travellers must provide test results no older than three months or undergo testing within 48 hours of arrival.",
+      "url": "https://www.afp.com/en/nauru-imposes-mandatory-hiv-testing-travellers-fiji",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "Gambians vote to elect a president amid high unemployment and a cost-of-living crisis",
+      "date": "2026-12-05",
+      "bucket": "Politics",
+      "summary": "2026 Gambian presidential election: Gambians vote to elect a president amid high unemployment and a cost-of-living crisis. Incumbent president and National People's Party leader Adama Barrow faces challenges from both United Democratic Party leader Ousainou Darboe and UNITE leader Talib Ahmed Bensouda.",
+      "url": "https://apnews.com/article/gambia-president-election-marbles-83fafad617e61a00124e8229472a4306",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
       "headline": "Highway tunnel fire in China kills 26, state media reports",
       "date": "2026-12-05",
       "bucket": "World",
@@ -11668,16 +13433,6 @@
       "top": true,
       "bestRank": 3,
       "firstSeen": "2026-12-04T01:18:13.676Z"
-    },
-    {
-      "headline": "China: Dozens killed as truck catches fire inside tunnel",
-      "date": "2026-12-05",
-      "bucket": "World",
-      "summary": "Reported by DW.com.",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVFNTSzRKaDNNalY5cThadDZocl9pejR6NmhzaHZxcGhqZ0Vtb0pWUFQ0N0RtVVhMalVjTS02UVVJUVFOWVhkd3dycXVXcTFSRkk0X3RrMmlyRU4yQ2FBRVJ4VDMycDd4RFRoTi1USnhTT08zbFoyQ3NGa3FpTi1HUTY3OXFYR2wzOXZIcnRNalhIZ9IBkgFBVV95cUxPZHJzNVFhd2ViZ2ZTZVdGcHhGeVc0cDd5aE1MUVRaR0QwalFvdGtPZ3NLOUxzVE52czJxd1RBaDFVMW5PZ3pTcVZzbkVhei1MR0ppbG5faVl6RFdsMXZrUktvMVNNT1BLa3JYUXFwR2pOMVpaT296T29qbGZYZUxPQXlxMm1iR1owS2ZaYk1fTFMyUQ?oc=5",
-      "top": true,
-      "bestRank": 3,
-      "firstSeen": "2026-12-05T15:34:00.612Z"
     },
     {
       "headline": "British spy chief warns of AI’s ‘catastrophic risks’ and cyber disruption ahead",
@@ -12320,6 +14075,17 @@
       "bestRank": null
     },
     {
+      "headline": "Twenty-six people are killed and ten others are hospitalized after a semi-trailer truck caught fire inside a tunnel on…",
+      "date": "2026-12-04",
+      "bucket": "Disaster",
+      "summary": "Twenty-six people are killed and ten others are hospitalized after a semi-trailer truck caught fire inside a tunnel on the G15 Shenyang–Haikou Expressway in Fujian, China. Police detain five people, including the truck driver.",
+      "url": "https://www.afp.com/en/china-tunnel-fire-kills-26-worlds-deadliest-years",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-05T15:34:00.612Z"
+    },
+    {
       "headline": "Eisenkot Overcomes Political Snag in Israel in Effort to Oust Netanyahu",
       "date": "2026-12-04",
       "bucket": "World",
@@ -12400,6 +14166,181 @@
       "firstSeen": "2026-12-04T12:40:39.125Z"
     },
     {
+      "headline": "The Hong Kong High Court sentences model Abby Choi's ex-husband, his father, and his brother to life imprisonment for…",
+      "date": "2026-12-04",
+      "bucket": "Law",
+      "summary": "Murder of Abby Choi: The Hong Kong High Court sentences model Abby Choi's ex-husband, his father, and his brother to life imprisonment for murdering Choi and dismembering her body in February 2023 following a financial dispute.",
+      "url": "https://www.france24.com/en/live-news/20261204-three-sentenced-to-life-for-murder-dismemberment-of-hong-kong-model",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-04T06:44:01.493Z"
+    },
+    {
+      "headline": "Five people are killed in an accident at the All-Russian Scientific Research Institute of Experimental Physics nuclear…",
+      "date": "2026-12-04",
+      "bucket": "Disaster",
+      "summary": "Five people are killed in an accident at the All-Russian Scientific Research Institute of Experimental Physics nuclear facility in Sarov, Nizhny Novgorod Oblast, Russia.",
+      "url": "https://www.nbcnews.com/world/russia/russian-nuclear-research-center-sarov-nizhny-novgorod-emergency-fire-rcna612771",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-06T12:38:00.764Z"
+    },
+    {
+      "headline": "The casualty toll from the riots in Jayapura and Paniai Regency in Indonesia's Papua region increases to 62 people killed…",
+      "date": "2026-12-04",
+      "bucket": "Conflict",
+      "summary": "Papua conflict — 2026 Papua riots: The casualty toll from the riots in Jayapura and Paniai Regency in Indonesia's Papua region increases to 62 people killed and 69 others injured.",
+      "url": "https://www.aljazeera.com/news/2026/12/4/indonesian-police-report-at-least-62-people-killed-in-papua-unrest",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-09T03:41:06.386Z"
+    },
+    {
+      "headline": "Edmundo González, Venezuela's election winner, returns from exile in Spain",
+      "date": "2026-12-04",
+      "bucket": "Politics",
+      "summary": "González, the retired ambassador widely recognized as the winner of Venezuela's last presidential election, returned from exile Thursday, more than two years after he left the country to avoid arrest.",
+      "url": "https://www.npr.org/2026/12/04/nx-s1-6064742/edmundo-gonzalez-venezuela-return",
+      "firstSeen": "2026-12-04T06:44:01.493Z",
+      "top": true,
+      "bestRank": 1
+    },
+    {
+      "headline": "The Seoul High Court reduces former South Korean president Yoon Suk Yeol's prison sentence from 30 to 23 years for…",
+      "date": "2026-12-04",
+      "bucket": "Law",
+      "summary": "The Seoul High Court reduces former South Korean president Yoon Suk Yeol's prison sentence from 30 to 23 years for ordering drone incursions into North Korea to provoke tensions and justify his December 2024 declaration of martial law.",
+      "url": "https://www.france24.com/en/live-news/20261204-south-korea-cuts-ex-president-s-jail-term-for-drone-flights-to-north-1",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-03T12:49:46.152Z"
+    },
+    {
+      "headline": "A United States F-16 Fighting Falcon crashes near the Strait of Hormuz",
+      "date": "2026-12-04",
+      "bucket": "Conflict",
+      "summary": "Middle Eastern crisis — 2026 Iran war — Aviation shootdowns during the 2026 Iran war: A United States F-16 Fighting Falcon crashes near the Strait of Hormuz. The pilot is rescued by a drone boat.",
+      "url": "https://www.bbc.com/news/articles/ck868y92xjy6o",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "Six gunmen are killed by Israeli troops in southern Syria, after they fired at an Israeli drone",
+      "date": "2026-12-04",
+      "bucket": "Conflict",
+      "summary": "Middle Eastern crisis — 2026 Iran war — Southern Syria conflict: Six gunmen are killed by Israeli troops in southern Syria, after they fired at an Israeli drone. A helicopter is also hit by small-arms fire.",
+      "url": "https://www.reuters.com/world/middle-east/israeli-military-says-it-struck-armed-suspects-southern-syria-2026-12-04/",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "A small plane of unclear origin drops a large amount of anti-governmental leaflets over Havana, Cuba",
+      "date": "2026-12-04",
+      "bucket": "Conflict",
+      "summary": "2026 United States fuel blockade on Cuba: A small plane of unclear origin drops a large amount of anti-governmental leaflets over Havana, Cuba. Cuban authorities call the incident a violation of national airspace, and scrambles fighter jets to respond.",
+      "url": "https://apnews.com/article/plane-drops-leaflets-havana-cuba-8991c5f12875641005808e54c48c29de",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "Three BGB personnel and one Army personnel killed in an ambush by the Kuki-Chin National Front in Bandarban, Bangladesh,…",
+      "date": "2026-12-04",
+      "bucket": "Conflict",
+      "summary": "Chittagong Hill Tracts conflict: Three BGB personnel and one Army personnel killed in an ambush by the Kuki-Chin National Front in Bandarban, Bangladesh, with one BGB personnel and two civilians taken hostage.",
+      "url": "https://en.prothomalo.com/amp/story/bangladesh/ayp7atl1j7",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "The Shiveluch stratovolcano in Kamchatka Krai, Russia, erupts following months of seismic activity, ejecting an ash…",
+      "date": "2026-12-04",
+      "bucket": "Disaster",
+      "summary": "The Shiveluch stratovolcano in Kamchatka Krai, Russia, erupts following months of seismic activity, ejecting an ash column 10 kilometres above sea level.",
+      "url": "https://www.timesnownews.com/world/europe/russias-shiveluch-volcano-erupts-sends-10-km-high-ash-column-into-the-sky-article-156612457",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "2024 South Korean martial law crisis, 2024 South Korean drone intrusion incident in North Korea",
+      "date": "2026-12-04",
+      "bucket": "Law",
+      "summary": "2024 South Korean martial law crisis, 2024 South Korean drone intrusion incident in North Korea",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026-12-04",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "Austria announces that it will expand compulsory military service for its male citizens from six months to nine months…",
+      "date": "2026-12-04",
+      "bucket": "Law",
+      "summary": "Austria announces that it will expand compulsory military service for its male citizens from six months to nine months starting from January 2027, citing the growing threat posed by Russian military aggression as the reason for the extension.",
+      "url": "https://www.reuters.com/world/austria-extend-compulsory-military-service-nine-months-2026-12-04/",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "A Brazilian federal court provisionally authorizes social platform Discord to resume live streaming services exclusively…",
+      "date": "2026-12-04",
+      "bucket": "Law",
+      "summary": "A Brazilian federal court provisionally authorizes social platform Discord to resume live streaming services exclusively for users verified as adults, following a nationwide suspension imposed in August 2026 after a 13-year-old girl died by suicide.",
+      "url": "https://www.manilatimes.net/2026/12/05/world/americas-emea/brazil-court-allows-discord-livestreams-suspended-over-teen-death/2484133",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "Hundreds of demonstrators march through Yangon and Mandalay, Myanmar, in protest of the International Court of Justice's…",
+      "date": "2026-12-04",
+      "bucket": "Law",
+      "summary": "Hundreds of demonstrators march through Yangon and Mandalay, Myanmar, in protest of the International Court of Justice's ruling in the Rohingya genocide case. The march was organized by the Patriotic Myanmar Monks Union and the Nationalist Brothers and Sisters group.",
+      "url": "https://www.aljazeera.com/news/2026/12/4/nationalist-protesters-in-myanmar-rally-against-un-courts-genocide-ruling",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "John Bolton, former national security adviser to United States president Donald Trump, is sentenced to six months…",
+      "date": "2026-12-04",
+      "bucket": "Law",
+      "summary": "John Bolton, former national security adviser to United States president Donald Trump, is sentenced to six months imprisonment for leaking classified information.",
+      "url": "https://www.afp.com/en/us-ex-national-security-advisor-bolton-sentenced-six-months-prison",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "Uzbekistan's ruling Liberal Democratic Party unanimously elects Saida Mirziyoyeva, the eldest daughter and chief of staff…",
+      "date": "2026-12-04",
+      "bucket": "Politics",
+      "summary": "Uzbekistan's ruling Liberal Democratic Party unanimously elects Saida Mirziyoyeva, the eldest daughter and chief of staff of President Shavkat Mirziyoyev, as its leader and renames itself the New Uzbekistan Party.",
+      "url": "https://www.rfi.fr/en/international-news/20261204-uzbek-president-s-daughter-elected-ruling-party-leader",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
       "headline": "‘The Question Is Why’: Europe Ponders Motive as Russia Amplifies Derided Transcript",
       "date": "2026-12-04",
       "bucket": "World",
@@ -12438,16 +14379,6 @@
       "top": true,
       "bestRank": 3,
       "firstSeen": "2026-12-04T12:40:39.125Z"
-    },
-    {
-      "headline": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her brutal murder",
-      "date": "2026-12-04",
-      "bucket": "World",
-      "summary": "The case sent shockwaves through Hong Kong due to Choi's prominence and the violent nature of her death.",
-      "url": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&at_campaign=rss",
-      "firstSeen": "2026-12-04T06:44:01.493Z",
-      "top": true,
-      "bestRank": 4
     },
     {
       "headline": "Insane videos show hero pulling unconscious friend to safety just as train barrels past",
@@ -12700,16 +14631,6 @@
       "firstSeen": "2026-12-06T00:48:55.527Z"
     },
     {
-      "headline": "Five Staff at Russian Nuclear Arms Research Facility Killed. Zelenkyy Claimed Ukrainian Strikes Nearby.",
-      "date": "2026-12-04",
-      "bucket": "World",
-      "summary": "Reported by POLITICO.eu.",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQlNaLWlPQzk5UEdjOE9COG0xTl9EZDlYLXNDY1N0dTI1U2FSVGlGT1o5VkJIQnJtQUROUXpOaXUwaWNlTmFHUlFzYzdjSEg1eC1rWXM5ZW1pc25iMjZNWTJRVllKbWJDXzBURjhfbmVKc0lja2pUWE96UUhhVFdlYTJScG9OQVdDZ1hETy1Ldw?oc=5",
-      "top": true,
-      "bestRank": 16,
-      "firstSeen": "2026-12-06T12:38:00.764Z"
-    },
-    {
       "headline": "Will UAE diplomat Lana Nusseibeh, accused of denying war crimes, be UN's next boss?",
       "date": "2026-12-04",
       "bucket": "Conflict",
@@ -12808,16 +14729,6 @@
       "top": true,
       "bestRank": 23,
       "firstSeen": "2026-12-05T03:35:49.141Z"
-    },
-    {
-      "headline": "How deadly riots in Indonesia's Papua region unfolded",
-      "date": "2026-12-04",
-      "bucket": "World",
-      "summary": "Police say at least 62 people were killed and more than 50 of them were civilians.",
-      "url": "https://www.bbc.co.uk/news/videos/c6930vzq79l3o?at_medium=RSS&at_campaign=rss",
-      "firstSeen": "2026-12-09T03:41:06.386Z",
-      "top": true,
-      "bestRank": 24
     },
     {
       "headline": "King Charles Urged Tech Giants to Put A.I. in ‘Service to Humanity.’ That May Have to Wait.",
@@ -13260,16 +15171,6 @@
       "bestRank": null
     },
     {
-      "headline": "Edmundo González, Venezuela's election winner, returns from exile in Spain",
-      "date": "2026-12-04",
-      "bucket": "Politics",
-      "summary": "González, the retired ambassador widely recognized as the winner of Venezuela's last presidential election, returned from exile Thursday, more than two years after he left the country to avoid arrest.",
-      "url": "https://www.npr.org/2026/12/04/nx-s1-6064742/edmundo-gonzalez-venezuela-return",
-      "firstSeen": "2026-12-04T06:44:01.493Z",
-      "top": false,
-      "bestRank": null
-    },
-    {
       "headline": "Analysis: Trump's total backing for Nvidia's boss comes with stark political risk",
       "date": "2026-12-04",
       "bucket": "World",
@@ -13388,6 +15289,138 @@
       "top": true,
       "bestRank": 1,
       "firstSeen": "2026-12-03T21:38:10.969Z"
+    },
+    {
+      "headline": "Four senior officers of the Syrian Armed Forces, including the commander of the Syrian Navy, are killed and seven others…",
+      "date": "2026-12-03",
+      "bucket": "Conflict",
+      "summary": "Middle Eastern crisis — Houthi–Saudi conflict, Yemeni civil war — Saudi Arabia–Syria relations: Four senior officers of the Syrian Armed Forces, including the commander of the Syrian Navy, are killed and seven others are injured in a Houthi attack at a naval base in Saudi Arabia. The Syrian defense ministry's acknowledgement of the deaths is the first official confirmation that Syrian soldiers were stationed in Saudi",
+      "url": "https://apnews.com/article/saudi-arabia-syrians-killed-houthi-f7861e3c2e78eb3b8a1dabe79d6b2937",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-03T18:43:45.151Z"
+    },
+    {
+      "headline": "The upper house of the Indian Parliament passes a bill to expand the Lok Sabha from 550 to 850 seats",
+      "date": "2026-12-03",
+      "bucket": "Politics",
+      "summary": "Constitution (132nd Amendment) Bill, 2026: The upper house of the Indian Parliament passes a bill to expand the Lok Sabha from 550 to 850 seats. The bill now heads to the state legislatures for ratification.",
+      "url": "https://apnews.com/article/india-parliament-delimitation-modi-boundaries-election-gerrymandering-8cc0a99f68b8a9b778668dc35bf1d019",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-02T15:39:32.903Z"
+    },
+    {
+      "headline": "A Russian ballistic missile strikes a shopping center in Kyiv, Ukraine, killing four people and wounding 26 others",
+      "date": "2026-12-03",
+      "bucket": "Conflict",
+      "summary": "Russo-Ukrainian war — Kyiv strikes, Russian attacks on civilians in the Russo-Ukrainian war: A Russian ballistic missile strikes a shopping center in Kyiv, Ukraine, killing four people and wounding 26 others.",
+      "url": "https://apnews.com/article/russia-ukraine-war-daylight-attacks-c46876006df0b3579938a48d934652c6",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "Saudi forces intercept a Houthi missile targeting Downtown Riyadh, with falling debris striking an office building and…",
+      "date": "2026-12-03",
+      "bucket": "Conflict",
+      "summary": "Middle Eastern crisis — Houthi–Saudi conflict, Yemeni civil war — Saudi Arabia–Syria relations: Saudi forces intercept a Houthi missile targeting Downtown Riyadh, with falling debris striking an office building and injuring at least four people.",
+      "url": "https://www.france24.com/en/live-news/20261203-attack-hits-heart-of-saudi-capital-for-first-time-in-houthi-war",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "The government of Nepal officially declares 3,915 people who went missing during the floods in August (consisting of…",
+      "date": "2026-12-03",
+      "bucket": "Disaster",
+      "summary": "2026–2027 El Niño event — 2026 Nepal–Tibet floods: The government of Nepal officially declares 3,915 people who went missing during the floods in August (consisting of 3,292 Nepalis and 623 foreigners) as deceased, allowing their families to seek compensation for their deaths.",
+      "url": "https://www.itv.com/news/2026-12-03/thousands-missing-in-nepals-august-inundation-declared-dead-by-authorities",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "France's National Assembly votes 134–0, with 49 abstentions, to approve a bill to create a joint committee with Haiti to…",
+      "date": "2026-12-03",
+      "bucket": "World",
+      "summary": "France–Haiti relations — Haitian independence debt, Haitian crisis: France's National Assembly votes 134–0, with 49 abstentions, to approve a bill to create a joint committee with Haiti to assess the indemnity imposed by France in 1825 for the country's independence, and to examine possible restitution. The bill will be submitted to the Senate.",
+      "url": "https://haitiantimes.com/2026/12/03/french-lawmakers-approve-haiti-indemnity-restitution-bill/",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "The German government summons the Russian ambassador Sergey Nechayev in response to a Russian drone strike in Kyiv which…",
+      "date": "2026-12-03",
+      "bucket": "World",
+      "summary": "Germany–Russia relations — Germany and the Russo-Ukrainian war: The German government summons the Russian ambassador Sergey Nechayev in response to a Russian drone strike in Kyiv which damaged the German embassy the day before. German defence minister Boris Pistorius says the incident is part of a wider hybrid warfare campaign being waged against Europe by Vladimir Putin.",
+      "url": "https://www.reuters.com/world/germany-summon-russian-ambassador-after-drone-incident-kyiv-2026-12-03/",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "Denmark signs an agreement to join France's nuclear deterrence force while maintaining the independence of France's…",
+      "date": "2026-12-03",
+      "bucket": "World",
+      "summary": "Denmark–France relations: Denmark signs an agreement to join France's nuclear deterrence force while maintaining the independence of France's nuclear forces and respecting Denmark's existing nuclear weapons policy.",
+      "url": "https://www.reuters.com/world/europe/denmark-says-it-will-sign-nuclear-deterrence-plan-with-france-2026-12-03/",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "Mexican authorities arrest four municipal presidents from the State of Mexico, including those of Valle de Bravo, Villa…",
+      "date": "2026-12-03",
+      "bucket": "Law",
+      "summary": "Operación Enjambre: Mexican authorities arrest four municipal presidents from the State of Mexico, including those of Valle de Bravo, Villa Guerrero, Jilotzingo, and Texcaltitlán, as part of a nationwide investigation campaign to crack down corruption.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-03/mexico-arrests-four-mayors-in-sheinbaum-crackdown-on-corruption",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "The Supreme Court of South Korea upholds a five-year prison sentence for former first lady Kim Keon Hee, the wife of…",
+      "date": "2026-12-03",
+      "bucket": "Law",
+      "summary": "Corruption in South Korea: The Supreme Court of South Korea upholds a five-year prison sentence for former first lady Kim Keon Hee, the wife of ousted president Yoon Suk Yeol, on charges of accepting bribery in exchange for political favors.",
+      "url": "https://apnews.com/article/south-korea-kim-keon-hee-prison-gifts-874fa43cb39ad60ebffcd7fc0a6b8951",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "In a joint operation with Germany, the Czech Republic, and the United States, Serbian police arrest two Russian citizens…",
+      "date": "2026-12-03",
+      "bucket": "Law",
+      "summary": "In a joint operation with Germany, the Czech Republic, and the United States, Serbian police arrest two Russian citizens suspected of running an illegal cryptocurrency money laundering operation, and seize electronic equipment and around US$21,900 in cryptocurrencies and $22,000 of cash in Euros, Russian rubles, and Serbian dinars.",
+      "url": "https://apnews.com/article/serbia-arrests-russian-citizens-crypto-money-laundering-d46eab91055b200d093f4ba2eb31372c",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "The Ethiopian parliament approves constitutional amendments to shift the country from a parliamentary system to a…",
+      "date": "2026-12-03",
+      "bucket": "Politics",
+      "summary": "The Ethiopian parliament approves constitutional amendments to shift the country from a parliamentary system to a presidential system. Incumbent prime minister Abiy Ahmed plans to become president in April 2027.",
+      "url": "https://www.reuters.com/world/africa/ethiopias-prime-minister-abiy-become-president-following-constitutional-changes-2026-12-03/",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-17T14:52:47.632Z"
     },
     {
       "headline": "Army made ‘every effort’ to prevent deaths from Iranian drone in Kuwait, report obtained by AP says",
@@ -13548,16 +15581,6 @@
       "top": true,
       "bestRank": 6,
       "firstSeen": "2026-12-03T12:49:46.152Z"
-    },
-    {
-      "headline": "Navy commander among 4 Syrian officers killed in Houthi attack in Saudi Arabia, officials say",
-      "date": "2026-12-03",
-      "bucket": "World",
-      "summary": "Reported by NBC News.",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRkdnSWl2SWFHeHpza01EUlBidEg5bVdvUkxSYUV1bWtvd2tMVDdZbzJ2a2tFWUF6VUdQWGxYMzZIdENXcEZiUmZ3LXVuNDNBNGtDb3VlYUhyQUVJNG85QWV0UDB3Vk5nSVNteFBSNmZ0czlzQVVZWkIyaUlMcVpTSm54eFBYNm1LTmpRb0FMYUc3czZoYmZRX0xWSjA0TURKSURUM1ByZ2FaUGxSZ1hoeTZOT2QyUWtRNmk0ZG9vZzRWZw?oc=5",
-      "top": true,
-      "bestRank": 6,
-      "firstSeen": "2026-12-03T18:43:45.151Z"
     },
     {
       "headline": "Modi Reasserts Grip on Power in India After Months of Struggle",
@@ -13908,16 +15931,6 @@
       "top": true,
       "bestRank": 26,
       "firstSeen": "2026-12-05T00:46:11.510Z"
-    },
-    {
-      "headline": "Court upholds 5-year prison sentence for former South Korean first lady over luxury gifts",
-      "date": "2026-12-03",
-      "bucket": "World",
-      "summary": "Reported by AP News.",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQaGdNdkpFbzRQb3R5Tkt0QjQzRGJLVzlPazQ0c3NKcFpxLUhlV0FIb3RqU3dwV1daZ3RrUmNwRk52VnFpaWNXY2JNc29CZk0wR3I5MFo4cFhVOFRjQWNRZ3R2M2VCbW1ld1FoUVliX0ZUa2Z4bVFBemdOMzh2ZEVYVng1YldaUVpiWHh4WVY0LU1HSXl0c2gyRHlVX0ZOUQ?oc=5",
-      "top": true,
-      "bestRank": 27,
-      "firstSeen": "2026-12-03T12:49:46.152Z"
     },
     {
       "headline": "Putin Orders Development of Russian Settlements on NATO Territory",
@@ -14516,16 +16529,6 @@
       "top": true,
       "bestRank": 2,
       "firstSeen": "2026-12-02T12:49:58.919Z"
-    },
-    {
-      "headline": "India passes bill to expand Parliament and reserve a third of seats for women",
-      "date": "2026-12-02",
-      "bucket": "Politics",
-      "summary": "Reported by NBC News.",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWDhhazB2ZGhhSTdwZl9DR2lNVmwteXhpbkNSLURlR3dSdmdRdklBS25iNW5vc2phM1YxTjFXbHJGTTdGaEZrYXpMTEVXUTRQd191ZnRVT0JJRmpIUWxCbTFWRlNTVlViX1BEbC05TWozbFNEd3hBUFBqWTJ3RlkwMFNudU5HckROUmltcVNLRjN4NHFleElnRU1vVzA3QkRNbXRGRThBcDg4VXF5?oc=5",
-      "top": true,
-      "bestRank": 2,
-      "firstSeen": "2026-12-02T15:39:32.903Z"
     },
     {
       "headline": "Army investigation defends handling of deadly Iranian drone strike after criticism from Gold Star families",
@@ -15666,16 +17669,6 @@
       "top": true,
       "bestRank": 8,
       "firstSeen": "2026-12-02T21:39:45.524Z"
-    },
-    {
-      "headline": "Tenth Security Council Straw Poll on UN Secretary-General Candidates : What's In Blue",
-      "date": "2026-12-01",
-      "bucket": "World",
-      "summary": "Reported by Financial Times.",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNelRSdmRIVXJ1M1lxNFg1azVPb3pVVXhjU1VOdWwxWWR3eHJpV1M0Tmxva0FtbDhjZEpBRkZNc0RHYk83dzFOSG9MNzVUeFUtU2ZiU0ttUENQLXRyRlQwV2dLbS1kd2ZuZnhCWTMxYWptWDdHdmFCUThGT1ZlbmFyaXJHUnE?oc=5",
-      "top": true,
-      "bestRank": 8,
-      "firstSeen": "2026-12-01T11:25:05.090Z"
     },
     {
       "headline": "PM says no evidence of Russia's 'shadow fleet' in Channel",
@@ -20346,6 +22339,16 @@
       "firstSeen": "2026-11-27T00:46:52.742Z"
     },
     {
+      "headline": "Musk's plan to send a million SpaceX data satellites into space approved",
+      "date": "2026-11-26",
+      "bucket": "World",
+      "summary": "The Starmind constellation aims to be the most cost and energy-efficient way to meet the growing demand for AI computing power.",
+      "url": "https://www.bbc.co.uk/news/articles/cwp836l8n1jgo?at_medium=RSS&at_campaign=rss",
+      "firstSeen": "2026-11-26T09:36:50.949Z",
+      "top": true,
+      "bestRank": 7
+    },
+    {
       "headline": "Nearly 100 Labour MPs including ministerial aides oppose Rosebank oil field",
       "date": "2026-11-26",
       "bucket": "World",
@@ -20987,16 +22990,6 @@
       "bucket": "World",
       "summary": "Text of the treaties will be published this afternoon, alongside legislation designed to enact the bulk of the deal.",
       "url": "https://www.bbc.co.uk/news/articles/c98r7p65edvgo?at_medium=RSS&at_campaign=rss",
-      "firstSeen": "2026-11-26T09:36:50.949Z",
-      "top": false,
-      "bestRank": null
-    },
-    {
-      "headline": "Musk's plan to send a million SpaceX data satellites into space approved",
-      "date": "2026-11-26",
-      "bucket": "World",
-      "summary": "The Starmind constellation aims to be the most cost and energy-efficient way to meet the growing demand for AI computing power.",
-      "url": "https://www.bbc.co.uk/news/articles/cwp836l8n1jgo?at_medium=RSS&at_campaign=rss",
       "firstSeen": "2026-11-26T09:36:50.949Z",
       "top": false,
       "bestRank": null

@@ -11,7 +11,7 @@ import { attachHooks } from "../briefing.js";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const FILE = path.join(ROOT, "data", "current-events", "briefing.json");
-const SECTIONS = new Set(["sports", "entertainment", "world"]);
+const SECTIONS = new Set(["sports", "entertainment", "world", "deaths"]);
 
 function parseJsonValue(text) {
   const start = text.search(/[{\[]/);
@@ -76,6 +76,9 @@ for (const row of data.items) {
       date: String(row.date || "").slice(0, 10),
       url: String(row.url || "").trim(),
       coverage: Math.max(1, Number(row.coverage) || 1),
+      ...(row.pageviews ? { pageviews: Number(row.pageviews) } : {}),
+      ...(row.wikiCurated ? { wikiCurated: true } : {}),
+      ...(row.curated ? { curated: true } : {}),
     })
   );
 }
@@ -87,11 +90,14 @@ if (items.length < 10) {
 const payload = {
   section: "briefing",
   source: "copilot-auto",
-  model: process.env.COPILOT_MODEL || data.model || "claude-haiku-4.5",
+  model: process.env.COPILOT_MODEL || data.model || "gpt-5-mini",
+  ...(data.curated ? { curated: true } : {}),
+  ...(data.curatedCount ? { curatedCount: Number(data.curatedCount) } : {}),
   generatedAt: data.generatedAt || new Date().toISOString(),
   windowStart: data.windowStart || "",
   windowEnd: data.windowEnd || "",
   items,
+  ...(Array.isArray(data.quiz) && data.quiz.length ? { quiz: data.quiz } : {}),
 };
 
 await writeFile(FILE, `${JSON.stringify(payload, null, 2)}\n`);

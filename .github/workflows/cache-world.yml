@@ -32,9 +32,12 @@ jobs:
       - name: Update world archive and feed
         run: node scripts/cache-world.mjs
 
+      - name: Update notable deaths feed
+        run: node scripts/cache-deaths.mjs
+
       - name: Commit updated World data
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           bash scripts/git-push-current-events.sh "Cache world headlines" \
-            data/current-events/world-headlines.json data/current-events/world.json
+            data/current-events/world-headlines.json data/current-events/world.json data/current-events/deaths.json

@@ -1,32 +1,29 @@
 #!/usr/bin/env node
 /**
- * Rewrite the top clustered briefing cards with Copilot Haiku. Chunks stay
- * under Haiku's output cap. A failed chunk keeps heuristic summaries for
- * that slice; if every chunk fails, restore the fallback file.
+ * Curate the top 25–30 Tuesday pub-trivia stories + generate 12–15 weekly
+ * multiple-choice quiz questions using Copilot CLI (with automatic model fallback).
+ *
+ * Feeds Copilot a balanced ~100-item candidate shortlist across World/US/Science,
+ * Notable Deaths, Sports, and Entertainment so the LLM actually SELECTS what a
+ * pub-trivia host would ask, rather than merely copy-editing a noisy heuristic top 40.
+ * If Copilot fails, restores the upgraded balanced heuristic fallback.
  */
 
 import { spawnSync } from "node:child_process";
 import { copyFile, readFile, writeFile } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
 import path from "node:path";
-import { BRIEFING_FEATURED } from "../briefing.js";
+import { buildCandidatePool, extractHooks } from "../briefing.js";
+import { runCopilotWithFallback } from "./lib/copilot-cli.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const FILE = path.join(ROOT, "data", "current-events", "briefing.json");
-const PROMPT = path.join(ROOT, "scripts", "briefing-copilot-prompt.mjs");
-const APPLY = path.join(ROOT, "scripts", "apply-briefing-rewrite.mjs");
-const APPLY_MERGES = path.join(ROOT, "scripts", "apply-briefing-merges.mjs");
+const CURATE_PROMPT = path.join(ROOT, "scripts", "briefing-curate-prompt.md");
+const APPLY_CURATE = path.join(ROOT, "scripts", "apply-briefing-curate.mjs");
 const VALIDATE = path.join(ROOT, "scripts", "validate-briefing.mjs");
 const FALLBACK = process.env.BRIEFING_FALLBACK || "/tmp/briefing.fallback.json";
 const INPUT = process.env.BRIEFING_INPUT || "/tmp/briefing.input.json";
-const CHUNK = Math.max(40, Number(process.env.BRIEFING_CHUNK_SIZE || 200));
-const TOP = Math.max(10, Number(process.env.BRIEFING_TOP_N || BRIEFING_FEATURED));
-/** Combover sees farther down the list so announcement+reaction pairs still get judged. */
-const MERGE_TOP = Math.max(
-  TOP,
-  Number(process.env.BRIEFING_MERGE_TOP || Math.max(120, TOP * 3))
-);
-const MODEL = process.env.COPILOT_MODEL || "claude-haiku-4.5";
+const MODEL = process.env.COPILOT_MODEL || "gpt-5-mini";
 
 function runNode(script, args, extraEnv, stdio) {
   return spawnSync(process.execPath, [script, ...args], {
@@ -38,6 +35,11 @@ function runNode(script, args, extraEnv, stdio) {
   });
 }
 
+function clip(s, n = 260) {
+  const t = String(s || "").replace(/\s+/g, " ").trim();
+  return t.length <= n ? t : `${t.slice(0, n - 1).replace(/\s+\S*$/, "")}…`;
+}
+
 const original = JSON.parse(await readFile(INPUT, "utf8"));
 const total = Array.isArray(original.items) ? original.items.length : 0;
 if (total < 10) {
@@ -46,129 +48,97 @@ if (total < 10) {
 
 await copyFile(FALLBACK, FILE);
 
-function runCopilot(promptText) {
-  return spawnSync(
-    "copilot",
-    [
-      `--model=${MODEL}`,
-      "-s",
-      "--no-ask-user",
-      "--available-tools=view",
-      "--excluded-tools=create,edit,apply_patch,bash,powershell",
-      "--deny-tool=write",
-      "--deny-tool=shell",
-    ],
-    {
-      cwd: ROOT,
-      input: promptText,
-      encoding: "utf8",
-      maxBuffer: 32 * 1024 * 1024,
-      stdio: ["pipe", "pipe", "inherit"],
-    }
-  );
-}
-
-{
-  const mergeUntil = Math.min(MERGE_TOP, total);
-  console.log(
-    `  [briefing] Copilot combover on top ${mergeUntil} for same-story merges`
-  );
-  const mergePrompt = runNode(
-    PROMPT,
-    [],
-    {
-      BRIEFING_INPUT: INPUT,
-      BRIEFING_OFFSET: "0",
-      BRIEFING_LIMIT: String(mergeUntil),
-      BRIEFING_MERGE: "1",
-      COPILOT_MODEL: MODEL,
-    }
-  );
-  if (mergePrompt.status === 0 && mergePrompt.stdout) {
-    const mergeOut = "/tmp/briefing.copilot.merges.txt";
-    const copilot = runCopilot(mergePrompt.stdout);
-    await writeFile(mergeOut, copilot.stdout || "");
-    if (copilot.stdout) {
-      const applied = runNode(
-        APPLY_MERGES,
-        [mergeOut, INPUT],
-        { BRIEFING_TOP_N: String(TOP), COPILOT_MODEL: MODEL },
-        "inherit"
-      );
-      if (applied.status !== 0) {
-        console.log("  [briefing] combover unusable — keeping clustered cards");
-      }
-    } else {
-      console.log("  [briefing] combover was empty — keeping clustered cards");
-    }
-  } else {
-    console.log("  [briefing] combover prompt failed — keeping clustered cards");
+const pool = buildCandidatePool(original.items);
+const candidates = pool.map((item, id) => {
+  const hooks =
+    item.hooks && Object.keys(item.hooks).length
+      ? item.hooks
+      : extractHooks(item);
+  const row = {
+    id,
+    section: item.section,
+    tag: item.tag,
+    date: item.date,
+    headline: item.headline,
+    people: item.people || [],
+    summary: clip(item.summary, 280),
+    coverage: item.coverage || 1,
+    url: item.url || "",
+  };
+  if (item.pageviews) row.pageviews = item.pageviews;
+  if (item.wikiCurated) row.wikiCurated = true;
+  if (hooks.who?.length || hooks.what?.length || hooks.number?.length || hooks.where?.length) {
+    row.hooks = hooks;
   }
-}
-
-const rewriteUntil = Math.min(TOP, JSON.parse(await readFile(INPUT, "utf8")).items.length);
-let chunksOk = 0;
-for (let offset = 0; offset < rewriteUntil; offset += CHUNK) {
-  const limit = Math.min(CHUNK, rewriteUntil - offset);
-  console.log(
-    `  [briefing] Copilot chunk ${offset + 1}–${offset + limit} of top ${rewriteUntil} (${total} ranked)`
-  );
-  const prompt = runNode(
-    PROMPT,
-    [],
-    {
-      BRIEFING_INPUT: INPUT,
-      BRIEFING_OFFSET: String(offset),
-      BRIEFING_LIMIT: String(limit),
-      COPILOT_MODEL: MODEL,
-    }
-  );
-  if (prompt.status !== 0) {
-    console.error(prompt.stderr || prompt.stdout || "prompt failed");
-    continue;
+  if (Array.isArray(item.angles) && item.angles.length) {
+    row.angles = item.angles.slice(0, 4).map((a) => clip(a, 140));
   }
+  return row;
+});
 
-  const copilot = runCopilot(prompt.stdout);
-  const outPath = `/tmp/briefing.copilot.${offset}.txt`;
-  await writeFile(outPath, copilot.stdout || "");
-  if (!copilot.stdout) {
-    console.log(`  [briefing] chunk at ${offset} was empty — keeping heuristic`);
-    continue;
-  }
-
-  const apply = runNode(
-    APPLY,
-    [outPath, INPUT],
+const candidatesFile = "/tmp/briefing.candidates.json";
+await writeFile(
+  candidatesFile,
+  JSON.stringify(
     {
-      BRIEFING_OFFSET: String(offset),
-      BRIEFING_LIMIT: String(limit),
-      COPILOT_MODEL: MODEL,
+      windowStart: original.windowStart || "",
+      windowEnd: original.windowEnd || "",
+      candidates,
     },
-    "inherit"
-  );
-  if (apply.status === 0) chunksOk += 1;
-  else {
-    console.log(
-      `  [briefing] chunk at ${offset} was unusable — keeping heuristic for this slice`
-    );
-  }
-}
+    null,
+    2
+  )
+);
 
-if (!chunksOk) {
+const instructions = (await readFile(CURATE_PROMPT, "utf8")).trim();
+const promptCandidates = candidates.map(({ url, ...rest }) => rest);
+const promptInput = {
+  windowStart: original.windowStart || "",
+  windowEnd: original.windowEnd || "",
+  candidates: promptCandidates,
+};
+const promptText = `${instructions}\n\nINPUT:\n${JSON.stringify(promptInput, null, 2)}\n`;
+
+console.log(
+  `  [briefing] Copilot curating top 25–30 + weekly quiz from ${candidates.length} balanced candidates (preferred: ${MODEL})`
+);
+const copilot = runCopilotWithFallback(promptText, {
+  cwd: ROOT,
+  preferredModel: MODEL,
+});
+const outPath = "/tmp/briefing.copilot.curate.txt";
+await writeFile(outPath, copilot.stdout || "");
+
+if (!copilot.stdout || !copilot.stdout.trim()) {
   await copyFile(FALLBACK, FILE);
   console.log(
-    "  [briefing] all Copilot chunks failed — keeping full heuristic ranking"
+    "  [briefing] Copilot curate returned empty output — keeping balanced heuristic ranking"
   );
   process.exit(1);
 }
 
-const validate = runNode(VALIDATE, [], { COPILOT_MODEL: MODEL }, "inherit");
+const usedModel = copilot.model || MODEL;
+const applied = runNode(
+  APPLY_CURATE,
+  [outPath, candidatesFile, INPUT],
+  { COPILOT_MODEL: usedModel },
+  "inherit"
+);
+if (applied.status !== 0) {
+  await copyFile(FALLBACK, FILE);
+  console.log(
+    "  [briefing] Copilot curate output was unusable — keeping balanced heuristic ranking"
+  );
+  process.exit(1);
+}
+
+const validate = runNode(VALIDATE, [], { COPILOT_MODEL: usedModel }, "inherit");
 if (validate.status !== 0) {
   await copyFile(FALLBACK, FILE);
   console.log(
-    "  [briefing] Copilot briefing was invalid — keeping full heuristic ranking"
+    "  [briefing] Copilot briefing failed validation — keeping balanced heuristic ranking"
   );
   process.exit(1);
 }
 
-console.log(`  [briefing] Copilot finished ${chunksOk} chunk(s)`);
+console.log(`  [briefing] Copilot curation succeeded with model ${usedModel}`);

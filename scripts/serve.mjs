@@ -45,7 +45,7 @@ function runRefresh() {
         process.stdout.write(stdout || "");
         if (stderr) process.stderr.write(stderr);
         const out = { ok: !err, sections: {} };
-        for (const s of ["netflix", "sports", "entertainment", "world", "briefing"]) {
+        for (const s of ["netflix", "sports", "entertainment", "world", "deaths", "briefing"]) {
           try {
             out.sections[s] = JSON.parse(
               await readFile(path.join(ROOT, "data", "current-events", `${s}.json`), "utf8")
@@ -75,6 +75,7 @@ const server = http.createServer(async (req, res) => {
         sports: out.sections.sports,
         entertainment: out.sections.entertainment,
         world: out.sections.world,
+        deaths: out.sections.deaths,
         briefing: out.sections.briefing,
       })
     );
