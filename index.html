@@ -111,7 +111,18 @@
         aria-live="polite"
         hidden
       >
-        <p class="now-playing-caption-kicker" id="now-playing-caption-kicker" hidden></p>
+        <div class="now-playing-caption-head">
+          <p class="now-playing-caption-kicker" id="now-playing-caption-kicker" hidden></p>
+          <button
+            type="button"
+            class="bookmark-icon-btn now-playing-caption-bm"
+            id="now-playing-caption-bm"
+            aria-pressed="false"
+            aria-label="Bookmark current item"
+            title="Bookmark current item"
+            hidden
+          ></button>
+        </div>
         <p class="now-playing-caption-text" id="now-playing-caption-text"></p>
         <p class="now-playing-caption-answer" id="now-playing-caption-answer" hidden></p>
         <p class="now-playing-caption-note" id="now-playing-caption-note" hidden></p>
@@ -128,6 +139,15 @@
           <span class="now-playing-status" id="now-playing-status"></span>
         </div>
         <div class="now-playing-actions">
+          <button
+            type="button"
+            class="now-playing-btn now-playing-bm"
+            id="now-playing-bm"
+            aria-pressed="false"
+            aria-label="Bookmark current item"
+            title="Bookmark current item"
+            hidden
+          ></button>
           <button
             type="button"
             class="now-playing-btn now-playing-caption-toggle"

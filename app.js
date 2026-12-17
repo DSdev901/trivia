@@ -293,10 +293,12 @@ function initFloatingChrome() {
   const dock = document.getElementById("now-playing-dock");
   const captionBox = document.getElementById("now-playing-caption");
   const captionKicker = document.getElementById("now-playing-caption-kicker");
+  const captionBmBtn = document.getElementById("now-playing-caption-bm");
   const captionText = document.getElementById("now-playing-caption-text");
   const captionAnswer = document.getElementById("now-playing-caption-answer");
   const captionNote = document.getElementById("now-playing-caption-note");
   const captionToggle = document.getElementById("now-playing-caption-toggle");
+  const barBmBtn = document.getElementById("now-playing-bm");
   const voiceEl = document.getElementById("now-playing-voice");
   const statusEl = document.getElementById("now-playing-status");
   const pauseBtn = document.getElementById("now-playing-pause");
@@ -356,6 +358,30 @@ function initFloatingChrome() {
     if (captionBox) captionBox.hidden = !showCaption;
     document.body.classList.toggle("has-now-playing-caption", showCaption);
 
+    const bmEntry = showBar ? st.caption?.bookmark || null : null;
+    const bmOn = bmEntry ? isBookmarked(bmEntry.id) : false;
+    if (captionBmBtn) {
+      captionBmBtn.hidden = !bmEntry;
+      if (bmEntry) {
+        captionBmBtn.classList.toggle("is-on", bmOn);
+        captionBmBtn.setAttribute("aria-pressed", String(bmOn));
+        captionBmBtn.setAttribute("aria-label", bmOn ? "Remove bookmark" : "Bookmark current item");
+        captionBmBtn.title = bmOn ? "Bookmarked" : "Bookmark current item";
+        captionBmBtn.innerHTML = bookmarkIconHtml(bmOn);
+      }
+    }
+    if (barBmBtn) {
+      // Show on the bar whenever bookmarkable and the caption card is hidden.
+      barBmBtn.hidden = !bmEntry || showCaption;
+      if (bmEntry) {
+        barBmBtn.classList.toggle("is-on", bmOn);
+        barBmBtn.setAttribute("aria-pressed", String(bmOn));
+        barBmBtn.setAttribute("aria-label", bmOn ? "Remove bookmark" : "Bookmark current item");
+        barBmBtn.title = bmOn ? "Bookmarked" : "Bookmark current item";
+        barBmBtn.innerHTML = bookmarkIconHtml(bmOn);
+      }
+    }
+
     if (showCaption && st.caption) {
       const { kicker = "", text = "", answer = "", note = "" } = st.caption;
       if (captionKicker) {
@@ -379,6 +405,39 @@ function initFloatingChrome() {
 
   if (dock) {
     subscribeSpeechPlayback(renderDock);
+    const toggleCurrentSpokenBookmark = () => {
+      const bmEntry = lastPlayback.caption?.bookmark;
+      if (!bmEntry) return;
+      const now = toggleBookmark(bmEntry);
+      renderDock(lastPlayback);
+      // Keep any visible card/button on the current view in sync.
+      document.querySelectorAll(`[data-bm-sync="${CSS.escape(bmEntry.id)}"]`).forEach((btn) => {
+        btn.classList.toggle("is-on", now);
+        btn.setAttribute("aria-pressed", String(now));
+        if (btn.classList.contains("bookmark-pill-btn")) {
+          btn.innerHTML = `${bookmarkIconHtml(now)}<span>${now ? "Bookmarked" : "Bookmark"}</span>`;
+          btn.closest("li")?.classList.toggle("is-bookmarked", now);
+        } else {
+          btn.innerHTML = bookmarkIconHtml(now);
+          btn.title = now ? "Bookmarked" : "Bookmark question";
+          btn.closest(".movie-q")?.classList.toggle("is-bookmarked", now);
+        }
+      });
+      // Refresh Study rounds bookmark shortcut count if present.
+      const shortcut = document.querySelector("#batches-bm-shortcut");
+      if (shortcut && state.category && bmEntry.categoryId === state.category.id) {
+        const count = bookmarkCount(state.category.id);
+        const isMov = state.category.type === "movies";
+        shortcut.hidden = count === 0;
+        const link = shortcut.querySelector("a");
+        if (link && count > 0) {
+          link.innerHTML = `${bookmarkIconHtml(true)}<span>Study ${count} bookmarked ${isMov ? (count === 1 ? "question" : "questions") : (count === 1 ? "fact" : "facts")} →</span>`;
+        }
+      }
+    };
+
+    captionBmBtn?.addEventListener("click", toggleCurrentSpokenBookmark);
+    barBmBtn?.addEventListener("click", toggleCurrentSpokenBookmark);
     captionToggle?.addEventListener("click", () => {
       captionOpen = !captionOpen;
       saveCaptionPref(captionOpen);
@@ -961,6 +1020,12 @@ function openCategory(id) {
   goToHash([id]);
 }
 
+function bookmarkIconHtml(filled = false) {
+  return filled
+    ? `<svg class="bm-svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M6.5 3.5h11a1.5 1.5 0 0 1 1.5 1.5v15.6a.6.6 0 0 1-.96.48L12 16.4l-6.04 4.68a.6.6 0 0 1-.96-.48V5a1.5 1.5 0 0 1 1.5-1.5Z"/></svg>`
+    : `<svg class="bm-svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M6.5 4h11a1 1 0 0 1 1 1v15.1L12 15.6l-6.5 4.5V5a1 1 0 0 1 1-1Z"/></svg>`;
+}
+
 function renderHub(category) {
   const flagged = flagCount(category.id);
   const saved = bookmarkCount(category.id);
@@ -999,11 +1064,11 @@ function renderHub(category) {
         }</p>
       </a>
       <a class="hub-card" href="${href([category.id, "bookmarks"])}">
-        <h3>★ Bookmarked${saved ? ` (${saved})` : ""}</h3>
+        <h3 class="bm-inline-head">${bookmarkIconHtml(true)}<span>Bookmarked${saved ? ` (${saved})` : ""}</span></h3>
         <p>${
           saved
             ? `${saved} saved ${isMovies ? (saved === 1 ? "question" : "questions") : (saved === 1 ? "fact" : "facts")} — review, listen, or quiz just these.`
-            : `Tap ★ on any ${isMovies ? "question" : "fact"} while studying or quizzing to build a custom review deck.`
+            : `Tap the bookmark icon on any ${isMovies ? "question" : "fact"} while studying or quizzing to build a custom review deck.`
         }</p>
       </a>
       ${
@@ -1187,13 +1252,11 @@ async function renderBatches(category) {
       <button type="button" class="text-btn studied-reset" id="batches-studied-reset">Clear progress</button>
     </div>`;
 
-  const bookmarkShortcutHtml = savedCount
-    ? `<div class="bookmark-shortcut-row">
+  const bookmarkShortcutHtml = `<div class="bookmark-shortcut-row" id="batches-bm-shortcut" ${savedCount ? "" : "hidden"}>
         <a class="bookmark-shortcut-link" href="${href([category.id, "bookmarks"])}">
-          ★ Study ${savedCount} bookmarked ${isMovies ? (savedCount === 1 ? "question" : "questions") : (savedCount === 1 ? "fact" : "facts")} →
+          ${bookmarkIconHtml(true)}<span>Study ${savedCount} bookmarked ${isMovies ? (savedCount === 1 ? "question" : "questions") : (savedCount === 1 ? "fact" : "facts")} →</span>
         </a>
-      </div>`
-    : "";
+      </div>`;
 
   els.batches.innerHTML = `
     ${crumbsHtml(
@@ -1432,6 +1495,19 @@ async function renderBatches(category) {
               text: String(q.question || "").trim(),
               answer: String(q.answer || "").trim(),
               note: String(q.note || "").trim(),
+              bookmark: {
+                id: movieBookmarkId(category.id, q.id || `${b.batch}-${idx}`),
+                categoryId: category.id,
+                kind: "movie",
+                questionId: q.id || `${b.batch}-${idx}`,
+                batch: b.batch,
+                questionIndex: idx,
+                film,
+                question: q.question,
+                answer: q.answer,
+                note: q.note || "",
+                choices: Array.isArray(q.choices) ? q.choices : [],
+              },
             })),
             meta: { batch: b.batch },
           });
@@ -1448,6 +1524,17 @@ async function renderBatches(category) {
               captions: facts.map((fact, idx) => ({
                 kicker: `#${p.number} ${p.name} (${p.served}) · Fact ${idx + 1} of ${facts.length}`,
                 text: String(fact || "").trim(),
+                bookmark: {
+                  id: factBookmarkId(category.id, p.number, idx),
+                  categoryId: category.id,
+                  kind: "fact",
+                  batch: b.batch,
+                  presidentNumber: p.number,
+                  presidentName: p.name,
+                  served: p.served,
+                  factIndex: idx,
+                  fact,
+                },
               })),
               meta: { batch: b.batch },
             });
@@ -1739,6 +1826,17 @@ async function renderPresidents(batch) {
           ? facts.map((fact, fIdx) => ({
               kicker: `#${p.number} ${p.name} (${p.served}) · Fact ${fIdx + 1} of ${facts.length}`,
               text: String(fact || "").trim(),
+              bookmark: {
+                id: factBookmarkId(category.id, p.number, fIdx),
+                categoryId: category.id,
+                kind: "fact",
+                batch: batch.batch,
+                presidentNumber: p.number,
+                presidentName: p.name,
+                served: p.served,
+                factIndex: fIdx,
+                fact,
+              },
             }))
           : [
               {
@@ -2051,14 +2149,16 @@ async function renderMovieRound(batch) {
           return `
         <article class="movie-q${saved ? " is-bookmarked" : ""}" data-index="${i}">
           <div class="movie-q-row">
-            <button type="button" class="movie-q-toggle" data-index="${i}" aria-expanded="false" aria-controls="${ansId}">
+            <div class="movie-q-rail">
               <span class="num">#${i + 1}</span>
+              <button type="button" class="bookmark-icon-btn${saved ? " is-on" : ""}" data-index="${i}" data-bm-sync="${escapeHtml(bmId)}" aria-pressed="${saved}" aria-label="${saved ? "Remove bookmark" : "Bookmark question"}" title="${saved ? "Bookmarked" : "Bookmark question"}">${bookmarkIconHtml(saved)}</button>
+            </div>
+            <button type="button" class="movie-q-toggle" data-index="${i}" aria-expanded="false" aria-controls="${ansId}">
               <span class="prompt">${escapeHtml(q.question)}</span>
               <svg class="movie-q-chevron" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
                 <path fill="currentColor" d="M9.4 6.6a1 1 0 0 1 1.4 0l5.2 5.2a1 1 0 0 1 0 1.4l-5.2 5.2a1 1 0 1 1-1.4-1.4L13.9 12 9.4 7.6a1 1 0 0 1 0-1.4Z"/>
               </svg>
             </button>
-            <button type="button" class="bookmark-icon-btn${saved ? " is-on" : ""}" data-index="${i}" aria-pressed="${saved}" aria-label="${saved ? "Remove bookmark" : "Bookmark question"}" title="${saved ? "Bookmarked" : "Bookmark question"}">${saved ? "★" : "☆"}</button>
           </div>
           <div class="movie-q-answer" id="${ansId}" hidden>
             <div class="movie-q-answer-inner">
@@ -2120,6 +2220,19 @@ async function renderMovieRound(batch) {
         text: String(q.question || "").trim(),
         answer: String(q.answer || "").trim(),
         note: String(q.note || "").trim(),
+        bookmark: {
+          id: movieBookmarkId(category.id, q.id || `${batch.batch}-${i}`),
+          categoryId: category.id,
+          kind: "movie",
+          questionId: q.id || `${batch.batch}-${i}`,
+          batch: batch.batch,
+          questionIndex: i,
+          film,
+          question: q.question,
+          answer: q.answer,
+          note: q.note || "",
+          choices: Array.isArray(q.choices) ? q.choices : [],
+        },
       })),
     highlight: (lineIndex) => {
       els.presidents.querySelectorAll(".movie-q").forEach((card) => {
@@ -2162,7 +2275,7 @@ async function renderMovieRound(batch) {
       btn.setAttribute("aria-pressed", String(now));
       btn.setAttribute("aria-label", now ? "Remove bookmark" : "Bookmark question");
       btn.title = now ? "Bookmarked" : "Bookmark question";
-      btn.textContent = now ? "★" : "☆";
+      btn.innerHTML = bookmarkIconHtml(now);
       btn.closest(".movie-q")?.classList.toggle("is-bookmarked", now);
     });
   });
@@ -2361,8 +2474,8 @@ async function renderPresidentDetail() {
               <li data-n="${i + 1}" class="${flagged ? "is-flagged" : ""}${saved ? " is-bookmarked" : ""}" data-fact-index="${i}">
                 <div class="fact-text">${escapeHtml(fact)}</div>
                 <div class="fact-actions">
-                  <button type="button" class="bookmark-pill-btn ${saved ? "is-on" : ""}" data-bm-index="${i}" aria-pressed="${saved}">
-                    ${saved ? "★ Bookmarked" : "☆ Bookmark"}
+                  <button type="button" class="bookmark-pill-btn ${saved ? "is-on" : ""}" data-bm-index="${i}" data-bm-sync="${escapeHtml(bmId)}" aria-pressed="${saved}">
+                    ${bookmarkIconHtml(saved)}<span>${saved ? "Bookmarked" : "Bookmark"}</span>
                   </button>
                   ${
                     canFlag
@@ -2390,6 +2503,17 @@ async function renderPresidentDetail() {
       president.trivia.map((fact, i) => ({
         kicker: `#${president.number} ${president.name} (${president.served}) · Fact ${i + 1} of ${president.trivia.length}`,
         text: String(fact || "").trim(),
+        bookmark: {
+          id: factBookmarkId(state.category.id, president.number, i),
+          categoryId: state.category.id,
+          kind: "fact",
+          batch: batchNum,
+          presidentNumber: president.number,
+          presidentName: president.name,
+          served: president.served,
+          factIndex: i,
+          fact,
+        },
       })),
     highlight: (lineIndex) => {
       els.detail.querySelectorAll(".facts li").forEach((li) => {
@@ -2417,7 +2541,7 @@ async function renderPresidentDetail() {
       });
       btn.classList.toggle("is-on", now);
       btn.setAttribute("aria-pressed", String(now));
-      btn.textContent = now ? "★ Bookmarked" : "☆ Bookmark";
+      btn.innerHTML = `${bookmarkIconHtml(now)}<span>${now ? "Bookmarked" : "Bookmark"}</span>`;
       btn.closest("li")?.classList.toggle("is-bookmarked", now);
     });
   });
@@ -2588,9 +2712,9 @@ async function renderBookmarks(category) {
         ],
         escapeHtml
       )}
-      <h2 class="section-title">★ Bookmarked</h2>
+      <h2 class="section-title bm-inline-head">${bookmarkIconHtml(true)}<span>Bookmarked</span></h2>
       <p class="lede">No bookmarked ${isMovies ? "questions" : "facts"} yet.</p>
-      <p class="empty-flags">Tap the ☆ star on any ${
+      <p class="empty-flags">Tap the bookmark icon on any ${
         isMovies ? "question in Study or Quiz mode" : "fact in Study or Quiz mode"
       } to save it here for focused review, audio playback, and quizzing.</p>
       <div class="setup-actions">
@@ -2628,8 +2752,11 @@ async function renderBookmarks(category) {
         return `
         <article class="movie-q is-bookmarked" data-index="${i}" data-bm-id="${escapeHtml(bm.id)}" data-film="${escapeHtml(bm.film || "")}">
           <div class="movie-q-row">
-            <button type="button" class="movie-q-toggle" data-index="${i}" aria-expanded="false" aria-controls="${ansId}">
+            <div class="movie-q-rail">
               <span class="num">#${i + 1}</span>
+              <button type="button" class="bookmark-icon-btn is-on" data-remove-bm="${escapeHtml(bm.id)}" aria-pressed="true" aria-label="Remove bookmark" title="Remove bookmark">${bookmarkIconHtml(true)}</button>
+            </div>
+            <button type="button" class="movie-q-toggle" data-index="${i}" aria-expanded="false" aria-controls="${ansId}">
               <span class="prompt">
                 ${meta ? `<span class="bm-card-meta">${escapeHtml(meta)}</span>` : ""}
                 <span>${escapeHtml(bm.question)}</span>
@@ -2638,7 +2765,6 @@ async function renderBookmarks(category) {
                 <path fill="currentColor" d="M9.4 6.6a1 1 0 0 1 1.4 0l5.2 5.2a1 1 0 0 1 0 1.4l-5.2 5.2a1 1 0 1 1-1.4-1.4L13.9 12 9.4 7.6a1 1 0 0 1 0-1.4Z"/>
               </svg>
             </button>
-            <button type="button" class="bookmark-icon-btn is-on" data-remove-bm="${escapeHtml(bm.id)}" aria-pressed="true" aria-label="Remove bookmark" title="Remove bookmark">★</button>
           </div>
           <div class="movie-q-answer" id="${ansId}" hidden>
             <div class="movie-q-answer-inner">
@@ -2652,7 +2778,7 @@ async function renderBookmarks(category) {
         <article class="bm-fact-card" data-index="${i}" data-bm-id="${escapeHtml(bm.id)}" data-film="">
           <div class="bm-fact-head">
             <span class="bm-card-meta">#${bm.presidentNumber} ${escapeHtml(bm.presidentName)}${bm.served ? ` (${escapeHtml(bm.served)})` : ""}</span>
-            <button type="button" class="bookmark-icon-btn is-on" data-remove-bm="${escapeHtml(bm.id)}" aria-pressed="true" aria-label="Remove bookmark" title="Remove bookmark">★</button>
+            <button type="button" class="bookmark-icon-btn is-on" data-remove-bm="${escapeHtml(bm.id)}" aria-pressed="true" aria-label="Remove bookmark" title="Remove bookmark">${bookmarkIconHtml(true)}</button>
           </div>
           <p class="bm-fact-text">${escapeHtml(bm.fact)}</p>
         </article>`;
@@ -2667,7 +2793,7 @@ async function renderBookmarks(category) {
       ],
       escapeHtml
     )}
-    <h2 class="section-title">★ Bookmarked (${allItems.length})</h2>
+    <h2 class="section-title bm-inline-head">${bookmarkIconHtml(true)}<span>Bookmarked (${allItems.length})</span></h2>
     <p class="lede">Review, listen to, or quiz just the ${
       isMovies ? "questions" : "facts"
     } you’ve bookmarked in ${escapeHtml(category.name)}.</p>
@@ -3180,7 +3306,7 @@ function renderQuizQuestion() {
         ${
           canBookmarkQuiz
             ? `<button type="button" class="bookmark-pill-btn ${bookmarked ? "is-on" : ""}" id="bookmark-quiz-q" aria-pressed="${bookmarked}">
-          ${bookmarked ? "★ Bookmarked" : "☆ Bookmark"}
+          ${bookmarkIconHtml(bookmarked)}<span>${bookmarked ? "Bookmarked" : "Bookmark"}</span>
         </button>`
             : ""
         }
@@ -3231,7 +3357,7 @@ function renderQuizQuestion() {
     if (btn) {
       btn.classList.toggle("is-on", now);
       btn.setAttribute("aria-pressed", String(now));
-      btn.textContent = now ? "★ Bookmarked" : "☆ Bookmark";
+      btn.innerHTML = `${bookmarkIconHtml(now)}<span>${now ? "Bookmarked" : "Bookmark"}</span>`;
     }
   });
 
