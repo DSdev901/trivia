@@ -1984,9 +1984,8 @@ export async function speakPlaylist(units, opts = {}) {
   };
 
   const voiceLabel = shortVoiceName(preferred, rankedEnglishNow());
-  const singleUnitMultiLine =
-    cleanUnits.length === 1 && (cleanUnits[0]?.lines?.length || 0) > 1;
-  const canSkip = cleanUnits.length > 1 || singleUnitMultiLine;
+  const totalLines = cleanUnits.reduce((sum, u) => sum + u.lines.length, 0);
+  const canSkip = totalLines > 1 || unitLoops > 1 || playlistLoops > 1;
   const hideCaption = Boolean(opts.hideCaption);
   const captionFor = (unit, lineIndex) => {
     if (hideCaption) return null;
@@ -2013,164 +2012,206 @@ export async function speakPlaylist(units, opts = {}) {
     status: "Starting playlist…",
   });
 
+  const stepForward = (c) => {
+    const unit = cleanUnits[c.uIdx];
+    if (c.i + 1 < unit.lines.length) {
+      return { pLoop: c.pLoop, uIdx: c.uIdx, uLoop: c.uLoop, i: c.i + 1, boundary: "item" };
+    }
+    if (c.uLoop + 1 < unitLoops) {
+      return { pLoop: c.pLoop, uIdx: c.uIdx, uLoop: c.uLoop + 1, i: 0, boundary: "unitLoop" };
+    }
+    if (c.uIdx + 1 < cleanUnits.length) {
+      return { pLoop: c.pLoop, uIdx: c.uIdx + 1, uLoop: 0, i: 0, boundary: "unit" };
+    }
+    if (c.pLoop + 1 < playlistLoops) {
+      return { pLoop: c.pLoop + 1, uIdx: 0, uLoop: 0, i: 0, boundary: "playlist" };
+    }
+    return null;
+  };
+
+  const stepBackward = (c) => {
+    if (c.i > 0) {
+      return { pLoop: c.pLoop, uIdx: c.uIdx, uLoop: c.uLoop, i: c.i - 1, boundary: "item" };
+    }
+    if (c.uLoop > 0) {
+      return {
+        pLoop: c.pLoop,
+        uIdx: c.uIdx,
+        uLoop: c.uLoop - 1,
+        i: cleanUnits[c.uIdx].lines.length - 1,
+        boundary: "unitLoop",
+      };
+    }
+    if (c.uIdx > 0) {
+      const prevUnit = cleanUnits[c.uIdx - 1];
+      return {
+        pLoop: c.pLoop,
+        uIdx: c.uIdx - 1,
+        uLoop: unitLoops - 1,
+        i: prevUnit.lines.length - 1,
+        boundary: "unit",
+      };
+    }
+    if (c.pLoop > 0) {
+      const lastU = cleanUnits.length - 1;
+      return {
+        pLoop: c.pLoop - 1,
+        uIdx: lastU,
+        uLoop: unitLoops - 1,
+        i: cleanUnits[lastU].lines.length - 1,
+        boundary: "playlist",
+      };
+    }
+    return { pLoop: 0, uIdx: 0, uLoop: 0, i: 0, boundary: "restart" };
+  };
+
   try {
-    for (let pLoop = 0; pLoop < playlistLoops; pLoop += 1) {
-      if (!stillThis()) break;
-      if (pLoop > 0 && playlistPadMs > 0) {
-        const tok = playlistSkipToken;
-        reportStatus(
-          `Pass ${pLoop} of ${playlistLoops} complete. Starting pass ${pLoop + 1}…`
-        );
-        await waitSkippable(playlistPadMs, session, tok);
+    let cur = { pLoop: 0, uIdx: 0, uLoop: 0, i: 0 };
+    let lastUnitKey = "";
+
+    while (cur && stillThis()) {
+      const { pLoop, uIdx, uLoop, i } = cur;
+      const unit = cleanUnits[uIdx];
+      const stepToken = playlistSkipToken;
+      const stillStep = () => stillThis() && stepToken === playlistSkipToken;
+
+      if (!(await waitWhilePaused(session, stepToken))) {
         if (!stillThis()) break;
+        const dir = navDirection;
+        navDirection = null;
+        cur = dir === "prev" ? stepBackward(cur) : stepForward(cur);
+        continue;
       }
 
-      let uIdx = 0;
-      while (uIdx < cleanUnits.length) {
-        if (!stillThis()) break;
-        const unit = cleanUnits[uIdx];
-        let unitToken = playlistSkipToken;
-        const stillUnit = () => stillThis() && unitToken === playlistSkipToken;
+      const unitKey = `${pLoop}:${uIdx}:${uLoop}`;
+      if (unitKey !== lastUnitKey) {
+        lastUnitKey = unitKey;
+        opts.onStartUnit?.({
+          playlistLoop: pLoop,
+          playlistLoops,
+          unitIndex: uIdx,
+          unitCount: cleanUnits.length,
+          unitLoop: uLoop,
+          unitLoops,
+          unit,
+        });
+      }
 
-        const speakChunk = usingKokoro
-          ? async (text) =>
-              playRecordedClip(await kokoroClipBlob(text, kokoroVoice.id), {
-                rate,
-                shouldContinue: stillUnit,
-              })
-          : usingNatural
-          ? (text) =>
-              speakNaturalText(text, {
-                rate,
-                shouldContinue: stillUnit,
-                onStatus: reportStatus,
-              })
-          : (text) => speakUtterance(text, voice, rate, session);
+      const speakChunk = usingKokoro
+        ? async (text) =>
+            playRecordedClip(await kokoroClipBlob(text, kokoroVoice.id), {
+              rate,
+              shouldContinue: stillStep,
+            })
+        : usingNatural
+        ? (text) =>
+            speakNaturalText(text, {
+              rate,
+              shouldContinue: stillStep,
+              onStatus: reportStatus,
+            })
+        : (text) => speakUtterance(text, voice, rate, session);
 
-        for (let uLoop = 0; uLoop < unitLoops; uLoop += 1) {
-          if (!stillUnit()) break;
-          if (uLoop > 0 && unitPadMs > 0) {
-            reportStatus(
-              `${unit.label}: repeating (${uLoop + 1}/${unitLoops})…`
-            );
-            const ok = await waitSkippable(unitPadMs, session, unitToken);
-            if (!ok) break;
-          }
+      const info = {
+        playlistLoop: pLoop,
+        playlistLoops,
+        unitIndex: uIdx,
+        unitCount: cleanUnits.length,
+        unitLoop: uLoop,
+        unitLoops,
+        lineIndex: i,
+        lineCount: unit.lines.length,
+        unit,
+      };
+      opts.onStartLine?.(info);
+      reportStatus(
+        formatProgress(pLoop, uIdx, uLoop, i, unit),
+        captionFor(unit, i)
+      );
 
-          opts.onStartUnit?.({
-            playlistLoop: pLoop,
-            playlistLoops,
-            unitIndex: uIdx,
-            unitCount: cleanUnits.length,
-            unitLoop: uLoop,
-            unitLoops,
-            unit,
-          });
+      const chunks = chunkForSpeech(unit.lines[i]);
+      const nextCur = stepForward(cur);
+      const nextChunk =
+        nextCur != null
+          ? chunkForSpeech(cleanUnits[nextCur.uIdx].lines[nextCur.i])[0]
+          : null;
 
-          let i = 0;
-          while (i < unit.lines.length) {
-            if (!stillUnit()) break;
-            if (!(await waitWhilePaused(session, unitToken))) break;
-            const info = {
-              playlistLoop: pLoop,
-              playlistLoops,
-              unitIndex: uIdx,
-              unitCount: cleanUnits.length,
-              unitLoop: uLoop,
-              unitLoops,
-              lineIndex: i,
-              lineCount: unit.lines.length,
-              unit,
-            };
-            opts.onStartLine?.(info);
-            reportStatus(
-              formatProgress(pLoop, uIdx, uLoop, i, unit),
-              captionFor(unit, i)
-            );
-
-            const chunks = chunkForSpeech(unit.lines[i]);
-            for (let c = 0; c < chunks.length; c += 1) {
-              if (!stillUnit()) break;
-              if (!(await waitWhilePaused(session, unitToken))) break;
-              if (usingKokoro) {
-                const next =
-                  chunks[c + 1] ??
-                  (unit.lines[i + 1] != null
-                    ? chunkForSpeech(unit.lines[i + 1])[0]
-                    : cleanUnits[uIdx + 1]?.lines?.[0]
-                      ? chunkForSpeech(cleanUnits[uIdx + 1].lines[0])[0]
-                      : null);
-                if (next) void prefetchKokoroClip(next, kokoroVoice.id);
-              }
-              const backgrounded =
-                typeof document !== "undefined" &&
-                document.visibilityState === "hidden";
-              if (backgrounded) void ensureKeepalivePlaying();
-
-              const keepGoing = await speakChunk(chunks[c]);
-              if (!keepGoing || !stillUnit()) break;
-              if (!(await waitWhilePaused(session, unitToken))) break;
-              if (c < chunks.length - 1) {
-                const gap = backgrounded ? 40 : 140;
-                const ok = await waitSkippable(gap, session, unitToken);
-                if (!ok) break;
-              }
-            }
-            if (!stillThis()) break;
-            if (singleUnitMultiLine && unitToken !== playlistSkipToken) {
-              const dir = navDirection;
-              navDirection = null;
-              unitToken = playlistSkipToken;
-              i = dir === "prev" ? Math.max(0, i - 1) : i + 1;
-              continue;
-            }
-            if (!stillUnit()) break;
-            if (i < unit.lines.length - 1 && itemDelayMs > 0) {
-              const ok = await waitSkippable(itemDelayMs, session, unitToken);
-              if (!stillThis()) break;
-              if (!ok && singleUnitMultiLine && unitToken !== playlistSkipToken) {
-                const dir = navDirection;
-                navDirection = null;
-                unitToken = playlistSkipToken;
-                i = dir === "prev" ? Math.max(0, i - 1) : i + 1;
-                continue;
-              }
-              if (!ok) break;
-            }
-            i += 1;
-          }
-          if (stillUnit()) {
-            opts.onFinishUnit?.({
-              playlistLoop: pLoop,
-              playlistLoops,
-              unitIndex: uIdx,
-              unitCount: cleanUnits.length,
-              unitLoop: uLoop,
-              unitLoops,
-              unit,
-            });
-          }
+      for (let c = 0; c < chunks.length; c += 1) {
+        if (!stillStep()) break;
+        if (!(await waitWhilePaused(session, stepToken))) break;
+        if (usingKokoro) {
+          const prefetch = chunks[c + 1] ?? nextChunk;
+          if (prefetch) void prefetchKokoroClip(prefetch, kokoroVoice.id);
         }
+        const backgrounded =
+          typeof document !== "undefined" &&
+          document.visibilityState === "hidden";
+        if (backgrounded) void ensureKeepalivePlaying();
 
+        const keepGoing = await speakChunk(chunks[c]);
+        if (!keepGoing || !stillStep()) break;
+        if (!(await waitWhilePaused(session, stepToken))) break;
+        if (c < chunks.length - 1) {
+          const gap = backgrounded ? 40 : 140;
+          const ok = await waitSkippable(gap, session, stepToken);
+          if (!ok) break;
+        }
+      }
+
+      if (!stillThis()) break;
+      if (stepToken !== playlistSkipToken) {
+        const dir = navDirection;
+        navDirection = null;
+        cur = dir === "prev" ? stepBackward(cur) : stepForward(cur);
+        continue;
+      }
+
+      // Natural completion of the last line of a unit
+      if (i === unit.lines.length - 1) {
+        opts.onFinishUnit?.({
+          playlistLoop: pLoop,
+          playlistLoops,
+          unitIndex: uIdx,
+          unitCount: cleanUnits.length,
+          unitLoop: uLoop,
+          unitLoops,
+          unit,
+        });
+      }
+
+      if (!nextCur) break;
+
+      let padMs = 0;
+      if (nextCur.boundary === "item") {
+        padMs = itemDelayMs;
+      } else if (nextCur.boundary === "unitLoop") {
+        padMs = unitPadMs;
+        if (padMs > 0) {
+          reportStatus(`${unit.label}: repeating (${nextCur.uLoop + 1}/${unitLoops})…`);
+        }
+      } else if (nextCur.boundary === "unit") {
+        padMs = unitPadMs;
+      } else if (nextCur.boundary === "playlist") {
+        padMs = playlistPadMs;
+        if (padMs > 0) {
+          reportStatus(
+            `Pass ${pLoop + 1} of ${playlistLoops} complete. Starting pass ${nextCur.pLoop + 1}…`
+          );
+        }
+      }
+
+      if (padMs > 0) {
+        const ok = await waitSkippable(padMs, session, stepToken);
         if (!stillThis()) break;
-        if (!singleUnitMultiLine && unitToken !== playlistSkipToken) {
+        if (!ok && stepToken !== playlistSkipToken) {
           const dir = navDirection;
           navDirection = null;
-          uIdx = dir === "prev" ? Math.max(0, uIdx - 1) : uIdx + 1;
+          cur = dir === "prev" ? stepBackward(cur) : stepForward(cur);
           continue;
         }
-        if (uIdx < cleanUnits.length - 1 && unitPadMs > 0 && unitToken === playlistSkipToken) {
-          const ok = await waitSkippable(unitPadMs, session, unitToken);
-          if (!stillThis()) break;
-          if (!ok && !singleUnitMultiLine && unitToken !== playlistSkipToken) {
-            const dir = navDirection;
-            navDirection = null;
-            uIdx = dir === "prev" ? Math.max(0, uIdx - 1) : uIdx + 1;
-            continue;
-          }
-        }
-        uIdx += 1;
       }
+
+      cur = nextCur;
     }
   } finally {
     if (usingAudio) naturalPlaybackActive = false;
