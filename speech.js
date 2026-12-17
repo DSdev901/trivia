@@ -903,7 +903,14 @@ export function speechSupported() {
 }
 
 const playbackListeners = new Set();
-let playbackState = { active: false, status: "", voiceLabel: "", canSkip: false };
+let playbackState = {
+  active: false,
+  status: "",
+  voiceLabel: "",
+  canSkip: false,
+  caption: null,
+  hideCaption: false,
+};
 
 function emitPlayback(patch) {
   playbackState = { ...playbackState, ...patch };
@@ -944,7 +951,13 @@ export function unlockAudioForTap() {
 export function stopSpeech() {
   browserSpeakSession += 1;
   naturalPlaybackActive = false;
-  emitPlayback({ active: false, status: "", canSkip: false });
+  emitPlayback({
+    active: false,
+    status: "",
+    canSkip: false,
+    caption: null,
+    hideCaption: false,
+  });
   stopNaturalAudio();
   void endSpeechKeepalive();
   if (!speechSupported()) return;
@@ -1526,11 +1539,34 @@ export async function speakLines(lines, opts = {}) {
     }
   }
 
+  const hideCaption = Boolean(opts.hideCaption);
+  const captionForLine = (idx) => {
+    if (hideCaption) return null;
+    if (typeof opts.getCaption === "function") return opts.getCaption(idx);
+    if (Array.isArray(opts.captions) && opts.captions[idx]) return opts.captions[idx];
+    const raw = String(lines[idx] || "").trim();
+    return raw ? { text: raw } : null;
+  };
+  const voiceLabel = shortVoiceName(preferred, rankedEnglishNow());
+  const reportStatus = (msg) => {
+    if (stillThis()) emitPlayback({ active: true, voiceLabel, canSkip: false, hideCaption, status: msg });
+    opts.onStatus?.(msg);
+  };
+
   try {
+    emitPlayback({
+      active: true,
+      voiceLabel,
+      canSkip: false,
+      hideCaption,
+      caption: captionForLine(0),
+      status: lines.length > 1 ? `1 / ${lines.length}` : "Reading aloud…",
+    });
+
     if (!usingAudio && isIOSWebKit()) {
       setMediaSessionPlaying(true);
       if (loops > 1) {
-        opts.onStatus?.(`Starting… (${loops} loops)`);
+        reportStatus(`Starting… (${loops} loops)`);
       }
       await speakIOSLines(lines, {
         session,
@@ -1539,9 +1575,21 @@ export async function speakLines(lines, opts = {}) {
         loops,
         loopPadMs,
         itemDelayMs,
-        onStartLine: opts.onStartLine,
+        onStartLine: (idx) => {
+          if (stillThis()) {
+            emitPlayback({
+              active: true,
+              voiceLabel,
+              canSkip: false,
+              hideCaption,
+              caption: captionForLine(idx),
+              status: lines.length > 1 ? `Item ${idx + 1} of ${lines.length}` : "Reading aloud…",
+            });
+          }
+          opts.onStartLine?.(idx);
+        },
         onLoopStart: opts.onLoopStart,
-        onStatus: opts.onStatus,
+        onStatus: reportStatus,
       });
       return;
     }
@@ -1557,21 +1605,9 @@ export async function speakLines(lines, opts = {}) {
           speakNaturalText(text, {
             rate,
             shouldContinue: stillThis,
-            onStatus: opts.onStatus,
+            onStatus: reportStatus,
           })
       : (text, voiceArg) => speakUtterance(text, voiceArg, rate, session);
-
-    const reportStatus = (msg) => {
-      if (stillThis()) emitPlayback({ active: true, status: msg });
-      opts.onStatus?.(msg);
-    };
-    const voiceLabel = shortVoiceName(preferred, rankedEnglishNow());
-    emitPlayback({
-      active: true,
-      voiceLabel,
-      canSkip: false,
-      status: lines.length > 1 ? `1 / ${lines.length}` : "Reading aloud…",
-    });
 
     for (let loop = 0; loop < loops; loop += 1) {
       if (!stillThis()) break;
@@ -1597,7 +1633,14 @@ export async function speakLines(lines, opts = {}) {
             : lines.length > 1
               ? `Item ${i + 1} of ${lines.length}`
               : "Reading aloud…";
-        emitPlayback({ active: true, voiceLabel, canSkip: false, status: lineTag });
+        emitPlayback({
+          active: true,
+          voiceLabel,
+          canSkip: false,
+          hideCaption,
+          caption: captionForLine(i),
+          status: lineTag,
+        });
         opts.onStartLine?.(i);
         const chunks = chunkForSpeech(lines[i]);
         for (let c = 0; c < chunks.length; c += 1) {
@@ -1628,7 +1671,15 @@ export async function speakLines(lines, opts = {}) {
     }
   } finally {
     if (usingAudio) naturalPlaybackActive = false;
-    if (stillThis()) emitPlayback({ active: false, status: "", canSkip: false });
+    if (stillThis()) {
+      emitPlayback({
+        active: false,
+        status: "",
+        canSkip: false,
+        caption: null,
+        hideCaption: false,
+      });
+    }
     opts.onEnd?.();
     await endSpeechKeepalive(session);
     if (usingAudio) stopNaturalAudio();
@@ -1765,11 +1816,31 @@ export async function speakPlaylist(units, opts = {}) {
 
   const voiceLabel = shortVoiceName(preferred, rankedEnglishNow());
   const canSkip = cleanUnits.length > 1;
-  const reportStatus = (msg) => {
-    if (stillThis()) emitPlayback({ active: true, voiceLabel, canSkip, status: msg });
+  const hideCaption = Boolean(opts.hideCaption);
+  const captionFor = (unit, lineIndex) => {
+    if (hideCaption) return null;
+    if (Array.isArray(unit.captions) && unit.captions[lineIndex]) {
+      return unit.captions[lineIndex];
+    }
+    const raw = String(unit.lines?.[lineIndex] || "").trim();
+    return raw ? { kicker: unit.label || "", text: raw } : null;
+  };
+  const reportStatus = (msg, caption = undefined) => {
+    if (stillThis()) {
+      const patch = { active: true, voiceLabel, canSkip, hideCaption, status: msg };
+      if (caption !== undefined) patch.caption = caption;
+      emitPlayback(patch);
+    }
     opts.onStatus?.(msg);
   };
-  emitPlayback({ active: true, voiceLabel, canSkip, status: "Starting playlist…" });
+  emitPlayback({
+    active: true,
+    voiceLabel,
+    canSkip,
+    hideCaption,
+    caption: captionFor(cleanUnits[0], 0),
+    status: "Starting playlist…",
+  });
 
   try {
     for (let pLoop = 0; pLoop < playlistLoops; pLoop += 1) {
@@ -1838,7 +1909,10 @@ export async function speakPlaylist(units, opts = {}) {
               unit,
             };
             opts.onStartLine?.(info);
-            reportStatus(formatProgress(pLoop, uIdx, uLoop, i, unit));
+            reportStatus(
+              formatProgress(pLoop, uIdx, uLoop, i, unit),
+              captionFor(unit, i)
+            );
 
             const chunks = chunkForSpeech(unit.lines[i]);
             for (let c = 0; c < chunks.length; c += 1) {
@@ -1893,7 +1967,15 @@ export async function speakPlaylist(units, opts = {}) {
     }
   } finally {
     if (usingAudio) naturalPlaybackActive = false;
-    if (stillThis()) emitPlayback({ active: false, status: "", canSkip: false });
+    if (stillThis()) {
+      emitPlayback({
+        active: false,
+        status: "",
+        canSkip: false,
+        caption: null,
+        hideCaption: false,
+      });
+    }
     opts.onEnd?.();
     await endSpeechKeepalive(session);
     if (usingAudio) stopNaturalAudio();

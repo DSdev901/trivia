@@ -257,21 +257,94 @@ function clearStudiedBatches(categoryId) {
   }
 }
 
+const CAPTION_PREF_KEY = "trivia-caption-visible-v1";
+
+function getCaptionPref() {
+  try {
+    return localStorage.getItem(CAPTION_PREF_KEY) !== "0";
+  } catch {
+    return true;
+  }
+}
+
+function saveCaptionPref(visible) {
+  try {
+    localStorage.setItem(CAPTION_PREF_KEY, visible ? "1" : "0");
+  } catch {
+    /* ignore */
+  }
+}
+
 function initFloatingChrome() {
-  const bar = document.getElementById("now-playing-bar");
+  const dock = document.getElementById("now-playing-dock");
+  const captionBox = document.getElementById("now-playing-caption");
+  const captionKicker = document.getElementById("now-playing-caption-kicker");
+  const captionText = document.getElementById("now-playing-caption-text");
+  const captionAnswer = document.getElementById("now-playing-caption-answer");
+  const captionNote = document.getElementById("now-playing-caption-note");
+  const captionToggle = document.getElementById("now-playing-caption-toggle");
   const voiceEl = document.getElementById("now-playing-voice");
   const statusEl = document.getElementById("now-playing-status");
   const skipBtn = document.getElementById("now-playing-skip");
   const stopBtn = document.getElementById("now-playing-stop");
 
-  if (bar) {
-    subscribeSpeechPlayback((st) => {
-      const showBar = Boolean(st.active) && !document.body.classList.contains("is-home");
-      bar.hidden = !showBar;
-      document.body.classList.toggle("has-now-playing", showBar);
-      if (voiceEl) voiceEl.textContent = st.voiceLabel || "Audio";
-      if (statusEl) statusEl.textContent = st.status || "Reading aloud…";
-      if (skipBtn) skipBtn.hidden = !st.canSkip;
+  let captionOpen = getCaptionPref();
+  let lastPlayback = { active: false, status: "", voiceLabel: "", canSkip: false, caption: null, hideCaption: false };
+
+  const renderDock = (st) => {
+    lastPlayback = st;
+    if (!dock) return;
+    const isHome = document.body.classList.contains("is-home");
+    const showBar = Boolean(st.active) && !isHome;
+    dock.hidden = !showBar;
+    document.body.classList.toggle("has-now-playing", showBar);
+    if (voiceEl) voiceEl.textContent = st.voiceLabel || "Audio";
+    if (statusEl) statusEl.textContent = st.status || "Reading aloud…";
+    if (skipBtn) skipBtn.hidden = !st.canSkip;
+
+    const allowCaption =
+      showBar &&
+      !st.hideCaption &&
+      state.view !== "periodicTable" &&
+      Boolean(st.caption && (st.caption.text || st.caption.answer));
+
+    if (captionToggle) {
+      captionToggle.hidden = !allowCaption;
+      captionToggle.textContent = captionOpen ? "Hide text" : "Show text";
+      captionToggle.setAttribute("aria-pressed", String(captionOpen));
+    }
+
+    const showCaption = allowCaption && captionOpen;
+    if (captionBox) captionBox.hidden = !showCaption;
+    document.body.classList.toggle("has-now-playing-caption", showCaption);
+
+    if (showCaption && st.caption) {
+      const { kicker = "", text = "", answer = "", note = "" } = st.caption;
+      if (captionKicker) {
+        captionKicker.textContent = kicker;
+        captionKicker.hidden = !kicker;
+      }
+      if (captionText) {
+        captionText.textContent = text;
+        captionText.hidden = !text;
+      }
+      if (captionAnswer) {
+        captionAnswer.textContent = answer;
+        captionAnswer.hidden = !answer;
+      }
+      if (captionNote) {
+        captionNote.textContent = note;
+        captionNote.hidden = !note;
+      }
+    }
+  };
+
+  if (dock) {
+    subscribeSpeechPlayback(renderDock);
+    captionToggle?.addEventListener("click", () => {
+      captionOpen = !captionOpen;
+      saveCaptionPref(captionOpen);
+      renderDock(lastPlayback);
     });
     skipBtn?.addEventListener("click", () => skipPlaylistUnit());
     stopBtn?.addEventListener("click", () => stopAllSpeech());
@@ -353,9 +426,14 @@ function show(view) {
   const topBtn = document.getElementById("scroll-top-btn");
   if (topBtn && view === "categories") topBtn.hidden = true;
   if (view === "categories") {
-    const bar = document.getElementById("now-playing-bar");
-    if (bar) bar.hidden = true;
-    document.body.classList.remove("has-now-playing");
+    const dock = document.getElementById("now-playing-dock");
+    if (dock) dock.hidden = true;
+    document.body.classList.remove("has-now-playing", "has-now-playing-caption");
+  }
+  if (view === "periodicTable") {
+    const cap = document.getElementById("now-playing-caption");
+    if (cap) cap.hidden = true;
+    document.body.classList.remove("has-now-playing-caption");
   }
 }
 
@@ -1265,31 +1343,48 @@ async function renderBatches(category) {
       const units = [];
       if (isMovies) {
         for (const b of loaded) {
+          const film = b.film || batchFilm(category, b.batch);
+          const qs = b.questions || [];
           units.push({
             label: `Round ${b.batch}: ${b.title || b.range || batchLabel(category, b.batch)}`,
-            lines: (b.questions || []).map((q, idx) =>
-              toMovieQuestionSpeech(q, idx + 1)
-            ),
+            lines: qs.map((q, idx) => toMovieQuestionSpeech(q, idx + 1)),
+            captions: qs.map((q, idx) => ({
+              kicker: `${film ? `${film} · ` : ""}Round ${b.batch} · Question ${idx + 1} of ${qs.length}`,
+              text: String(q.question || "").trim(),
+              answer: String(q.answer || "").trim(),
+              note: String(q.note || "").trim(),
+            })),
             meta: { batch: b.batch },
           });
         }
       } else if (mode === "facts") {
         for (const b of loaded) {
           for (const p of b.presidents || []) {
+            const facts = p.trivia || [];
             units.push({
               label: `#${p.number} ${p.name}`,
-              lines: (p.trivia || []).map((fact, idx) =>
+              lines: facts.map((fact, idx) =>
                 toConversationalSpeech(p, fact, idx + 1)
               ),
+              captions: facts.map((fact, idx) => ({
+                kicker: `#${p.number} ${p.name} (${p.served}) · Fact ${idx + 1} of ${facts.length}`,
+                text: String(fact || "").trim(),
+              })),
               meta: { batch: b.batch },
             });
           }
         }
       } else {
         for (const b of loaded) {
+          const ps = b.presidents || [];
           units.push({
             label: `Section ${b.batch} (${b.range})`,
-            lines: (b.presidents || []).map((p) => toPresidentRosterSpeech(p)),
+            lines: ps.map((p) => toPresidentRosterSpeech(p)),
+            captions: ps.map((p) => ({
+              kicker: `Section ${b.batch} · President #${p.number}`,
+              text: p.name,
+              answer: p.served,
+            })),
             meta: { batch: b.batch },
           });
         }
@@ -1541,15 +1636,28 @@ async function renderPresidents(batch) {
     }
     unlockAudioForTap();
     const isFacts = modeSelect?.value === "facts";
-    const units = batch.presidents.map((p, idx) => ({
-      label: `#${p.number} ${p.name}`,
-      lines: isFacts
-        ? (p.trivia || []).map((fact, fIdx) =>
-            toConversationalSpeech(p, fact, fIdx + 1)
-          )
-        : [toPresidentRosterSpeech(p)],
-      meta: { index: idx },
-    }));
+    const units = batch.presidents.map((p, idx) => {
+      const facts = p.trivia || [];
+      return {
+        label: `#${p.number} ${p.name}`,
+        lines: isFacts
+          ? facts.map((fact, fIdx) => toConversationalSpeech(p, fact, fIdx + 1))
+          : [toPresidentRosterSpeech(p)],
+        captions: isFacts
+          ? facts.map((fact, fIdx) => ({
+              kicker: `#${p.number} ${p.name} (${p.served}) · Fact ${fIdx + 1} of ${facts.length}`,
+              text: String(fact || "").trim(),
+            }))
+          : [
+              {
+                kicker: `President #${p.number}`,
+                text: p.name,
+                answer: p.served,
+              },
+            ],
+        meta: { index: idx },
+      };
+    });
     setUI(true, "Starting…");
     try {
       await speakPlaylist(units, {
@@ -1695,7 +1803,7 @@ function speechPanelHtml(foldId, lede, chrome, idPrefix = "speech") {
         </section>`;
 }
 
-function bindSpeechPanel(root, chrome, { getLines, highlight, idPrefix = "speech" }) {
+function bindSpeechPanel(root, chrome, { getLines, getCaptions, highlight, idPrefix = "speech" }) {
   const { canSpeak, selectedUri, savedRate, savedLoops, savedItemDelay, tip } =
     chrome;
   const ids = speechControlIds(idPrefix);
@@ -1757,6 +1865,7 @@ function bindSpeechPanel(root, chrome, { getLines, highlight, idPrefix = "speech
         loops,
         loopPadMs: 7000,
         itemDelaySec,
+        captions: typeof getCaptions === "function" ? getCaptions() : undefined,
         onStartLine: (lineIndex) => highlight?.(lineIndex),
         onStatus: (msg) => {
           if (statusEl) statusEl.textContent = msg;
@@ -1894,6 +2003,13 @@ async function renderMovieRound(batch) {
     idPrefix: "movies-round",
     getLines: () =>
       batch.questions.map((q, i) => toMovieQuestionSpeech(q, i + 1)),
+    getCaptions: () =>
+      batch.questions.map((q, i) => ({
+        kicker: `${film ? `${film} · ` : ""}Round ${batch.batch} · Question ${i + 1} of ${batch.questions.length}`,
+        text: String(q.question || "").trim(),
+        answer: String(q.answer || "").trim(),
+        note: String(q.note || "").trim(),
+      })),
     highlight: (lineIndex) => {
       els.presidents.querySelectorAll(".movie-q").forEach((card) => {
         const on = Number(card.dataset.index) === lineIndex;
@@ -2125,6 +2241,11 @@ async function renderPresidentDetail() {
       president.trivia.map((fact, i) =>
         toConversationalSpeech(president, fact, i + 1)
       ),
+    getCaptions: () =>
+      president.trivia.map((fact, i) => ({
+        kicker: `#${president.number} ${president.name} (${president.served}) · Fact ${i + 1} of ${president.trivia.length}`,
+        text: String(fact || "").trim(),
+      })),
     highlight: (lineIndex) => {
       els.detail.querySelectorAll(".facts li").forEach((li) => {
         const on = Number(li.dataset.factIndex) === lineIndex;

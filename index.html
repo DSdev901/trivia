@@ -103,23 +103,44 @@
         />
       </svg>
     </button>
-    <aside
-      id="now-playing-bar"
-      class="now-playing-bar"
-      aria-label="Now playing"
-      aria-live="polite"
-      hidden
-    >
-      <span class="now-playing-dot" aria-hidden="true"></span>
-      <div class="now-playing-copy">
-        <span class="now-playing-voice" id="now-playing-voice"></span>
-        <span class="now-playing-status" id="now-playing-status"></span>
+    <div id="now-playing-dock" class="now-playing-dock" hidden>
+      <div
+        id="now-playing-caption"
+        class="now-playing-caption"
+        aria-live="polite"
+        hidden
+      >
+        <p class="now-playing-caption-kicker" id="now-playing-caption-kicker" hidden></p>
+        <p class="now-playing-caption-text" id="now-playing-caption-text"></p>
+        <p class="now-playing-caption-answer" id="now-playing-caption-answer" hidden></p>
+        <p class="now-playing-caption-note" id="now-playing-caption-note" hidden></p>
       </div>
-      <div class="now-playing-actions">
-        <button type="button" class="now-playing-btn" id="now-playing-skip" hidden>Skip →</button>
-        <button type="button" class="now-playing-btn now-playing-stop" id="now-playing-stop">Stop</button>
-      </div>
-    </aside>
+      <aside
+        id="now-playing-bar"
+        class="now-playing-bar"
+        aria-label="Now playing"
+        aria-live="polite"
+      >
+        <span class="now-playing-dot" aria-hidden="true"></span>
+        <div class="now-playing-copy">
+          <span class="now-playing-voice" id="now-playing-voice"></span>
+          <span class="now-playing-status" id="now-playing-status"></span>
+        </div>
+        <div class="now-playing-actions">
+          <button
+            type="button"
+            class="now-playing-btn now-playing-caption-toggle"
+            id="now-playing-caption-toggle"
+            aria-pressed="true"
+            hidden
+          >
+            Hide text
+          </button>
+          <button type="button" class="now-playing-btn" id="now-playing-skip" hidden>Skip →</button>
+          <button type="button" class="now-playing-btn now-playing-stop" id="now-playing-stop">Stop</button>
+        </div>
+      </aside>
+    </div>
     <script src="app.js" type="module"></script>
   </body>
 </html>

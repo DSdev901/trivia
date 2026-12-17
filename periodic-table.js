@@ -534,6 +534,7 @@ async function speakElement(el) {
     await speakLines(spokenScript(el), {
       voiceUri: getSavedVoiceUri(),
       rate: getSavedRate(),
+      hideCaption: true,
       onStatus: setStatus,
       onEnd: () => {
         pt.playing = false;
@@ -632,6 +633,7 @@ async function speakTour() {
       unitLoops,
       playlistLoops,
       itemDelaySec,
+      hideCaption: true,
       unitPadMs: repeatBy === "element" ? 1400 : 2500,
       onStartLine: ({ unit, lineIndex }) => {
         if (!pt.playing || session !== pt.tourSession) return;

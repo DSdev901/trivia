@@ -1215,9 +1215,13 @@ function highlightCard(index) {
 async function playItems(indices) {
   if (!ce.canSpeak) return;
   const items = activeItems();
-  const lines = indices
-    .filter((i) => items[i])
-    .map((i) => speechLineFor(items[i]));
+  const chosen = indices.filter((i) => items[i]).map((i) => items[i]);
+  const lines = chosen.map((it) => speechLineFor(it));
+  const captions = chosen.map((it) => ({
+    kicker: [it.section, it.source].filter(Boolean).join(" · ") || "News",
+    text: String(it.title || it.headline || "").trim(),
+    note: String(it.why || it.summary || "").trim(),
+  }));
   if (!lines.length) return;
   setSpeakingUI(true, "Starting…");
   try {
@@ -1227,6 +1231,7 @@ async function playItems(indices) {
       itemDelaySec: Number(
         document.getElementById("ce-item-delay-select")?.value ?? getSavedItemDelay()
       ),
+      captions,
       onStartLine: (lineIndex) => highlightCard(indices[lineIndex]),
       onStatus: (msg) => {
         const status = statusEl();
