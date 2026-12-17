@@ -159,14 +159,51 @@
           </button>
           <button
             type="button"
-            class="now-playing-btn now-playing-pause"
+            class="now-playing-btn now-playing-icon-btn"
+            id="now-playing-prev"
+            aria-label="Previous"
+            title="Previous"
+            hidden
+          >
+            <svg class="media-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <path fill="currentColor" d="M6 6h2v12H6V6Zm3.8 6 8.2 6V6l-8.2 6Z" />
+            </svg>
+          </button>
+          <button
+            type="button"
+            class="now-playing-btn now-playing-icon-btn now-playing-pause"
             id="now-playing-pause"
             aria-pressed="false"
+            aria-label="Pause"
+            title="Pause"
           >
-            Pause
+            <svg class="media-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <path fill="currentColor" d="M7 5h3.5v14H7V5Zm6.5 0H17v14h-3.5V5Z" />
+            </svg>
           </button>
-          <button type="button" class="now-playing-btn" id="now-playing-skip" hidden>Skip</button>
-          <button type="button" class="now-playing-btn now-playing-stop" id="now-playing-stop">Stop</button>
+          <button
+            type="button"
+            class="now-playing-btn now-playing-icon-btn"
+            id="now-playing-skip"
+            aria-label="Next"
+            title="Next"
+            hidden
+          >
+            <svg class="media-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <path fill="currentColor" d="M16 6h2v12h-2V6ZM6 18l8.2-6L6 6v12Z" />
+            </svg>
+          </button>
+          <button
+            type="button"
+            class="now-playing-btn now-playing-icon-btn now-playing-stop"
+            id="now-playing-stop"
+            aria-label="Stop"
+            title="Stop"
+          >
+            <svg class="media-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <rect x="6" y="6" width="12" height="12" rx="2" fill="currentColor" />
+            </svg>
+          </button>
         </div>
       </aside>
     </div>

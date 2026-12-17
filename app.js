@@ -44,7 +44,10 @@ import {
   itemDelayOptionsHtml,
   listEnglishVoices,
   loopOptionsHtml,
+  MEDIA_ICONS,
+  nextSpeechItem,
   prepareSpokenLine,
+  prevSpeechItem,
   saveItemDelay,
   saveLoops,
   savePlaylistLoops,
@@ -301,6 +304,7 @@ function initFloatingChrome() {
   const barBmBtn = document.getElementById("now-playing-bm");
   const voiceEl = document.getElementById("now-playing-voice");
   const statusEl = document.getElementById("now-playing-status");
+  const prevBtn = document.getElementById("now-playing-prev");
   const pauseBtn = document.getElementById("now-playing-pause");
   const skipBtn = document.getElementById("now-playing-skip");
   const stopBtn = document.getElementById("now-playing-stop");
@@ -331,15 +335,22 @@ function initFloatingChrome() {
     }
     if (statusEl) statusEl.textContent = st.status || "Reading aloud…";
     if (pauseBtn) {
-      pauseBtn.textContent = st.paused ? "Resume" : "Pause";
-      pauseBtn.setAttribute("aria-pressed", String(Boolean(st.paused)));
-      pauseBtn.classList.toggle("is-paused", Boolean(st.paused));
+      const paused = Boolean(st.paused);
+      pauseBtn.innerHTML = paused ? MEDIA_ICONS.play : MEDIA_ICONS.pause;
+      pauseBtn.setAttribute("aria-label", paused ? "Resume" : "Pause");
+      pauseBtn.title = paused ? "Resume" : "Pause";
+      pauseBtn.setAttribute("aria-pressed", String(paused));
+      pauseBtn.classList.toggle("is-paused", paused);
     }
+    if (prevBtn) prevBtn.hidden = !st.canSkip;
     if (skipBtn) skipBtn.hidden = !st.canSkip;
     document.querySelectorAll("[data-speech-pause-btn]").forEach((btn) => {
       const live = Boolean(st.active) && !btn.disabled;
-      btn.textContent = live && st.paused ? "Resume" : "Pause";
-      btn.classList.toggle("is-paused", live && Boolean(st.paused));
+      const paused = live && Boolean(st.paused);
+      btn.innerHTML = paused ? MEDIA_ICONS.play : MEDIA_ICONS.pause;
+      btn.setAttribute("aria-label", paused ? "Resume" : "Pause");
+      btn.title = paused ? "Resume" : "Pause";
+      btn.classList.toggle("is-paused", paused);
     });
 
     const allowCaption =
@@ -443,8 +454,9 @@ function initFloatingChrome() {
       saveCaptionPref(captionOpen);
       renderDock(lastPlayback);
     });
+    prevBtn?.addEventListener("click", () => prevSpeechItem());
     pauseBtn?.addEventListener("click", () => toggleSpeechPause());
-    skipBtn?.addEventListener("click", () => skipPlaylistUnit());
+    skipBtn?.addEventListener("click", () => nextSpeechItem());
     stopBtn?.addEventListener("click", () => stopAllSpeech());
   }
 
@@ -1281,9 +1293,10 @@ async function renderBatches(category) {
         </div>
         <div class="speech-actions" role="group" aria-label="Playback">
           <button type="button" class="speech-btn speech-btn-primary" id="batches-listen">Listen</button>
-          <button type="button" class="speech-btn speech-btn-quiet" id="batches-pause" data-speech-pause-btn disabled>Pause</button>
-          <button type="button" class="speech-btn speech-btn-quiet" id="batches-skip" disabled>Skip</button>
-          <button type="button" class="speech-btn speech-btn-quiet" id="batches-stop" disabled>Stop</button>
+          <button type="button" class="speech-btn speech-btn-quiet speech-btn-icon" id="batches-prev" aria-label="Previous" title="Previous" disabled>${MEDIA_ICONS.prev}</button>
+          <button type="button" class="speech-btn speech-btn-quiet speech-btn-icon" id="batches-pause" data-speech-pause-btn aria-label="Pause" title="Pause" disabled>${MEDIA_ICONS.pause}</button>
+          <button type="button" class="speech-btn speech-btn-quiet speech-btn-icon" id="batches-skip" aria-label="Next" title="Next" disabled>${MEDIA_ICONS.next}</button>
+          <button type="button" class="speech-btn speech-btn-quiet speech-btn-icon" id="batches-stop" aria-label="Stop" title="Stop" disabled>${MEDIA_ICONS.stop}</button>
         </div>
       </div>
       <div class="speech-panel-body">
@@ -1335,6 +1348,7 @@ async function renderBatches(category) {
 
   const panel = els.batches.querySelector(".speech-panel");
   const listenBtn = els.batches.querySelector("#batches-listen");
+  const prevBtn = els.batches.querySelector("#batches-prev");
   const pauseBtn = els.batches.querySelector("#batches-pause");
   const skipBtn = els.batches.querySelector("#batches-skip");
   const stopBtn = els.batches.querySelector("#batches-stop");
@@ -1418,10 +1432,13 @@ async function renderBatches(category) {
       listenBtn.disabled = active;
       listenBtn.classList.toggle("is-playing", active);
     }
+    if (prevBtn) prevBtn.disabled = !active;
     if (pauseBtn) {
       pauseBtn.disabled = !active;
       if (!active) {
-        pauseBtn.textContent = "Pause";
+        pauseBtn.innerHTML = MEDIA_ICONS.pause;
+        pauseBtn.setAttribute("aria-label", "Pause");
+        pauseBtn.title = "Pause";
         pauseBtn.classList.remove("is-paused");
       }
     }
@@ -1578,12 +1595,16 @@ async function renderBatches(category) {
     }
   });
 
+  prevBtn?.addEventListener("click", () => {
+    prevSpeechItem();
+  });
+
   pauseBtn?.addEventListener("click", () => {
     toggleSpeechPause();
   });
 
   skipBtn?.addEventListener("click", () => {
-    skipPlaylistUnit();
+    nextSpeechItem();
   });
 
   stopBtn?.addEventListener("click", () => {
@@ -1675,9 +1696,10 @@ async function renderPresidents(batch) {
         </div>
         <div class="speech-actions" role="group" aria-label="Playback">
           <button type="button" class="speech-btn speech-btn-primary" id="pres-sec-listen">Listen</button>
-          <button type="button" class="speech-btn speech-btn-quiet" id="pres-sec-pause" data-speech-pause-btn disabled>Pause</button>
-          <button type="button" class="speech-btn speech-btn-quiet" id="pres-sec-skip" disabled>Skip</button>
-          <button type="button" class="speech-btn speech-btn-quiet" id="pres-sec-stop" disabled>Stop</button>
+          <button type="button" class="speech-btn speech-btn-quiet speech-btn-icon" id="pres-sec-prev" aria-label="Previous" title="Previous" disabled>${MEDIA_ICONS.prev}</button>
+          <button type="button" class="speech-btn speech-btn-quiet speech-btn-icon" id="pres-sec-pause" data-speech-pause-btn aria-label="Pause" title="Pause" disabled>${MEDIA_ICONS.pause}</button>
+          <button type="button" class="speech-btn speech-btn-quiet speech-btn-icon" id="pres-sec-skip" aria-label="Next" title="Next" disabled>${MEDIA_ICONS.next}</button>
+          <button type="button" class="speech-btn speech-btn-quiet speech-btn-icon" id="pres-sec-stop" aria-label="Stop" title="Stop" disabled>${MEDIA_ICONS.stop}</button>
         </div>
       </div>
       <div class="speech-panel-body">
@@ -1741,6 +1763,7 @@ async function renderPresidents(batch) {
 
   const panel = els.presidents.querySelector(".speech-panel");
   const listenBtn = els.presidents.querySelector("#pres-sec-listen");
+  const prevBtn = els.presidents.querySelector("#pres-sec-prev");
   const pauseBtn = els.presidents.querySelector("#pres-sec-pause");
   const skipBtn = els.presidents.querySelector("#pres-sec-skip");
   const stopBtn = els.presidents.querySelector("#pres-sec-stop");
@@ -1774,10 +1797,13 @@ async function renderPresidents(batch) {
       listenBtn.disabled = active;
       listenBtn.classList.toggle("is-playing", active);
     }
+    if (prevBtn) prevBtn.disabled = !active;
     if (pauseBtn) {
       pauseBtn.disabled = !active;
       if (!active) {
-        pauseBtn.textContent = "Pause";
+        pauseBtn.innerHTML = MEDIA_ICONS.pause;
+        pauseBtn.setAttribute("aria-label", "Pause");
+        pauseBtn.title = "Pause";
         pauseBtn.classList.remove("is-paused");
       }
     }
@@ -1868,8 +1894,9 @@ async function renderPresidents(batch) {
     }
   });
 
+  prevBtn?.addEventListener("click", () => prevSpeechItem());
   pauseBtn?.addEventListener("click", () => toggleSpeechPause());
-  skipBtn?.addEventListener("click", () => skipPlaylistUnit());
+  skipBtn?.addEventListener("click", () => nextSpeechItem());
   stopBtn?.addEventListener("click", () => {
     stopAllSpeech();
     setUI(false, "");
@@ -1914,7 +1941,9 @@ function speechControlIds(prefix) {
   const p = prefix || "speech";
   return {
     listen: `${p}-listen`,
+    prev: `${p}-prev`,
     pause: `${p}-pause`,
+    next: `${p}-next`,
     stop: `${p}-stop`,
     voice: `${p}-voice`,
     rate: `${p}-rate`,
@@ -1957,8 +1986,10 @@ function speechPanelHtml(foldId, lede, chrome, idPrefix = "speech") {
             </div>
             <div class="speech-actions" role="group" aria-label="Playback">
               <button type="button" class="speech-btn speech-btn-primary" id="${ids.listen}">Listen</button>
-              <button type="button" class="speech-btn speech-btn-quiet" id="${ids.pause}" data-speech-pause-btn disabled>Pause</button>
-              <button type="button" class="speech-btn speech-btn-quiet" id="${ids.stop}">Stop</button>
+              <button type="button" class="speech-btn speech-btn-quiet speech-btn-icon" id="${ids.prev}" aria-label="Previous" title="Previous" disabled>${MEDIA_ICONS.prev}</button>
+              <button type="button" class="speech-btn speech-btn-quiet speech-btn-icon" id="${ids.pause}" data-speech-pause-btn aria-label="Pause" title="Pause" disabled>${MEDIA_ICONS.pause}</button>
+              <button type="button" class="speech-btn speech-btn-quiet speech-btn-icon" id="${ids.next}" aria-label="Next" title="Next" disabled>${MEDIA_ICONS.next}</button>
+              <button type="button" class="speech-btn speech-btn-quiet speech-btn-icon" id="${ids.stop}" aria-label="Stop" title="Stop">${MEDIA_ICONS.stop}</button>
             </div>
           </div>
           <div class="speech-panel-body">
@@ -2001,7 +2032,9 @@ function bindSpeechPanel(root, chrome, { getLines, getCaptions, highlight, idPre
     chrome;
   const ids = speechControlIds(idPrefix);
   const statusEl = root.querySelector(`#${ids.status}`);
+  const prevBtn = root.querySelector(`#${ids.prev}`);
   const pauseBtn = root.querySelector(`#${ids.pause}`);
+  const nextBtn = root.querySelector(`#${ids.next}`);
   const stopBtn = root.querySelector(`#${ids.stop}`);
   const voiceSelect = root.querySelector(`#${ids.voice}`);
   const rateSelect = root.querySelector(`#${ids.rate}`);
@@ -2033,13 +2066,17 @@ function bindSpeechPanel(root, chrome, { getLines, getCaptions, highlight, idPre
       listenBtn.disabled = active;
       listenBtn.classList.toggle("is-playing", active);
     }
+    if (prevBtn) prevBtn.disabled = !active;
     if (pauseBtn) {
       pauseBtn.disabled = !active;
       if (!active) {
-        pauseBtn.textContent = "Pause";
+        pauseBtn.innerHTML = MEDIA_ICONS.pause;
+        pauseBtn.setAttribute("aria-label", "Pause");
+        pauseBtn.title = "Pause";
         pauseBtn.classList.remove("is-paused");
       }
     }
+    if (nextBtn) nextBtn.disabled = !active;
     speechPanel?.classList.toggle("is-live", active);
     if (statusEl) statusEl.textContent = message || currentTip();
     if (!active) highlight?.(-1);
@@ -2099,8 +2136,14 @@ function bindSpeechPanel(root, chrome, { getLines, getCaptions, highlight, idPre
     unlockAudioForTap();
     playAll();
   });
+  prevBtn?.addEventListener("click", () => {
+    prevSpeechItem();
+  });
   pauseBtn?.addEventListener("click", () => {
     toggleSpeechPause();
+  });
+  nextBtn?.addEventListener("click", () => {
+    nextSpeechItem();
   });
   stopBtn?.addEventListener("click", () => {
     stopAllSpeech();

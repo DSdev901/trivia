@@ -9,7 +9,10 @@ import {
   itemDelayOptionsHtml,
   listEnglishVoices,
   loopOptionsHtml,
+  MEDIA_ICONS,
+  nextSpeechItem,
   prepareSpokenLine,
+  prevSpeechItem,
   saveItemDelay,
   savePlaylistLoops,
   saveRate,
@@ -86,12 +89,16 @@ function stopTour() {
   pt.tourIds = [];
   pt.root?.querySelector(".pt-shell")?.classList.remove("is-speaking");
   const listen = pt.root?.querySelector("#pt-listen");
+  const prev = pt.root?.querySelector("#pt-prev-unit");
   const pause = pt.root?.querySelector("#pt-pause");
   const skip = pt.root?.querySelector("#pt-skip");
   if (listen) listen.disabled = false;
+  if (prev) prev.disabled = true;
   if (pause) {
     pause.disabled = true;
-    pause.textContent = "Pause";
+    pause.innerHTML = MEDIA_ICONS.pause;
+    pause.setAttribute("aria-label", "Pause");
+    pause.title = "Pause";
     pause.classList.remove("is-paused");
   }
   if (skip) skip.disabled = true;
@@ -569,12 +576,16 @@ async function speakTour() {
   pt.tourIds = list.map((e) => e.Z);
   pt.root?.querySelector(".pt-shell")?.classList.add("is-speaking");
   const listen = pt.root?.querySelector("#pt-listen");
+  const prev = pt.root?.querySelector("#pt-prev-unit");
   const pause = pt.root?.querySelector("#pt-pause");
   const skip = pt.root?.querySelector("#pt-skip");
   if (listen) listen.disabled = true;
+  if (prev) prev.disabled = false;
   if (pause) {
     pause.disabled = false;
-    pause.textContent = "Pause";
+    pause.innerHTML = MEDIA_ICONS.pause;
+    pause.setAttribute("aria-label", "Pause");
+    pause.title = "Pause";
     pause.classList.remove("is-paused");
   }
   if (skip) skip.disabled = false;
@@ -635,9 +646,12 @@ async function speakTour() {
     pt.tourIds = [];
     pt.root?.querySelector(".pt-shell")?.classList.remove("is-speaking");
     if (listen) listen.disabled = false;
+    if (prev) prev.disabled = true;
     if (pause) {
       pause.disabled = true;
-      pause.textContent = "Pause";
+      pause.innerHTML = MEDIA_ICONS.pause;
+      pause.setAttribute("aria-label", "Pause");
+      pause.title = "Pause";
       pause.classList.remove("is-paused");
     }
     if (skip) skip.disabled = true;
@@ -830,9 +844,10 @@ function speechPanelHtml() {
         </div>
         <div class="speech-actions" role="group" aria-label="Playback">
           <button type="button" class="speech-btn speech-btn-primary" id="pt-listen">Listen</button>
-          <button type="button" class="speech-btn speech-btn-quiet" id="pt-pause" disabled>Pause</button>
-          <button type="button" class="speech-btn speech-btn-quiet" id="pt-skip" disabled>Skip</button>
-          <button type="button" class="speech-btn speech-btn-quiet" id="pt-stop">Stop</button>
+          <button type="button" class="speech-btn speech-btn-quiet speech-btn-icon" id="pt-prev-unit" aria-label="Previous" title="Previous" disabled>${MEDIA_ICONS.prev}</button>
+          <button type="button" class="speech-btn speech-btn-quiet speech-btn-icon" id="pt-pause" aria-label="Pause" title="Pause" disabled>${MEDIA_ICONS.pause}</button>
+          <button type="button" class="speech-btn speech-btn-quiet speech-btn-icon" id="pt-skip" aria-label="Next" title="Next" disabled>${MEDIA_ICONS.next}</button>
+          <button type="button" class="speech-btn speech-btn-quiet speech-btn-icon" id="pt-stop" aria-label="Stop" title="Stop">${MEDIA_ICONS.stop}</button>
         </div>
       </div>
       <div class="speech-panel-body">
@@ -1011,6 +1026,9 @@ function bind() {
     savePlaylistLoops(Number(e.target.value));
     updatePtSummary();
   });
+  pt.root.querySelector("#pt-prev-unit")?.addEventListener("click", () => {
+    prevSpeechItem();
+  });
   pt.root.querySelector("#pt-pause")?.addEventListener("click", () => {
     toggleSpeechPause();
   });
@@ -1019,12 +1037,15 @@ function bind() {
     const btn = pt.root?.querySelector("#pt-pause");
     if (!btn) return;
     const on = pt.playing && Boolean(st.active);
+    const paused = on && Boolean(st.paused);
     btn.disabled = !on;
-    btn.textContent = on && st.paused ? "Resume" : "Pause";
-    btn.classList.toggle("is-paused", on && Boolean(st.paused));
+    btn.innerHTML = paused ? MEDIA_ICONS.play : MEDIA_ICONS.pause;
+    btn.setAttribute("aria-label", paused ? "Resume" : "Pause");
+    btn.title = paused ? "Resume" : "Pause";
+    btn.classList.toggle("is-paused", paused);
   });
   pt.root.querySelector("#pt-skip")?.addEventListener("click", () => {
-    skipPlaylistUnit();
+    nextSpeechItem();
   });
   pt.root.querySelector("#pt-item-delay-select")?.addEventListener("change", (e) => {
     saveItemDelay(Number(e.target.value));

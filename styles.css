@@ -7282,7 +7282,36 @@ body.has-now-playing .scroll-top-btn {
   }
 }
 
-/* Pause/Resume active state */
+/* Pause/Resume active state + crisp media transport icon buttons */
+.media-icon {
+  width: 1.05rem;
+  height: 1.05rem;
+  display: block;
+}
+
+.speech-btn-icon {
+  display: inline-grid;
+  place-items: center;
+  width: 2.35rem;
+  height: 2.35rem;
+  padding: 0;
+  border-radius: 50%;
+}
+
+.now-playing-icon-btn {
+  display: inline-grid;
+  place-items: center;
+  width: 2.05rem;
+  height: 2.05rem;
+  padding: 0;
+  border-radius: 50%;
+}
+
+.now-playing-icon-btn .media-icon {
+  width: 0.98rem;
+  height: 0.98rem;
+}
+
 .speech-btn-quiet.is-paused {
   border-color: var(--accent);
   background: var(--accent-soft);

@@ -7,13 +7,17 @@ import {
   getSavedVoiceUri,
   itemDelayOptionsHtml,
   listEnglishVoices,
+  MEDIA_ICONS,
+  nextSpeechItem,
   prepareSpokenLine,
+  prevSpeechItem,
   saveItemDelay,
   saveRate,
   saveVoiceUri,
   speakLines,
   speechSupported,
   stopSpeech,
+  toggleSpeechPause,
   unlockSpeech,
   voiceQualityTip,
   voiceSelectOptionsHtml,
@@ -968,7 +972,10 @@ function speechPanelHtml() {
         </div>
         <div class="speech-actions" role="group" aria-label="Playback">
           <button type="button" class="speech-btn speech-btn-primary" id="ce-listen">Listen</button>
-          <button type="button" class="speech-btn speech-btn-quiet" id="ce-stop">Stop</button>
+          <button type="button" class="speech-btn speech-btn-quiet speech-btn-icon" id="ce-prev" aria-label="Previous" title="Previous" disabled>${MEDIA_ICONS.prev}</button>
+          <button type="button" class="speech-btn speech-btn-quiet speech-btn-icon" id="ce-pause" data-speech-pause-btn aria-label="Pause" title="Pause" disabled>${MEDIA_ICONS.pause}</button>
+          <button type="button" class="speech-btn speech-btn-quiet speech-btn-icon" id="ce-next" aria-label="Next" title="Next" disabled>${MEDIA_ICONS.next}</button>
+          <button type="button" class="speech-btn speech-btn-quiet speech-btn-icon" id="ce-stop" aria-label="Stop" title="Stop">${MEDIA_ICONS.stop}</button>
         </div>
       </div>
       <div class="speech-panel-body">
@@ -1181,11 +1188,25 @@ function statusEl() {
 function setSpeakingUI(active, message = "") {
   ce.playing = active;
   const listenBtn = document.getElementById("ce-listen");
+  const prevBtn = document.getElementById("ce-prev");
+  const pauseBtn = document.getElementById("ce-pause");
+  const nextBtn = document.getElementById("ce-next");
   const stopBtn = document.getElementById("ce-stop");
   if (listenBtn) {
     listenBtn.disabled = active;
     listenBtn.classList.toggle("is-playing", active);
   }
+  if (prevBtn) prevBtn.disabled = !active;
+  if (pauseBtn) {
+    pauseBtn.disabled = !active;
+    if (!active) {
+      pauseBtn.innerHTML = MEDIA_ICONS.pause;
+      pauseBtn.setAttribute("aria-label", "Pause");
+      pauseBtn.title = "Pause";
+      pauseBtn.classList.remove("is-paused");
+    }
+  }
+  if (nextBtn) nextBtn.disabled = !active;
   if (stopBtn) {
     stopBtn.disabled = !active;
     stopBtn.classList.toggle("is-active-stop", active);
@@ -1260,6 +1281,9 @@ function bindSpeechControls() {
         : items.length;
     playItems(items.slice(0, n).map((_, i) => i));
   });
+  document.getElementById("ce-prev")?.addEventListener("click", () => prevSpeechItem());
+  document.getElementById("ce-pause")?.addEventListener("click", () => toggleSpeechPause());
+  document.getElementById("ce-next")?.addEventListener("click", () => nextSpeechItem());
   document.getElementById("ce-stop")?.addEventListener("click", stopPlayback);
   document.getElementById("ce-voice-select")?.addEventListener("change", (e) => {
     saveVoiceUri(e.target.value);
