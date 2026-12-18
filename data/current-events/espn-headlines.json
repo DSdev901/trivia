@@ -1,9 +1,9 @@
 {
   "source": "ESPN",
-  "generatedAt": "2026-12-18T03:22:59.108Z",
+  "generatedAt": "2026-12-18T06:28:40.020Z",
   "retentionDays": 21,
-  "windowStart": "2026-11-27T03:22:59.108Z",
-  "windowEnd": "2026-12-18T03:22:59.108Z",
+  "windowStart": "2026-11-27T06:28:40.020Z",
+  "windowEnd": "2026-12-18T06:28:40.020Z",
   "snapshotIntervalHours": 3,
   "configuredLeagues": [
     "NFL",
@@ -21,8 +21,668 @@
     "Tennis",
     "MMA"
   ],
-  "count": 6728,
+  "count": 6765,
   "items": [
+    {
+      "key": "50816045",
+      "id": "50816045",
+      "headline": "Joel Embiid shines with 30, declares 'I'm not getting traded' after Sixers' win",
+      "summary": "Sixers star Joel Embiid shrugged off reports that he might be traded and scored 30 points in Thursday's 111-108 win over the Mavericks.",
+      "url": "https://www.espn.com/nba/story/_/id/50816045/joel-embiid-declares-not-getting-traded-sixers-win",
+      "sport": "NBA",
+      "published": "2026-12-18T06:17:51.000Z",
+      "firstSeen": "2026-12-18T06:28:40.020Z",
+      "bestRank": 1
+    },
+    {
+      "key": "50815689",
+      "id": "50815689",
+      "headline": "Vejmelka makes 29 saves for his 4th shutout of the season, Mammoth top Hurricanes 1-0",
+      "summary": "— Karel Vejmelka made 29 saves for his career-high fourth shutout of the season and 12th in the NHL, leading the Utah Mammoth to a 1-0 victory over the Carolina Hurricanes on Thursday night.",
+      "url": "http://www.espn.com/nhl/recap?gameId=401892953",
+      "sport": "NHL",
+      "published": "2026-12-18T06:15:32.000Z",
+      "firstSeen": "2026-12-18T06:28:40.020Z",
+      "bestRank": 4
+    },
+    {
+      "key": "50814632",
+      "id": "50814632",
+      "headline": "Dallas Mavericks vs. Philadelphia 76ers: Game Highlights",
+      "summary": "Dallas Mavericks vs. Philadelphia 76ers: Game Highlights",
+      "url": "https://www.espn.com/video/clip/_/id/50814632/game-highlights",
+      "sport": "NBA",
+      "published": "2026-12-18T06:11:31.000Z",
+      "firstSeen": "2026-12-18T03:22:59.108Z",
+      "bestRank": 4
+    },
+    {
+      "key": "50810635",
+      "id": "50810635",
+      "headline": "Week 15 TNF 49ers at Chargers: See the highlights, key plays",
+      "summary": "Take a look back at the biggest plays from Thursday night's game between Los Angeles and San Francisco at SoFi Stadium.",
+      "url": "https://www.espn.com/nfl/story/_/id/50810635/nfl-thursday-night-football-49ers-chargers-purdy-herbert",
+      "sport": "NFL",
+      "published": "2026-12-18T05:44:31.000Z",
+      "firstSeen": "2026-12-17T21:21:27.316Z",
+      "bestRank": 1
+    },
+    {
+      "key": "50814996",
+      "id": "50814996",
+      "headline": "Judge grants TRO to Texas Tech's Thomas Castellanos, clearing QB to play in CFP",
+      "summary": "A week of legal drama regarding Thomas Castellanos ended Thursday night when a Texas judge granted the QB a temporary restraining order, clearing him to face Miami in the CFP on Saturday.",
+      "url": "https://www.espn.com/college-football/story/_/id/50814996/judge-grants-tro-texas-tech-qb-thomas-castellanos",
+      "sport": "College football",
+      "published": "2026-12-18T05:43:23.000Z",
+      "firstSeen": "2026-12-18T03:22:59.108Z",
+      "bestRank": 1
+    },
+    {
+      "key": "50815509",
+      "id": "50815509",
+      "headline": "Brock Purdy throws for 3 TDs as the 49ers beat the Chargers 31-21 for a 13-1 start",
+      "summary": "— Even two turnovers by MVP favorite Brock Purdy couldn't derail the NFC West champion",
+      "url": "http://www.espn.com/nfl/recap?gameId=401873124",
+      "sport": "NFL",
+      "published": "2026-12-18T05:40:32.000Z",
+      "firstSeen": "2026-12-18T06:28:40.020Z",
+      "bestRank": 1
+    },
+    {
+      "key": "50815971",
+      "id": "50815971",
+      "headline": "Edwin Spillman describes how his upbringing shaped his football career",
+      "summary": "Spillman opens up about his childhood and adoption journey as he reveals how his early experiences around the football field laid the foundation for his career at Tennessee.",
+      "url": "https://www.espn.com/video/clip/_/id/50815971/edwin-spillman-describes-how-upbringing-shaped-football-career",
+      "sport": "College football",
+      "published": "2026-12-18T05:40:29.000Z",
+      "firstSeen": "2026-12-18T06:28:40.020Z",
+      "bestRank": 1
+    },
+    {
+      "key": "50815692",
+      "id": "50815692",
+      "headline": "McElroy reacts to judge clearing Castellanos to play in CFP",
+      "summary": "McElroy reacts to judge clearing Castellanos to play in CFP",
+      "url": "https://www.espn.com/video/clip/_/id/50815692/mcelroy-reacts-judge-clearing-castellanos-play-cfp",
+      "sport": "College football",
+      "published": "2026-12-18T05:37:01.000Z",
+      "firstSeen": "2026-12-18T06:28:40.020Z",
+      "bestRank": 3
+    },
+    {
+      "key": "50814226",
+      "id": "50814226",
+      "headline": "MVP leader Brock Purdy, 49ers deliver jolt to Chargers",
+      "summary": "San Francisco cruised to its seventh straight victory as the offense continued to roll vs. Chargers on Thursday.",
+      "url": "https://www.espn.com/nfl/story/_/id/50814226/49ers-chargers-brock-purdy-justin-herbert-tnf",
+      "sport": "NFL",
+      "published": "2026-12-18T05:30:22.000Z",
+      "firstSeen": "2026-12-18T06:28:40.020Z",
+      "bestRank": 4
+    },
+    {
+      "key": "50815800",
+      "id": "50815800",
+      "headline": "Rick Bowness watches Jackets' OT win from press box due to ongoing health issue",
+      "summary": "Blue Jackets coach Rick Bowness wasn't behind the bench for Thursday night's 4-3 OT win over Seattle as he continues to deal with an undisclosed health issue.",
+      "url": "https://www.espn.com/nhl/story/_/id/50815800/ongoing-health-issue-keeps-blue-jackets-rick-bowness-away",
+      "sport": "NHL",
+      "published": "2026-12-18T05:23:13.000Z",
+      "firstSeen": "2026-12-18T06:28:40.020Z",
+      "bestRank": 1
+    },
+    {
+      "key": "50815795",
+      "id": "50815795",
+      "headline": "A dive into Texas A&M basketball's identity search and upside",
+      "summary": "The SEC Now crew analyzes the Aggies' women's basketball journey to find their rhythm and highlights the men's basketball upside after a strong performance against Holy Cross.",
+      "url": "https://www.espn.com/video/clip/_/id/50815795/a-dive-texas-basketball-identity-search-upside",
+      "sport": "College basketball",
+      "published": "2026-12-18T05:21:41.000Z",
+      "firstSeen": "2026-12-18T06:28:40.020Z",
+      "bestRank": 2
+    },
+    {
+      "key": "50815807",
+      "id": "50815807",
+      "headline": "Ylan Esso-Essis scores 19 points, UC Davis takes down Idaho State 83-58",
+      "summary": "— Ylan Esso-Essis’ 19 points helped UC Davis defeat Idaho State 83-58 on Thursday.",
+      "url": "http://www.espn.com/ncb/recap?gameId=401911528",
+      "sport": "College basketball",
+      "published": "2026-12-18T05:18:32.000Z",
+      "firstSeen": "2026-12-18T06:28:40.020Z",
+      "bestRank": 1
+    },
+    {
+      "key": "50815622",
+      "id": "50815622",
+      "headline": "Arizona's Tommy Lloyd takes aim at two amendments to Protect College Sports Act",
+      "summary": "Arizona basketball coach Tommy Lloyd said he \"vehemently\" opposed the revised PCSA's proposed cap on international student-athletes, calling the provision \"an act of discrimination.\"",
+      "url": "https://www.espn.com/college-football/story/_/id/50815622/arizona-tommy-lloyd-rips-protect-college-sports-act-amendments",
+      "sport": "College basketball",
+      "published": "2026-12-18T05:16:54.000Z",
+      "firstSeen": "2026-12-18T06:28:40.020Z",
+      "bestRank": 6
+    },
+    {
+      "key": "47539505",
+      "id": "47539505",
+      "headline": "Most consecutive games played in MLB, NFL, NBA, NHL",
+      "summary": "Brent Burns has 1,000+ consecutive games played. Find out who else has played the most games in a row across other major leagues.",
+      "url": "https://www.espn.com/mlb/story/_/id/47539505/most-consecutive-games-played-mlb-nfl-nba-nhl",
+      "sport": "NHL",
+      "published": "2026-12-18T05:16:49.000Z",
+      "firstSeen": "2026-11-03T21:22:01.558Z",
+      "bestRank": 1
+    },
+    {
+      "key": "50815768",
+      "id": "50815768",
+      "headline": "Merry Stinchmas! What gifts does Matt Stinchcomb have for the SEC?",
+      "summary": "Stinchcomb puts on his santa hat and discusses what he'd pull out of his gift sack for different conference teams, starting with the conference champions, the Georgia Bulldogs.",
+      "url": "https://www.espn.com/video/clip/_/id/50815768/merry-stinchmas-gifts-does-matt-stinchcomb-sec",
+      "sport": "College football",
+      "published": "2026-12-18T05:15:46.000Z",
+      "firstSeen": "2026-12-18T06:28:40.020Z",
+      "bestRank": 2
+    },
+    {
+      "key": "50815798",
+      "id": "50815798",
+      "headline": "Arizona State Sun Devils vs. Stanford Cardinal: Game Highlights",
+      "summary": "Arizona State Sun Devils vs. Stanford Cardinal: Game Highlights",
+      "url": "https://www.espn.com/video/clip/_/id/50815798/game-highlights",
+      "sport": "Women's college basketball",
+      "published": "2026-12-18T05:15:04.000Z",
+      "firstSeen": "2026-12-18T06:28:40.020Z",
+      "bestRank": 1
+    },
+    {
+      "key": "50815753",
+      "id": "50815753",
+      "headline": "What makes LSU the must-see matchup during a highly competitive week",
+      "summary": "SEC Network's Steffi Sorensen explains why the No. 7 Tigers' game against No. 11 Uconn will have her attention during a week full of exciting ranked matchups.",
+      "url": "https://www.espn.com/video/clip/_/id/50815753/what-makes-lsu-see-matchup-highly-competitive-week",
+      "sport": "Women's college basketball",
+      "published": "2026-12-18T05:14:45.000Z",
+      "firstSeen": "2026-12-18T06:28:40.020Z",
+      "bestRank": 4
+    },
+    {
+      "key": "50815773",
+      "id": "50815773",
+      "headline": "Connor McDavid scores pair of goals in win",
+      "summary": "Check out the best of Connor McDavid's performance in the Oilers' win.",
+      "url": "https://www.espn.com/video/clip/_/id/50815773/connor-mcdavid-scores-pair-goals-win",
+      "sport": "NHL",
+      "published": "2026-12-18T05:14:32.000Z",
+      "firstSeen": "2026-12-18T06:28:40.020Z",
+      "bestRank": 3
+    },
+    {
+      "key": "50815792",
+      "id": "50815792",
+      "headline": "Legend Smiley scores 26 as Oregon State downs Cleveland State 107-76",
+      "summary": "— Legend Smiley’s 26 points off of the bench helped Oregon State to a 107-76 victory against Cleveland State on Thursday night.",
+      "url": "http://www.espn.com/ncb/recap?gameId=401921172",
+      "sport": "College basketball",
+      "published": "2026-12-18T05:13:32.000Z",
+      "firstSeen": "2026-12-18T06:28:40.020Z",
+      "bestRank": 3
+    },
+    {
+      "key": "50815077",
+      "id": "50815077",
+      "headline": "Nico Hischier and Connor Brown score as Devils beat Maple Leafs 2-1",
+      "summary": "— Nico Hischier and Connor Brown scored, Connor Hellebuyck made 20 saves and the New Jersey Devils beat the Toronto Maple Leafs 2-1 on Thursday night.",
+      "url": "http://www.espn.com/nhl/recap?gameId=401892948",
+      "sport": "NHL",
+      "published": "2026-12-18T05:10:32.000Z",
+      "firstSeen": "2026-12-18T06:28:40.020Z",
+      "bestRank": 10
+    },
+    {
+      "key": "50815755",
+      "id": "50815755",
+      "headline": "Madison Morson scores 21 points, Arizona State remains undefeated with 74-53 win over Stanford",
+      "summary": "— Madison Morson scored 21 points, Rashunda Jones added 16 points, and Arizona State defeated Stanford 74-53 on Thursday night to remain undefeated.",
+      "url": "http://www.espn.com/ncw/recap?gameId=401915988",
+      "sport": "Women's college basketball",
+      "published": "2026-12-18T05:07:33.000Z",
+      "firstSeen": "2026-12-18T06:28:40.020Z",
+      "bestRank": 3
+    },
+    {
+      "key": "50815745",
+      "id": "50815745",
+      "headline": "Howell scores 29, Sellers adds 22 as No. 15 Washington women beat Santa Clara 96-47",
+      "summary": "— Avery Howell had 29 points on 11-of-12 shooting, Sayvia Sellers added 22 points and seven assists and No. 15 Washington beat Santa Clara 96-47 on Thursday night.",
+      "url": "http://www.espn.com/ncw/recap?gameId=401917757",
+      "sport": "Women's college basketball",
+      "published": "2026-12-18T05:05:32.000Z",
+      "firstSeen": "2026-12-18T06:28:40.020Z",
+      "bestRank": 5
+    },
+    {
+      "key": "50815741",
+      "id": "50815741",
+      "headline": "Analyzing Oklahoma men's offensive flow, women's bounce back",
+      "summary": "The SEC Now crew reviews the Sooners' men's basketball film, showing how they're heating up from behind the arc as they praise the women for positively responding to losses.",
+      "url": "https://www.espn.com/video/clip/_/id/50815741/analyzing-oklahoma-men-offensive-flow-women-bounce-back",
+      "sport": "College basketball",
+      "published": "2026-12-18T05:05:18.000Z",
+      "firstSeen": "2026-12-18T06:28:40.020Z",
+      "bestRank": 4
+    },
+    {
+      "key": "50815727",
+      "id": "50815727",
+      "headline": "Eastern Washington secures 91-68 win over Seattle Pacific",
+      "summary": "— Jamil Miller scored 19 points as Eastern Washington beat Seattle Pacific 91-68 on Thursday.",
+      "url": "http://www.espn.com/ncb/recap?gameId=401920724",
+      "sport": "College basketball",
+      "published": "2026-12-18T05:02:33.000Z",
+      "firstSeen": "2026-12-18T06:28:40.020Z",
+      "bestRank": 5
+    },
+    {
+      "key": "50815584",
+      "id": "50815584",
+      "headline": "Evaluating which SEC playmakers will make the most noise during CFP",
+      "summary": "SEC Network's Matt Stinchcomb lists the most notable three players from Tennessee, Texas and Georgia as he discusses what makes them such an asset during the postseason.",
+      "url": "https://www.espn.com/video/clip/_/id/50815584/evaluating-which-sec-playmakers-make-most-noise-cfp",
+      "sport": "College football",
+      "published": "2026-12-18T04:59:48.000Z",
+      "firstSeen": "2026-12-18T06:28:40.020Z",
+      "bestRank": 4
+    },
+    {
+      "key": "50811089",
+      "id": "50811089",
+      "headline": "Plenty of familiar faces returning to Lambeau Field as the Packers host the Dolphins",
+      "summary": "— The stakes involved for the home team remove much of the sentiment from what amounts to a reunion weekend when the Miami Dolphins visit the Green Bay Packers.",
+      "url": "http://www.espn.com/nfl/preview?gameId=401873133",
+      "sport": "NFL",
+      "published": "2026-12-18T04:58:32.000Z",
+      "firstSeen": "2026-12-17T21:21:27.316Z",
+      "bestRank": 14
+    },
+    {
+      "key": "50815653",
+      "id": "50815653",
+      "headline": "Alexander-Walker scores 32, Hawks rally to beat Nuggets 122-115",
+      "summary": "— Nickeil Alexander-Walker scored 32 points, rookie Kingston Flemings had 19 points, and the Atlanta Hawks rallied from a 19-point deficit to beat the short-handed Denver Nuggets 122-115 on Thursday night.",
+      "url": "http://www.espn.com/nba/recap?gameId=401910132",
+      "sport": "NBA",
+      "published": "2026-12-18T04:53:32.000Z",
+      "firstSeen": "2026-12-18T06:28:40.020Z",
+      "bestRank": 2
+    },
+    {
+      "key": "50815651",
+      "id": "50815651",
+      "headline": "Carolina Hurricanes vs. Utah Mammoth: Game Highlights",
+      "summary": "Carolina Hurricanes vs. Utah Mammoth: Game Highlights",
+      "url": "https://www.espn.com/video/clip/_/id/50815651/game-highlights",
+      "sport": "NHL",
+      "published": "2026-12-18T04:53:22.000Z",
+      "firstSeen": "2026-12-18T06:28:40.020Z",
+      "bestRank": 5
+    },
+    {
+      "key": "50815597",
+      "id": "50815597",
+      "headline": "Santa Clara Broncos vs. Washington Huskies: Game Highlights",
+      "summary": "Santa Clara Broncos vs. Washington Huskies: Game Highlights",
+      "url": "https://www.espn.com/video/clip/_/id/50815597/game-highlights",
+      "sport": "Women's college basketball",
+      "published": "2026-12-18T04:49:15.000Z",
+      "firstSeen": "2026-12-18T06:28:40.020Z",
+      "bestRank": 7
+    },
+    {
+      "key": "50815512",
+      "id": "50815512",
+      "headline": "Atlanta Hawks vs. Denver Nuggets: Game Highlights",
+      "summary": "Atlanta Hawks vs. Denver Nuggets: Game Highlights",
+      "url": "https://www.espn.com/video/clip/_/id/50815512/game-highlights",
+      "sport": "NBA",
+      "published": "2026-12-18T04:39:49.000Z",
+      "firstSeen": "2026-12-18T06:28:40.020Z",
+      "bestRank": 3
+    },
+    {
+      "key": "50813411",
+      "id": "50813411",
+      "headline": "Sources: Miami hiring Oregon State OC Mitch Dahlen",
+      "summary": "Miami is hiring Oregon State OC Mitch Dahlen to replace Shannon Dawson, a source said.",
+      "url": "https://www.espn.com/college-football/story/_/id/50813411/sources-miami-hiring-oregon-state-oc-mitch-dahlen",
+      "sport": "College football",
+      "published": "2026-12-18T04:32:24.000Z",
+      "firstSeen": "2026-12-18T00:37:12.621Z",
+      "bestRank": 1
+    },
+    {
+      "key": "50664996",
+      "id": "50664996",
+      "headline": "Tracking Ann Michael Maye's 'Bakemas' recipes -- and Drake Maye's grades",
+      "summary": "Here's every recipe Ann Michael Maye posted during her annual 'Bakemas' tradition.",
+      "url": "https://www.espn.com/nfl/story/_/id/50664996/ann-michael-maye-drake-maye-bakemas",
+      "sport": "NFL",
+      "published": "2026-12-18T04:32:17.000Z",
+      "firstSeen": "2026-12-02T18:33:50.348Z",
+      "bestRank": 1
+    },
+    {
+      "key": "50815466",
+      "id": "50815466",
+      "headline": "Kelly Oubre Jr. scores 33 as Haliburton leaves early and Pacers rout short-handed Warriors 129-106",
+      "summary": "— Kelly Oubre Jr. scored a season-high 33 points and was 8 for 12 on 3-pointers, Tyrese Haliburton added 13 points and six assists before...",
+      "url": "http://www.espn.com/nba/recap?gameId=401910120",
+      "sport": "NBA",
+      "published": "2026-12-18T04:31:52.000Z",
+      "firstSeen": "2026-12-18T06:28:40.020Z",
+      "bestRank": 4
+    },
+    {
+      "key": "50815370",
+      "id": "50815370",
+      "headline": "49ers take down Chargers to improve to 13-1",
+      "summary": "49ers take down Chargers to improve to 13-1",
+      "url": "https://www.espn.com/video/clip/_/id/50815370/49ers-take-chargers-improve-13-1",
+      "sport": "NFL",
+      "published": "2026-12-18T04:24:11.000Z",
+      "firstSeen": "2026-12-18T06:28:40.020Z",
+      "bestRank": 5
+    },
+    {
+      "key": "50815401",
+      "id": "50815401",
+      "headline": "McDavid, Draisaitl each score twice in the Oilers' 5-1 romp over the Stars",
+      "summary": "— Leon Draisaitl scored twice and had two assists, Connor McDavid had two goals and an assist and the Edmonton Oilers beat the Dallas Stars 5-1 on Thursday night for their eighth victory in nine games.",
+      "url": "http://www.espn.com/nhl/recap?gameId=401892952",
+      "sport": "NHL",
+      "published": "2026-12-18T04:23:33.000Z",
+      "firstSeen": "2026-12-18T06:28:40.020Z",
+      "bestRank": 6
+    },
+    {
+      "key": "50815389",
+      "id": "50815389",
+      "headline": "BJ Edwards scores 20 points, Oklahoma beats Jackson State 100-58",
+      "summary": "— BJ Edwards scored 20 points, Derrion Reid added 19 points, and Oklahoma defeated Jackson State 100-58 on Thursday night.",
+      "url": "http://www.espn.com/ncb/recap?gameId=401906812",
+      "sport": "College basketball",
+      "published": "2026-12-18T04:19:32.000Z",
+      "firstSeen": "2026-12-18T06:28:40.020Z",
+      "bestRank": 7
+    },
+    {
+      "key": "50815376",
+      "id": "50815376",
+      "headline": "Jirak scores 19, Koch adds 15 to help Iowa beat Bethune-Cookman 66-58",
+      "summary": "— Trevin Jirak scored 19 points, Cooper Koch had 15 points and eight rebounds and Iowa beat Bethune-Cookman 66-58 on Thursday night.",
+      "url": "http://www.espn.com/ncb/recap?gameId=401920730",
+      "sport": "College basketball",
+      "published": "2026-12-18T04:16:33.000Z",
+      "firstSeen": "2026-12-18T06:28:40.020Z",
+      "bestRank": 8
+    },
+    {
+      "key": "50815360",
+      "id": "50815360",
+      "headline": "Alvarez's 22 lead Houston Christian over Nicholls State 85-61",
+      "summary": "— Bubz Alvarez's 22 points helped Houston Christian defeat Nicholls State 85-61 on Thursday.",
+      "url": "http://www.espn.com/ncb/recap?gameId=401924957",
+      "sport": "College basketball",
+      "published": "2026-12-18T04:12:34.000Z",
+      "firstSeen": "2026-12-18T06:28:40.020Z",
+      "bestRank": 9
+    },
+    {
+      "key": "50815358",
+      "id": "50815358",
+      "headline": "Taylor scores 17 in Howard's 82-56 victory over N.C. A&T",
+      "summary": "— Cedric Taylor III's 17 points helped Howard defeat N.C. A&T 82-56 on Thursday.",
+      "url": "http://www.espn.com/ncb/recap?gameId=401921163",
+      "sport": "College basketball",
+      "published": "2026-12-18T04:12:32.000Z",
+      "firstSeen": "2026-12-18T06:28:40.020Z",
+      "bestRank": 10
+    },
+    {
+      "key": "50815351",
+      "id": "50815351",
+      "headline": "Jackson State Tigers vs. Oklahoma Sooners: Game Highlights",
+      "summary": "Jackson State Tigers vs. Oklahoma Sooners: Game Highlights",
+      "url": "https://www.espn.com/video/clip/_/id/50815351/game-highlights",
+      "sport": "College basketball",
+      "published": "2026-12-18T04:09:56.000Z",
+      "firstSeen": "2026-12-18T06:28:40.020Z",
+      "bestRank": 11
+    },
+    {
+      "key": "50815345",
+      "id": "50815345",
+      "headline": "Bethune-Cookman Wildcats vs. Iowa Hawkeyes: Game Highlights",
+      "summary": "Bethune-Cookman Wildcats vs. Iowa Hawkeyes: Game Highlights",
+      "url": "https://www.espn.com/video/clip/_/id/50815345/game-highlights",
+      "sport": "College basketball",
+      "published": "2026-12-18T04:07:25.000Z",
+      "firstSeen": "2026-12-18T06:28:40.020Z",
+      "bestRank": 12
+    },
+    {
+      "key": "50815337",
+      "id": "50815337",
+      "headline": "Seattle Pacific Falcons vs. Eastern Washington Eagles: Game Highlights",
+      "summary": "Seattle Pacific Falcons vs. Eastern Washington Eagles: Game Highlights",
+      "url": "https://www.espn.com/video/clip/_/id/50815337/game-highlights",
+      "sport": "College basketball",
+      "published": "2026-12-18T04:05:17.000Z",
+      "firstSeen": "2026-12-18T06:28:40.020Z",
+      "bestRank": 13
+    },
+    {
+      "key": "50815328",
+      "id": "50815328",
+      "headline": "North Dakota defeats Green Bay 87-80 in OT",
+      "summary": "— Samuel Hincapie's 24 points helped North Dakota defeat Green Bay 87-80 in overtime on Thursday.",
+      "url": "http://www.espn.com/ncb/recap?gameId=401928809",
+      "sport": "College basketball",
+      "published": "2026-12-18T04:03:32.000Z",
+      "firstSeen": "2026-12-18T06:28:40.020Z",
+      "bestRank": 14
+    },
+    {
+      "key": "50812451",
+      "id": "50812451",
+      "headline": "Dak Prescott to check scoreboard as Cowboys need help to stay alive",
+      "summary": "The Cowboys, at 5-8 and in third place in the NFC East, will need help from the Giants and Commanders if they want to win the division.",
+      "url": "https://www.espn.com/nfl/story/_/id/50812451/dak-prescott-check-scoreboard-cowboys-need-help",
+      "sport": "NFL",
+      "published": "2026-12-18T03:59:05.000Z",
+      "firstSeen": "2026-12-18T00:37:12.621Z",
+      "bestRank": 15
+    },
+    {
+      "key": "50815303",
+      "id": "50815303",
+      "headline": "Dallas Stars vs. Edmonton Oilers: Game Highlights",
+      "summary": "Dallas Stars vs. Edmonton Oilers: Game Highlights",
+      "url": "https://www.espn.com/video/clip/_/id/50815303/game-highlights",
+      "sport": "NHL",
+      "published": "2026-12-18T03:56:05.000Z",
+      "firstSeen": "2026-12-18T06:28:40.020Z",
+      "bestRank": 7
+    },
+    {
+      "key": "50812002",
+      "id": "50812002",
+      "headline": "Sources: NBA proposes part of expansion draft structure",
+      "summary": "Under a new proposal, NBA teams would be able to offer three second-round draft picks to protect their entire roster from an expansion draft, sources told ESPN.",
+      "url": "https://www.espn.com/nba/story/_/id/50812002/sources-nba-proposes-part-expansion-draft-structure",
+      "sport": "NBA",
+      "published": "2026-12-18T03:53:51.000Z",
+      "firstSeen": "2026-12-17T21:21:27.316Z",
+      "bestRank": 1
+    },
+    {
+      "key": "50793237",
+      "id": "50793237",
+      "headline": "NFL Week 15 uniforms: Bills rocking red helmets, Vikings debut 'Rivalries'",
+      "summary": "Here's a look at what each NFL team is wearing in Week 15, led by an alternate helmet for the Buffalo Bills.",
+      "url": "https://www.espn.com/nfl/story/_/id/50793237/nfl-week-15-uniforms",
+      "sport": "NFL",
+      "published": "2026-12-18T03:52:43.000Z",
+      "firstSeen": "2026-12-17T21:21:27.316Z",
+      "bestRank": 2
+    },
+    {
+      "key": "50815265",
+      "id": "50815265",
+      "headline": "New Mexico State Aggies vs. UC Riverside Highlanders: Game Highlights",
+      "summary": "New Mexico State Aggies vs. UC Riverside Highlanders: Game Highlights",
+      "url": "https://www.espn.com/video/clip/_/id/50815265/game-highlights",
+      "sport": "Women's college basketball",
+      "published": "2026-12-18T03:50:44.000Z",
+      "firstSeen": "2026-12-18T06:28:40.020Z",
+      "bestRank": 8
+    },
+    {
+      "key": "48431082",
+      "id": "48431082",
+      "headline": "Which NHL coaches have the most wins in history?",
+      "summary": "Scotty Bowman leads all NHL coaches in wins all-time. Find out who else makes the list.",
+      "url": "https://www.espn.com/nhl/story/_/id/48431082/which-nhl-coaches-most-wins-history",
+      "sport": "NHL",
+      "published": "2026-12-18T03:50:33.000Z",
+      "firstSeen": "2026-11-04T06:29:49.827Z",
+      "bestRank": 1
+    },
+    {
+      "key": "50815232",
+      "id": "50815232",
+      "headline": "John Blackwell leads 6 in double figures as No. 6 Duke beats Grambling State 99-64",
+      "summary": "— John Blackwell scored 18 points to lead six Duke players in double figures as the sixth-ranked Blue Devils beat Grambling State 99-64 on Thursday night.",
+      "url": "http://www.espn.com/ncb/recap?gameId=401909691",
+      "sport": "College basketball",
+      "published": "2026-12-18T03:47:34.000Z",
+      "firstSeen": "2026-12-18T06:28:40.020Z",
+      "bestRank": 15
+    },
+    {
+      "key": "50815230",
+      "id": "50815230",
+      "headline": "Quintero Barnett’s 34 points lead Middle Tennessee over UAB 83-70",
+      "summary": "— Quintero Barnett’s 34 points led Middle Tennessee over UAB 83-70 on Thursday night.",
+      "url": "http://www.espn.com/ncb/recap?gameId=401919026",
+      "sport": "College basketball",
+      "published": "2026-12-18T03:47:32.000Z",
+      "firstSeen": "2026-12-18T06:28:40.020Z",
+      "bestRank": 16
+    },
+    {
+      "key": "50815153",
+      "id": "50815153",
+      "headline": "Templeton's 23 lead Central Arkansas over Champion Christian 123-54",
+      "summary": "— Isaiah Templeton had 23 points in Central Arkansas' 123-54 victory over Champion Christian on Thursday.",
+      "url": "http://www.espn.com/ncb/recap?gameId=401917944",
+      "sport": "College basketball",
+      "published": "2026-12-18T03:42:35.000Z",
+      "firstSeen": "2026-12-18T06:28:40.020Z",
+      "bestRank": 17
+    },
+    {
+      "key": "50814825",
+      "id": "50814825",
+      "headline": "Matthew Knies scores in OT as Blue Jackets beat Kraken 4-3",
+      "summary": "— Matthew Knies scored with 1:05 remaining in overtime on a backhander and the Columbus Blue Jackets beat the Seattle Kraken 4-3 on Thursday to snap a three-game losing streak.",
+      "url": "http://www.espn.com/nhl/recap?gameId=401892951",
+      "sport": "NHL",
+      "published": "2026-12-18T03:38:32.000Z",
+      "firstSeen": "2026-12-18T03:22:59.108Z",
+      "bestRank": 6
+    },
+    {
+      "key": "50815125",
+      "id": "50815125",
+      "headline": "Southwest Mustang vs. New Mexico State Aggies: Game Highlights",
+      "summary": "Southwest Mustang vs. New Mexico State Aggies: Game Highlights",
+      "url": "https://www.espn.com/video/clip/_/id/50815125/game-highlights",
+      "sport": "College basketball",
+      "published": "2026-12-18T03:36:59.000Z",
+      "firstSeen": "2026-12-18T06:28:40.020Z",
+      "bestRank": 18
+    },
+    {
+      "key": "50815094",
+      "id": "50815094",
+      "headline": "Nicholls Colonels vs. Houston Christian: Game Highlights",
+      "summary": "Nicholls Colonels vs. Houston Christian: Game Highlights",
+      "url": "https://www.espn.com/video/clip/_/id/50815094/game-highlights",
+      "sport": "College basketball",
+      "published": "2026-12-18T03:34:02.000Z",
+      "firstSeen": "2026-12-18T06:28:40.020Z",
+      "bestRank": 19
+    },
+    {
+      "key": "50809988",
+      "id": "50809988",
+      "headline": "Miami keeping focus on itself amid off-field maneuvering going into CFP game with Texas Tech",
+      "summary": "— Miami has spent the bulk of this week having no idea who'll play quarterback for Texas Tech going into their game Saturday night. Ordinarily, this would be quite a problem for a team about to enter the",
+      "url": "http://www.espn.com/ncf/preview?gameId=401874298",
+      "sport": "College football",
+      "published": "2026-12-18T03:33:35.000Z",
+      "firstSeen": "2026-12-17T18:21:49.265Z",
+      "bestRank": 6
+    },
+    {
+      "key": "50815079",
+      "id": "50815079",
+      "headline": "Girgensons scores in overtime and Lightning rally from 2 goals down in 3rd for 4-3 win over Flames",
+      "summary": "— Zemgus Girgensons scored 3:38 into overtime and the Tampa Bay Lightning rallied from two goals down in the third period for a 4-3 victory against the Calgary Flames on Thursday night.",
+      "url": "http://www.espn.com/nhl/recap?gameId=401892947",
+      "sport": "NHL",
+      "published": "2026-12-18T03:30:35.000Z",
+      "firstSeen": "2026-12-18T06:28:40.020Z",
+      "bestRank": 9
+    },
+    {
+      "key": "50799731",
+      "id": "50799731",
+      "headline": "Transfers, court orders and flashes of brilliance: Thomas Castellanos' timeline",
+      "summary": "Four schools, big upsets and a run to the CFP with Texas Tech before being ruled ineligible.",
+      "url": "https://www.espn.com/college-football/story/_/id/50799731/thomas-castellanos-texas-tech-red-raiders-line-cfp",
+      "sport": "College football",
+      "published": "2026-12-18T03:27:00.000Z",
+      "firstSeen": "2026-12-16T18:21:57.894Z",
+      "bestRank": 4
+    },
+    {
+      "key": "50815002",
+      "id": "50815002",
+      "headline": "Haula scores in OT in the Kings' 3-2 victory over the Penguins",
+      "summary": "— Erik Haula scored at 4:45 of overtime to give the Los Angeles Kings a 3-2 victory over the Pittsburgh Penguins on Thursday night.",
+      "url": "http://www.espn.com/nhl/recap?gameId=401892949",
+      "sport": "NHL",
+      "published": "2026-12-18T03:21:32.000Z",
+      "firstSeen": "2026-12-18T03:22:59.108Z",
+      "bestRank": 2
+    },
+    {
+      "key": "50815032",
+      "id": "50815032",
+      "headline": "Grambling Tigers vs. Duke Blue Devils: Game Highlights",
+      "summary": "Grambling Tigers vs. Duke Blue Devils: Game Highlights",
+      "url": "https://www.espn.com/video/clip/_/id/50815032/game-highlights",
+      "sport": "College basketball",
+      "published": "2026-12-18T03:20:57.000Z",
+      "firstSeen": "2026-12-18T06:28:40.020Z",
+      "bestRank": 20
+    },
     {
       "key": "50815021",
       "id": "50815021",
@@ -33,6 +693,28 @@
       "published": "2026-12-18T03:19:39.000Z",
       "firstSeen": "2026-12-18T03:22:59.108Z",
       "bestRank": 1
+    },
+    {
+      "key": "50815020",
+      "id": "50815020",
+      "headline": "Eli Sancomb’s 22 points help Liberty take down Coppin State 81-62",
+      "summary": "— Eli Sancomb’s 22 points and seven rebounds helped Liberty defeat Coppin State 81-62 on Thursday night.",
+      "url": "http://www.espn.com/ncb/recap?gameId=401925634",
+      "sport": "College basketball",
+      "published": "2026-12-18T03:19:32.000Z",
+      "firstSeen": "2026-12-18T06:28:40.020Z",
+      "bestRank": 21
+    },
+    {
+      "key": "50815017",
+      "id": "50815017",
+      "headline": "Mackenzie Mgbako stresses selflessness, expectations for Aggies' bench",
+      "summary": "Mgbako says he prioritizes a win over a personal best as he emphasizes the importance of playing team ball and rebounding before setting standards for the No. 23 Texas A&M bench.",
+      "url": "https://www.espn.com/video/clip/_/id/50815017/mackenzie-mgbako-stresses-selflessness-expectations-aggies-bench",
+      "sport": "College basketball",
+      "published": "2026-12-18T03:18:45.000Z",
+      "firstSeen": "2026-12-18T06:28:40.020Z",
+      "bestRank": 22
     },
     {
       "key": "50814733",
@@ -46,26 +728,15 @@
       "bestRank": 2
     },
     {
-      "key": "50815002",
-      "id": "50815002",
-      "headline": "Haula scores in OT in the Kings' 3-2 victory over the Penguins",
-      "summary": "— Erik Haula scored at 4:45 of overtime to give the Los Angeles Kings a 3-2 victory over the Pittsburgh Penguins on Thursday night.",
-      "url": "http://www.espn.com/nhl/recap?gameId=401892949",
-      "sport": "NHL",
-      "published": "2026-12-18T03:16:32.000Z",
-      "firstSeen": "2026-12-18T03:22:59.108Z",
-      "bestRank": 2
-    },
-    {
-      "key": "50814996",
-      "id": "50814996",
-      "headline": "Judge grants TRO to Texas Tech's Thomas Castellanos, clearing QB to play in CFP",
-      "summary": "A Texas state court judge issued a temporary restraining order to Texas Tech quarterback Thomas Castellanos on Thursday night.",
-      "url": "https://www.espn.com/college-football/story/_/id/50814996/judge-grants-tro-texas-tech-qb-thomas-castellanos",
-      "sport": "College football",
-      "published": "2026-12-18T03:15:17.000Z",
-      "firstSeen": "2026-12-18T03:22:59.108Z",
-      "bestRank": 1
+      "key": "50814994",
+      "id": "50814994",
+      "headline": "Champion Christian College Tigers vs. Central Arkansas Bears: Game Highlights",
+      "summary": "Champion Christian College Tigers vs. Central Arkansas Bears: Game Highlights",
+      "url": "https://www.espn.com/video/clip/_/id/50814994/game-highlights",
+      "sport": "College basketball",
+      "published": "2026-12-18T03:15:05.000Z",
+      "firstSeen": "2026-12-18T06:28:40.020Z",
+      "bestRank": 23
     },
     {
       "key": "50814910",
@@ -77,6 +748,17 @@
       "published": "2026-12-18T03:08:32.000Z",
       "firstSeen": "2026-12-18T03:22:59.108Z",
       "bestRank": 3
+    },
+    {
+      "key": "50814869",
+      "id": "50814869",
+      "headline": "Stephen F. Austin Ladyjacks vs. Texas A&M-Corpus Christi Islanders: Game Highlights",
+      "summary": "Stephen F. Austin Ladyjacks vs. Texas A&M-Corpus Christi Islanders: Game Highlights",
+      "url": "https://www.espn.com/video/clip/_/id/50814869/game-highlights",
+      "sport": "Women's college basketball",
+      "published": "2026-12-18T03:06:53.000Z",
+      "firstSeen": "2026-12-18T06:28:40.020Z",
+      "bestRank": 9
     },
     {
       "key": "50814861",
@@ -99,17 +781,6 @@
       "published": "2026-12-18T03:01:01.000Z",
       "firstSeen": "2026-12-18T03:22:59.108Z",
       "bestRank": 5
-    },
-    {
-      "key": "50814825",
-      "id": "50814825",
-      "headline": "Matthew Knies scores in OT as Blue Jackets beat Kraken 4-3",
-      "summary": "— Matthew Knies scored with 1:05 remaining in overtime on a backhander and the Columbus Blue Jackets beat the Seattle Kraken 4-3 on Thursday to snap a three-game losing streak.",
-      "url": "http://www.espn.com/nhl/recap?gameId=401892951",
-      "sport": "NHL",
-      "published": "2026-12-18T03:00:33.000Z",
-      "firstSeen": "2026-12-18T03:22:59.108Z",
-      "bestRank": 6
     },
     {
       "key": "50814737",
@@ -156,15 +827,15 @@
       "bestRank": 9
     },
     {
-      "key": "50814632",
-      "id": "50814632",
-      "headline": "Dallas Mavericks vs. Philadelphia 76ers: Game Highlights",
-      "summary": "Dallas Mavericks vs. Philadelphia 76ers: Game Highlights",
-      "url": "https://www.espn.com/video/clip/_/id/50814632/game-highlights",
-      "sport": "NBA",
-      "published": "2026-12-18T02:48:59.000Z",
-      "firstSeen": "2026-12-18T03:22:59.108Z",
-      "bestRank": 4
+      "key": "50814739",
+      "id": "50814739",
+      "headline": "UC Davis Aggies vs. Utah Valley Wolverines: Game Highlights",
+      "summary": "UC Davis Aggies vs. Utah Valley Wolverines: Game Highlights",
+      "url": "https://www.espn.com/video/clip/_/id/50814739/game-highlights",
+      "sport": "Women's college basketball",
+      "published": "2026-12-18T02:51:54.000Z",
+      "firstSeen": "2026-12-18T06:28:40.020Z",
+      "bestRank": 10
     },
     {
       "key": "50814727",
@@ -244,6 +915,17 @@
       "bestRank": 3
     },
     {
+      "key": "50814645",
+      "id": "50814645",
+      "headline": "Mizzou's Khloe Ford details dynamic playing style vs. Jacksonville State",
+      "summary": "Ford recaps her double-double performance of 14 points and 10 rebounds as she describes how she was able to be efficient through four quarters for the Tigers to beat the Gamecocks.",
+      "url": "https://www.espn.com/video/clip/_/id/50814645/mizzou-khloe-ford-details-dynamic-playing-style-vs-jacksonville-state",
+      "sport": "Women's college basketball",
+      "published": "2026-12-18T02:41:33.000Z",
+      "firstSeen": "2026-12-18T06:28:40.020Z",
+      "bestRank": 11
+    },
+    {
       "key": "50814636",
       "id": "50814636",
       "headline": "Middle Tennessee Blue Raiders vs. UAB Blazers: Game Highlights",
@@ -253,6 +935,17 @@
       "published": "2026-12-18T02:38:55.000Z",
       "firstSeen": "2026-12-18T03:22:59.108Z",
       "bestRank": 2
+    },
+    {
+      "key": "50814619",
+      "id": "50814619",
+      "headline": "Jacksonville State Gamecocks vs. Missouri Tigers: Game Highlights",
+      "summary": "Jacksonville State Gamecocks vs. Missouri Tigers: Game Highlights",
+      "url": "https://www.espn.com/video/clip/_/id/50814619/game-highlights",
+      "sport": "Women's college basketball",
+      "published": "2026-12-18T02:36:38.000Z",
+      "firstSeen": "2026-12-18T06:28:40.020Z",
+      "bestRank": 12
     },
     {
       "key": "50814608",
@@ -277,17 +970,6 @@
       "bestRank": 5
     },
     {
-      "key": "50810635",
-      "id": "50810635",
-      "headline": "Week 15 TNF 49ers at Chargers: Highlights, key plays",
-      "summary": "We will have all the biggest plays and highlights from the Chargers versus 49ers at SoFi Stadium.",
-      "url": "https://www.espn.com/nfl/story/_/id/50810635/nfl-thursday-night-football-49ers-chargers-purdy-herbert",
-      "sport": "NFL",
-      "published": "2026-12-18T02:23:04.000Z",
-      "firstSeen": "2026-12-17T21:21:27.316Z",
-      "bestRank": 1
-    },
-    {
       "key": "50814514",
       "id": "50814514",
       "headline": "Mackenzie Mgbako has a season-high 30 points to help No. 23 Texas A&M beat Holy Cross 86-70",
@@ -297,6 +979,28 @@
       "published": "2026-12-18T02:21:33.000Z",
       "firstSeen": "2026-12-18T03:22:59.108Z",
       "bestRank": 4
+    },
+    {
+      "key": "50814200",
+      "id": "50814200",
+      "headline": "Patrick Reed to make PGA Tour return at The American Express",
+      "summary": "Patrick Reed's PGA Tour return will come at The American Express next month.",
+      "url": "https://www.espn.com/golf/story/_/id/50814200/patrick-reed-make-pga-tour-return-american-express",
+      "sport": "Golf",
+      "published": "2026-12-18T02:20:53.000Z",
+      "firstSeen": "2026-12-18T06:28:40.020Z",
+      "bestRank": 1
+    },
+    {
+      "key": "50814474",
+      "id": "50814474",
+      "headline": "Northwestern State Lady Demons vs. SE Louisiana Lady Lions: Game Highlights",
+      "summary": "Northwestern State Lady Demons vs. SE Louisiana Lady Lions: Game Highlights",
+      "url": "https://www.espn.com/video/clip/_/id/50814474/game-highlights",
+      "sport": "Women's college basketball",
+      "published": "2026-12-18T02:13:40.000Z",
+      "firstSeen": "2026-12-18T06:28:40.020Z",
+      "bestRank": 13
     },
     {
       "key": "50814455",
@@ -321,6 +1025,28 @@
       "bestRank": 6
     },
     {
+      "key": "50814413",
+      "id": "50814413",
+      "headline": "No. 9 Louisville uses big second quarter to put away Northern Kentucky 89-32",
+      "summary": "— Imari Berry scored 11 of her 17 points in the third quarter for ninth-ranked Louisville, which defeated Northern Kentucky 89-32 on Thursday night.",
+      "url": "http://www.espn.com/ncw/recap?gameId=401906087",
+      "sport": "Women's college basketball",
+      "published": "2026-12-18T02:07:32.000Z",
+      "firstSeen": "2026-12-18T06:28:40.020Z",
+      "bestRank": 14
+    },
+    {
+      "key": "50814355",
+      "id": "50814355",
+      "headline": "Davidson Wildcats vs. Georgetown Hoyas: Game Highlights",
+      "summary": "Davidson Wildcats vs. Georgetown Hoyas: Game Highlights",
+      "url": "https://www.espn.com/video/clip/_/id/50814355/game-highlights",
+      "sport": "Women's college basketball",
+      "published": "2026-12-18T02:04:50.000Z",
+      "firstSeen": "2026-12-18T06:28:40.020Z",
+      "bestRank": 15
+    },
+    {
       "key": "50814354",
       "id": "50814354",
       "headline": "Mt. St. Mary'S Mountaineers vs. Nebraska Cornhuskers: Game Highlights",
@@ -343,6 +1069,39 @@
       "bestRank": 7
     },
     {
+      "key": "50814345",
+      "id": "50814345",
+      "headline": "LSU New Orleans Privateers vs. Incarnate Word Cardinals: Game Highlights",
+      "summary": "LSU New Orleans Privateers vs. Incarnate Word Cardinals: Game Highlights",
+      "url": "https://www.espn.com/video/clip/_/id/50814345/game-highlights",
+      "sport": "Women's college basketball",
+      "published": "2026-12-18T02:03:06.000Z",
+      "firstSeen": "2026-12-18T06:28:40.020Z",
+      "bestRank": 16
+    },
+    {
+      "key": "50814317",
+      "id": "50814317",
+      "headline": "Rice Owls vs. Middle Tennessee Blue Raiders: Game Highlights",
+      "summary": "Rice Owls vs. Middle Tennessee Blue Raiders: Game Highlights",
+      "url": "https://www.espn.com/video/clip/_/id/50814317/game-highlights",
+      "sport": "Women's college basketball",
+      "published": "2026-12-18T01:56:30.000Z",
+      "firstSeen": "2026-12-18T06:28:40.020Z",
+      "bestRank": 17
+    },
+    {
+      "key": "50814316",
+      "id": "50814316",
+      "headline": "Mercyhurst Lakers vs. Pittsburgh Panthers: Game Highlights",
+      "summary": "Mercyhurst Lakers vs. Pittsburgh Panthers: Game Highlights",
+      "url": "https://www.espn.com/video/clip/_/id/50814316/game-highlights",
+      "sport": "Women's college basketball",
+      "published": "2026-12-18T01:56:09.000Z",
+      "firstSeen": "2026-12-18T06:28:40.020Z",
+      "bestRank": 18
+    },
+    {
       "key": "50814299",
       "id": "50814299",
       "headline": "Domon scores 27, Murray State knocks off Illinois State 95-69",
@@ -352,6 +1111,17 @@
       "published": "2026-12-18T01:53:33.000Z",
       "firstSeen": "2026-12-18T03:22:59.108Z",
       "bestRank": 8
+    },
+    {
+      "key": "50814265",
+      "id": "50814265",
+      "headline": "Northern Kentucky Norse vs. Louisville Cardinals: Game Highlights",
+      "summary": "Northern Kentucky Norse vs. Louisville Cardinals: Game Highlights",
+      "url": "https://www.espn.com/video/clip/_/id/50814265/game-highlights",
+      "sport": "Women's college basketball",
+      "published": "2026-12-18T01:51:25.000Z",
+      "firstSeen": "2026-12-18T06:28:40.020Z",
+      "bestRank": 19
     },
     {
       "key": "50814203",
@@ -407,6 +1177,17 @@
       "published": "2026-12-18T01:14:30.000Z",
       "firstSeen": "2026-12-18T03:22:59.108Z",
       "bestRank": 3
+    },
+    {
+      "key": "50813725",
+      "id": "50813725",
+      "headline": "FIFA confirms Netflix U.S. broadcast rights for 2030, '34 World Cups",
+      "summary": "FIFA officially announced Thursday that Netflix won the U.S. rights to stream the 2030 and 2034 men's World Cups.",
+      "url": "https://www.espn.com/soccer/story/_/id/50813725/fifa-netflix-us-broadcast-2030-2034-world-cups",
+      "sport": "Soccer",
+      "published": "2026-12-18T01:13:12.000Z",
+      "firstSeen": "2026-12-18T06:28:40.020Z",
+      "bestRank": 1
     },
     {
       "key": "50813879",
@@ -475,17 +1256,6 @@
       "bestRank": 8
     },
     {
-      "key": "50793237",
-      "id": "50793237",
-      "headline": "NFL Week 15 uniforms: Bills rocking red helmets, Vikings debut 'Rivalries'",
-      "summary": "Here's a look at what each NFL team is wearing in Week 15, led by an alternate helmet for the Buffalo Bills.",
-      "url": "https://www.espn.com/nfl/story/_/id/50793237/nfl-week-15-uniforms",
-      "sport": "NFL",
-      "published": "2026-12-18T00:58:32.000Z",
-      "firstSeen": "2026-12-17T21:21:27.316Z",
-      "bestRank": 2
-    },
-    {
       "key": "50813625",
       "id": "50813625",
       "headline": "Lyon Scots vs. Central Arkansas Sugar Bears: Game Highlights",
@@ -495,17 +1265,6 @@
       "published": "2026-12-18T00:51:28.000Z",
       "firstSeen": "2026-12-18T03:22:59.108Z",
       "bestRank": 9
-    },
-    {
-      "key": "50813411",
-      "id": "50813411",
-      "headline": "Sources: Miami hiring Oregon State OC Mitch Dahlen",
-      "summary": "Miami is hiring Oregon State OC Mitch Dahlen to replace Shannon Dawson, a source said.",
-      "url": "https://www.espn.com/college-football/story/_/id/50813411/sources-miami-hiring-oregon-state-oc-mitch-dahlen",
-      "sport": "College football",
-      "published": "2026-12-18T00:42:11.000Z",
-      "firstSeen": "2026-12-18T00:37:12.621Z",
-      "bestRank": 1
     },
     {
       "key": "50813336",
@@ -579,7 +1338,7 @@
       "headline": "Natalia Bryant surprises USC men's and women's basketball with Kobe 6 shoes",
       "summary": "Bryant, who graduated from USC in 2025, handed out the new Nike Kobe 6 Protro Black and Venom Green, nicknamed \"Coals.\"",
       "url": "https://www.espn.com/mens-college-basketball/story/_/id/50812599/natalia-bryant-usc-mens-womens-basketball-shoes",
-      "sport": "Women's college basketball",
+      "sport": "College basketball",
       "published": "2026-12-18T00:13:13.000Z",
       "firstSeen": "2026-12-18T00:37:12.621Z",
       "bestRank": 1
@@ -783,17 +1542,6 @@
       "bestRank": 2
     },
     {
-      "key": "50812451",
-      "id": "50812451",
-      "headline": "Dak Prescott to check scoreboard as Cowboys need help to stay alive",
-      "summary": "The Cowboys, at 5-8 and in third place in the NFC East, will need help from the Giants and Commanders if they want to win the division.",
-      "url": "https://www.espn.com/nfl/story/_/id/50812451/dak-prescott-check-scoreboard-cowboys-need-help",
-      "sport": "NFL",
-      "published": "2026-12-17T23:01:58.000Z",
-      "firstSeen": "2026-12-18T00:37:12.621Z",
-      "bestRank": 15
-    },
-    {
       "key": "50800222",
       "id": "50800222",
       "headline": "Fantasy football: Players to trade for, trade away in dynasty leagues",
@@ -902,17 +1650,6 @@
       "published": "2026-12-17T22:38:13.000Z",
       "firstSeen": "2026-12-18T00:37:12.621Z",
       "bestRank": 2
-    },
-    {
-      "key": "50812002",
-      "id": "50812002",
-      "headline": "Sources: NBA proposes part of expansion draft structure",
-      "summary": "Under a new proposal, NBA teams would be able to offer three second-round draft picks to protect their entire roster from an expansion draft, sources told ESPN.",
-      "url": "https://www.espn.com/nba/story/_/id/50812002/sources-nba-proposes-part-expansion-draft-structure",
-      "sport": "NBA",
-      "published": "2026-12-17T22:29:58.000Z",
-      "firstSeen": "2026-12-17T21:21:27.316Z",
-      "bestRank": 1
     },
     {
       "key": "50812579",
@@ -1212,17 +1949,6 @@
       "bestRank": 1
     },
     {
-      "key": "50799731",
-      "id": "50799731",
-      "headline": "Transfers, court orders and flashes of brilliance: Thomas Castellanos' timeline",
-      "summary": "Four schools, big upsets and a run to the CFP with Texas Tech before being ruled ineligible.",
-      "url": "https://www.espn.com/college-football/story/_/id/50799731/thomas-castellanos-texas-tech-red-raiders-line-cfp",
-      "sport": "College football",
-      "published": "2026-12-17T19:53:27.000Z",
-      "firstSeen": "2026-12-16T18:21:57.894Z",
-      "bestRank": 4
-    },
-    {
       "key": "49921234",
       "id": "49921234",
       "headline": "Betting buzz: Indiana-BYU line shifts back and forth ahead of CFP opener",
@@ -1342,17 +2068,6 @@
       "published": "2026-12-17T19:05:21.000Z",
       "firstSeen": "2026-12-17T21:21:27.316Z",
       "bestRank": 2
-    },
-    {
-      "key": "50811089",
-      "id": "50811089",
-      "headline": "Plenty of familiar faces returning to Lambeau Field as the Packers host the Dolphins",
-      "summary": "— The stakes involved for the home team remove much of the sentiment from what amounts to a reunion weekend when the Miami Dolphins visit the Green Bay Packers.",
-      "url": "http://www.espn.com/nfl/preview?gameId=401873133",
-      "sport": "NFL",
-      "published": "2026-12-17T18:57:33.000Z",
-      "firstSeen": "2026-12-17T21:21:27.316Z",
-      "bestRank": 14
     },
     {
       "key": "50804427",
@@ -1696,17 +2411,6 @@
       "bestRank": 5
     },
     {
-      "key": "50809988",
-      "id": "50809988",
-      "headline": "Miami keeping focus on itself amid off-field maneuvering going into CFP game with Texas Tech",
-      "summary": "— Miami has spent the bulk of this week having no idea who'll play quarterback for Texas Tech going into their game Saturday night. Ordinarily, this would be quite a problem for a team about to enter the",
-      "url": "http://www.espn.com/ncf/preview?gameId=401874298",
-      "sport": "College football",
-      "published": "2026-12-17T16:11:33.000Z",
-      "firstSeen": "2026-12-17T18:21:49.265Z",
-      "bestRank": 6
-    },
-    {
       "key": "50809852",
       "id": "50809852",
       "headline": "Why Mike Clay is very worried about Dak vs. the Rams",
@@ -1888,7 +2592,7 @@
       "headline": "The Jeff Teague experience: From NBA All-Star to podcast star to coach",
       "summary": "The former NBA All-Star has found a second act as a podcast star and high school basketball coach, but how much of his unfiltered on-air personality carries over to the court?",
       "url": "https://www.espn.com/nba/story/_/id/50800936/jeff-teague-pike-high-school-coach-club-520-podcast",
-      "sport": "NBA",
+      "sport": "College basketball",
       "published": "2026-12-17T14:33:07.000Z",
       "firstSeen": "2026-12-17T15:05:28.747Z",
       "bestRank": 1
@@ -2141,7 +2845,7 @@
       "headline": "2027 NBA draft rankings: Updated list of top 100 prospects, led by Tyran Stokes",
       "summary": "Jeremy Woo ranks the top 100 prospects in the 2027 draft class. Which players moved up or got bumped down?",
       "url": "https://www.espn.com/nba/story/_/id/50379717/2027-nba-draft-rankings-top-100-prospects",
-      "sport": "NBA",
+      "sport": "College basketball",
       "published": "2026-12-17T10:32:53.000Z",
       "firstSeen": "2026-12-17T12:24:34.121Z",
       "bestRank": 1
@@ -2994,17 +3698,6 @@
       "bestRank": 1
     },
     {
-      "key": "48431082",
-      "id": "48431082",
-      "headline": "Which NHL coaches have the most wins in history?",
-      "summary": "Scotty Bowman leads all NHL coaches in wins all-time. Find out who else makes the list.",
-      "url": "https://www.espn.com/nhl/story/_/id/48431082/which-nhl-coaches-most-wins-history",
-      "sport": "NHL",
-      "published": "2026-12-17T05:59:05.000Z",
-      "firstSeen": "2026-11-04T06:29:49.827Z",
-      "bestRank": 1
-    },
-    {
       "key": "50806821",
       "id": "50806821",
       "headline": "Fred Payne scores 18 points to lead Oregon over Southern 100-85",
@@ -3013,17 +3706,6 @@
       "sport": "College basketball",
       "published": "2026-12-17T05:58:32.000Z",
       "firstSeen": "2026-12-17T06:29:24.342Z",
-      "bestRank": 1
-    },
-    {
-      "key": "47539505",
-      "id": "47539505",
-      "headline": "Most consecutive games played in MLB, NFL, NBA, NHL",
-      "summary": "Brent Burns has 1,000+ consecutive games played. Find out who else has played the most games in a row across other major leagues.",
-      "url": "https://www.espn.com/mlb/story/_/id/47539505/most-consecutive-games-played-mlb-nfl-nba-nhl",
-      "sport": "NHL",
-      "published": "2026-12-17T05:56:27.000Z",
-      "firstSeen": "2026-11-03T21:22:01.558Z",
       "bestRank": 1
     },
     {
@@ -3168,17 +3850,6 @@
       "published": "2026-12-17T04:58:32.000Z",
       "firstSeen": "2026-12-17T06:29:24.342Z",
       "bestRank": 5
-    },
-    {
-      "key": "50664996",
-      "id": "50664996",
-      "headline": "Tracking Ann Michael Maye's 'Bakemas' recipes -- and Drake Maye's grades",
-      "summary": "Here's every recipe Ann Michael Maye posted during her annual 'Bakemas' tradition.",
-      "url": "https://www.espn.com/nfl/story/_/id/50664996/ann-michael-maye-drake-maye-bakemas",
-      "sport": "NFL",
-      "published": "2026-12-17T04:55:42.000Z",
-      "firstSeen": "2026-12-02T18:33:50.348Z",
-      "bestRank": 1
     },
     {
       "key": "50806429",
@@ -73766,270 +74437,6 @@
       "published": "2026-11-27T07:03:32.000Z",
       "firstSeen": "2026-11-27T09:23:22.200Z",
       "bestRank": 1
-    },
-    {
-      "key": "50608884",
-      "id": "50608884",
-      "headline": "Will Shipley brushes off argument with coach Nick Sirianni: 'Emotions were running high'",
-      "summary": "RB Will Shipley likened his sideline argument with coach Nick Sirianni to a Thanksgiving family spat in the wake of the Eagles' dramatic comeback win at Dallas.",
-      "url": "https://www.espn.com/nfl/story/_/id/50608884/will-shipley-brushes-argument-coach-nick-sirianni",
-      "sport": "NFL",
-      "published": "2026-11-27T06:26:41.000Z",
-      "firstSeen": "2026-11-27T06:32:36.023Z",
-      "bestRank": 6
-    },
-    {
-      "key": "50609218",
-      "id": "50609218",
-      "headline": "Kansas City Chiefs vs. Buffalo Bills: Game Highlight",
-      "summary": "Kansas City Chiefs vs. Buffalo Bills: Game Highlight",
-      "url": "https://www.espn.com/video/clip/_/id/50609218/game-highlight",
-      "sport": "NFL",
-      "published": "2026-11-27T06:19:18.000Z",
-      "firstSeen": "2026-11-27T06:32:36.023Z",
-      "bestRank": 1
-    },
-    {
-      "key": "50606402",
-      "id": "50606402",
-      "headline": "Chicago Bears vs. Detroit Lions: Game Highlights",
-      "summary": "Chicago Bears vs. Detroit Lions: Game Highlights",
-      "url": "https://www.espn.com/video/clip/_/id/50606402/game-highlights",
-      "sport": "NFL",
-      "published": "2026-11-27T06:17:39.000Z",
-      "firstSeen": "2026-11-27T00:40:56.163Z",
-      "bestRank": 9
-    },
-    {
-      "key": "50609081",
-      "id": "50609081",
-      "headline": "Eagles QB Joe Milton wows teammates with breakout game in Dallas",
-      "summary": "Eagles QB Joe Milton had a breakout game on the national stage, accounting for four touchdowns in a wild 39-38 come-from-behind win over the Cowboys.",
-      "url": "https://www.espn.com/nfl/story/_/id/50609081/eagles-qb-joe-milton-wows-teammates-breakout-game-dallas",
-      "sport": "NFL",
-      "published": "2026-11-27T06:10:08.000Z",
-      "firstSeen": "2026-11-27T06:32:36.023Z",
-      "bestRank": 3
-    },
-    {
-      "key": "50609191",
-      "id": "50609191",
-      "headline": "No. 9 Texas Tech beats TCU 48-27 to secure spot against No. 2 Utah in Big 12 title game",
-      "summary": "— Thomas Castellanos was 20 of 25 for a career-high 374 yards, with two of his three touchdown passes coming in a four-play span late in the first half, and No. 9 Texas Tech beat TCU 48-27 on Thursday night to wrap up a spot in the Big 12 title game.",
-      "url": "http://www.espn.com/ncf/recap?gameId=401856879",
-      "sport": "College football",
-      "published": "2026-11-27T06:01:41.000Z",
-      "firstSeen": "2026-11-27T06:32:36.023Z",
-      "bestRank": 1
-    },
-    {
-      "key": "50582828",
-      "id": "50582828",
-      "headline": "Bills edge Chiefs with last-second FG in low-scoring battle",
-      "summary": "The Bills won their seventh straight, snapping the Chiefs' win streak at three in a sloppy, low-scoring thriller.",
-      "url": "https://www.espn.com/nfl/story/_/id/50582828/2026-nfl-buffalo-bills-kansas-city-chiefs-thanksgiving",
-      "sport": "NFL",
-      "published": "2026-11-27T05:59:59.000Z",
-      "firstSeen": "2026-11-27T06:32:36.023Z",
-      "bestRank": 4
-    },
-    {
-      "key": "50609481",
-      "id": "50609481",
-      "headline": "Jaion Pitt scores 26 to lead Pacific to 71-62 victory over Omaha",
-      "summary": "— Jaion Pitt scored 26 points and Pacific beat Omaha 71-62 on Thursday night at the Resorts World Classic.",
-      "url": "http://www.espn.com/ncb/recap?gameId=401917546",
-      "sport": "College basketball",
-      "published": "2026-11-27T05:26:32.000Z",
-      "firstSeen": "2026-11-27T06:32:36.023Z",
-      "bestRank": 1
-    },
-    {
-      "key": "50607822",
-      "id": "50607822",
-      "headline": "Schottenheimer defends 4th-down call before Eagles' 59-yard FG in 39-38 stunner over Cowboys",
-      "summary": "— Brian Schottenheimer said he second-guesses plenty of his decisions, just not the one that will be dissected more than any other in his two seasons as coach of the Dallas Cowboys.",
-      "url": "http://www.espn.com/nfl/recap?gameId=401873080",
-      "sport": "NFL",
-      "published": "2026-11-27T05:21:32.000Z",
-      "firstSeen": "2026-11-27T03:25:01.333Z",
-      "bestRank": 6
-    },
-    {
-      "key": "50608117",
-      "id": "50608117",
-      "headline": "Stephen A. can't stop laughing at Cowboys after Thanksgiving collapse",
-      "summary": "Stephen A. can't stop laughing at Cowboys after Thanksgiving collapse",
-      "url": "https://www.espn.com/video/clip/_/id/50608117/stephen-stop-laughing-cowboys-thanksgiving-collapse",
-      "sport": "NFL",
-      "published": "2026-11-27T05:19:27.000Z",
-      "firstSeen": "2026-11-27T03:25:01.333Z",
-      "bestRank": 2
-    },
-    {
-      "key": "50608969",
-      "id": "50608969",
-      "headline": "Jerry Jones backs Schottenheimer despite 'damning setbacks' in loss",
-      "summary": "Jerry Jones said he did not anticipate making immediate changes but still labeled the Cowboys' latest fourth-quarter collapse as a \"damning\" setback.",
-      "url": "https://www.espn.com/nfl/story/_/id/50608969/cowboys-jerry-jones-backs-coach-damning-setbacks",
-      "sport": "NFL",
-      "published": "2026-11-27T05:17:22.000Z",
-      "firstSeen": "2026-11-27T06:32:36.023Z",
-      "bestRank": 5
-    },
-    {
-      "key": "50608802",
-      "id": "50608802",
-      "headline": "Tomlin upset by Rodgers' bitter exit, calls situation 'a dumpster fire'",
-      "summary": "Mike Tomlin said he was saddened by Aaron Rodgers' tumultuous exit from Pittsburgh and disagreed with how the QB \"aired out\" his grievances against Mike McCarthy.",
-      "url": "https://www.espn.com/nfl/story/_/id/50608802/tomlin-calls-rodgers-mccarthy-situation-dumpster-fire",
-      "sport": "NFL",
-      "published": "2026-11-27T05:02:36.000Z",
-      "firstSeen": "2026-11-27T06:32:36.023Z",
-      "bestRank": 7
-    },
-    {
-      "key": "50609182",
-      "id": "50609182",
-      "headline": "Wooley's buzzer-beating 3 sends No. 25 Louisville past No. 13 St. John’s and into Players Era final",
-      "summary": "— Adrian Wooley hit a buzzer-beating 3-pointer off a pass from Seth Trimble as No. 25 Louisville held off No. 13 St. John’s 93-90 in the Players Era tournament semifinal on Thursday night.",
-      "url": "http://www.espn.com/ncb/recap?gameId=401920530",
-      "sport": "College basketball",
-      "published": "2026-11-27T04:55:52.000Z",
-      "firstSeen": "2026-11-27T06:32:36.023Z",
-      "bestRank": 2
-    },
-    {
-      "key": "50609171",
-      "id": "50609171",
-      "headline": "Louisville Cardinals vs. St. John's Red Storm: Game Highlights",
-      "summary": "Louisville Cardinals vs. St. John's Red Storm: Game Highlights",
-      "url": "https://www.espn.com/video/clip/_/id/50609171/game-highlights",
-      "sport": "College basketball",
-      "published": "2026-11-27T04:44:44.000Z",
-      "firstSeen": "2026-11-27T06:32:36.023Z",
-      "bestRank": 3
-    },
-    {
-      "key": "50609148",
-      "id": "50609148",
-      "headline": "No. 15 Alabama uses balanced scoring to beat Kansas State 104-91 at Players Era 16 tourney",
-      "summary": "— Qayden Samuels scored 14 points and led seven players in double figures as No. 15 Alabama defeated Kansas State 104-91 in a consolation-round game of the Players Era 16 tournament on Thursday night.",
-      "url": "http://www.espn.com/ncb/recap?gameId=401920539",
-      "sport": "College basketball",
-      "published": "2026-11-27T04:40:33.000Z",
-      "firstSeen": "2026-11-27T06:32:36.023Z",
-      "bestRank": 4
-    },
-    {
-      "key": "50609135",
-      "id": "50609135",
-      "headline": "TCU Horned Frogs vs. Texas Tech Red Raiders: Full Highlights",
-      "summary": "TCU Horned Frogs vs. Texas Tech Red Raiders: Full Highlights",
-      "url": "https://www.espn.com/video/clip/_/id/50609135/full-highlights",
-      "sport": "College football",
-      "published": "2026-11-27T04:39:01.000Z",
-      "firstSeen": "2026-11-27T06:32:36.023Z",
-      "bestRank": 2
-    },
-    {
-      "key": "50609072",
-      "id": "50609072",
-      "headline": "Alabama Crimson Tide vs. Kansas State Wildcats: Game Highlights",
-      "summary": "Alabama Crimson Tide vs. Kansas State Wildcats: Game Highlights",
-      "url": "https://www.espn.com/video/clip/_/id/50609072/game-highlights",
-      "sport": "College basketball",
-      "published": "2026-11-27T04:33:24.000Z",
-      "firstSeen": "2026-11-27T06:32:36.023Z",
-      "bestRank": 5
-    },
-    {
-      "key": "50608495",
-      "id": "50608495",
-      "headline": "QB Caleb Williams, WR Rome Odunze's chemistry helps Bears stun Lions",
-      "summary": "QB Caleb Williams and WR Rome Odunze leaned on their chemistry and trust to secure Chicago's ninth win of the season.",
-      "url": "https://www.espn.com/nfl/story/_/id/50608495/qb-caleb-williams-wr-rome-odunze-chemistry-helps-bears-stun-lions",
-      "sport": "NFL",
-      "published": "2026-11-27T03:58:07.000Z",
-      "firstSeen": "2026-11-27T03:25:01.333Z",
-      "bestRank": 1
-    },
-    {
-      "key": "50608352",
-      "id": "50608352",
-      "headline": "Ndongo, Sumler help Pittsburgh beat DePaul 71-64 to win Beach Division of Fort Myers Tip-Off",
-      "summary": "— Baye Ndongo totaled 18 points and 15 rebounds, and A'lahn Sumler also scored 18 to lead Pittsburgh to a 71-64 victory over DePaul on Thursday night in the championship game of the Beach Division at the Fort Myers Tip-Off.",
-      "url": "http://www.espn.com/ncb/recap?gameId=401909506",
-      "sport": "College basketball",
-      "published": "2026-11-27T03:55:32.000Z",
-      "firstSeen": "2026-11-27T03:25:01.333Z",
-      "bestRank": 1
-    },
-    {
-      "key": "50608767",
-      "id": "50608767",
-      "headline": "Ylan Esso-Essis scores 16 to help UC Davis slip past Jacksonville State 68-63",
-      "summary": "— Ylan Esso-Essis’ 16 points helped UC Davis defeat Jacksonville State 68-63 on Thursday at the Resorts World Classic.",
-      "url": "http://www.espn.com/ncb/recap?gameId=401911523",
-      "sport": "College basketball",
-      "published": "2026-11-27T03:38:32.000Z",
-      "firstSeen": "2026-11-27T06:32:36.023Z",
-      "bestRank": 7
-    },
-    {
-      "key": "50608741",
-      "id": "50608741",
-      "headline": "No. 20 LSU pulls away in OT to beat SMU 95-86 in California desert",
-      "summary": "— Mo Dioubate scored 28 points, Skyy Clark and Donovan Dent each had five in overtime and No. 20 LSU beat SMU 95-86 on Thursday night in the Acrisure Series.",
-      "url": "http://www.espn.com/ncb/recap?gameId=401918972",
-      "sport": "College basketball",
-      "published": "2026-11-27T03:36:32.000Z",
-      "firstSeen": "2026-11-27T06:32:36.023Z",
-      "bestRank": 8
-    },
-    {
-      "key": "50608675",
-      "id": "50608675",
-      "headline": "LSU Tigers vs. SMU Mustangs: Game Highlights",
-      "summary": "LSU Tigers vs. SMU Mustangs: Game Highlights",
-      "url": "https://www.espn.com/video/clip/_/id/50608675/game-highlights",
-      "sport": "College basketball",
-      "published": "2026-11-27T03:28:27.000Z",
-      "firstSeen": "2026-11-27T06:32:36.023Z",
-      "bestRank": 9
-    },
-    {
-      "key": "50608679",
-      "id": "50608679",
-      "headline": "Xavier Musketeers vs. Santa Clara Broncos: Game Highlights",
-      "summary": "Xavier Musketeers vs. Santa Clara Broncos: Game Highlights",
-      "url": "https://www.espn.com/video/clip/_/id/50608679/game-highlights",
-      "sport": "Women's college basketball",
-      "published": "2026-11-27T03:24:41.000Z",
-      "firstSeen": "2026-11-27T09:23:22.200Z",
-      "bestRank": 1
-    },
-    {
-      "key": "50607629",
-      "id": "50607629",
-      "headline": "Saint Mary's rides 3-point barrage to upset of No. 6 UCLA, hands Bruins 1st loss",
-      "summary": "Jeremy Dent-Smith scored 21 points, and Saint Mary's stunned No. 6 UCLA with 15 3-pointers to hand the Bruins their first loss 85-70 on Thursday in the Rady Children's Invitational.",
-      "url": "https://www.espn.com/mens-college-basketball/story/_/id/50607629/saint-mary-men-basketball-hands-ucla-first-loss-season",
-      "sport": "College basketball",
-      "published": "2026-11-27T03:24:37.000Z",
-      "firstSeen": "2026-11-27T03:25:01.333Z",
-      "bestRank": 4
-    },
-    {
-      "key": "50608654",
-      "id": "50608654",
-      "headline": "Mick Cronin rips UCLA's defense after upset loss to Saint Mary's",
-      "summary": "Mick Cronin rips UCLA's defense after upset loss to Saint Mary's",
-      "url": "https://www.espn.com/video/clip/_/id/50608654/mick-cronin-rips-ucla-defense-upset-loss-saint-marys",
-      "sport": "College basketball",
-      "published": "2026-11-27T03:24:22.000Z",
-      "firstSeen": "2026-11-27T06:32:36.023Z",
-      "bestRank": 10
     }
   ]
 }
