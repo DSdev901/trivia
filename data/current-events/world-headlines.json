@@ -1,22 +1,12 @@
 {
   "source": "Google News World/US/Science + Wikipedia Current Events",
-  "generatedAt": "2026-12-19T03:33:23.457Z",
+  "generatedAt": "2026-12-19T06:35:34.624Z",
   "retentionDays": 21,
   "windowStart": "2026-11-28",
   "windowEnd": "2026-12-19",
   "snapshotIntervalHours": 3,
-  "count": 2435,
+  "count": 2438,
   "items": [
-    {
-      "headline": "Luigi Mangione gets more than 35 years in prison in the killing of UnitedHealthcare's Brian Thompson",
-      "date": "2026-12-19",
-      "bucket": "Politics",
-      "summary": "Reported by AP News.",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNV9lX3NQZFhmcF9RY1Exa1JTNGNManZvZ1FzTG9QYllNb09LZmFONDNTSnJNcEVTZ0pWY29sekFObF9oUHZtaU5FVTJmZkVKRXVFMlFsUFdIdXFmYVhCQnRCajM4eEkwS2pXNVRxMmF0cUJCb2doblNiQ01oUHJYLU1EbUpoQkU2ZXh1ZEZVN2ZkVVd0ZktPT1llX2xINXM3bm9WSENkalJzdw?oc=5",
-      "top": true,
-      "bestRank": 1,
-      "firstSeen": "2026-12-19T03:33:23.457Z"
-    },
     {
       "headline": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
       "date": "2026-12-19",
@@ -58,6 +48,16 @@
       "firstSeen": "2026-12-19T03:33:23.457Z"
     },
     {
+      "headline": "Rochester, Monroe County sue over Trump's renaming of Lake Ontario - 13WHAM-TV",
+      "date": "2026-12-19",
+      "bucket": "Politics",
+      "summary": "Reported by 13WHAM-TV.",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObEM2TzFDUWxVdVhyOWhVbnhLWU5oZThOZ0pET1M4S29BSS1pb3g2MjcycFlUd01kb2pDTzZubUdOcHY1ZmpmVkswQTlBc2hMSlpaZlVUUkZfTVNLOUlaQjdLOUdmX0xBcDdoNTlFcGNDREtnX2RCZFZDR19LZUphS3NMM1lWZ2NzSTlRblNhX1BzRmZfYzItQXB0RUQtWFdIZlZDQVdn?oc=5",
+      "top": true,
+      "bestRank": 17,
+      "firstSeen": "2026-12-19T03:33:23.457Z"
+    },
+    {
       "headline": "‘Bibles, babies, borders and bullets’: Pete Hegseth sums up worldview in bizarre Turning Point speech",
       "date": "2026-12-19",
       "bucket": "Politics",
@@ -78,16 +78,6 @@
       "firstSeen": "2026-12-19T03:33:23.457Z"
     },
     {
-      "headline": "Rochester, Monroe County sue over Trump's renaming of Lake Ontario - 13WHAM-TV",
-      "date": "2026-12-19",
-      "bucket": "Politics",
-      "summary": "Reported by 13WHAM-TV.",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObEM2TzFDUWxVdVhyOWhVbnhLWU5oZThOZ0pET1M4S29BSS1pb3g2MjcycFlUd01kb2pDTzZubUdOcHY1ZmpmVkswQTlBc2hMSlpaZlVUUkZfTVNLOUlaQjdLOUdmX0xBcDdoNTlFcGNDREtnX2RCZFZDR19LZUphS3NMM1lWZ2NzSTlRblNhX1BzRmZfYzItQXB0RUQtWFdIZlZDQVdn?oc=5",
-      "top": true,
-      "bestRank": 21,
-      "firstSeen": "2026-12-19T03:33:23.457Z"
-    },
-    {
       "headline": "Governor Ferguson announces Capital Budget proposal with historic $1.1 billion investment into housing",
       "date": "2026-12-19",
       "bucket": "Politics",
@@ -98,12 +88,38 @@
       "firstSeen": "2026-12-19T03:33:23.457Z"
     },
     {
+      "headline": "Release of new Epstein files face uncertain path even with new law, legal experts say",
+      "date": "2026-12-19",
+      "bucket": "World",
+      "summary": "The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.",
+      "url": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
+      "firstSeen": "2026-12-19T06:35:34.624Z"
+    },
+    {
+      "headline": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
+      "date": "2026-12-19",
+      "bucket": "World",
+      "summary": "The plan said China was Japan's \"greatest strategic challenge\", prompting Beijing to accuse Tokyo of threatening regional peace.",
+      "url": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss",
+      "firstSeen": "2026-12-19T06:35:34.624Z"
+    },
+    {
+      "headline": "Fiji extends state of disaster as El Niño fuels severe drought",
+      "date": "2026-12-19",
+      "bucket": "World",
+      "summary": "Water supplies are also under threat, with more than 65% of the country's monitored sources at critical levels.",
+      "url": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss",
+      "firstSeen": "2026-12-19T06:35:34.624Z"
+    },
+    {
       "headline": "How Tulum's 'barefoot-luxury' tourism boom went bust",
       "date": "2026-12-19",
       "bucket": "World",
       "summary": "Millennials flocked to the Mexican vacation spot during Covid, but locals say a downturn in visitors could help Tulum get back to its roots.",
       "url": "https://www.bbc.co.uk/news/articles/c6x28qqjdpdwo?at_medium=RSS&at_campaign=rss",
-      "firstSeen": "2026-12-19T03:33:23.457Z"
+      "firstSeen": "2026-12-19T03:33:23.457Z",
+      "top": false,
+      "bestRank": null
     },
     {
       "headline": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
@@ -144,6 +160,17 @@
       "firstSeen": "2026-12-18T21:33:25.147Z",
       "top": false,
       "bestRank": null
+    },
+    {
+      "headline": "Luigi Mangione is sentenced to over 35 years in United States federal prison for the stalking and murder of…",
+      "date": "2026-12-18",
+      "bucket": "Law",
+      "summary": "Killing of Brian Thompson: Luigi Mangione is sentenced to over 35 years in United States federal prison for the stalking and murder of UnitedHealthcare CEO Brian Thompson in 2024. Mangione remains subject to additional charges related to the shooting brought by the state of New York.",
+      "url": "https://www.reuters.com/legal/government/mangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18/",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-19T03:33:23.457Z"
     },
     {
       "headline": "Trump’s 11th-hour veto gives his biggest Republican foe the last laugh",
@@ -269,6 +296,17 @@
       "top": true,
       "bestRank": 1,
       "firstSeen": "2026-12-19T03:33:23.457Z"
+    },
+    {
+      "headline": "China reports its first cases of MERS in 11 years including one death",
+      "date": "2026-12-18",
+      "bucket": "Science",
+      "summary": "China reports its first cases of MERS in 11 years including one death.",
+      "url": "https://www.channelnewsasia.com/east-asia/china-mers-cases-fatality-xinjiang-6725646",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-19T06:35:34.624Z"
     },
     {
       "headline": "Trump’s Nvidia problem grows as Senate seeks more Cabinet testimony",
@@ -1051,16 +1089,6 @@
       "firstSeen": "2026-12-18T18:32:42.082Z"
     },
     {
-      "headline": "Lawsuit seeks to undo Trump name change of Lake Ontario to 'Lake America'",
-      "date": "2026-12-18",
-      "bucket": "Politics",
-      "summary": "Reported by CNBC.",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVF9kZDNXR0gxQ0Y0aDM2c2dWMGhVaXpFLWRqTGpITGNGZEcyeHVFOXgya3hOR0dmcXBDQllPc184V2p2TGxMZUQyRHNLbnlNX3ZLODVQR0tibzRBUGszdzhpd2o2NWxhT19CcFhzc0U4UGt4N29PRzhKY3phb3BicHF3YkvSAYoBQVVfeXFMUEpzOGE2a19lVE1hby00d3NjQnU3SzBwcjN5SlBtc2pRLVYybjZNWVlEVEF4WU9FYjc3LXRCcW1NVm1WSVhXZGZkWFlDZUdtYkFXY1NFNjB3d2FteE1CU29QUFU1Zlo0SnFHSnZyek5QcTd6aS1Fa1dXZzZtcVJRR1ZhZlJKTW9vNnFB?oc=5",
-      "top": true,
-      "bestRank": 17,
-      "firstSeen": "2026-12-18T21:33:25.147Z"
-    },
-    {
       "headline": "Huge sinkhole opens up in Brooklyn after water main break; 4 buildings evacuated",
       "date": "2026-12-18",
       "bucket": "Politics",
@@ -1539,6 +1567,26 @@
       "bestRank": null
     },
     {
+      "headline": "Black man stopped by police nearly a dozen times wins landmark Canada court case",
+      "date": "2026-12-18",
+      "bucket": "Politics",
+      "summary": "Canada's Supreme Court threw out part of Quebec's highway safety law that allowed random traffic stops, saying it had opened the door to racial profiling.",
+      "url": "https://www.bbc.co.uk/news/articles/c64gnge034p7o?at_medium=RSS&at_campaign=rss",
+      "firstSeen": "2026-12-18T18:32:42.082Z",
+      "top": false,
+      "bestRank": null
+    },
+    {
+      "headline": "US man who faced nine execution dates told by judge he can walk free from court",
+      "date": "2026-12-18",
+      "bucket": "Politics",
+      "summary": "Richard Glossip was convicted of murder in 1997 and his battle to prove his innocence had received celebrity backing.",
+      "url": "https://www.bbc.co.uk/news/articles/cmkgvvgqwwwno?at_medium=RSS&at_campaign=rss",
+      "firstSeen": "2026-12-18T15:32:48.061Z",
+      "top": false,
+      "bestRank": null
+    },
+    {
       "headline": "In Italy, a new generation of peace activists pushes back as European countries rearm",
       "date": "2026-12-18",
       "bucket": "Conflict",
@@ -1589,31 +1637,11 @@
       "bestRank": null
     },
     {
-      "headline": "Black man stopped by police nearly a dozen times wins landmark Canada court case",
-      "date": "2026-12-18",
-      "bucket": "Politics",
-      "summary": "Canada's Supreme Court threw out part of Quebec's highway safety law that allowed random traffic stops, saying it had opened the door to racial profiling.",
-      "url": "https://www.bbc.co.uk/news/articles/c64gnge034p7o?at_medium=RSS&at_campaign=rss",
-      "firstSeen": "2026-12-18T18:32:42.082Z",
-      "top": false,
-      "bestRank": null
-    },
-    {
       "headline": "Justin Timberlake tells documentary he was abused as a toddler",
       "date": "2026-12-18",
       "bucket": "World",
       "summary": "A TV series about the pop star and actor says the abuse took place at a Baptist day care centre.",
       "url": "https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&at_campaign=rss",
-      "firstSeen": "2026-12-18T15:32:48.061Z",
-      "top": false,
-      "bestRank": null
-    },
-    {
-      "headline": "US man who faced nine execution dates told by judge he can walk free from court",
-      "date": "2026-12-18",
-      "bucket": "Politics",
-      "summary": "Richard Glossip was convicted of murder in 1997 and his battle to prove his innocence had received celebrity backing.",
-      "url": "https://www.bbc.co.uk/news/articles/cmkgvvgqwwwno?at_medium=RSS&at_campaign=rss",
       "firstSeen": "2026-12-18T15:32:48.061Z",
       "top": false,
       "bestRank": null
@@ -1955,6 +1983,17 @@
       "top": true,
       "bestRank": 1,
       "firstSeen": "2026-12-18T12:34:47.793Z"
+    },
+    {
+      "headline": "Around 150 people are hospitalized after a cholera outbreak is reported in Mozambique",
+      "date": "2026-12-17",
+      "bucket": "Science",
+      "summary": "Around 150 people are hospitalized after a cholera outbreak is reported in Mozambique.",
+      "url": "https://apnews.com/article/mozambique-cholera-outbreak-water-food-2ae0262826374c7fb162fb4352fda1e0",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-19T06:35:34.624Z"
     },
     {
       "headline": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
@@ -6623,17 +6662,6 @@
       "firstSeen": "2026-12-17T14:52:47.632Z"
     },
     {
-      "headline": "Six people are killed and two others are injured after a fire razes a residential area in Santa Rosa, Nueva Ecija, Philippines",
-      "date": "2026-12-14",
-      "bucket": "Disaster",
-      "summary": "Six people are killed and two others are injured after a fire razes a residential area in Santa Rosa, Nueva Ecija, Philippines.",
-      "url": "https://newsinfo.inquirer.net/2357632/6-including-7-year-old-boy-dead-in-nueva-ecija-fire/",
-      "top": true,
-      "wikiCurated": true,
-      "bestRank": 1,
-      "firstSeen": "2026-12-19T00:41:34.387Z"
-    },
-    {
       "headline": "14 dead in earthquake in north-west China",
       "date": "2026-12-14",
       "bucket": "Disaster",
@@ -8722,7 +8750,7 @@
       "top": true,
       "wikiCurated": true,
       "bestRank": 1,
-      "firstSeen": "2026-12-18T18:32:42.082Z"
+      "firstSeen": "2026-12-19T00:41:34.387Z"
     },
     {
       "headline": "Indian Prime Minister’s Feted Canada Trip Represents a Dizzying Diplomatic Reset",
@@ -14226,15 +14254,14 @@
       "bestRank": null
     },
     {
-      "headline": "NASA releases the first science images taken by the Nancy Grace Roman Space Telescope",
+      "headline": "First images from NASA's Roman Space Telescope capture the universe like never before",
       "date": "2026-12-07",
       "bucket": "Science",
-      "summary": "NASA releases the first science images taken by the Nancy Grace Roman Space Telescope.",
-      "url": "https://www.aljazeera.com/news/2026/12/8/nasa-reveals-breathtaking-first-images-from-roman-space-telescope",
+      "summary": "NASA has released the first images from its Nancy Grace Roman Space Telescope during the American Geophysical Union annual meeting on Monday.",
+      "url": "https://www.npr.org/2026/12/07/nx-s1-6062505/nasa-roman-space-telescope-first-seven-images-cosmos",
+      "firstSeen": "2026-12-17T18:33:03.716Z",
       "top": true,
-      "wikiCurated": true,
-      "bestRank": 1,
-      "firstSeen": "2026-12-17T18:33:03.716Z"
+      "bestRank": 1
     },
     {
       "headline": "Riyadh's iconic Faisaliah Tower struck by drone in Houthi attack",
@@ -14285,16 +14312,6 @@
       "top": true,
       "bestRank": 1,
       "firstSeen": "2026-12-08T00:45:09.907Z"
-    },
-    {
-      "headline": "First images from NASA's Roman Space Telescope capture the universe like never before",
-      "date": "2026-12-07",
-      "bucket": "Science",
-      "summary": "NASA has released the first images from its Nancy Grace Roman Space Telescope during the American Geophysical Union annual meeting on Monday.",
-      "url": "https://www.npr.org/2026/12/07/nx-s1-6062505/nasa-roman-space-telescope-first-seven-images-cosmos",
-      "firstSeen": "2026-12-08T09:35:55.050Z",
-      "top": true,
-      "bestRank": 1
     },
     {
       "headline": "Houthis claim that nine people were killed by Saudi airstrikes across the Dhale, Ibb, Sanaa, and Taiz governorates in…",
@@ -14449,6 +14466,17 @@
       "wikiCurated": true,
       "bestRank": 1,
       "firstSeen": "2026-12-17T14:52:47.632Z"
+    },
+    {
+      "headline": "Six people are killed in a residential fire in Antipolo, Rizal, Philippines",
+      "date": "2026-12-07",
+      "bucket": "Disaster",
+      "summary": "Six people are killed in a residential fire in Antipolo, Rizal, Philippines.",
+      "url": "https://mb.com.ph/2026/12/08/family-wiped-out-as-antipolo-house-goes-up-in-flames",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-19T06:35:34.624Z"
     },
     {
       "headline": "What do Australian teenagers think of the social media ban one year on?",
