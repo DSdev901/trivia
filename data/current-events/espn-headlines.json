@@ -1,9 +1,9 @@
 {
   "source": "ESPN",
-  "generatedAt": "2026-12-21T06:37:51.946Z",
+  "generatedAt": "2026-12-21T09:25:18.835Z",
   "retentionDays": 21,
-  "windowStart": "2026-11-30T06:37:51.946Z",
-  "windowEnd": "2026-12-21T06:37:51.946Z",
+  "windowStart": "2026-11-30T09:25:18.835Z",
+  "windowEnd": "2026-12-21T09:25:18.835Z",
   "snapshotIntervalHours": 3,
   "configuredLeagues": [
     "NFL",
@@ -21,18 +21,128 @@
     "Tennis",
     "MMA"
   ],
-  "count": 6628,
+  "count": 6619,
   "items": [
     {
-      "key": "50845031",
-      "id": "50845031",
-      "headline": "Lions' Amon-Ra St. Brown to have rib injury reevaluated Monday",
-      "summary": "Lions wide receiver Amon-Ra St. Brown was ruled out of Sunday night's win over the Vikings because of a rib injury.",
-      "url": "https://www.espn.com/nfl/story/_/id/50845031/lions-amon-ra-st-brown-ribs-ruled-vs-vikings",
-      "sport": "NFL",
-      "published": "2026-12-21T06:37:11.000Z",
-      "firstSeen": "2026-12-21T06:37:51.946Z",
-      "bestRank": 9
+      "key": "50846709",
+      "id": "50846709",
+      "headline": "Boston brings losing streak into matchup with New York",
+      "summary": "Boston Bruins (19-16-1, in the Atlantic Division) vs. New York Islanders (17-12-7, in the Metropolitan Division)",
+      "url": "http://www.espn.com/nhl/preview?gameId=401892984",
+      "sport": "NHL",
+      "published": "2026-12-21T09:11:40.000Z",
+      "firstSeen": "2026-12-21T09:25:18.835Z",
+      "bestRank": 1
+    },
+    {
+      "key": "50846708",
+      "id": "50846708",
+      "headline": "Predators host the Jets in division play",
+      "summary": "Winnipeg Jets (18-15-5, in the Central Division) vs. Nashville Predators (19-10-7, in the Central Division)",
+      "url": "http://www.espn.com/nhl/preview?gameId=401892989",
+      "sport": "NHL",
+      "published": "2026-12-21T09:11:39.000Z",
+      "firstSeen": "2026-12-21T09:25:18.835Z",
+      "bestRank": 2
+    },
+    {
+      "key": "50846707",
+      "id": "50846707",
+      "headline": "Minnesota takes on Los Angeles following Kaprizov's 2-goal performance",
+      "summary": "Los Angeles Kings (14-17-3, in the Pacific Division) vs. Minnesota Wild (24-7-7, in the Central Division)",
+      "url": "http://www.espn.com/nhl/preview?gameId=401892991",
+      "sport": "NHL",
+      "published": "2026-12-21T09:11:38.000Z",
+      "firstSeen": "2026-12-21T09:25:18.835Z",
+      "bestRank": 3
+    },
+    {
+      "key": "50846706",
+      "id": "50846706",
+      "headline": "New Jersey visits New York after Meier's 2-goal game",
+      "summary": "New Jersey Devils (27-10, in the Metropolitan Division) vs. New York Rangers (18-16-3, in the Metropolitan Division)",
+      "url": "http://www.espn.com/nhl/preview?gameId=401892985",
+      "sport": "NHL",
+      "published": "2026-12-21T09:11:37.000Z",
+      "firstSeen": "2026-12-21T09:25:18.835Z",
+      "bestRank": 4
+    },
+    {
+      "key": "50846705",
+      "id": "50846705",
+      "headline": "Flames bring losing streak into matchup with the Stars",
+      "summary": "Calgary Flames (14-19-4, in the Pacific Division) vs. Dallas Stars (21-12-2, in the Central Division)",
+      "url": "http://www.espn.com/nhl/preview?gameId=401892990",
+      "sport": "NHL",
+      "published": "2026-12-21T09:11:36.000Z",
+      "firstSeen": "2026-12-21T09:25:18.835Z",
+      "bestRank": 5
+    },
+    {
+      "key": "50846704",
+      "id": "50846704",
+      "headline": "Penguins host the Sabres following Karlsson's 2-goal performance",
+      "summary": "Buffalo Sabres (18-13-5, in the Atlantic Division) vs. Pittsburgh Penguins (15-18-3, in the Metropolitan Division)",
+      "url": "http://www.espn.com/nhl/preview?gameId=401892986",
+      "sport": "NHL",
+      "published": "2026-12-21T09:11:34.000Z",
+      "firstSeen": "2026-12-21T09:25:18.835Z",
+      "bestRank": 6
+    },
+    {
+      "key": "50846703",
+      "id": "50846703",
+      "headline": "Columbus visits Philadelphia after shootout win",
+      "summary": "Columbus Blue Jackets (16-17-1, in the Metropolitan Division) vs. Philadelphia Flyers (15-17-6, in the Metropolitan Division)",
+      "url": "http://www.espn.com/nhl/preview?gameId=401892980",
+      "sport": "NHL",
+      "published": "2026-12-21T09:11:33.000Z",
+      "firstSeen": "2026-12-21T09:25:18.835Z",
+      "bestRank": 7
+    },
+    {
+      "key": "50846702",
+      "id": "50846702",
+      "headline": "Kraken bring 3-game losing streak into matchup with the Sharks",
+      "summary": "San Jose Sharks (18-18-3, in the Pacific Division) vs. Seattle Kraken (15-13-7, in the Pacific Division)",
+      "url": "http://www.espn.com/nhl/preview?gameId=401892992",
+      "sport": "NHL",
+      "published": "2026-12-21T09:11:32.000Z",
+      "firstSeen": "2026-12-21T09:25:18.835Z",
+      "bestRank": 8
+    },
+    {
+      "key": "50843217",
+      "id": "50843217",
+      "headline": "Lionel Messi assists his Inter Miami manager in Tevez farewell",
+      "summary": "Lionel Messi gets an assist for Kily González in Carlos Tevez's farewell match at La Bombonera in Argentina.",
+      "url": "https://www.espn.com/video/clip/_/id/50843217/messi-assists-inter-miami-manager-tevez-farewell",
+      "sport": "Soccer",
+      "published": "2026-12-21T08:48:35.000Z",
+      "firstSeen": "2026-12-21T00:44:22.817Z",
+      "bestRank": 1
+    },
+    {
+      "key": "50846543",
+      "id": "50846543",
+      "headline": "Transfer rumors, news: Bayern eye Man United's Joshua Zirkzee to replace Harry Kane",
+      "summary": "Manchester United forward Joshua Zirkzee is an option to replace injured Bayern Munich striker Harry Kane. Transfer Talk has the latest.",
+      "url": "https://www.espn.com/soccer/story/_/id/50846543/transfer-rumors-news-bayern-man-united-zirkzee-kane",
+      "sport": "Soccer",
+      "published": "2026-12-21T08:34:52.000Z",
+      "firstSeen": "2026-12-21T09:25:18.835Z",
+      "bestRank": 1
+    },
+    {
+      "key": "50813253",
+      "id": "50813253",
+      "headline": "How South Carolina, USC won Players Era matchups",
+      "summary": "The Longhorns remain undefeated after beating the Bruins in Las Vegas. LSU and Kentucky also win at the espnW Invitational.",
+      "url": "https://www.espn.com/womens-college-basketball/story/_/id/50813253/players-era-espn-invitational-matchups-analysis-scores",
+      "sport": "Women's college basketball",
+      "published": "2026-12-21T07:18:48.000Z",
+      "firstSeen": "2026-12-18T15:21:11.092Z",
+      "bestRank": 1
     },
     {
       "key": "50846041",
@@ -41,9 +151,207 @@
       "summary": "Pressured most of the night, Vikings quarterback Kirk Cousins shouldered nearly all the blame for a disastrous final offensive play in Sunday's 27-24 loss to the Lions, an effort that resulted in a game-sealing interception by Detroit safety Andre Cisco.",
       "url": "https://www.espn.com/nfl/story/_/id/50846041/cousins-shoulders-blame-vikings-final-offensive-play",
       "sport": "NFL",
-      "published": "2026-12-21T06:36:02.000Z",
+      "published": "2026-12-21T07:08:56.000Z",
       "firstSeen": "2026-12-21T06:37:51.946Z",
       "bestRank": 1
+    },
+    {
+      "key": "50843444",
+      "id": "50843444",
+      "headline": "Braden Frager sets Nebraska record with 44 points, Big Ten mark with 12 3s",
+      "summary": "Braden Frager set the Nebraska record with 44 points and Big Ten record with 12 3s in the 21st-ranked Cornhuskers' rout of Fairleigh Dickinson.",
+      "url": "https://www.espn.com/mens-college-basketball/story/_/id/50843444/braden-frager-nebraska-scoring-record-big-ten-3s-mark",
+      "sport": "College basketball",
+      "published": "2026-12-21T07:08:51.000Z",
+      "firstSeen": "2026-12-21T03:25:24.534Z",
+      "bestRank": 6
+    },
+    {
+      "key": "50843220",
+      "id": "50843220",
+      "headline": "Islanders lose top scorer Bo Horvat for 4-6 weeks with lower body injury",
+      "summary": "The New York Islanders will be without captain Bo Horvat, their leading goal scorer, for 4-6 weeks due to a lower body injury.",
+      "url": "https://www.espn.com/nhl/story/_/id/50843220/islanders-lose-horvat-4-6-weeks-lower-body-injury",
+      "sport": "NHL",
+      "published": "2026-12-21T07:08:21.000Z",
+      "firstSeen": "2026-12-21T00:44:22.817Z",
+      "bestRank": 1
+    },
+    {
+      "key": "50843163",
+      "id": "50843163",
+      "headline": "Avalanche's MacKinnon returns to lineup after 16 games out, scores 2 in win",
+      "summary": "The Colorado Avalanche received an early Christmas gift when center Nathan MacKinnon, who sustained a lower-body injury in a Nov. 12 loss, was activated from the injured list for Sunday night's game against the Seattle Kraken, weeks sooner than expected.",
+      "url": "https://www.espn.com/nhl/story/_/id/50843163/mackinnon-back-avalanc-lineup-rapid-recovery",
+      "sport": "NHL",
+      "published": "2026-12-21T07:07:26.000Z",
+      "firstSeen": "2026-12-21T00:44:22.817Z",
+      "bestRank": 2
+    },
+    {
+      "key": "50843399",
+      "id": "50843399",
+      "headline": "Ravens take issue with officials' calls in OT as tie cements playoff-less season",
+      "summary": "The Ravens questioned some of the officials' calls in OT of their 13-13 tie with the Steelers, which eventually led to their playoff hopes being ended.",
+      "url": "https://www.espn.com/nfl/story/_/id/50843399/ravens-take-issue-officials-calls-ot-vs-steelers",
+      "sport": "NFL",
+      "published": "2026-12-21T07:06:16.000Z",
+      "firstSeen": "2026-12-21T00:44:22.817Z",
+      "bestRank": 3
+    },
+    {
+      "key": "50846167",
+      "id": "50846167",
+      "headline": "Los Angeles plays Indiana, seeks 5th straight win",
+      "summary": "Indiana Pacers (12-16, 10th in the Eastern Conference) vs. Los Angeles Lakers (22-6, second in the Western Conference)",
+      "url": "http://www.espn.com/nba/preview?gameId=401910167",
+      "sport": "NBA",
+      "published": "2026-12-21T07:03:45.000Z",
+      "firstSeen": "2026-12-21T09:25:18.835Z",
+      "bestRank": 1
+    },
+    {
+      "key": "50846166",
+      "id": "50846166",
+      "headline": "Flagg leads Dallas against Golden State after 48-point game",
+      "summary": "Dallas Mavericks (16-11, seventh in the Western Conference) vs. Golden State Warriors (15-13, 10th in the Western Conference)",
+      "url": "http://www.espn.com/nba/preview?gameId=401910171",
+      "sport": "NBA",
+      "published": "2026-12-21T07:03:44.000Z",
+      "firstSeen": "2026-12-21T09:25:18.835Z",
+      "bestRank": 2
+    },
+    {
+      "key": "50846165",
+      "id": "50846165",
+      "headline": "Los Angeles faces Denver on 5-game home skid",
+      "summary": "Denver Nuggets (14-12, eighth in the Western Conference) vs. Los Angeles Clippers (5-22, 14th in the Western Conference)",
+      "url": "http://www.espn.com/nba/preview?gameId=401910168",
+      "sport": "NBA",
+      "published": "2026-12-21T07:03:43.000Z",
+      "firstSeen": "2026-12-21T09:25:18.835Z",
+      "bestRank": 3
+    },
+    {
+      "key": "50846164",
+      "id": "50846164",
+      "headline": "New Orleans faces Memphis, aims to stop 4-game slide",
+      "summary": "Memphis Grizzlies (19-11, fifth in the Western Conference) vs. New Orleans Pelicans (8-22, 12th in the Western Conference)",
+      "url": "http://www.espn.com/nba/preview?gameId=401910165",
+      "sport": "NBA",
+      "published": "2026-12-21T07:03:42.000Z",
+      "firstSeen": "2026-12-21T09:25:18.835Z",
+      "bestRank": 4
+    },
+    {
+      "key": "50846163",
+      "id": "50846163",
+      "headline": "Bane, Magic to host Acuff and the Kings",
+      "summary": "Sacramento Kings (4-23, 15th in the Western Conference) vs. Orlando Magic (14-13, seventh in the Eastern Conference)",
+      "url": "http://www.espn.com/nba/preview?gameId=401910161",
+      "sport": "NBA",
+      "published": "2026-12-21T07:03:41.000Z",
+      "firstSeen": "2026-12-21T09:25:18.835Z",
+      "bestRank": 5
+    },
+    {
+      "key": "50846162",
+      "id": "50846162",
+      "headline": "Miami takes home win streak into matchup with Chicago",
+      "summary": "Chicago Bulls (12-16, ninth in the Eastern Conference) vs. Miami Heat (19-9, third in the Eastern Conference)",
+      "url": "http://www.espn.com/nba/preview?gameId=401910163",
+      "sport": "NBA",
+      "published": "2026-12-21T07:03:39.000Z",
+      "firstSeen": "2026-12-21T09:25:18.835Z",
+      "bestRank": 6
+    },
+    {
+      "key": "50846161",
+      "id": "50846161",
+      "headline": "Towns and the Knicks visit conference foe Cleveland",
+      "summary": "New York Knicks (15-13, sixth in the Eastern Conference) vs. Cleveland Cavaliers (12-17, 11th in the Eastern Conference)",
+      "url": "http://www.espn.com/nba/preview?gameId=401910160",
+      "sport": "NBA",
+      "published": "2026-12-21T07:03:38.000Z",
+      "firstSeen": "2026-12-21T09:25:18.835Z",
+      "bestRank": 7
+    },
+    {
+      "key": "50846160",
+      "id": "50846160",
+      "headline": "Milwaukee faces San Antonio, aims to break 7-game slide",
+      "summary": "Milwaukee Bucks (5-25, 15th in the Eastern Conference) vs. San Antonio Spurs (24-6, first in the Western Conference)",
+      "url": "http://www.espn.com/nba/preview?gameId=401910166",
+      "sport": "NBA",
+      "published": "2026-12-21T07:03:37.000Z",
+      "firstSeen": "2026-12-21T09:25:18.835Z",
+      "bestRank": 8
+    },
+    {
+      "key": "50846159",
+      "id": "50846159",
+      "headline": "Portland plays Brooklyn following overtime win",
+      "summary": "Portland Trail Blazers (17-11, sixth in the Western Conference) vs. Brooklyn Nets (10-18, 12th in the Eastern Conference)",
+      "url": "http://www.espn.com/nba/preview?gameId=401910162",
+      "sport": "NBA",
+      "published": "2026-12-21T07:03:36.000Z",
+      "firstSeen": "2026-12-21T09:25:18.835Z",
+      "bestRank": 9
+    },
+    {
+      "key": "50846158",
+      "id": "50846158",
+      "headline": "Oklahoma City and Detroit meet in cross-conference contest",
+      "summary": "Detroit Pistons (16-12, fifth in the Eastern Conference) vs. Oklahoma City Thunder (15-13, ninth in the Western Conference)",
+      "url": "http://www.espn.com/nba/preview?gameId=401910170",
+      "sport": "NBA",
+      "published": "2026-12-21T07:03:35.000Z",
+      "firstSeen": "2026-12-21T09:25:18.835Z",
+      "bestRank": 10
+    },
+    {
+      "key": "50846157",
+      "id": "50846157",
+      "headline": "Phoenix faces Minnesota on 4-game win streak",
+      "summary": "Phoenix Suns (14-14, 11th in the Western Conference) vs. Minnesota Timberwolves (20-9, fourth in the Western Conference)",
+      "url": "http://www.espn.com/nba/preview?gameId=401910164",
+      "sport": "NBA",
+      "published": "2026-12-21T07:03:33.000Z",
+      "firstSeen": "2026-12-21T09:25:18.835Z",
+      "bestRank": 11
+    },
+    {
+      "key": "50846156",
+      "id": "50846156",
+      "headline": "Quickley, Raptors take on the Wizards",
+      "summary": "Toronto Raptors (12-16, eighth in the Eastern Conference) vs. Washington Wizards (10-19, 13th in the Eastern Conference)",
+      "url": "http://www.espn.com/nba/preview?gameId=401910169",
+      "sport": "NBA",
+      "published": "2026-12-21T07:03:32.000Z",
+      "firstSeen": "2026-12-21T09:25:18.835Z",
+      "bestRank": 12
+    },
+    {
+      "key": "50845520",
+      "id": "50845520",
+      "headline": "Detroit Lions vs. Minnesota Vikings: Game Highlights",
+      "summary": "Detroit Lions vs. Minnesota Vikings: Game Highlights",
+      "url": "https://www.espn.com/video/clip/_/id/50845520/game-highlights",
+      "sport": "NFL",
+      "published": "2026-12-21T07:00:38.000Z",
+      "firstSeen": "2026-12-21T06:37:51.946Z",
+      "bestRank": 6
+    },
+    {
+      "key": "50841379",
+      "id": "50841379",
+      "headline": "'Coach's decision': Cowboys WR Pickens benched for opening series of road loss",
+      "summary": "Dallas Cowboys receiver George Pickens was disciplined for off-field issues, and was kept off the field for the first series of Sunday's 30-23 loss to the Los Angeles Rams, and after the game, coach Brian Schottenheimer said it was a \"coach's decision.\"",
+      "url": "https://www.espn.com/nfl/story/_/id/50841379/pickens-benched-1st-series-disciplinary-reasons",
+      "sport": "NFL",
+      "published": "2026-12-21T06:54:17.000Z",
+      "firstSeen": "2026-12-21T00:44:22.817Z",
+      "bestRank": 25
     },
     {
       "key": "50844955",
@@ -52,9 +360,31 @@
       "summary": "NBPA president Fred VanVleet defended Gary Trent Jr. following the league's decision to amend his contract, calling the punishment a \"slippery slope.\"",
       "url": "https://www.espn.com/nba/story/_/id/50844955/nbpa-vanvleet-defends-trent-warns-nba-slippery-slope",
       "sport": "NBA",
-      "published": "2026-12-21T06:31:03.000Z",
+      "published": "2026-12-21T06:53:20.000Z",
       "firstSeen": "2026-12-21T06:37:51.946Z",
       "bestRank": 7
+    },
+    {
+      "key": "50845031",
+      "id": "50845031",
+      "headline": "Lions' Amon-Ra St. Brown to have rib injury reevaluated Monday",
+      "summary": "Lions wide receiver Amon-Ra St. Brown was ruled out of Sunday night's win over the Vikings because of a rib injury.",
+      "url": "https://www.espn.com/nfl/story/_/id/50845031/lions-amon-ra-st-brown-ribs-ruled-vs-vikings",
+      "sport": "NFL",
+      "published": "2026-12-21T06:43:25.000Z",
+      "firstSeen": "2026-12-21T06:37:51.946Z",
+      "bestRank": 9
+    },
+    {
+      "key": "50845730",
+      "id": "50845730",
+      "headline": "Watkins sparks No. 4 USC to 82-75 win over No. 16 Duke in Players Era showcase",
+      "summary": "— JuJu Watkins had 31 points and 10 rebounds and No. 4 USC beat No. 16 Duke 82-75 on Sunday night in the Players Era women’s showcase.",
+      "url": "http://www.espn.com/ncw/recap?gameId=401915940",
+      "sport": "Women's college basketball",
+      "published": "2026-12-21T06:34:41.000Z",
+      "firstSeen": "2026-12-21T06:37:51.946Z",
+      "bestRank": 1
     },
     {
       "key": "50843428",
@@ -156,17 +486,6 @@
       "bestRank": 1
     },
     {
-      "key": "50843163",
-      "id": "50843163",
-      "headline": "Avalanche's MacKinnon returns to lineup after 16 games out, scores 2 in win",
-      "summary": "The Colorado Avalanche received an early Christmas gift when center Nathan MacKinnon, who sustained a lower-body injury in a Nov. 12 loss, was activated from the injured list for Sunday night's game against the Seattle Kraken, weeks sooner than expected.",
-      "url": "https://www.espn.com/nhl/story/_/id/50843163/mackinnon-back-avalanc-lineup-rapid-recovery",
-      "sport": "NHL",
-      "published": "2026-12-21T05:29:54.000Z",
-      "firstSeen": "2026-12-21T00:44:22.817Z",
-      "bestRank": 2
-    },
-    {
       "key": "40699880",
       "id": "40699880",
       "headline": "Fantasy football: Leading scorers through \"Sunday Night Football\"",
@@ -175,17 +494,6 @@
       "sport": "NFL",
       "published": "2026-12-21T05:28:55.000Z",
       "firstSeen": "2026-08-12T15:36:55.019Z",
-      "bestRank": 1
-    },
-    {
-      "key": "50845730",
-      "id": "50845730",
-      "headline": "Watkins sparks No. 4 USC to 82-75 win over No. 16 Duke in Players Era showcase",
-      "summary": "— JuJu Watkins had 31 points and 10 rebounds and No. 4 USC beat No. 16 Duke 82-75 on Sunday night in the Players Era women’s showcase.",
-      "url": "http://www.espn.com/ncw/recap?gameId=401915940",
-      "sport": "Women's college basketball",
-      "published": "2026-12-21T05:27:33.000Z",
-      "firstSeen": "2026-12-21T06:37:51.946Z",
       "bestRank": 1
     },
     {
@@ -231,17 +539,6 @@
       "published": "2026-12-21T04:55:25.000Z",
       "firstSeen": "2026-12-02T18:33:50.348Z",
       "bestRank": 1
-    },
-    {
-      "key": "50845520",
-      "id": "50845520",
-      "headline": "Detroit Lions vs. Minnesota Vikings: Game Highlights",
-      "summary": "Detroit Lions vs. Minnesota Vikings: Game Highlights",
-      "url": "https://www.espn.com/video/clip/_/id/50845520/game-highlights",
-      "sport": "NFL",
-      "published": "2026-12-21T04:51:38.000Z",
-      "firstSeen": "2026-12-21T06:37:51.946Z",
-      "bestRank": 6
     },
     {
       "key": "50842989",
@@ -352,17 +649,6 @@
       "published": "2026-12-21T04:06:32.000Z",
       "firstSeen": "2026-12-21T06:37:51.946Z",
       "bestRank": 4
-    },
-    {
-      "key": "50813253",
-      "id": "50813253",
-      "headline": "How South Carolina stymied Hannah Hidalgo in the Players Era",
-      "summary": "The Longhorns remain undefeated after beating the Bruins in Las Vegas. LSU and Kentucky also win at the espnW Invitational.",
-      "url": "https://www.espn.com/womens-college-basketball/story/_/id/50813253/players-era-espn-invitational-matchups-analysis-scores",
-      "sport": "Women's college basketball",
-      "published": "2026-12-21T04:06:25.000Z",
-      "firstSeen": "2026-12-18T15:21:11.092Z",
-      "bestRank": 1
     },
     {
       "key": "50844796",
@@ -517,17 +803,6 @@
       "published": "2026-12-21T03:15:34.000Z",
       "firstSeen": "2026-12-21T06:37:51.946Z",
       "bestRank": 6
-    },
-    {
-      "key": "50841379",
-      "id": "50841379",
-      "headline": "'Coach's decision': Cowboys WR Pickens benched for opening series of road loss",
-      "summary": "Dallas Cowboys receiver George Pickens was disciplined for off-field issues, and was kept off the field for the first series of Sunday's 30-23 loss to the Los Angeles Rams, and after the game, coach Brian Schottenheimer said it was a \"coach's decision.\"",
-      "url": "https://www.espn.com/nfl/story/_/id/50841379/pickens-benched-1st-series-disciplinary-reasons",
-      "sport": "NFL",
-      "published": "2026-12-21T03:10:32.000Z",
-      "firstSeen": "2026-12-21T00:44:22.817Z",
-      "bestRank": 25
     },
     {
       "key": "50043976",
@@ -915,17 +1190,6 @@
       "bestRank": 3
     },
     {
-      "key": "50843399",
-      "id": "50843399",
-      "headline": "Ravens take issue with officials' calls in OT as tie cements playoff-less season",
-      "summary": "The Ravens questioned some of the officials' calls in OT of their 13-13 tie with the Steelers, which eventually led to their playoff hopes being ended.",
-      "url": "https://www.espn.com/nfl/story/_/id/50843399/ravens-take-issue-officials-calls-ot-vs-steelers",
-      "sport": "NFL",
-      "published": "2026-12-21T01:17:26.000Z",
-      "firstSeen": "2026-12-21T00:44:22.817Z",
-      "bestRank": 3
-    },
-    {
       "key": "50843705",
       "id": "50843705",
       "headline": "Nebraska Cornhuskers vs. California Golden Bears: Game Highlights",
@@ -957,17 +1221,6 @@
       "published": "2026-12-21T01:16:34.000Z",
       "firstSeen": "2026-12-21T03:25:24.534Z",
       "bestRank": 2
-    },
-    {
-      "key": "50843444",
-      "id": "50843444",
-      "headline": "Braden Frager sets Nebraska record with 44 points, Big Ten mark with 12 3s",
-      "summary": "Braden Frager set the Nebraska record with 44 points and Big Ten record with 12 3s in the 21st-ranked Cornhuskers' rout of Fairleigh Dickinson.",
-      "url": "https://www.espn.com/mens-college-basketball/story/_/id/50843444/braden-frager-nebraska-scoring-record-big-ten-3s-mark",
-      "sport": "College basketball",
-      "published": "2026-12-21T01:16:28.000Z",
-      "firstSeen": "2026-12-21T03:25:24.534Z",
-      "bestRank": 6
     },
     {
       "key": "50842617",
@@ -1157,17 +1410,6 @@
       "bestRank": 1
     },
     {
-      "key": "50843220",
-      "id": "50843220",
-      "headline": "Islanders lose top scorer Bo Horvat for 4-6 weeks with lower body injury",
-      "summary": "The New York Islanders will be without captain Bo Horvat, their leading goal scorer, for 4-6 weeks due to a lower body injury.",
-      "url": "https://www.espn.com/nhl/story/_/id/50843220/islanders-lose-horvat-4-6-weeks-lower-body-injury",
-      "sport": "NHL",
-      "published": "2026-12-21T00:27:45.000Z",
-      "firstSeen": "2026-12-21T00:44:22.817Z",
-      "bestRank": 1
-    },
-    {
       "key": "50842331",
       "id": "50842331",
       "headline": "David Duval and his son, Brady, win PNC Championship by 3 shots",
@@ -1188,17 +1430,6 @@
       "published": "2026-12-21T00:25:32.000Z",
       "firstSeen": "2026-12-21T00:44:22.817Z",
       "bestRank": 2
-    },
-    {
-      "key": "50843217",
-      "id": "50843217",
-      "headline": "Lionel Messi assists his Inter Miami manager in Tevez farewell",
-      "summary": "Lionel Messi gets an assist for Kily González in Carlos Tevez's farewell match at La Bombonera in Argentina.",
-      "url": "https://www.espn.com/video/clip/_/id/50843217/lionel-messi-assists-inter-miami-manager-tevez-farewell",
-      "sport": "Soccer",
-      "published": "2026-12-21T00:25:21.000Z",
-      "firstSeen": "2026-12-21T00:44:22.817Z",
-      "bestRank": 1
     },
     {
       "key": "50842523",
@@ -36901,7 +37132,7 @@
       "headline": "Suspensions, arrests and bans: Sports betting scandals since the repeal of PASPA",
       "summary": "Tracking the latest and noteworthy scandals since the Supreme Court struck down the ban on sports betting.",
       "url": "https://www.espn.com/espn/betting/story/_/id/39908218/a-line-sports-gambling-scandals-2018",
-      "sport": "Soccer",
+      "sport": "MMA",
       "published": "2026-12-10T21:08:20.000Z",
       "firstSeen": "2026-12-07T21:21:54.330Z",
       "bestRank": 1
@@ -72600,336 +72831,6 @@
       "published": "2026-11-30T09:39:48.000Z",
       "firstSeen": "2026-11-30T09:27:57.862Z",
       "bestRank": 1
-    },
-    {
-      "key": "50643006",
-      "id": "50643006",
-      "headline": "Ismaila Sarr's camp is furious with CAF, but did he deserve a POTY nomination?",
-      "summary": "Just when it appeared as though CAF might get through the remainder of 2026 without another controversy involving Senegalese football, along came Wednesday's announcement of the five finalists for the African Footballer of the Year award.",
-      "url": "https://www.espn.com/espn/story/_/id/50643006/ismaila-sarr-caf-awards-crystal-palace-poty-senegal",
-      "sport": "Soccer",
-      "published": "2026-11-30T09:20:24.000Z",
-      "firstSeen": "2026-11-30T09:27:57.862Z",
-      "bestRank": 2
-    },
-    {
-      "key": "50643069",
-      "id": "50643069",
-      "headline": "Minnesota brings losing streak into matchup with Anaheim",
-      "summary": "Minnesota Wild (18-5-6, in the Central Division) vs. Anaheim Ducks (12-15-1, in the Pacific Division)",
-      "url": "http://www.espn.com/nhl/preview?gameId=401892838",
-      "sport": "NHL",
-      "published": "2026-11-30T09:11:37.000Z",
-      "firstSeen": "2026-11-30T09:27:57.862Z",
-      "bestRank": 1
-    },
-    {
-      "key": "50643068",
-      "id": "50643068",
-      "headline": "Kings host the Golden Knights after Panarin's 2-goal game",
-      "summary": "Vegas Golden Knights (16-7-5, in the Pacific Division) vs. Los Angeles Kings (10-12-2, in the Pacific Division)",
-      "url": "http://www.espn.com/nhl/preview?gameId=401892839",
-      "sport": "NHL",
-      "published": "2026-11-30T09:11:36.000Z",
-      "firstSeen": "2026-11-30T09:27:57.862Z",
-      "bestRank": 2
-    },
-    {
-      "key": "50643065",
-      "id": "50643065",
-      "headline": "Blackhawks play the Jets after Teravainen's 2-goal performance",
-      "summary": "Chicago Blackhawks (11-14-2, in the Central Division) vs. Winnipeg Jets (14-10-4, in the Central Division)",
-      "url": "http://www.espn.com/nhl/preview?gameId=401892829",
-      "sport": "NHL",
-      "published": "2026-11-30T09:11:35.000Z",
-      "firstSeen": "2026-11-30T09:27:57.862Z",
-      "bestRank": 3
-    },
-    {
-      "key": "50643064",
-      "id": "50643064",
-      "headline": "Bruins take on the Avalanche following overtime victory",
-      "summary": "Colorado Avalanche (16-7-3, in the Central Division) vs. Boston Bruins (16-9-1, in the Atlantic Division)",
-      "url": "http://www.espn.com/nhl/preview?gameId=401892835",
-      "sport": "NHL",
-      "published": "2026-11-30T09:11:33.000Z",
-      "firstSeen": "2026-11-30T09:27:57.862Z",
-      "bestRank": 4
-    },
-    {
-      "key": "50643063",
-      "id": "50643063",
-      "headline": "Red Wings take on the Flames in a non-conference matchup",
-      "summary": "Calgary Flames (11-15-2, in the Pacific Division) vs. Detroit Red Wings (10-13-3, in the Atlantic Division)",
-      "url": "http://www.espn.com/nhl/preview?gameId=401892831",
-      "sport": "NHL",
-      "published": "2026-11-30T09:11:32.000Z",
-      "firstSeen": "2026-11-30T09:27:57.862Z",
-      "bestRank": 5
-    },
-    {
-      "key": "50643062",
-      "id": "50643062",
-      "headline": "Stars play the Kraken following Robertson's 2-goal showing",
-      "summary": "Dallas Stars (16-8-2, in the Central Division) vs. Seattle Kraken (12-10-2, in the Pacific Division)",
-      "url": "http://www.espn.com/nhl/preview?gameId=401892837",
-      "sport": "NHL",
-      "published": "2026-11-30T09:10:52.000Z",
-      "firstSeen": "2026-11-30T09:27:57.862Z",
-      "bestRank": 6
-    },
-    {
-      "key": "50643061",
-      "id": "50643061",
-      "headline": "Canucks bring losing streak into game against the Capitals",
-      "summary": "Vancouver Canucks (6-21-2, in the Pacific Division) vs. Washington Capitals (12-12, in the Metropolitan Division)",
-      "url": "http://www.espn.com/nhl/preview?gameId=401892834",
-      "sport": "NHL",
-      "published": "2026-11-30T09:10:50.000Z",
-      "firstSeen": "2026-11-30T09:27:57.862Z",
-      "bestRank": 7
-    },
-    {
-      "key": "50643060",
-      "id": "50643060",
-      "headline": "Oilers in action against the Sabres following overtime victory",
-      "summary": "Buffalo Sabres (11-11-4, in the Atlantic Division) vs. Edmonton Oilers (18-7-4, in the Pacific Division)",
-      "url": "http://www.espn.com/nhl/preview?gameId=401892836",
-      "sport": "NHL",
-      "published": "2026-11-30T09:10:49.000Z",
-      "firstSeen": "2026-11-30T09:27:57.862Z",
-      "bestRank": 8
-    },
-    {
-      "key": "50643059",
-      "id": "50643059",
-      "headline": "Florida visits New York in Eastern Conference play",
-      "summary": "Florida Panthers (15-9-3, in the Atlantic Division) vs. New York Islanders (13-8-5, in the Metropolitan Division)",
-      "url": "http://www.espn.com/nhl/preview?gameId=401892833",
-      "sport": "NHL",
-      "published": "2026-11-30T09:10:48.000Z",
-      "firstSeen": "2026-11-30T09:27:57.862Z",
-      "bestRank": 9
-    },
-    {
-      "key": "50643058",
-      "id": "50643058",
-      "headline": "Devils bring winning streak into home matchup against the Sharks",
-      "summary": "San Jose Sharks (12-15-2, in the Pacific Division) vs. New Jersey Devils (19-8, in the Metropolitan Division)",
-      "url": "http://www.espn.com/nhl/preview?gameId=401892832",
-      "sport": "NHL",
-      "published": "2026-11-30T09:10:47.000Z",
-      "firstSeen": "2026-11-30T09:27:57.862Z",
-      "bestRank": 10
-    },
-    {
-      "key": "49515865",
-      "id": "49515865",
-      "headline": "F1 2027 driver lineups: Who has a seat - and who's out of contract?",
-      "summary": "The 2026 rule changes threw Formula 1 into a new era of challenges and uncertainty, but the real moments of unpredictability are still to come.",
-      "url": "https://www.espn.com/f1/story/_/id/49515865/f1-2027-driver-lineups-lewis-hamilton-max-verstappen-seat-contract",
-      "sport": "F1",
-      "published": "2026-11-30T08:51:28.000Z",
-      "firstSeen": "2026-09-23T09:30:20.554Z",
-      "bestRank": 1
-    },
-    {
-      "key": "50642879",
-      "id": "50642879",
-      "headline": "Do Arsenal need to sign a striker in January?",
-      "summary": "The Group Chat debate whether Arsenal need a new striker to boost their title ambitions.",
-      "url": "https://www.espn.com/video/clip/_/id/50642879/do-arsenal-need-sign-striker-january",
-      "sport": "Soccer",
-      "published": "2026-11-30T08:38:33.000Z",
-      "firstSeen": "2026-11-30T09:27:57.862Z",
-      "bestRank": 3
-    },
-    {
-      "key": "50641289",
-      "id": "50641289",
-      "headline": "Sources: Padres sign Suzuki, Bieber, Abreu while retaining King, France",
-      "summary": "The Padres signed OF Seiya Suzuki, starting pitchers Michael King and Shane Bieber, 1B Ty France and setup man Bryan Abreu, sources told ESPN.",
-      "url": "https://www.espn.com/mlb/story/_/id/50641289/padres-sign-suzuki-bieber-abreu-king-france-flurry",
-      "sport": "MLB",
-      "published": "2026-11-30T08:21:16.000Z",
-      "firstSeen": "2026-11-30T06:42:50.794Z",
-      "bestRank": 4
-    },
-    {
-      "key": "50642409",
-      "id": "50642409",
-      "headline": "Raiders QB Fernando Mendoza leads comeback vs. Browns for first win as starter",
-      "summary": "Raiders rookie QB Fernando Mendoza led a second-half comeback in primetime Sunday at Cleveland to earn his first career win as a starter.",
-      "url": "https://www.espn.com/nfl/story/_/id/50642409/raiders-qb-fernando-mendoza-leads-second-half-comeback-vs-browns-first-win-starter",
-      "sport": "NFL",
-      "published": "2026-11-30T07:42:03.000Z",
-      "firstSeen": "2026-11-30T09:27:57.862Z",
-      "bestRank": 1
-    },
-    {
-      "key": "50642323",
-      "id": "50642323",
-      "headline": "Sources: Giants, veteran closer Kenley Jansen reach 1-year, $9 million deal",
-      "summary": "The Giants, in search of bullpen help this offseason, agreed to a one-year, $9 million deal with veteran closer Kenley Jansen, sources told ESPN, confirming a report by The Athletic.",
-      "url": "https://www.espn.com/mlb/story/_/id/50642323/san-francisco-giants-kenley-jansen-reach-1-year-deal",
-      "sport": "MLB",
-      "published": "2026-11-30T07:21:15.000Z",
-      "firstSeen": "2026-11-30T06:42:50.794Z",
-      "bestRank": 1
-    },
-    {
-      "key": "50635950",
-      "id": "50635950",
-      "headline": "Man City demand answers from Pro Ref over Arsenal VAR controversy",
-      "summary": "Manchester City manager Enzo Maresca said he is \"waiting for an apology\" from Premier League referee group Pro Ref after his team was denied a stoppage-time penalty in a 2-2 draw against Arsenal on Sunday.",
-      "url": "https://www.espn.com/soccer/story/_/id/50635950/man-city-apology-var-gyokeres-handball",
-      "sport": "Soccer",
-      "published": "2026-11-30T07:17:10.000Z",
-      "firstSeen": "2026-11-29T21:21:19.118Z",
-      "bestRank": 4
-    },
-    {
-      "key": "50642489",
-      "id": "50642489",
-      "headline": "Suns face the Clippers on 3-game losing streak",
-      "summary": "Los Angeles Clippers (4-15, 13th in the Western Conference) vs. Phoenix Suns (9-10, 11th in the Western Conference)",
-      "url": "http://www.espn.com/nba/preview?gameId=401910073",
-      "sport": "NBA",
-      "published": "2026-11-30T07:03:45.000Z",
-      "firstSeen": "2026-11-30T09:27:57.862Z",
-      "bestRank": 1
-    },
-    {
-      "key": "50642488",
-      "id": "50642488",
-      "headline": "Thompson and the Pistons take on Jokic and the Nuggets",
-      "summary": "Denver Nuggets (11-7, eighth in the Western Conference) vs. Detroit Pistons (12-7, third in the Eastern Conference)",
-      "url": "http://www.espn.com/nba/preview?gameId=401910062",
-      "sport": "NBA",
-      "published": "2026-11-30T07:03:44.000Z",
-      "firstSeen": "2026-11-30T09:27:57.862Z",
-      "bestRank": 2
-    },
-    {
-      "key": "50642487",
-      "id": "50642487",
-      "headline": "Cavaliers face the Pacers on 3-game skid",
-      "summary": "Indiana Pacers (6-14, 12th in the Eastern Conference) vs. Cleveland Cavaliers (9-11, eighth in the Eastern Conference)",
-      "url": "http://www.espn.com/nba/preview?gameId=401910068",
-      "sport": "NBA",
-      "published": "2026-11-30T07:03:43.000Z",
-      "firstSeen": "2026-11-30T09:27:57.862Z",
-      "bestRank": 3
-    },
-    {
-      "key": "50642486",
-      "id": "50642486",
-      "headline": "Hawks face the Heat, look for 7th straight victory",
-      "summary": "Atlanta Hawks (13-6, second in the Eastern Conference) vs. Miami Heat (12-7, fourth in the Eastern Conference)",
-      "url": "http://www.espn.com/nba/preview?gameId=401910070",
-      "sport": "NBA",
-      "published": "2026-11-30T07:03:41.000Z",
-      "firstSeen": "2026-11-30T09:27:57.862Z",
-      "bestRank": 4
-    },
-    {
-      "key": "50642485",
-      "id": "50642485",
-      "headline": "San Antonio faces Milwaukee following Wembanyama's 40-point game",
-      "summary": "San Antonio Spurs (17-4, first in the Western Conference) vs. Milwaukee Bucks (3-18, 15th in the Eastern Conference)",
-      "url": "http://www.espn.com/nba/preview?gameId=401910066",
-      "sport": "NBA",
-      "published": "2026-11-30T07:03:40.000Z",
-      "firstSeen": "2026-11-30T09:27:57.862Z",
-      "bestRank": 5
-    },
-    {
-      "key": "50642484",
-      "id": "50642484",
-      "headline": "Portland plays Minnesota, looks for 6th straight home win",
-      "summary": "Minnesota Timberwolves (15-6, fourth in the Western Conference) vs. Portland Trail Blazers (14-6, sixth in the Western Conference)",
-      "url": "http://www.espn.com/nba/preview?gameId=401910074",
-      "sport": "NBA",
-      "published": "2026-11-30T07:03:39.000Z",
-      "firstSeen": "2026-11-30T09:27:57.862Z",
-      "bestRank": 6
-    },
-    {
-      "key": "50642483",
-      "id": "50642483",
-      "headline": "Golden State plays Utah, seeks 10th straight home win",
-      "summary": "Utah Jazz (4-17, 14th in the Western Conference) vs. Golden State Warriors (11-9, ninth in the Western Conference)",
-      "url": "http://www.espn.com/nba/preview?gameId=401910075",
-      "sport": "NBA",
-      "published": "2026-11-30T07:03:38.000Z",
-      "firstSeen": "2026-11-30T09:27:57.862Z",
-      "bestRank": 7
-    },
-    {
-      "key": "50642482",
-      "id": "50642482",
-      "headline": "Dallas takes on Boston, aims for 6th straight victory",
-      "summary": "Boston Celtics (12-8, fifth in the Eastern Conference) vs. Dallas Mavericks (12-7, seventh in the Western Conference)",
-      "url": "http://www.espn.com/nba/preview?gameId=401910065",
-      "sport": "NBA",
-      "published": "2026-11-30T07:03:37.000Z",
-      "firstSeen": "2026-11-30T09:27:57.862Z",
-      "bestRank": 8
-    },
-    {
-      "key": "50642481",
-      "id": "50642481",
-      "headline": "New York faces Chicago, aims for 4th straight road win",
-      "summary": "New York Knicks (12-8, sixth in the Eastern Conference) vs. Chicago Bulls (7-12, 10th in the Eastern Conference)",
-      "url": "http://www.espn.com/nba/preview?gameId=401910071",
-      "sport": "NBA",
-      "published": "2026-11-30T07:03:36.000Z",
-      "firstSeen": "2026-11-30T09:27:57.862Z",
-      "bestRank": 9
-    },
-    {
-      "key": "50642480",
-      "id": "50642480",
-      "headline": "Kings take on the Pelicans on 3-game slide",
-      "summary": "New Orleans Pelicans (6-15, 12th in the Western Conference) vs. Sacramento Kings (2-17, 15th in the Western Conference)",
-      "url": "http://www.espn.com/nba/preview?gameId=401910067",
-      "sport": "NBA",
-      "published": "2026-11-30T07:03:35.000Z",
-      "firstSeen": "2026-11-30T09:27:57.862Z",
-      "bestRank": 10
-    },
-    {
-      "key": "50642479",
-      "id": "50642479",
-      "headline": "Philadelphia takes on Memphis in non-conference action",
-      "summary": "Memphis Grizzlies (15-6, fifth in the Western Conference) vs. Philadelphia 76ers (16-5, first in the Eastern Conference)",
-      "url": "http://www.espn.com/nba/preview?gameId=401910069",
-      "sport": "NBA",
-      "published": "2026-11-30T07:03:33.000Z",
-      "firstSeen": "2026-11-30T09:27:57.862Z",
-      "bestRank": 11
-    },
-    {
-      "key": "50642478",
-      "id": "50642478",
-      "headline": "Rockets face the Lakers on 3-game win streak",
-      "summary": "Los Angeles Lakers (16-4, second in the Western Conference) vs. Houston Rockets (15-5, third in the Western Conference)",
-      "url": "http://www.espn.com/nba/preview?gameId=401910064",
-      "sport": "NBA",
-      "published": "2026-11-30T07:03:32.000Z",
-      "firstSeen": "2026-11-30T09:27:57.862Z",
-      "bestRank": 12
-    },
-    {
-      "key": "50641691",
-      "id": "50641691",
-      "headline": "Mendoza gets 1st win as NFL quarterback as Raiders edge Browns 16-13, Watson injured late",
-      "summary": "— Fernando Mendoza passed for 174 yards and a touchdown in his first win as an NFL starting quarterback, Matt Gay kicked three field goals and the Las Vegas Raiders held off the Cleveland Browns 16-13 on Sunday night.",
-      "url": "http://www.espn.com/nfl/recap?gameId=401873086",
-      "sport": "NFL",
-      "published": "2026-11-30T06:47:40.000Z",
-      "firstSeen": "2026-11-30T06:42:50.794Z",
-      "bestRank": 5
     }
   ]
 }
