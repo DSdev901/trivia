@@ -1,6 +1,6 @@
 {
   "section": "netflix",
-  "generatedAt": "2026-12-22T11:10:34.621Z",
+  "generatedAt": "2026-12-22T18:12:45.710Z",
   "windowStart": "2026-11-24",
   "windowEnd": "2026-12-22",
   "items": [
@@ -473,7 +473,7 @@
       "date": "2026-12-08",
       "synopsis": "",
       "starring": [],
-      "image": "data/current-events/posters/the-baddest-speechwriter-of-all-caf621d2.jpg"
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Ben_Proudfoot_SFFILM_2026.jpg/500px-Ben_Proudfoot_SFFILM_2026.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     },
     {
       "title": "Gift",
@@ -542,10 +542,10 @@
       "title": "14TH",
       "type": "Documentary",
       "date": "2026-12-04",
-      "synopsis": "14th is a 2026 American documentary directed and produced by Ava DuVernay. It explores the Fourteenth Amendment to the United States Constitution, and serves as a companion piece to DuVernay's documentary feature 13th (2016).…",
+      "synopsis": "",
       "starring": [],
-      "brief": "14th is a 2026 American documentary directed and produced by Ava DuVernay.",
-      "image": "data/current-events/posters/14th-273f17c0.jpg"
+      "image": "data/current-events/posters/14th-273f17c0.jpg",
+      "brief": "14th is a 2026 American documentary directed and produced by Ava DuVernay."
     },
     {
       "title": "The Bend in the River",
@@ -618,7 +618,7 @@
       "date": "2026-12-03",
       "synopsis": "",
       "starring": [],
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Billy_Dee_Williams_Joan_Plowright_A_Taste_of_Honey_Broadway_1960.jpg/500px-Billy_Dee_Williams_Joan_Plowright_A_Taste_of_Honey_Broadway_1960.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      "image": "data/current-events/posters/j-o-tales-from-the-void-bbd3d615.jpg"
     },
     {
       "title": "My Crazy Feminist Girlfriend",
@@ -785,7 +785,9 @@
       ],
       "brief": "WWE Monday Night RAW is World Wrestling Entertainment's (formerly the WWF and the WWWF before that) premiere.",
       "image": "data/current-events/posters/wwe-monday-night-raw-5fb0ff9d.jpg",
-      "tvmazeId": 802
+      "tvmazeId": 802,
+      "top10": true,
+      "top10Rank": 7
     },
     {
       "title": "Gordon",
