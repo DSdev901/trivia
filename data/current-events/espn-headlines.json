@@ -1,9 +1,9 @@
 {
   "source": "ESPN",
-  "generatedAt": "2026-12-22T15:22:40.753Z",
+  "generatedAt": "2026-12-22T18:25:22.332Z",
   "retentionDays": 21,
-  "windowStart": "2026-12-01T15:22:40.753Z",
-  "windowEnd": "2026-12-22T15:22:40.753Z",
+  "windowStart": "2026-12-01T18:25:22.332Z",
+  "windowEnd": "2026-12-22T18:25:22.332Z",
   "snapshotIntervalHours": 3,
   "configuredLeagues": [
     "NFL",
@@ -21,17 +21,391 @@
     "Tennis",
     "MMA"
   ],
-  "count": 6673,
+  "count": 6670,
   "items": [
     {
-      "key": "50858296",
-      "id": "50858296",
-      "headline": "Chris Jones: Super Bowl 'farfetched' for Chiefs after another close loss",
-      "summary": "After losing another close game and three of their last four, Chiefs defensive tackle Chris Jones says \"right now, Super Bowl is so farfetched.\"",
-      "url": "https://www.espn.com/nfl/story/_/id/50858296/super-bowl-farfetched-chiefs-vet-says-loss-pats",
+      "key": "50859478",
+      "id": "50859478",
+      "headline": "Kevin Durant's attorney rips Nike for 'improperly terminating a legend'",
+      "summary": "An attorney for Kevin Durant called out Nike for \"improperly terminating a legend\" one day after the shoe company ended its lifetime deal with the Rockets star.",
+      "url": "https://www.espn.com/nba/story/_/id/50859478/kevin-durant-attorney-rips-nike-improper-termination",
+      "sport": "NBA",
+      "published": "2026-12-22T18:05:38.000Z",
+      "firstSeen": "2026-12-22T18:25:22.332Z",
+      "bestRank": 2
+    },
+    {
+      "key": "50853637",
+      "id": "50853637",
+      "headline": "Fantasy adds, NBA bets to make for Tuesday: Murray-Boyles, McCain lead streamers",
+      "summary": "Eric Moody breaks down Tuesday's NBA slate, highlighting the fantasy streamers to add and bets to make.",
+      "url": "https://www.espn.com/fantasy/basketball/story/_/id/50853637/fantasy-basketball-tips-nba-betting-picks-today",
+      "sport": "NBA",
+      "published": "2026-12-22T18:04:07.000Z",
+      "firstSeen": "2026-12-22T18:25:22.332Z",
+      "bestRank": 3
+    },
+    {
+      "key": "49742016",
+      "id": "49742016",
+      "headline": "2026 NFL pass rush, run stop, blocking win rate rankings",
+      "summary": "Our win rate metrics stack the NFL's top teams and players in run blocking, run stopping, pass protection and pass rushing.",
+      "url": "https://www.espn.com/nfl/story/_/id/49742016/2026-win-rates-team-player-rankings-pass-rush-run-stop-blocking",
       "sport": "NFL",
-      "published": "2026-12-22T15:17:28.000Z",
-      "firstSeen": "2026-12-22T15:22:40.753Z",
+      "published": "2026-12-22T18:02:48.000Z",
+      "firstSeen": "2026-09-15T15:26:48.219Z",
+      "bestRank": 1
+    },
+    {
+      "key": "50858715",
+      "id": "50858715",
+      "headline": "Sources: LeBron James expected to remove backing from youth circuit",
+      "summary": "LeBron James is expected to dissolve his sponsorship of a youth basketball circuit and continue with Nike amid its split with Kevin Durant, sources told ESPN.",
+      "url": "https://www.espn.com/nba/story/_/id/50858715/sources-lebron-expected-remove-backing-youth-circuit",
+      "sport": "NBA",
+      "published": "2026-12-22T18:02:05.000Z",
+      "firstSeen": "2026-12-22T18:25:22.332Z",
+      "bestRank": 5
+    },
+    {
+      "key": "50859533",
+      "id": "50859533",
+      "headline": "Campbell Fighting Camels vs. Richmond Spiders: Game Highlights",
+      "summary": "Campbell Fighting Camels vs. Richmond Spiders: Game Highlights",
+      "url": "https://www.espn.com/video/clip/_/id/50859533/game-highlights",
+      "sport": "Women's college basketball",
+      "published": "2026-12-22T17:58:26.000Z",
+      "firstSeen": "2026-12-22T18:25:22.332Z",
+      "bestRank": 1
+    },
+    {
+      "key": "50859105",
+      "id": "50859105",
+      "headline": "Fantasy basketball: Karabell on where Cooper Flagg will be drafted next season",
+      "summary": "Eric Karabell empties out the notebook with all that he's noticing around the NBA and what it means for fantasy.",
+      "url": "https://www.espn.com/fantasy/basketball/story/_/id/50859105/fantasy-basketball-trends-nba-2026-2027",
+      "sport": "NBA",
+      "published": "2026-12-22T17:58:08.000Z",
+      "firstSeen": "2026-12-22T18:25:22.332Z",
+      "bestRank": 1
+    },
+    {
+      "key": "50723578",
+      "id": "50723578",
+      "headline": "College football betting: One bet to make for every bowl game",
+      "summary": "Mark Zinno provides one bet to make for every college football bowl game, spanning from Dec. 15 through Jan. 2.",
+      "url": "https://www.espn.com/espn/betting/story/_/id/50723578/college-football-bowl-game-odds-one-bet-make",
+      "sport": "College football",
+      "published": "2026-12-22T17:55:21.000Z",
+      "firstSeen": "2026-12-11T00:46:46.567Z",
+      "bestRank": 1
+    },
+    {
+      "key": "50859032",
+      "id": "50859032",
+      "headline": "Sources: Falcons to start Daniel Jones vs. Bucs",
+      "summary": "The Falcons are planning to start Daniel Jones at quarterback, sources told ESPN's Adam Schefter. He will be the team's fourth starting QB this season.",
+      "url": "https://www.espn.com/nfl/story/_/id/50859032/falcons-start-daniel-jones-vs-bucs-sources-say",
+      "sport": "NFL",
+      "published": "2026-12-22T17:39:20.000Z",
+      "firstSeen": "2026-12-22T18:25:22.332Z",
+      "bestRank": 8
+    },
+    {
+      "key": "50859260",
+      "id": "50859260",
+      "headline": "Oilers defenseman Evan Bouchard rounds out game to Norris Trophy-caliber level",
+      "summary": "It was mid-October last year, the Edmonton Oilers were on their annual swing through the New York area, and executive Julien BriseBois was in the Islanders' arena scouting for Canada's Olympic team.",
+      "url": "https://www.espn.com/nhl/story/_/id/50859260/oilers-evan-bouchard-rounds-game-norris-trophy-caliber",
+      "sport": "NHL",
+      "published": "2026-12-22T17:35:54.000Z",
+      "firstSeen": "2026-12-22T18:25:22.332Z",
+      "bestRank": 1
+    },
+    {
+      "key": "50850544",
+      "id": "50850544",
+      "headline": "Fantasy football flex and superflex rankings for Week 16",
+      "summary": "Trying to decide between a couple of closely ranked players this week? Eric Karabell's ranks are here to help.",
+      "url": "https://www.espn.com/fantasy/football/story/_/id/50850544/fantasy-football-superflex-rankings-2026-qb-rb-wr-te",
+      "sport": "NFL",
+      "published": "2026-12-22T17:32:18.000Z",
+      "firstSeen": "2026-12-22T18:25:22.332Z",
+      "bestRank": 6
+    },
+    {
+      "key": "49797082",
+      "id": "49797082",
+      "headline": "Fantasy football rankings Week 16: PPR and superflex",
+      "summary": "Weekly composite ranks for each position in PPR and IDP formats, as well as Eric Karabell's superflex ranks.",
+      "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26main-49797082/fantasy-football-rankings-2026-qb-rb-wr-te-dst",
+      "sport": "NFL",
+      "published": "2026-12-22T17:29:24.000Z",
+      "firstSeen": "2026-09-04T18:29:30.987Z",
+      "bestRank": 1
+    },
+    {
+      "key": "50858667",
+      "id": "50858667",
+      "headline": "Source: Bengals RB Chase Brown has ankle sprain, status in real doubt vs. Colts",
+      "summary": "Bengals RB Chase Brown suffered an ankle sprain that puts his availability for the game vs. the Colts in real doubt, sources told NFL Network's Ian Rapoport",
+      "url": "https://www.espn.com/nfl/story/_/id/50858667/source-bengals-rb-chase-brown-ankle-sprain",
+      "sport": "NFL",
+      "published": "2026-12-22T17:28:04.000Z",
+      "firstSeen": "2026-12-22T18:25:22.332Z",
+      "bestRank": 19
+    },
+    {
+      "key": "50859119",
+      "id": "50859119",
+      "headline": "Texas A&M's Mario Craver latest Aggie to enter portal after 4-8 season",
+      "summary": "Following a 4-8 season, Texas A&M's leading receiver Mario Craver will enter the transfer portal, his agents told ESPN on Tuesday.",
+      "url": "https://www.espn.com/college-football/story/_/id/50859119/agents-texas-top-receiver-mario-craver-enter-portal",
+      "sport": "College football",
+      "published": "2026-12-22T17:24:03.000Z",
+      "firstSeen": "2026-12-22T18:25:22.332Z",
+      "bestRank": 3
+    },
+    {
+      "key": "50859049",
+      "id": "50859049",
+      "headline": "Memphis DL Xavier Miles dies after medical emergency at facility",
+      "summary": "Memphis defensive linemen Xavier Miles died following a medical emergency at the football team's practice facility Monday, the school announced in a statement.",
+      "url": "https://www.espn.com/college-football/story/_/id/50859049/memphis-dl-xavier-miles-dies-medical-emergency-facility",
+      "sport": "College football",
+      "published": "2026-12-22T17:19:27.000Z",
+      "firstSeen": "2026-12-22T18:25:22.332Z",
+      "bestRank": 4
+    },
+    {
+      "key": "50858786",
+      "id": "50858786",
+      "headline": "Yates, Clay face off on Taylor vs. Cook as a better fantasy RB play in Week 16",
+      "summary": "Yates, Clay face off on Taylor vs. Cook as a better fantasy RB play in Week 16",
+      "url": "https://www.espn.com/video/clip/_/id/50858786/yates-clay-face-taylor-vs-cook-better-fantasy-rb-play-week-16",
+      "sport": "NFL",
+      "published": "2026-12-22T17:17:26.000Z",
+      "firstSeen": "2026-12-22T18:25:22.332Z",
+      "bestRank": 17
+    },
+    {
+      "key": "50858777",
+      "id": "50858777",
+      "headline": "Is Jordan Love or Fernando Mendoza a better fantasy play in Week 16?",
+      "summary": "Is Jordan Love or Fernando Mendoza a better fantasy play in Week 16?",
+      "url": "https://www.espn.com/video/clip/_/id/50858777/is-jordan-love-fernando-mendoza-better-fantasy-play-week-16",
+      "sport": "NFL",
+      "published": "2026-12-22T17:15:40.000Z",
+      "firstSeen": "2026-12-22T18:25:22.332Z",
+      "bestRank": 18
+    },
+    {
+      "key": "50859146",
+      "id": "50859146",
+      "headline": "Missouri promotes QB coach Garrett Riley to offensive coordinator",
+      "summary": "Missouri is promoting quarterback coach Garrett Riley to offensive coordinator, the school announced on Tuesday.",
+      "url": "https://www.espn.com/college-football/story/_/id/50859146/missouri-promotes-garrett-riley-offensive-coordinator",
+      "sport": "College football",
+      "published": "2026-12-22T17:10:26.000Z",
+      "firstSeen": "2026-12-22T18:25:22.332Z",
+      "bestRank": 2
+    },
+    {
+      "key": "49954186",
+      "id": "49954186",
+      "headline": "Fantasy football consistency ratings: 2024 to 2026",
+      "summary": "The consistency ratings weigh both how consistent and how start-worthy players have been from 2024 to 2026.",
+      "url": "https://www.espn.com/fantasy/football/story/_/id/49954186/fantasy-football-rankings-consistency-ratings-start-sit-value",
+      "sport": "NFL",
+      "published": "2026-12-22T17:08:39.000Z",
+      "firstSeen": "2026-09-16T12:38:51.317Z",
+      "bestRank": 1
+    },
+    {
+      "key": "50850102",
+      "id": "50850102",
+      "headline": "NFL Week 16 playoff picture: Clinching scenarios for postseason spots, divisions",
+      "summary": "Four teams have clinched playoff spots and division titles. Here's how five more can get into the postseason in Week 16, plus scenarios for the two 1-seeds.",
+      "url": "https://www.espn.com/nfl/story/_/id/50850102/nfl-playoff-picture-2026-clinching-scenarios-week-16",
+      "sport": "NFL",
+      "published": "2026-12-22T17:07:22.000Z",
+      "firstSeen": "2026-12-22T18:25:22.332Z",
+      "bestRank": 5
+    },
+    {
+      "key": "50119375",
+      "id": "50119375",
+      "headline": "Fantasy football consistency ratings for 2026",
+      "summary": "The consistency ratings weigh how consistent, as well as how start-worthy, players have been in ESPN fantasy football leagues in 2026.",
+      "url": "https://www.espn.com/fantasy/football/story/_/id/50119375/2026-fantasy-football-rankings-start-sit",
+      "sport": "NFL",
+      "published": "2026-12-22T17:04:49.000Z",
+      "firstSeen": "2026-10-07T01:09:02.931Z",
+      "bestRank": 2
+    },
+    {
+      "key": "50858896",
+      "id": "50858896",
+      "headline": "Is Pat Bryant or Nico Collins a better fantasy football play in Week 16?",
+      "summary": "Is Pat Bryant or Nico Collins a better fantasy football play in Week 16?",
+      "url": "https://www.espn.com/video/clip/_/id/50858896/is-pat-bryant-nico-collins-better-fantasy-football-play-week-16",
+      "sport": "NFL",
+      "published": "2026-12-22T16:46:36.000Z",
+      "firstSeen": "2026-12-22T18:25:22.332Z",
+      "bestRank": 13
+    },
+    {
+      "key": "50859041",
+      "id": "50859041",
+      "headline": "Colts' CJ Allen, Grover Stewart to IR, done for season",
+      "summary": "Colts linebacker CJ Allen and nose tackle Grover Stewart are being placed on injured reserve and are done for the season.",
+      "url": "https://www.espn.com/nfl/story/_/id/50859041/colts-cj-allen-grover-stewart-ir-done-season",
+      "sport": "NFL",
+      "published": "2026-12-22T16:45:40.000Z",
+      "firstSeen": "2026-12-22T18:25:22.332Z",
+      "bestRank": 7
+    },
+    {
+      "key": "50028196",
+      "id": "50028196",
+      "headline": "NBA buzz: Latest on trades, news, roster moves and intel for the 2026-27 season",
+      "summary": "NBA basketball is back. The buzz never left. Bookmark this page for the latest news, rumblings and analysis from ESPN's insiders.",
+      "url": "https://www.espn.com/nba/story/_/id/50028196/2026-27-nba-buzz-latest-live-updates-news-intel-trades-deals",
+      "sport": "NBA",
+      "published": "2026-12-22T16:45:01.000Z",
+      "firstSeen": "2026-09-28T12:44:52.879Z",
+      "bestRank": 1
+    },
+    {
+      "key": "50850321",
+      "id": "50850321",
+      "headline": "Fantasy football rankings for Week 16: Running back",
+      "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
+      "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50850321/nfl-fantasy-football-rankings-2026-rb-running-back",
+      "sport": "NFL",
+      "published": "2026-12-22T16:41:42.000Z",
+      "firstSeen": "2026-12-22T18:25:22.332Z",
+      "bestRank": 14
+    },
+    {
+      "key": "50855235",
+      "id": "50855235",
+      "headline": "Fantasy football rankings for Week 16: IDP",
+      "summary": "Weekly fantasy football draft rankings for IDP leagues from Mike Clay, Tristan H. Cockcroft and Eric Moody.",
+      "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50855235/nfl-fantasy-football-rankings-2026-idp",
+      "sport": "NFL",
+      "published": "2026-12-22T16:38:48.000Z",
+      "firstSeen": "2026-12-22T18:25:22.332Z",
+      "bestRank": 9
+    },
+    {
+      "key": "50855946",
+      "id": "50855946",
+      "headline": "Transfer rumors, news: Arsenal want FC Porto midfielder Victor Froholdt",
+      "summary": "Arsenal are weighing up a move for FC Porto midfielder Victor Froholdt. Transfer Talk has the latest.",
+      "url": "https://www.espn.com/soccer/story/_/id/50855946/transfer-rumors-news-arsenal-fc-porto-victor-froholdt",
+      "sport": "Soccer",
+      "published": "2026-12-22T16:38:23.000Z",
+      "firstSeen": "2026-12-22T09:23:05.308Z",
+      "bestRank": 1
+    },
+    {
+      "key": "50855070",
+      "id": "50855070",
+      "headline": "Fantasy football rankings for Week 16: Kicker",
+      "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
+      "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50855070/nfl-fantasy-football-rankings-2026-k-kicker",
+      "sport": "NFL",
+      "published": "2026-12-22T16:37:45.000Z",
+      "firstSeen": "2026-12-22T18:25:22.332Z",
+      "bestRank": 10
+    },
+    {
+      "key": "50855167",
+      "id": "50855167",
+      "headline": "Fantasy football rankings for Week 16: D/ST",
+      "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
+      "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50855167/nfl-fantasy-football-rankings-2026-dst-defense",
+      "sport": "NFL",
+      "published": "2026-12-22T16:36:52.000Z",
+      "firstSeen": "2026-12-22T18:25:22.332Z",
+      "bestRank": 11
+    },
+    {
+      "key": "50854954",
+      "id": "50854954",
+      "headline": "Fantasy football rankings for Week 16: Tight end",
+      "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
+      "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50854954/nfl-fantasy-football-rankings-2026-te-tight-end",
+      "sport": "NFL",
+      "published": "2026-12-22T16:36:14.000Z",
+      "firstSeen": "2026-12-22T18:25:22.332Z",
+      "bestRank": 12
+    },
+    {
+      "key": "50858756",
+      "id": "50858756",
+      "headline": "Stephen A.: Knicks spent too much time celebrating instead of preparing",
+      "summary": "Stephen A.: Knicks spent too much time celebrating instead of preparing",
+      "url": "https://www.espn.com/video/clip/_/id/50858756/knicks-spent-too-much-celebrating-preparing",
+      "sport": "NBA",
+      "published": "2026-12-22T16:35:22.000Z",
+      "firstSeen": "2026-12-22T18:25:22.332Z",
+      "bestRank": 4
+    },
+    {
+      "key": "50850471",
+      "id": "50850471",
+      "headline": "Fantasy football rankings for Week 16: Wide receiver",
+      "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
+      "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50850471/nfl-fantasy-football-rankings-2026-wr-wide-receiver",
+      "sport": "NFL",
+      "published": "2026-12-22T16:35:02.000Z",
+      "firstSeen": "2026-12-22T18:25:22.332Z",
+      "bestRank": 34
+    },
+    {
+      "key": "50858801",
+      "id": "50858801",
+      "headline": "NFL puts Ravens' Rashod Bateman on commissioner exempt list after indictment",
+      "summary": "The NFL has placed Ravens WR Rashod Bateman on the commissioner exempt list after he was indicted by a Georgia grand jury in a domestic violence case.",
+      "url": "https://www.espn.com/nfl/story/_/id/50858801/nfl-puts-ravens-rashod-bateman-commissioner-exempt-list",
+      "sport": "NFL",
+      "published": "2026-12-22T16:33:23.000Z",
+      "firstSeen": "2026-12-22T18:25:22.332Z",
+      "bestRank": 15
+    },
+    {
+      "key": "50858836",
+      "id": "50858836",
+      "headline": "Sources: Tom Hovasse joins Nate Tibbett's staff as assistant with the Mercury",
+      "summary": "Tom Hovasse, who most recently coached the men's and women's national teams in Japan, is joining the Mercury staff as an assistant, sources tell ESPN.",
+      "url": "https://www.espn.com/wnba/story/_/id/50858836/sources-hovasse-joins-tibbett-staff-mercury",
+      "sport": "WNBA",
+      "published": "2026-12-22T16:30:12.000Z",
+      "firstSeen": "2026-12-22T18:25:22.332Z",
+      "bestRank": 1
+    },
+    {
+      "key": "50850131",
+      "id": "50850131",
+      "headline": "Fantasy football rankings for Week 16: Quarterback",
+      "summary": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
+      "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50850131/nfl-fantasy-football-rankings-2026-qb-quarterback",
+      "sport": "NFL",
+      "published": "2026-12-22T16:26:11.000Z",
+      "firstSeen": "2026-12-22T18:25:22.332Z",
+      "bestRank": 16
+    },
+    {
+      "key": "30423107",
+      "id": "30423107",
+      "headline": "NCAA Women's Bracketology: 2027 women's college basketball projections",
+      "summary": "The Players Era Showcase features six potential Final Four teams, a trio of current 1-seeds and a pair of 2-seeds.",
+      "url": "https://www.espn.com/espn/feature/story/_/id/30423107/ncaa-women-bracketology-2027-women-college-basketball-projections",
+      "sport": "Women's college basketball",
+      "published": "2026-12-22T16:19:21.000Z",
+      "firstSeen": "2026-10-27T12:42:08.380Z",
       "bestRank": 1
     },
     {
@@ -41,8 +415,107 @@
       "summary": "We're honoring the chaos of 2026 by choosing the 26 of the best last-second games since 2000.",
       "url": "https://www.espn.com/college-football/story/_/id/50809694/top-last-second-dramatic-endings",
       "sport": "College football",
-      "published": "2026-12-22T15:17:12.000Z",
+      "published": "2026-12-22T16:04:27.000Z",
       "firstSeen": "2026-12-22T12:25:57.561Z",
+      "bestRank": 1
+    },
+    {
+      "key": "50858547",
+      "id": "50858547",
+      "headline": "Akira Santillan banned 7 years for doping, providing false medical evidence",
+      "summary": "Japanese tennis player Akira Santillan has been banned for seven years after admitting to using a banned substance and providing false medical evidence.",
+      "url": "https://www.espn.com/tennis/story/_/id/50858547/santillan-banned-7-years-doping-false-medical-evidence",
+      "sport": "Tennis",
+      "published": "2026-12-22T15:57:51.000Z",
+      "firstSeen": "2026-12-22T18:25:22.332Z",
+      "bestRank": 1
+    },
+    {
+      "key": "50858521",
+      "id": "50858521",
+      "headline": "Source: Vikings, still seeking dependable No. 3 WR, reach deal with Slayton",
+      "summary": "The Vikings have agreed to terms with veteran receiver Darius Slayton, a source told ESPN's Jeremy Fowler on Tuesday.",
+      "url": "https://www.espn.com/nfl/story/_/id/50858521/vikings-reach-deal-wr-darius-slayton",
+      "sport": "NFL",
+      "published": "2026-12-22T15:54:22.000Z",
+      "firstSeen": "2026-12-22T18:25:22.332Z",
+      "bestRank": 20
+    },
+    {
+      "key": "50858473",
+      "id": "50858473",
+      "headline": "Tye Kartye, among Rangers' leading scorers, agrees to 4-year extension",
+      "summary": "Tye Kartye, one of the Rangers' leading scorers after being claimed off waivers in February, agreed to a 4-year extension, the team announced Tuesday.",
+      "url": "https://www.espn.com/nhl/story/_/id/50858473/rangers-forward-tye-kartye-agrees-4-year-extension",
+      "sport": "NHL",
+      "published": "2026-12-22T15:51:07.000Z",
+      "firstSeen": "2026-12-22T18:25:22.332Z",
+      "bestRank": 2
+    },
+    {
+      "key": "50852811",
+      "id": "50852811",
+      "headline": "Panthers' potent offense leaves defenses picking their poison",
+      "summary": "One of the NFL's most well-rounded offenses is leaning into its multitude of options behind Bryce Young & Co.",
+      "url": "https://www.espn.com/nfl/story/_/id/50852811/carolina-panthers-nfl-bryce-young-potent-offense-poison",
+      "sport": "NFL",
+      "published": "2026-12-22T15:39:39.000Z",
+      "firstSeen": "2026-12-22T11:08:52.326Z",
+      "bestRank": 4
+    },
+    {
+      "key": "50851057",
+      "id": "50851057",
+      "headline": "NBA All-Value Team: 15 players wildly outperforming their deals",
+      "summary": "Bobby Marks selects a roster made exclusively of players producing far beyond their contract numbers.",
+      "url": "https://www.espn.com/nba/story/_/id/50851057/lebron-luka-klay-all-value-team",
+      "sport": "NBA",
+      "published": "2026-12-22T15:39:07.000Z",
+      "firstSeen": "2026-12-22T12:25:57.561Z",
+      "bestRank": 1
+    },
+    {
+      "key": "50857960",
+      "id": "50857960",
+      "headline": "Eagles to start Tanner McKee at QB vs. Texans with Joe Milton III injured",
+      "summary": "The Eagles will start Tanner McKee at quarterback Thursday night against the Texans with Joe Milton sidelined with an ankle injury.",
+      "url": "https://www.espn.com/nfl/story/_/id/50857960/eagles-start-mckee-qb-vs-texans-milton-injured",
+      "sport": "NFL",
+      "published": "2026-12-22T15:31:25.000Z",
+      "firstSeen": "2026-12-22T15:22:40.753Z",
+      "bestRank": 2
+    },
+    {
+      "key": "50858313",
+      "id": "50858313",
+      "headline": "Stephen A Smith: Mahomes is in a situation where he can no longer be the hero",
+      "summary": "Stephen A Smith: Mahomes is in a situation where he can no longer be the hero",
+      "url": "https://www.espn.com/video/clip/_/id/50858313/mahomes-situation-where-no-longer-hero",
+      "sport": "NFL",
+      "published": "2026-12-22T15:29:52.000Z",
+      "firstSeen": "2026-12-22T18:25:22.332Z",
+      "bestRank": 21
+    },
+    {
+      "key": "50850166",
+      "id": "50850166",
+      "headline": "NFL Power Rankings: Stacking 32 teams for Week 16, plus offseason wish lists",
+      "summary": "How does every NFL team stack up heading into Week 16? We made our 1-32 ranking and picked the No. 1 thing on each team's offseason wish list.",
+      "url": "https://www.espn.com/nfl/story/_/id/50850166/nfl-power-rankings-week-16-offseason-signings-trades-draft",
+      "sport": "NFL",
+      "published": "2026-12-22T15:28:24.000Z",
+      "firstSeen": "2026-12-22T12:25:57.561Z",
+      "bestRank": 2
+    },
+    {
+      "key": "50858296",
+      "id": "50858296",
+      "headline": "Chris Jones: Super Bowl 'far-fetched' for Chiefs after another close loss",
+      "summary": "After losing another close game and three of their past four, Chiefs defensive tackle Chris Jones says \"right now, Super Bowl is so far-fetched.\"",
+      "url": "https://www.espn.com/nfl/story/_/id/50858296/super-bowl-farfetched-chiefs-vet-says-loss-pats",
+      "sport": "NFL",
+      "published": "2026-12-22T15:27:40.000Z",
+      "firstSeen": "2026-12-22T15:22:40.753Z",
       "bestRank": 1
     },
     {
@@ -79,17 +552,6 @@
       "bestRank": 3
     },
     {
-      "key": "50857960",
-      "id": "50857960",
-      "headline": "Eagles to start Tanner McKee at QB vs. Texans with Joe Milton III injured",
-      "summary": "The Eagles will start Tanner McKee at quarterback Thursday night against the Texans with Joe Milton sidelined with an ankle injury.",
-      "url": "https://www.espn.com/nfl/story/_/id/50857960/eagles-start-mckee-qb-vs-texans-milton-injured",
-      "sport": "NFL",
-      "published": "2026-12-22T15:08:47.000Z",
-      "firstSeen": "2026-12-22T15:22:40.753Z",
-      "bestRank": 2
-    },
-    {
       "key": "49794361",
       "id": "49794361",
       "headline": "2027 NFL draft order projections for Round 1, chances for top pick after Week 15",
@@ -98,17 +560,6 @@
       "sport": "NFL",
       "published": "2026-12-22T15:05:16.000Z",
       "firstSeen": "2026-09-15T11:14:52.371Z",
-      "bestRank": 1
-    },
-    {
-      "key": "50855946",
-      "id": "50855946",
-      "headline": "Transfer rumors, news: Arsenal want FC Porto midfielder Victor Froholdt",
-      "summary": "Arsenal are weighing up a move for FC Porto midfielder Victor Froholdt. Transfer Talk has the latest.",
-      "url": "https://www.espn.com/soccer/story/_/id/50855946/transfer-rumors-news-arsenal-fc-porto-victor-froholdt",
-      "sport": "Soccer",
-      "published": "2026-12-22T15:03:37.000Z",
-      "firstSeen": "2026-12-22T09:23:05.308Z",
       "bestRank": 1
     },
     {
@@ -310,28 +761,6 @@
       "bestRank": 2
     },
     {
-      "key": "50851057",
-      "id": "50851057",
-      "headline": "NBA All-Value Team: 15 players wildly outperforming their deals",
-      "summary": "Bobby Marks selects a roster made exclusively of players producing far beyond their contract numbers.",
-      "url": "https://www.espn.com/nba/story/_/id/50851057/lebron-luka-klay-all-value-team",
-      "sport": "NBA",
-      "published": "2026-12-22T13:46:43.000Z",
-      "firstSeen": "2026-12-22T12:25:57.561Z",
-      "bestRank": 1
-    },
-    {
-      "key": "50852811",
-      "id": "50852811",
-      "headline": "Panthers' potent offense leaves defenses picking their poison",
-      "summary": "One of the NFL's most well-rounded offenses is leaning into its multitude of options behind Bryce Young & Co.",
-      "url": "https://www.espn.com/nfl/story/_/id/50852811/carolina-panthers-nfl-bryce-young-potent-offense-poison",
-      "sport": "NFL",
-      "published": "2026-12-22T13:38:16.000Z",
-      "firstSeen": "2026-12-22T11:08:52.326Z",
-      "bestRank": 4
-    },
-    {
       "key": "50853188",
       "id": "50853188",
       "headline": "Ranking the 10 teams considered legit women's NCAA title contenders",
@@ -484,17 +913,6 @@
       "published": "2026-12-22T12:04:43.000Z",
       "firstSeen": "2026-12-21T12:26:18.382Z",
       "bestRank": 1
-    },
-    {
-      "key": "50850166",
-      "id": "50850166",
-      "headline": "NFL Power Rankings: Stacking 32 teams for Week 16, plus offseason wish lists",
-      "summary": "How does every NFL team stack up heading into Week 16? We made our 1-32 ranking and picked the No. 1 thing on each team's offseason wish list.",
-      "url": "https://www.espn.com/nfl/story/_/id/50850166/nfl-power-rankings-week-16-offseason-signings-trades-draft",
-      "sport": "NFL",
-      "published": "2026-12-22T11:30:12.000Z",
-      "firstSeen": "2026-12-22T12:25:57.561Z",
-      "bestRank": 2
     },
     {
       "key": "50850157",
@@ -2427,7 +2845,7 @@
       "headline": "California files lawsuit against DraftKings over daily fantasy sports contests",
       "summary": "California attorney general Rob Bonta on Monday announced a lawsuit against DraftKings, accusing the company of offering daily fantasy sports contests, options that constitute \"unlawful bookmaking, pool setting, and other gambling related activities.\"",
       "url": "https://www.espn.com/nfl/story/_/id/50852123/california-sues-draftkings-offering-daily-fantasy-contests",
-      "sport": "NHL",
+      "sport": "MLB",
       "published": "2026-12-21T23:34:28.000Z",
       "firstSeen": "2026-12-22T00:37:12.258Z",
       "bestRank": 1
@@ -3795,17 +4213,6 @@
       "published": "2026-12-21T17:03:05.000Z",
       "firstSeen": "2026-12-21T18:23:17.315Z",
       "bestRank": 2
-    },
-    {
-      "key": "50028196",
-      "id": "50028196",
-      "headline": "NBA buzz: Latest on trades, news, roster moves and intel for the 2026-27 season",
-      "summary": "NBA basketball is back. The buzz never left. Bookmark this page for the latest news, rumblings and analysis from ESPN's insiders.",
-      "url": "https://www.espn.com/nba/story/_/id/50028196/2026-27-nba-buzz-latest-live-updates-news-intel-trades-deals",
-      "sport": "NBA",
-      "published": "2026-12-21T17:00:33.000Z",
-      "firstSeen": "2026-09-28T12:44:52.879Z",
-      "bestRank": 1
     },
     {
       "key": "50848644",
@@ -8406,17 +8813,6 @@
       "bestRank": 2
     },
     {
-      "key": "49797082",
-      "id": "49797082",
-      "headline": "Fantasy football rankings Week 15: PPR and superflex",
-      "summary": "Weekly composite ranks for each position in PPR and IDP formats, as well as Eric Karabell's superflex ranks.",
-      "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26main-49797082/fantasy-football-rankings-2026-qb-rb-wr-te-dst",
-      "sport": "NFL",
-      "published": "2026-12-20T13:46:20.000Z",
-      "firstSeen": "2026-09-04T18:29:30.987Z",
-      "bestRank": 1
-    },
-    {
       "key": "50790074",
       "id": "50790074",
       "headline": "Fantasy football flex and superflex rankings for Week 15",
@@ -11726,17 +12122,6 @@
       "published": "2026-12-19T20:26:32.000Z",
       "firstSeen": "2026-12-19T21:21:11.028Z",
       "bestRank": 3
-    },
-    {
-      "key": "50723578",
-      "id": "50723578",
-      "headline": "College football betting: One bet to make for every bowl game",
-      "summary": "Mark Zinno provides one bet to make for every college football bowl game, spanning from Dec. 15 through Jan. 2.",
-      "url": "https://www.espn.com/espn/betting/story/_/id/50723578/college-football-bowl-game-odds-one-bet-make",
-      "sport": "College football",
-      "published": "2026-12-19T20:25:02.000Z",
-      "firstSeen": "2026-12-11T00:46:46.567Z",
-      "bestRank": 1
     },
     {
       "key": "50829683",
@@ -23608,17 +23993,6 @@
       "bestRank": 1
     },
     {
-      "key": "49954186",
-      "id": "49954186",
-      "headline": "Fantasy football consistency ratings: 2024 to 2026",
-      "summary": "The consistency ratings weigh both how consistent and how start-worthy players have been from 2024 to 2026.",
-      "url": "https://www.espn.com/fantasy/football/story/_/id/49954186/fantasy-football-rankings-consistency-ratings-start-sit-value",
-      "sport": "NFL",
-      "published": "2026-12-16T14:31:41.000Z",
-      "firstSeen": "2026-09-16T12:38:51.317Z",
-      "bestRank": 1
-    },
-    {
       "key": "50798851",
       "id": "50798851",
       "headline": "Jacory Croskey-Merritt's Week 15 fantasy preview",
@@ -23628,17 +24002,6 @@
       "published": "2026-12-16T14:30:10.000Z",
       "firstSeen": "2026-12-16T15:20:48.986Z",
       "bestRank": 6
-    },
-    {
-      "key": "50119375",
-      "id": "50119375",
-      "headline": "Fantasy football consistency ratings for 2026",
-      "summary": "The consistency ratings weigh how consistent, as well as how start-worthy, players have been in ESPN fantasy football leagues in 2026.",
-      "url": "https://www.espn.com/fantasy/football/story/_/id/50119375/2026-fantasy-football-rankings-start-sit",
-      "sport": "NFL",
-      "published": "2026-12-16T14:27:33.000Z",
-      "firstSeen": "2026-10-07T01:09:02.931Z",
-      "bestRank": 2
     },
     {
       "key": "50791892",
@@ -26226,17 +26589,6 @@
       "bestRank": 5
     },
     {
-      "key": "49742016",
-      "id": "49742016",
-      "headline": "2026 NFL pass rush, run stop, blocking win rate rankings",
-      "summary": "Our win rate metrics stack the NFL's top teams and players in run blocking, run stopping, pass protection and pass rushing.",
-      "url": "https://www.espn.com/nfl/story/_/id/49742016/2026-win-rates-team-player-rankings-pass-rush-run-stop-blocking",
-      "sport": "NFL",
-      "published": "2026-12-15T16:03:16.000Z",
-      "firstSeen": "2026-09-15T15:26:48.219Z",
-      "bestRank": 2
-    },
-    {
       "key": "50789313",
       "id": "50789313",
       "headline": "Run it back: U.S. vs. World format returning for 2027 NBA All-Star Game",
@@ -26499,17 +26851,6 @@
       "published": "2026-12-15T13:19:55.000Z",
       "firstSeen": "2026-12-15T15:25:19.988Z",
       "bestRank": 13
-    },
-    {
-      "key": "30423107",
-      "id": "30423107",
-      "headline": "NCAA Women's Bracketology: 2027 women's college basketball projections",
-      "summary": "The Players Era Showcase features six potential Final Four teams, a trio of current 1-seeds and a pair of 2-seeds.",
-      "url": "https://www.espn.com/espn/feature/story/_/id/30423107/ncaa-women-bracketology-2027-women-college-basketball-projections",
-      "sport": "Women's college basketball",
-      "published": "2026-12-15T13:19:11.000Z",
-      "firstSeen": "2026-10-27T12:42:08.380Z",
-      "bestRank": 1
     },
     {
       "key": "50786137",
@@ -41554,7 +41895,7 @@
       "headline": "Suspensions, arrests and bans: Sports betting scandals since the repeal of PASPA",
       "summary": "Tracking the latest and noteworthy scandals since the Supreme Court struck down the ban on sports betting.",
       "url": "https://www.espn.com/espn/betting/story/_/id/39908218/a-line-sports-gambling-scandals-2018",
-      "sport": "MMA",
+      "sport": "MLB",
       "published": "2026-12-10T21:08:20.000Z",
       "firstSeen": "2026-12-07T21:21:54.330Z",
       "bestRank": 1
@@ -73051,380 +73392,6 @@
       "published": "2026-12-01T18:27:22.000Z",
       "firstSeen": "2026-12-02T00:53:07.230Z",
       "bestRank": 6
-    },
-    {
-      "key": "50655574",
-      "id": "50655574",
-      "headline": "Southern Indiana Screaming Eagles vs. West Georgia Wolves: Game Highlights",
-      "summary": "Southern Indiana Screaming Eagles vs. West Georgia Wolves: Game Highlights",
-      "url": "https://www.espn.com/video/clip/_/id/50655574/game-highlights",
-      "sport": "College basketball",
-      "published": "2026-12-01T18:11:11.000Z",
-      "firstSeen": "2026-12-01T21:26:28.985Z",
-      "bestRank": 3
-    },
-    {
-      "key": "50655202",
-      "id": "50655202",
-      "headline": "Nurse defends Embiid, rejects narrative that Sixers star is ducking Jokic",
-      "summary": "76ers coach Nick Nurse dismissed the narrative that center Joel Embiid has been avoiding matchups against Nuggets center Nikola Jokic ahead of Wednesday night's game versus Denver.",
-      "url": "https://www.espn.com/nba/story/_/id/50655202/nurse-rejects-narrative-embiid-avoids-matchups-vs-jokic",
-      "sport": "NBA",
-      "published": "2026-12-01T18:04:44.000Z",
-      "firstSeen": "2026-12-01T18:17:34.614Z",
-      "bestRank": 2
-    },
-    {
-      "key": "50654889",
-      "id": "50654889",
-      "headline": "Steelers DT Derrick Harmon headed back to IR with nagging foot injury",
-      "summary": "Steelers defensive lineman Derrick Harmon is heading back to injured reserve with a nagging foot injury.",
-      "url": "https://www.espn.com/nfl/story/_/id/50654889/steelers-dt-derrick-harmon-headed-back-ir",
-      "sport": "NFL",
-      "published": "2026-12-01T17:59:07.000Z",
-      "firstSeen": "2026-12-01T18:17:34.614Z",
-      "bestRank": 7
-    },
-    {
-      "key": "50655183",
-      "id": "50655183",
-      "headline": "Capitals coach Spencer Carbery to miss game vs. Canucks due to illness",
-      "summary": "Capitals coach Spencer Carbery will miss Tuesday night's matchup against the Canucks because of illness, the team announced.",
-      "url": "https://www.espn.com/nhl/story/_/id/50655183/capitals-coach-spencer-carbery-illness-miss-canucks-game",
-      "sport": "NHL",
-      "published": "2026-12-01T17:50:30.000Z",
-      "firstSeen": "2026-12-01T18:17:34.614Z",
-      "bestRank": 1
-    },
-    {
-      "key": "50655342",
-      "id": "50655342",
-      "headline": "Ryans updates on Will Anderson's status",
-      "summary": "DJ Bien-Aime provides an update on Will Anderson's eye injury ahead of the Texans' game against the Steelers.",
-      "url": "https://www.espn.com/video/clip/_/id/50655342/ryans-updates-anderson-status",
-      "sport": "NFL",
-      "published": "2026-12-01T17:47:00.000Z",
-      "firstSeen": "2026-12-01T18:17:34.614Z",
-      "bestRank": 2
-    },
-    {
-      "key": "50655136",
-      "id": "50655136",
-      "headline": "Quarterback Brendan Sorsby accepts invitation to Senior Bowl",
-      "summary": "Quarterback Brendan Sorsby, who was ruled permanently ineligible by the NCAA for placing more than 9,000 wagers on college and professional sports over four years, has accepted an invitation to compete in the Senior Bowl.",
-      "url": "https://www.espn.com/college-football/story/_/id/50655136/quarterback-brendan-sorsby-accepts-invitation-senior-bowl",
-      "sport": "College football",
-      "published": "2026-12-01T17:45:31.000Z",
-      "firstSeen": "2026-12-01T18:17:34.614Z",
-      "bestRank": 2
-    },
-    {
-      "key": "50654856",
-      "id": "50654856",
-      "headline": "Allen, Chase, Likely and more Knockout league pickups for Week 13",
-      "summary": "As the number of teams shrink, the number of stars available in Knockout leagues grows. Here are the ones to get.",
-      "url": "https://www.espn.com/fantasy/football/story/_/id/50654856/2026-fantasy-football-knockout-leagues-pickups-week-13",
-      "sport": "NFL",
-      "published": "2026-12-01T17:40:49.000Z",
-      "firstSeen": "2026-12-01T18:17:34.614Z",
-      "bestRank": 3
-    },
-    {
-      "key": "50654994",
-      "id": "50654994",
-      "headline": "Fantasy basketball adds and NBA bets: Pacers welcome back Haliburton vs. Cavs",
-      "summary": "Eric Moody breaks down Tuesday's NBA slate, highlighting the fantasy streamers to add and bets to make.",
-      "url": "https://www.espn.com/fantasy/basketball/story/_/id/50654994/fantasy-basketball-tips-nba-betting-picks-today",
-      "sport": "NBA",
-      "published": "2026-12-01T17:39:38.000Z",
-      "firstSeen": "2026-12-01T18:17:34.614Z",
-      "bestRank": 3
-    },
-    {
-      "key": "50655173",
-      "id": "50655173",
-      "headline": "Xabi Alonso confident Chelsea form will change amid run of three straight defeats",
-      "summary": "Xabi Alonso is trusting his gut that Chelsea's poor form is about to change after three straight defeats dropped them into the Premier League's bottom half.",
-      "url": "https://www.espn.com/soccer/story/_/id/50655173/xabi-alonso-chelsea-premier-league",
-      "sport": "Soccer",
-      "published": "2026-12-01T17:35:42.000Z",
-      "firstSeen": "2026-12-01T18:17:34.614Z",
-      "bestRank": 1
-    },
-    {
-      "key": "50654995",
-      "id": "50654995",
-      "headline": "Sources: Marlins, Randal Grichuk reach $5M, 1-year contract",
-      "summary": "The Miami Marlins added more depth by agreeing with outfielder Randal Grichuk on a one-year, $5 million contract, a person familiar with the negotiations said Tuesday.",
-      "url": "https://www.espn.com/mlb/story/_/id/50654995/sources-marlins-randal-grichuk-reach-5m-1-year-contract",
-      "sport": "MLB",
-      "published": "2026-12-01T17:24:24.000Z",
-      "firstSeen": "2026-12-01T18:17:34.614Z",
-      "bestRank": 1
-    },
-    {
-      "key": "50648733",
-      "id": "50648733",
-      "headline": "Seven things Solak thinks for NFL Week 13: Takes on Mendoza, Gibbs, Steelers, more",
-      "summary": "Get ready for Week 13 with takes on Fernando Mendoza's first three starts, Jahmyr Gibbs' incredible season, the Seahawks' QB conundrum and more.",
-      "url": "https://www.espn.com/nfl/story/_/id/50648733/week-13-seven-things-solak-thinks-mendoza-gibbs-mvp",
-      "sport": "NFL",
-      "published": "2026-12-01T17:21:21.000Z",
-      "firstSeen": "2026-12-01T12:37:12.775Z",
-      "bestRank": 1
-    },
-    {
-      "key": "50645384",
-      "id": "50645384",
-      "headline": "NFL Power Rankings: Stacking all 32 teams for Week 13, plus early draft nuggets",
-      "summary": "How does every NFL team stack up heading into Week 13? We made our 1-32 list and went through early draft strategy for each team.",
-      "url": "https://www.espn.com/nfl/story/_/id/50645384/nfl-power-rankings-week-13-draft-position-needs-quarterbacks",
-      "sport": "NFL",
-      "published": "2026-12-01T17:09:58.000Z",
-      "firstSeen": "2026-12-01T12:37:12.775Z",
-      "bestRank": 3
-    },
-    {
-      "key": "50654848",
-      "id": "50654848",
-      "headline": "Lincoln Riley voices his optimism for USC's future to Stephen A.",
-      "summary": "Lincoln Riley voices his optimism for USC's future to Stephen A.",
-      "url": "https://www.espn.com/video/clip/_/id/50654848/lincoln-riley-voices-optimism-usc-future-stephen-a",
-      "sport": "College football",
-      "published": "2026-12-01T17:05:41.000Z",
-      "firstSeen": "2026-12-01T18:17:34.614Z",
-      "bestRank": 3
-    },
-    {
-      "key": "50648715",
-      "id": "50648715",
-      "headline": "Sources: Twins, Taj Bradley agree to 5-year, $72 million deal",
-      "summary": "The Twins kept their offseason splurge going Monday before the looming lockout.",
-      "url": "https://www.espn.com/mlb/story/_/id/50648715/twins-taj-bradley-agree-5-year-72-million-deal",
-      "sport": "MLB",
-      "published": "2026-12-01T17:05:10.000Z",
-      "firstSeen": "2026-12-01T00:57:39.612Z",
-      "bestRank": 2
-    },
-    {
-      "key": "50654457",
-      "id": "50654457",
-      "headline": "ESPN, NFL announce Alicia Keys as pregame performer for Super Bowl LXI",
-      "summary": "The 17-time Grammy-winning artist will be the Super Bowl's opening act Feb. 14, 2027.",
-      "url": "https://www.espn.com/nfl/story/_/id/50654457/super-bowl-xli-pregame-alicia-keys",
-      "sport": "NFL",
-      "published": "2026-12-01T17:04:56.000Z",
-      "firstSeen": "2026-12-01T18:17:34.614Z",
-      "bestRank": 8
-    },
-    {
-      "key": "50637799",
-      "id": "50637799",
-      "headline": "Why has one guy been to 189 consecutive UConn football games?",
-      "summary": "How Dale Nosel ended up being college football's unlikeliest diehard.",
-      "url": "https://www.espn.com/college-football/story/_/id/50637799/uconn-football-fan-189-consecutive-games",
-      "sport": "College football",
-      "published": "2026-12-01T17:03:40.000Z",
-      "firstSeen": "2026-11-30T15:22:04.892Z",
-      "bestRank": 4
-    },
-    {
-      "key": "50654675",
-      "id": "50654675",
-      "headline": "Why Mike Clay feels good about Raiders' upcoming schedule for fantasy",
-      "summary": "Why Mike Clay feels good about Raiders' upcoming schedule for fantasy",
-      "url": "https://www.espn.com/video/clip/_/id/50654675/why-mike-clay-feels-good-raiders-upcoming-schedule-fantasy",
-      "sport": "NFL",
-      "published": "2026-12-01T16:54:36.000Z",
-      "firstSeen": "2026-12-01T18:17:34.614Z",
-      "bestRank": 11
-    },
-    {
-      "key": "50654634",
-      "id": "50654634",
-      "headline": "Why Field Yates is concerned about Jeremiyah Love being shut down",
-      "summary": "Why Field Yates is concerned about Jeremiyah Love being shut down",
-      "url": "https://www.espn.com/video/clip/_/id/50654634/why-field-yates-concerned-jeremiyah-love-being-shut-down",
-      "sport": "NFL",
-      "published": "2026-12-01T16:51:23.000Z",
-      "firstSeen": "2026-12-01T18:17:34.614Z",
-      "bestRank": 12
-    },
-    {
-      "key": "50642037",
-      "id": "50642037",
-      "headline": "How Man City (almost) beat Arsenal by embracing the modern Premier League style",
-      "summary": "Man City can still take great encouragement from matching Arsenal's physicality, finally using Erling Haaland as a target man and pressing Arsenal at home.",
-      "url": "https://www.espn.com/soccer/story/_/id/50642037/manchester-city-arsenal-premier-league-tactics-analysis",
-      "sport": "Soccer",
-      "published": "2026-12-01T16:46:31.000Z",
-      "firstSeen": "2026-11-30T09:27:57.862Z",
-      "bestRank": 4
-    },
-    {
-      "key": "50653029",
-      "id": "50653029",
-      "headline": "Jason Wilcox leaves Man United director of football role",
-      "summary": "Jason Wilcox is set to leave his role as Manchester United's director of football, sources told ESPN.",
-      "url": "https://www.espn.com/soccer/story/_/id/50653029/jason-wilcox-man-united-director-football",
-      "sport": "Soccer",
-      "published": "2026-12-01T16:45:37.000Z",
-      "firstSeen": "2026-12-01T15:27:29.307Z",
-      "bestRank": 4
-    },
-    {
-      "key": "50654606",
-      "id": "50654606",
-      "headline": "Is Sam Roush worth picking up off the waiver wire this week?",
-      "summary": "Is Sam Roush worth picking up off the waiver wire this week?",
-      "url": "https://www.espn.com/video/clip/_/id/50654606/is-sam-roush-worth-picking-waiver-wire-week",
-      "sport": "NFL",
-      "published": "2026-12-01T16:45:12.000Z",
-      "firstSeen": "2026-12-01T18:17:34.614Z",
-      "bestRank": 13
-    },
-    {
-      "key": "50654702",
-      "id": "50654702",
-      "headline": "Why Stephen A. has no faith in Brian Schottenheimer as Cowboys coach",
-      "summary": "Why Stephen A. has no faith in Brian Schottenheimer as Cowboys coach",
-      "url": "https://www.espn.com/video/clip/_/id/50654702/why-stephen-no-faith-brian-schottenheimer-cowboys-coach",
-      "sport": "NFL",
-      "published": "2026-12-01T16:44:57.000Z",
-      "firstSeen": "2026-12-01T18:17:34.614Z",
-      "bestRank": 10
-    },
-    {
-      "key": "50654579",
-      "id": "50654579",
-      "headline": "Should fantasy managers hold or drop Matthew Stafford?",
-      "summary": "Should fantasy managers hold or drop Matthew Stafford?",
-      "url": "https://www.espn.com/video/clip/_/id/50654579/should-fantasy-managers-hold-drop-matthew-stafford",
-      "sport": "NFL",
-      "published": "2026-12-01T16:34:27.000Z",
-      "firstSeen": "2026-12-01T18:17:34.614Z",
-      "bestRank": 14
-    },
-    {
-      "key": "50654660",
-      "id": "50654660",
-      "headline": "Stephen A. applauds Luka Doncic for coming to fan's defense after altercation",
-      "summary": "Stephen A. applauds Luka Doncic for coming to fan's defense after altercation",
-      "url": "https://www.espn.com/video/clip/_/id/50654660/stephen-applauds-luka-doncic-coming-fan-defense-altercation",
-      "sport": "NBA",
-      "published": "2026-12-01T16:33:05.000Z",
-      "firstSeen": "2026-12-01T18:17:34.614Z",
-      "bestRank": 4
-    },
-    {
-      "key": "50646730",
-      "id": "50646730",
-      "headline": "Fantasy football D/ST outlook: Lock in the Bucs defense, but avoid the Titans offense",
-      "summary": "Need a streaming defense to power you through the playoffs? Look no further.",
-      "url": "https://www.espn.com/fantasy/football/story/_/id/50646730/fantasy-football-defense-special-teams-streaming-week-13",
-      "sport": "NFL",
-      "published": "2026-12-01T16:29:14.000Z",
-      "firstSeen": "2026-12-01T18:17:34.614Z",
-      "bestRank": 9
-    },
-    {
-      "key": "50654633",
-      "id": "50654633",
-      "headline": "Iraola defends Barcola and reveals Szoboszlai plans ahead of Sunderland fixture",
-      "summary": "Liverpool head coach Andoni Iraola spoke ahead of his side welcoming Sunderland to Anfield in the Premier League on Wednesday.",
-      "url": "https://www.espn.com/video/clip/_/id/50654633/iraola-defends-barcola-reveals-szoboszlai-plans-ahead-sunderland-fixture",
-      "sport": "Soccer",
-      "published": "2026-12-01T16:13:43.000Z",
-      "firstSeen": "2026-12-01T18:17:34.614Z",
-      "bestRank": 2
-    },
-    {
-      "key": "50654134",
-      "id": "50654134",
-      "headline": "MMA legend Mirko 'Cro Cop' Filipovic, 52, books Feb. 6 comeback fight",
-      "summary": "Mirko \"Cro Cop\" Filipovic, who suffered a stroke after his last bout in 2019 and retired, is set to make a comeback at the age of 52 with a February fight in Munich.",
-      "url": "https://www.espn.com/mma/story/_/id/50654134/mma-legend-mirko-cro-cop-filipovic-unretiring-52",
-      "sport": "MMA",
-      "published": "2026-12-01T16:08:44.000Z",
-      "firstSeen": "2026-12-01T18:17:34.614Z",
-      "bestRank": 1
-    },
-    {
-      "key": "50654603",
-      "id": "50654603",
-      "headline": "Are the Padres better after their flurry of moves?",
-      "summary": "Are the Padres better after their flurry of moves?",
-      "url": "https://www.espn.com/video/clip/_/id/50654603/are-padres-better-their-flurry-moves",
-      "sport": "MLB",
-      "published": "2026-12-01T16:07:16.000Z",
-      "firstSeen": "2026-12-01T18:17:34.614Z",
-      "bestRank": 3
-    },
-    {
-      "key": "50653872",
-      "id": "50653872",
-      "headline": "Mikel Arteta: 'Not true' that referees favour Arsenal after Man City VAR row",
-      "summary": "Mikel Arteta has rejected any suggestion Arsenal are unduly favoured by refereeing decisions and insisted the officials \"owe us a lot.\"",
-      "url": "https://www.espn.com/soccer/story/_/id/50653872/arsenal-mikel-arteta-var-man-city",
-      "sport": "Soccer",
-      "published": "2026-12-01T15:56:11.000Z",
-      "firstSeen": "2026-12-01T18:17:34.614Z",
-      "bestRank": 4
-    },
-    {
-      "key": "50654526",
-      "id": "50654526",
-      "headline": "Arteta: Suggesting referees favour Arsenal 'simply not true'",
-      "summary": "Mikel Arteta says more big decisions have gone against Arsenal than have gone in their favour this season, after handball controversy in their draw with Manchester City.",
-      "url": "https://www.espn.com/video/clip/_/id/50654526/suggesting-referees-favour-arsenal-simply-not-true",
-      "sport": "Soccer",
-      "published": "2026-12-01T15:55:25.000Z",
-      "firstSeen": "2026-12-01T18:17:34.614Z",
-      "bestRank": 3
-    },
-    {
-      "key": "50654200",
-      "id": "50654200",
-      "headline": "Syracuse coach Fran Brown will return for fourth season, sources say",
-      "summary": "Syracuse head coach Fran Brown will return for a fourth season with the Orange, sources confirmed to ESPN on Tuesday.",
-      "url": "https://www.espn.com/college-football/story/_/id/50654200/sources-syracuse-coach-fran-brown-return-4th-season",
-      "sport": "College football",
-      "published": "2026-12-01T15:52:40.000Z",
-      "firstSeen": "2026-12-01T18:17:34.614Z",
-      "bestRank": 6
-    },
-    {
-      "key": "50647159",
-      "id": "50647159",
-      "headline": "How the 49ers' pass rush found its rhythm for nine sacks against the Seahawks",
-      "summary": "The 49ers' pass rush has been \"knocking on the door\" for a big game this season. It finally broke out with nine sacks against the Seahawks in Week 12.",
-      "url": "https://www.espn.com/nfl/story/_/id/50647159/san-francisco-49ers-defensive-line-improvements-bosa-buckner",
-      "sport": "NFL",
-      "published": "2026-12-01T15:48:54.000Z",
-      "firstSeen": "2026-12-01T11:13:20.107Z",
-      "bestRank": 1
-    },
-    {
-      "key": "50654201",
-      "id": "50654201",
-      "headline": "Kentucky rewards coach Will Stein with new deal through 2032 after 8-4 season",
-      "summary": "The energizing debut season for Kentucky coach Will Stein has been rewarded with a new contract through the 2032 season, the school announced Tuesday.",
-      "url": "https://www.espn.com/college-football/story/_/id/50654201/kentucky-rewards-coach-stein-new-deal-2032",
-      "sport": "College football",
-      "published": "2026-12-01T15:40:11.000Z",
-      "firstSeen": "2026-12-01T15:27:29.307Z",
-      "bestRank": 1
-    },
-    {
-      "key": "50654351",
-      "id": "50654351",
-      "headline": "Stephen A.: Todd Bowles is going to lose his job with Buccaneers",
-      "summary": "Stephen A.: Todd Bowles is going to lose his job with Buccaneers",
-      "url": "https://www.espn.com/video/clip/_/id/50654351/todd-bowles-going-lose-job-buccaneers",
-      "sport": "NFL",
-      "published": "2026-12-01T15:40:02.000Z",
-      "firstSeen": "2026-12-01T18:17:34.614Z",
-      "bestRank": 17
     }
   ]
 }
