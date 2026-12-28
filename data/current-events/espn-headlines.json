@@ -1,9 +1,9 @@
 {
   "source": "ESPN",
-  "generatedAt": "2026-12-28T06:39:54.441Z",
+  "generatedAt": "2026-12-28T09:25:45.562Z",
   "retentionDays": 21,
-  "windowStart": "2026-12-07T06:39:54.441Z",
-  "windowEnd": "2026-12-28T06:39:54.441Z",
+  "windowStart": "2026-12-07T09:25:45.562Z",
+  "windowEnd": "2026-12-28T09:25:45.562Z",
   "snapshotIntervalHours": 3,
   "configuredLeagues": [
     "NFL",
@@ -21,8 +21,272 @@
     "Tennis",
     "MMA"
   ],
-  "count": 5615,
+  "count": 5630,
   "items": [
+    {
+      "key": "50725352",
+      "id": "50725352",
+      "headline": "Live tracking 2026 NFL playoff picture in Week 16: Bracket, seeds, draft order",
+      "summary": "We're following the NFL playoff picture and tight races in Weeks 16-18, plus the projected draft order. Which teams will make the postseason field?",
+      "url": "https://www.espn.com/espn/feature/story/_/id/50725352/2026-nfl-playoff-live-bracket-projections-seed-chances",
+      "sport": "NFL",
+      "published": "2026-12-28T09:24:15.000Z",
+      "firstSeen": "2026-12-23T21:21:22.514Z",
+      "bestRank": 1
+    },
+    {
+      "key": "50899008",
+      "id": "50899008",
+      "headline": "Drop Gianluigi Donnarumma, Wayne Rooney tells Man City",
+      "summary": "Manchester City must drop error-prone goalkeeper Gianluigi Donnarumma, Wayne Rooney has said.",
+      "url": "https://www.espn.com/soccer/story/_/id/50899008/gianluigi-donnarumma-wayne-rooney-man-city",
+      "sport": "Soccer",
+      "published": "2026-12-28T09:20:00.000Z",
+      "firstSeen": "2026-12-28T09:25:45.562Z",
+      "bestRank": 1
+    },
+    {
+      "key": "50898970",
+      "id": "50898970",
+      "headline": "Orlando Magic's Desmond Bane says Nigerian influence on NBA deserves more recognition",
+      "summary": "Orlando Magic guard Desmond Bane says the influence of Nigerians on the NBA deserves as much recognition as that of the league's European and Canadian players.",
+      "url": "https://www.espn.com/espn/story/_/id/50898970/orlando-magic-desmond-bane-nigerian-influence-nba-recognition",
+      "sport": "NBA",
+      "published": "2026-12-28T09:13:43.000Z",
+      "firstSeen": "2026-12-28T09:25:45.562Z",
+      "bestRank": 1
+    },
+    {
+      "key": "50898977",
+      "id": "50898977",
+      "headline": "Mammoth take losing streak into home matchup against the Devils",
+      "summary": "New Jersey Devils (27-13, in the Metropolitan Division) vs. Utah Mammoth (20-15-5, in the Central Division)",
+      "url": "http://www.espn.com/nhl/preview?gameId=401893027",
+      "sport": "NHL",
+      "published": "2026-12-28T09:11:39.000Z",
+      "firstSeen": "2026-12-28T09:25:45.562Z",
+      "bestRank": 1
+    },
+    {
+      "key": "50898976",
+      "id": "50898976",
+      "headline": "Canadiens host the Blue Jackets after overtime win",
+      "summary": "Columbus Blue Jackets (18-18-2, in the Metropolitan Division) vs. Montreal Canadiens (20-12-8, in the Atlantic Division)",
+      "url": "http://www.espn.com/nhl/preview?gameId=401893019",
+      "sport": "NHL",
+      "published": "2026-12-28T09:11:38.000Z",
+      "firstSeen": "2026-12-28T09:25:45.562Z",
+      "bestRank": 2
+    },
+    {
+      "key": "50898975",
+      "id": "50898975",
+      "headline": "Seattle brings losing streak into game against Philadelphia",
+      "summary": "Philadelphia Flyers (15-18-7, in the Metropolitan Division) vs. Seattle Kraken (15-14-7, in the Pacific Division)",
+      "url": "http://www.espn.com/nhl/preview?gameId=401893028",
+      "sport": "NHL",
+      "published": "2026-12-28T09:11:37.000Z",
+      "firstSeen": "2026-12-28T09:25:45.562Z",
+      "bestRank": 3
+    },
+    {
+      "key": "50898974",
+      "id": "50898974",
+      "headline": "Maple Leafs bring 7-game losing streak into matchup with the Ducks",
+      "summary": "Toronto Maple Leafs (12-21-7, in the Atlantic Division) vs. Anaheim Ducks (19-18-3, in the Pacific Division)",
+      "url": "http://www.espn.com/nhl/preview?gameId=401893029",
+      "sport": "NHL",
+      "published": "2026-12-28T09:11:35.000Z",
+      "firstSeen": "2026-12-28T09:25:45.562Z",
+      "bestRank": 4
+    },
+    {
+      "key": "50898973",
+      "id": "50898973",
+      "headline": "Oilers visit the Capitals after Podkolzin's 2-goal game",
+      "summary": "Edmonton Oilers (28-8-4, in the Pacific Division) vs. Washington Capitals (20-15, in the Metropolitan Division)",
+      "url": "http://www.espn.com/nhl/preview?gameId=401893015",
+      "sport": "NHL",
+      "published": "2026-12-28T09:11:34.000Z",
+      "firstSeen": "2026-12-28T09:25:45.562Z",
+      "bestRank": 5
+    },
+    {
+      "key": "50898972",
+      "id": "50898972",
+      "headline": "Colorado hosts St. Louis following MacKinnon's 2-goal performance",
+      "summary": "St. Louis Blues (21-15-4, in the Central Division) vs. Colorado Avalanche (22-10-5, in the Central Division)",
+      "url": "http://www.espn.com/nhl/preview?gameId=401893026",
+      "sport": "NHL",
+      "published": "2026-12-28T09:11:33.000Z",
+      "firstSeen": "2026-12-28T09:25:45.562Z",
+      "bestRank": 6
+    },
+    {
+      "key": "50898971",
+      "id": "50898971",
+      "headline": "Stars play the Senators following Johnston's 2-goal showing",
+      "summary": "Dallas Stars (22-12-3, in the Central Division) vs. Ottawa Senators (23-11-5, in the Atlantic Division)",
+      "url": "http://www.espn.com/nhl/preview?gameId=401893020",
+      "sport": "NHL",
+      "published": "2026-12-28T09:11:32.000Z",
+      "firstSeen": "2026-12-28T09:25:45.562Z",
+      "bestRank": 7
+    },
+    {
+      "key": "50898509",
+      "id": "50898509",
+      "headline": "Cowboys' Jerry Jones says changes to come in 2027, but mum on names, details",
+      "summary": "Cowboys owner and general manager Jerry Jones acknowledged there will be changes in 2027 but would not get into the who, how and when after his team's 30-24 loss to the Jaguars on Sunday night.",
+      "url": "https://www.espn.com/nfl/story/_/id/50898509/cowboys-jerry-jones-says-changes-come-2027-mum-names-details",
+      "sport": "NFL",
+      "published": "2026-12-28T09:02:48.000Z",
+      "firstSeen": "2026-12-28T09:25:45.562Z",
+      "bestRank": 3
+    },
+    {
+      "key": "50898916",
+      "id": "50898916",
+      "headline": "New York Giants' Nigerian lineman Okoye credits John Harbaugh for his NFL growth",
+      "summary": "CJ Okoye has credited John Harbaugh's New York Giants coaching staff for helping him learn from his mistakes and become the first homegrown African NFL IPP graduate to get a sack in a regular season game.",
+      "url": "https://www.espn.com/espn/story/_/id/50898916/new-york-giantsnigerian-lineman-cj-okoye-john-harbaugh-nfl",
+      "sport": "NFL",
+      "published": "2026-12-28T09:00:58.000Z",
+      "firstSeen": "2026-12-28T09:25:45.562Z",
+      "bestRank": 2
+    },
+    {
+      "key": "50898632",
+      "id": "50898632",
+      "headline": "Tyrese Maxey nets season-high 39 with 7 3s in 76ers' win: 'He's back to himself'",
+      "summary": "Tyrese Maxey, in a slump for most of December, scored a season-high 39 points and was 7-of-14 from 3-point range Sunday night against the Clippers, prompting Joel Embiid to say, \"He's back to himself.\"",
+      "url": "https://www.espn.com/nba/story/_/id/50898632/tyrese-maxey-scores-season-high-39-points-76ers-win-vs-clippers",
+      "sport": "NBA",
+      "published": "2026-12-28T08:30:00.000Z",
+      "firstSeen": "2026-12-28T09:25:45.562Z",
+      "bestRank": 2
+    },
+    {
+      "key": "50896265",
+      "id": "50896265",
+      "headline": "Thunder crush Rockets as 17.5-point 'dogs in season's largest upset",
+      "summary": "- Jared McCain had 29 points, Nikola Topic scored a career-high 20, and the injury-depleted Oklahoma City Thunder beat the Houston Rockets 119-102 on Sunday.",
+      "url": "https://www.espn.com/nba/story/_/id/50896265/okc-crushes-rockets-175-point-dogs-season-best-upset",
+      "sport": "NBA",
+      "published": "2026-12-28T08:13:58.000Z",
+      "firstSeen": "2026-12-28T03:26:16.125Z",
+      "bestRank": 16
+    },
+    {
+      "key": "50898740",
+      "id": "50898740",
+      "headline": "Nigeria's Sone Aluko taken by surprise by Ipswich top job",
+      "summary": "Former Nigeria international Sone Aluko made history on Boxing Day, becoming the first Nigerian to manage a Premier League team as he led Ipswich Town to a 0-0 draw against Brentford at Portman Road.",
+      "url": "https://www.espn.com/espn/story/_/id/50898740/nigeria-sone-aluko-taken-surprise-ipswich-top-job",
+      "sport": "Soccer",
+      "published": "2026-12-28T08:04:17.000Z",
+      "firstSeen": "2026-12-28T09:25:45.562Z",
+      "bestRank": 2
+    },
+    {
+      "key": "50897235",
+      "id": "50897235",
+      "headline": "Cowboys' Shavon Revel Jr. (ankle) carted off, ruled out of SNF vs. Jaguars",
+      "summary": "Cowboys cornerback Shavon Revel Jr. was carted off the field after injuring his left ankle while covering a first-quarter kickoff against the Jaguars on Sunday night.",
+      "url": "https://www.espn.com/nfl/story/_/id/50897235/cowboys-shavon-revel-jr-injures-ankle-ruled-vs-jaguars",
+      "sport": "NFL",
+      "published": "2026-12-28T07:59:39.000Z",
+      "firstSeen": "2026-12-28T03:26:16.125Z",
+      "bestRank": 2
+    },
+    {
+      "key": "50898395",
+      "id": "50898395",
+      "headline": "Warriors' Draymond Green admits 'awful' play of late, vows to fix it",
+      "summary": "While admitting to what he has twice described as \"awful\" play recently, Warriors forward Draymond Green vowed to correct it in time to make a larger impact before his team's season flounders.",
+      "url": "https://www.espn.com/nba/story/_/id/50898395/warriors-draymond-green-admits-awful-play-urges-updated-discourse-fix-it",
+      "sport": "NBA",
+      "published": "2026-12-28T07:42:59.000Z",
+      "firstSeen": "2026-12-28T06:39:54.441Z",
+      "bestRank": 2
+    },
+    {
+      "key": "50895206",
+      "id": "50895206",
+      "headline": "Why Caleb Douglas is a viable starter in the fantasy championship",
+      "summary": "Why Caleb Douglas is a viable starter in the fantasy championship",
+      "url": "https://www.espn.com/video/clip/_/id/50895206/why-caleb-douglas-viable-starter-fantasy-championship",
+      "sport": "NFL",
+      "published": "2026-12-28T07:32:29.000Z",
+      "firstSeen": "2026-12-28T00:41:40.137Z",
+      "bestRank": 17
+    },
+    {
+      "key": "50895287",
+      "id": "50895287",
+      "headline": "Why Sean Tucker is a must start in fantasy championship week",
+      "summary": "Why Sean Tucker is a must start in fantasy championship week",
+      "url": "https://www.espn.com/video/clip/_/id/50895287/why-sean-tucker-start-fantasy-championship-week",
+      "sport": "NFL",
+      "published": "2026-12-28T07:31:55.000Z",
+      "firstSeen": "2026-12-28T09:25:45.562Z",
+      "bestRank": 37
+    },
+    {
+      "key": "50895293",
+      "id": "50895293",
+      "headline": "Can Omarion Hampton be trusted in fantasy lineups in Week 17?",
+      "summary": "Can Omarion Hampton be trusted in fantasy lineups in Week 17?",
+      "url": "https://www.espn.com/video/clip/_/id/50895293/can-omarion-hampton-trusted-fantasy-lineups-week-17",
+      "sport": "NFL",
+      "published": "2026-12-28T07:30:01.000Z",
+      "firstSeen": "2026-12-28T00:41:40.137Z",
+      "bestRank": 14
+    },
+    {
+      "key": "50895347",
+      "id": "50895347",
+      "headline": "Panthers players face tough fantasy matchup with Seahawks in Week 17",
+      "summary": "Panthers players face tough fantasy matchup with Seahawks in Week 17",
+      "url": "https://www.espn.com/video/clip/_/id/50895347/panthers-players-face-tough-fantasy-matchup-seahawks-week-17",
+      "sport": "NFL",
+      "published": "2026-12-28T07:29:27.000Z",
+      "firstSeen": "2026-12-28T00:41:40.137Z",
+      "bestRank": 13
+    },
+    {
+      "key": "50896957",
+      "id": "50896957",
+      "headline": "Why Eric Moody calls Ashton Jeanty a 'must start' ahead of fantasy championship week",
+      "summary": "Why Eric Moody calls Ashton Jeanty a 'must start' ahead of fantasy championship week",
+      "url": "https://www.espn.com/video/clip/_/id/50896957/why-eric-moody-calls-ashton-jeanty-start-ahead-fantasy-championship-week",
+      "sport": "NFL",
+      "published": "2026-12-28T07:28:58.000Z",
+      "firstSeen": "2026-12-28T03:26:16.125Z",
+      "bestRank": 7
+    },
+    {
+      "key": "50897093",
+      "id": "50897093",
+      "headline": "Why fantasy managers should consider starting Rashee Rice in championship week",
+      "summary": "Why fantasy managers should consider starting Rashee Rice in championship week",
+      "url": "https://www.espn.com/video/clip/_/id/50897093/why-fantasy-managers-consider-starting-rashee-rice-championship-week",
+      "sport": "NFL",
+      "published": "2026-12-28T07:28:27.000Z",
+      "firstSeen": "2026-12-28T03:26:16.125Z",
+      "bestRank": 5
+    },
+    {
+      "key": "50898048",
+      "id": "50898048",
+      "headline": "Toronto Maple Leafs fire Jim Hiller, name Gerard Gallant interim coach",
+      "summary": "The Maple Leafs on Sunday fired Jim Hiller, 57, after just 40 games as their coach, and Jack Adams Award winner Gerard Gallant, 63, whose last NHL job was with the New York Rangers in 2023, was named the Toronto franchise's interim coach.",
+      "url": "https://www.espn.com/nhl/story/_/id/50898048/toronto-maple-leafs-fire-jim-hiller-40-games-coach",
+      "sport": "NHL",
+      "published": "2026-12-28T07:11:35.000Z",
+      "firstSeen": "2026-12-28T06:39:54.441Z",
+      "bestRank": 2
+    },
     {
       "key": "50898420",
       "id": "50898420",
@@ -30,8 +294,151 @@
       "summary": "After the Los Angeles Lakers suffered their worst loss of the season on Christmas, Austin Reaves endured a sleepless night due to an illness, but he was able to shed it in time to help his club orchestrate Sunday's 110-98 win over the Memphis Grizzlies.",
       "url": "https://www.espn.com/nba/story/_/id/50898420/austin-reaves-sheds-fever-sparks-lakers-win-grizzlies",
       "sport": "NBA",
-      "published": "2026-12-28T06:38:10.000Z",
+      "published": "2026-12-28T07:09:03.000Z",
       "firstSeen": "2026-12-28T06:39:54.441Z",
+      "bestRank": 1
+    },
+    {
+      "key": "50898565",
+      "id": "50898565",
+      "headline": "Sacramento plays Philadelphia on home skid",
+      "summary": "Philadelphia 76ers (21-11, second in the Eastern Conference) vs. Sacramento Kings (4-26, 15th in the Western Conference)",
+      "url": "http://www.espn.com/nba/preview?gameId=401910218",
+      "sport": "NBA",
+      "published": "2026-12-28T07:04:54.000Z",
+      "firstSeen": "2026-12-28T09:25:45.562Z",
+      "bestRank": 3
+    },
+    {
+      "key": "50898564",
+      "id": "50898564",
+      "headline": "Milwaukee takes on Oklahoma City, looks to break 10-game slide",
+      "summary": "Milwaukee Bucks (5-28, 15th in the Eastern Conference) vs. Oklahoma City Thunder (18-14, eighth in the Western Conference)",
+      "url": "http://www.espn.com/nba/preview?gameId=401910216",
+      "sport": "NBA",
+      "published": "2026-12-28T07:04:52.000Z",
+      "firstSeen": "2026-12-28T09:25:45.562Z",
+      "bestRank": 4
+    },
+    {
+      "key": "50898563",
+      "id": "50898563",
+      "headline": "Portland plays Brooklyn, looks to end home skid",
+      "summary": "Brooklyn Nets (12-20, 13th in the Eastern Conference) vs. Portland Trail Blazers (17-15, ninth in the Western Conference)",
+      "url": "http://www.espn.com/nba/preview?gameId=401910217",
+      "sport": "NBA",
+      "published": "2026-12-28T07:04:51.000Z",
+      "firstSeen": "2026-12-28T09:25:45.562Z",
+      "bestRank": 5
+    },
+    {
+      "key": "50898562",
+      "id": "50898562",
+      "headline": "Charlotte takes on Orlando, looks for 5th straight victory",
+      "summary": "Orlando Magic (17-14, sixth in the Eastern Conference) vs. Charlotte Hornets (13-18, 11th in the Eastern Conference)",
+      "url": "http://www.espn.com/nba/preview?gameId=401910212",
+      "sport": "NBA",
+      "published": "2026-12-28T07:04:50.000Z",
+      "firstSeen": "2026-12-28T09:25:45.562Z",
+      "bestRank": 6
+    },
+    {
+      "key": "50898561",
+      "id": "50898561",
+      "headline": "Miami visits Dallas following Flagg's 41-point outing",
+      "summary": "Miami Heat (20-12, third in the Eastern Conference) vs. Dallas Mavericks (19-11, sixth in the Western Conference)",
+      "url": "http://www.espn.com/nba/preview?gameId=401910214",
+      "sport": "NBA",
+      "published": "2026-12-28T07:04:49.000Z",
+      "firstSeen": "2026-12-28T09:25:45.562Z",
+      "bestRank": 7
+    },
+    {
+      "key": "50898560",
+      "id": "50898560",
+      "headline": "Los Angeles faces Indiana on 4-game road skid",
+      "summary": "Los Angeles Clippers (6-25, 14th in the Western Conference) vs. Indiana Pacers (14-18, ninth in the Eastern Conference)",
+      "url": "http://www.espn.com/nba/preview?gameId=401910213",
+      "sport": "NBA",
+      "published": "2026-12-28T07:04:48.000Z",
+      "firstSeen": "2026-12-28T09:25:45.562Z",
+      "bestRank": 8
+    },
+    {
+      "key": "50898555",
+      "id": "50898555",
+      "headline": "Golden State plays Phoenix for conference showdown",
+      "summary": "Golden State Warriors (16-16, 10th in the Western Conference) vs. Phoenix Suns (15-16, 11th in the Western Conference)",
+      "url": "http://www.espn.com/nba/preview?gameId=401910209",
+      "sport": "NBA",
+      "published": "2026-12-28T07:04:46.000Z",
+      "firstSeen": "2026-12-28T09:25:45.562Z",
+      "bestRank": 9
+    },
+    {
+      "key": "50898550",
+      "id": "50898550",
+      "headline": "San Antonio faces Memphis on 5-game win streak",
+      "summary": "San Antonio Spurs (28-6, first in the Western Conference) vs. Memphis Grizzlies (22-12, fourth in the Western Conference)",
+      "url": "http://www.espn.com/nba/preview?gameId=401910215",
+      "sport": "NBA",
+      "published": "2026-12-28T07:04:45.000Z",
+      "firstSeen": "2026-12-28T09:25:45.562Z",
+      "bestRank": 10
+    },
+    {
+      "key": "50898545",
+      "id": "50898545",
+      "headline": "Atlanta and Chicago meet for conference showdown",
+      "summary": "Chicago Bulls (13-18, 10th in the Eastern Conference) vs. Atlanta Hawks (18-13, fifth in the Eastern Conference)",
+      "url": "http://www.espn.com/nba/preview?gameId=401910211",
+      "sport": "NBA",
+      "published": "2026-12-28T07:04:44.000Z",
+      "firstSeen": "2026-12-28T09:25:45.562Z",
+      "bestRank": 11
+    },
+    {
+      "key": "50898540",
+      "id": "50898540",
+      "headline": "Boston takes home win streak into matchup with Cleveland",
+      "summary": "Cleveland Cavaliers (15-17, eighth in the Eastern Conference) vs. Boston Celtics (23-8, first in the Eastern Conference)",
+      "url": "http://www.espn.com/nba/preview?gameId=401910208",
+      "sport": "NBA",
+      "published": "2026-12-28T07:04:42.000Z",
+      "firstSeen": "2026-12-28T09:25:45.562Z",
+      "bestRank": 12
+    },
+    {
+      "key": "50898538",
+      "id": "50898538",
+      "headline": "Reaves leads Los Angeles against Houston after 40-point game",
+      "summary": "Houston Rockets (22-9, third in the Western Conference) vs. Los Angeles Lakers (24-8, second in the Western Conference)",
+      "url": "http://www.espn.com/nba/preview?gameId=401910219",
+      "sport": "NBA",
+      "published": "2026-12-28T07:04:41.000Z",
+      "firstSeen": "2026-12-28T09:25:45.562Z",
+      "bestRank": 13
+    },
+    {
+      "key": "50898537",
+      "id": "50898537",
+      "headline": "Denver takes on Minnesota, looks for 5th straight win",
+      "summary": "Minnesota Timberwolves (21-12, fifth in the Western Conference) vs. Denver Nuggets (18-12, seventh in the Western Conference)",
+      "url": "http://www.espn.com/nba/preview?gameId=401910210",
+      "sport": "NBA",
+      "published": "2026-12-28T07:04:40.000Z",
+      "firstSeen": "2026-12-28T09:25:45.562Z",
+      "bestRank": 14
+    },
+    {
+      "key": "50897502",
+      "id": "50897502",
+      "headline": "49ers' woes continue with 6th straight loss to Chiefs under Shanahan",
+      "summary": "The 49ers now have lost all six meetings against the Chiefs since coach Kyle Shanahan took over in 2017.",
+      "url": "https://www.espn.com/nfl/story/_/id/50897502/49ers-woes-continue-6th-straight-loss-chiefs-shanahan",
+      "sport": "NFL",
+      "published": "2026-12-28T06:46:23.000Z",
+      "firstSeen": "2026-12-28T03:26:16.125Z",
       "bestRank": 1
     },
     {
@@ -55,28 +462,6 @@
       "published": "2026-12-28T06:36:21.000Z",
       "firstSeen": "2026-12-28T06:39:54.441Z",
       "bestRank": 4
-    },
-    {
-      "key": "50898048",
-      "id": "50898048",
-      "headline": "Toronto Maple Leafs fire Jim Hiller, name Gerard Gallant interim coach",
-      "summary": "The Maple Leafs on Sunday fired Jim Hiller, 57, after just 40 games as their coach, and Jack Adams Award winner Gerard Gallant, 63, whose last NHL job was with the New York Rangers in 2023, was named the Toronto franchise's interim coach.",
-      "url": "https://www.espn.com/nhl/story/_/id/50898048/toronto-maple-leafs-fire-jim-hiller-40-games-coach",
-      "sport": "NHL",
-      "published": "2026-12-28T06:35:18.000Z",
-      "firstSeen": "2026-12-28T06:39:54.441Z",
-      "bestRank": 2
-    },
-    {
-      "key": "50898395",
-      "id": "50898395",
-      "headline": "Warriors' Draymond Green admits 'awful' play of late, vows to fix it",
-      "summary": "While admitting to what he has twice described as \"awful\" play recently, Warriors forward Draymond Green vowed to correct it in time to make a larger impact before his team's season flounders.",
-      "url": "https://www.espn.com/nba/story/_/id/50898395/warriors-draymond-green-admits-awful-play-urges-updated-discourse-fix-it",
-      "sport": "NBA",
-      "published": "2026-12-28T06:34:43.000Z",
-      "firstSeen": "2026-12-28T06:39:54.441Z",
-      "bestRank": 2
     },
     {
       "key": "50898043",
@@ -121,17 +506,6 @@
       "published": "2026-12-28T05:41:42.000Z",
       "firstSeen": "2026-12-28T06:39:54.441Z",
       "bestRank": 1
-    },
-    {
-      "key": "50897235",
-      "id": "50897235",
-      "headline": "Cowboys' Shavon Revel Jr. (ankle) carted off, ruled out of SNF vs. Jaguars",
-      "summary": "Cowboys cornerback Shavon Revel Jr. was carted off the field after injuring his left ankle while covering a first-quarter kickoff against the Jaguars on Sunday night.",
-      "url": "https://www.espn.com/nfl/story/_/id/50897235/cowboys-shavon-revel-jr-injures-ankle-ruled-vs-jaguars",
-      "sport": "NFL",
-      "published": "2026-12-28T05:31:08.000Z",
-      "firstSeen": "2026-12-28T03:26:16.125Z",
-      "bestRank": 2
     },
     {
       "key": "50896545",
@@ -308,17 +682,6 @@
       "published": "2026-12-28T04:10:00.000Z",
       "firstSeen": "2026-12-28T06:39:54.441Z",
       "bestRank": 11
-    },
-    {
-      "key": "50897502",
-      "id": "50897502",
-      "headline": "49ers' woes continue with 6th straight loss to Chiefs under Shanahan",
-      "summary": "The 49ers now have lost all six meetings against the Chiefs since coach Kyle Shanahan took over in 2017.",
-      "url": "https://www.espn.com/nfl/story/_/id/50897502/49ers-woes-continue-6th-straight-loss-chiefs-shanahan",
-      "sport": "NFL",
-      "published": "2026-12-28T04:04:56.000Z",
-      "firstSeen": "2026-12-28T03:26:16.125Z",
-      "bestRank": 1
     },
     {
       "key": "50897742",
@@ -585,17 +948,6 @@
       "bestRank": 10
     },
     {
-      "key": "50725352",
-      "id": "50725352",
-      "headline": "Live tracking 2026 NFL playoff picture in Week 16: Bracket, seeds, draft order",
-      "summary": "We're following the NFL playoff picture and tight races in Weeks 16-18, plus the projected draft order. Which teams will make the postseason field?",
-      "url": "https://www.espn.com/espn/feature/story/_/id/50725352/2026-nfl-playoff-live-bracket-projections-seed-chances",
-      "sport": "NFL",
-      "published": "2026-12-28T02:33:09.000Z",
-      "firstSeen": "2026-12-23T21:21:22.514Z",
-      "bestRank": 3
-    },
-    {
       "key": "50897223",
       "id": "50897223",
       "headline": "With Wembanyama out with sprained ankle, Harper, Castle lead Spurs past Hawks, 132-96",
@@ -616,17 +968,6 @@
       "published": "2026-12-28T02:24:32.000Z",
       "firstSeen": "2026-12-28T00:41:40.137Z",
       "bestRank": 2
-    },
-    {
-      "key": "50897093",
-      "id": "50897093",
-      "headline": "Why fantasy managers should consider starting Rashee Rice in championship week",
-      "summary": "Why fantasy managers should consider starting Rashee Rice in championship week",
-      "url": "https://www.espn.com/video/clip/_/id/50897093/why-fantasy-managers-consider-starting-rashee-rice-championship-week",
-      "sport": "NFL",
-      "published": "2026-12-28T02:16:12.000Z",
-      "firstSeen": "2026-12-28T03:26:16.125Z",
-      "bestRank": 5
     },
     {
       "key": "50893338",
@@ -671,28 +1012,6 @@
       "published": "2026-12-28T02:06:18.000Z",
       "firstSeen": "2026-12-27T21:21:19.080Z",
       "bestRank": 4
-    },
-    {
-      "key": "50896957",
-      "id": "50896957",
-      "headline": "Why Eric Moody calls Ashton Jeanty a 'must start' ahead of fantasy championship week",
-      "summary": "Why Eric Moody calls Ashton Jeanty a 'must start' ahead of fantasy championship week",
-      "url": "https://www.espn.com/video/clip/_/id/50896957/why-eric-moody-calls-ashton-jeanty-start-ahead-fantasy-championship-week",
-      "sport": "NFL",
-      "published": "2026-12-28T02:02:47.000Z",
-      "firstSeen": "2026-12-28T03:26:16.125Z",
-      "bestRank": 7
-    },
-    {
-      "key": "50896265",
-      "id": "50896265",
-      "headline": "Thunder crush Rockets as 17.5-point dogs in season's largest upset",
-      "summary": "- Jared McCain had 29 points, Nikola Topic scored a career-high 20, and the injury-depleted Oklahoma City Thunder beat the Houston Rockets 119-102 on Sunday.",
-      "url": "https://www.espn.com/nba/story/_/id/50896265/okc-crushes-rockets-175-point-dogs-season-best-upset",
-      "sport": "NBA",
-      "published": "2026-12-28T02:02:25.000Z",
-      "firstSeen": "2026-12-28T03:26:16.125Z",
-      "bestRank": 16
     },
     {
       "key": "50897013",
@@ -1069,17 +1388,6 @@
       "bestRank": 1
     },
     {
-      "key": "50895347",
-      "id": "50895347",
-      "headline": "Panthers players face tough fantasy matchup with Seahawks in Week 17",
-      "summary": "Panthers players face tough fantasy matchup with Seahawks in Week 17",
-      "url": "https://www.espn.com/video/clip/_/id/50895347/panthers-players-face-tough-fantasy-matchup-seahawks-week-17",
-      "sport": "NFL",
-      "published": "2026-12-27T23:20:12.000Z",
-      "firstSeen": "2026-12-28T00:41:40.137Z",
-      "bestRank": 13
-    },
-    {
       "key": "50894655",
       "id": "50894655",
       "headline": "Ravens blow another late lead, but this time they prevail 23-20 in overtime against Browns",
@@ -1124,17 +1432,6 @@
       "bestRank": 27
     },
     {
-      "key": "50895206",
-      "id": "50895206",
-      "headline": "Why Caleb Douglas is a viable starter in the fantasy championship",
-      "summary": "Why Caleb Douglas is a viable starter in the fantasy championship",
-      "url": "https://www.espn.com/video/clip/_/id/50895206/why-caleb-douglas-viable-starter-fantasy-championship",
-      "sport": "NFL",
-      "published": "2026-12-27T23:09:12.000Z",
-      "firstSeen": "2026-12-28T00:41:40.137Z",
-      "bestRank": 17
-    },
-    {
       "key": "50895402",
       "id": "50895402",
       "headline": "Jaida Civil puts team-first energy at the heart of No. 21 Ole Miss",
@@ -1177,17 +1474,6 @@
       "published": "2026-12-27T23:00:23.000Z",
       "firstSeen": "2026-12-27T21:21:19.080Z",
       "bestRank": 9
-    },
-    {
-      "key": "50895293",
-      "id": "50895293",
-      "headline": "Can Omarion Hampton be trusted in fantasy lineups in Week 17?",
-      "summary": "Can Omarion Hampton be trusted in fantasy lineups in Week 17?",
-      "url": "https://www.espn.com/video/clip/_/id/50895293/can-omarion-hampton-trusted-fantasy-lineups-week-17",
-      "sport": "NFL",
-      "published": "2026-12-27T22:59:07.000Z",
-      "firstSeen": "2026-12-28T00:41:40.137Z",
-      "bestRank": 14
     },
     {
       "key": "50895341",
@@ -6673,7 +6959,7 @@
       "headline": "Texas A&M hiring UConn athletic director David Benedict as new AD",
       "summary": "Texas A&M is hiring Connecticut athletic director David Benedict as the school's new athletic director, sources told ESPN.",
       "url": "https://www.espn.com/college-sports/story/_/id/50867692/sources-texas-hiring-uconn-ad-david-benedict",
-      "sport": "Women's college basketball",
+      "sport": "College football",
       "published": "2026-12-23T22:08:47.000Z",
       "firstSeen": "2026-12-23T18:24:09.971Z",
       "bestRank": 1
@@ -51927,7 +52213,7 @@
       "headline": "Suspensions, arrests and bans: Sports betting scandals since the repeal of PASPA",
       "summary": "Tracking the latest and noteworthy scandals since the Supreme Court struck down the ban on sports betting.",
       "url": "https://www.espn.com/espn/betting/story/_/id/39908218/a-line-sports-gambling-scandals-2018",
-      "sport": "Golf",
+      "sport": "MMA",
       "published": "2026-12-10T21:08:20.000Z",
       "firstSeen": "2026-12-07T21:21:54.330Z",
       "bestRank": 1
@@ -61666,127 +61952,6 @@
       "published": "2026-12-07T09:43:32.000Z",
       "firstSeen": "2026-12-07T12:28:46.375Z",
       "bestRank": 42
-    },
-    {
-      "key": "50712405",
-      "id": "50712405",
-      "headline": "Ogden: Premier League should contact the Glazers after Man United fan protest",
-      "summary": "ESPN's Mark Ogden believes the Premier League should contact the Manchester United owners after fan protest before their game against Coventry.",
-      "url": "https://www.espn.com/video/clip/_/id/50712405/premier-league-contact-glazers-man-united-fan-protest",
-      "sport": "Soccer",
-      "published": "2026-12-07T09:18:19.000Z",
-      "firstSeen": "2026-12-07T09:26:42.430Z",
-      "bestRank": 2
-    },
-    {
-      "key": "50712415",
-      "id": "50712415",
-      "headline": "Edmonton brings 4-game win streak into matchup against Minnesota",
-      "summary": "Edmonton Oilers (21-7-4, in the Pacific Division) vs. Minnesota Wild (21-5-6, in the Central Division)",
-      "url": "http://www.espn.com/nhl/preview?gameId=401892889",
-      "sport": "NHL",
-      "published": "2026-12-07T09:11:41.000Z",
-      "firstSeen": "2026-12-07T09:26:42.430Z",
-      "bestRank": 1
-    },
-    {
-      "key": "50712414",
-      "id": "50712414",
-      "headline": "Ducks take road losing streak into matchup with the Senators",
-      "summary": "Anaheim Ducks (14-15-2, in the Pacific Division) vs. Ottawa Senators (20-9-3, in the Atlantic Division)",
-      "url": "http://www.espn.com/nhl/preview?gameId=401892882",
-      "sport": "NHL",
-      "published": "2026-12-07T09:11:39.000Z",
-      "firstSeen": "2026-12-07T09:26:42.430Z",
-      "bestRank": 2
-    },
-    {
-      "key": "50712413",
-      "id": "50712413",
-      "headline": "Canadiens and Golden Knights meet for non-conference matchup",
-      "summary": "Vegas Golden Knights (18-7-6, in the Pacific Division) vs. Montreal Canadiens (15-11-5, in the Atlantic Division)",
-      "url": "http://www.espn.com/nhl/preview?gameId=401892881",
-      "sport": "NHL",
-      "published": "2026-12-07T09:11:38.000Z",
-      "firstSeen": "2026-12-07T09:26:42.430Z",
-      "bestRank": 3
-    },
-    {
-      "key": "50712412",
-      "id": "50712412",
-      "headline": "Jets host the Flyers on losing streak",
-      "summary": "Philadelphia Flyers (10-16-6, in the Metropolitan Division) vs. Winnipeg Jets (14-13-5, in the Central Division)",
-      "url": "http://www.espn.com/nhl/preview?gameId=401892887",
-      "sport": "NHL",
-      "published": "2026-12-07T09:11:37.000Z",
-      "firstSeen": "2026-12-07T09:26:42.430Z",
-      "bestRank": 4
-    },
-    {
-      "key": "50712411",
-      "id": "50712411",
-      "headline": "Predators visit the Flames after Josi's 2-goal game",
-      "summary": "Nashville Predators (15-8-7, in the Central Division) vs. Calgary Flames (12-17-2, in the Pacific Division)",
-      "url": "http://www.espn.com/nhl/preview?gameId=401892888",
-      "sport": "NHL",
-      "published": "2026-12-07T09:11:36.000Z",
-      "firstSeen": "2026-12-07T09:26:42.430Z",
-      "bestRank": 5
-    },
-    {
-      "key": "50712410",
-      "id": "50712410",
-      "headline": "Kraken visit the Sharks after Montour's 2-goal game",
-      "summary": "Seattle Kraken (14-12-2, in the Pacific Division) vs. San Jose Sharks (13-17-3, in the Pacific Division)",
-      "url": "http://www.espn.com/nhl/preview?gameId=401892890",
-      "sport": "NHL",
-      "published": "2026-12-07T09:11:35.000Z",
-      "firstSeen": "2026-12-07T09:26:42.430Z",
-      "bestRank": 6
-    },
-    {
-      "key": "50712409",
-      "id": "50712409",
-      "headline": "Bruins visit the Panthers after Geekie's 2-goal game",
-      "summary": "Boston Bruins (17-10-1, in the Atlantic Division) vs. Florida Panthers (17-10-3, in the Atlantic Division)",
-      "url": "http://www.espn.com/nhl/preview?gameId=401892883",
-      "sport": "NHL",
-      "published": "2026-12-07T09:11:33.000Z",
-      "firstSeen": "2026-12-07T09:26:42.430Z",
-      "bestRank": 7
-    },
-    {
-      "key": "50712408",
-      "id": "50712408",
-      "headline": "Penguins host the Blackhawks after Crosby's 2-goal game",
-      "summary": "Chicago Blackhawks (12-17-2, in the Central Division) vs. Pittsburgh Penguins (11-17-2, in the Metropolitan Division)",
-      "url": "http://www.espn.com/nhl/preview?gameId=401892884",
-      "sport": "NHL",
-      "published": "2026-12-07T09:11:32.000Z",
-      "firstSeen": "2026-12-07T09:26:42.430Z",
-      "bestRank": 8
-    },
-    {
-      "key": "50711933",
-      "id": "50711933",
-      "headline": "Hawks and Celtics play Tuesday in NBA Cup semifinals",
-      "summary": "Boston Celtics (15-8, third in the Eastern Conference) vs. Atlanta Hawks (14-8, fourth in the Eastern Conference)",
-      "url": "http://www.espn.com/nba/preview?gameId=401937079",
-      "sport": "NBA",
-      "published": "2026-12-07T07:04:33.000Z",
-      "firstSeen": "2026-12-07T09:26:42.430Z",
-      "bestRank": 1
-    },
-    {
-      "key": "50711932",
-      "id": "50711932",
-      "headline": "Grizzlies and Spurs play Tuesday in NBA Cup semifinals",
-      "summary": "San Antonio Spurs (19-5, first in the Western Conference) vs. Memphis Grizzlies (16-8, fifth in the Western Conference)",
-      "url": "http://www.espn.com/nba/preview?gameId=401937080",
-      "sport": "NBA",
-      "published": "2026-12-07T07:04:32.000Z",
-      "firstSeen": "2026-12-07T09:26:42.430Z",
-      "bestRank": 2
     }
   ]
 }
