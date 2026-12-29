@@ -1,15 +1,18 @@
 {
   "section": "netflix",
-  "generatedAt": "2026-12-29T11:10:46.105Z",
+  "generatedAt": "2026-12-29T18:13:42.123Z",
   "windowStart": "2026-12-01",
   "windowEnd": "2026-12-29",
   "items": [
     {
-      "title": "High Korea: Under the Influence",
+      "title": "High Korea: 약한 사람들",
       "type": "Series",
       "date": "2026-12-29",
-      "synopsis": "",
-      "starring": []
+      "synopsis": "Drugs delivered on demand — and in just 30 minutes. Discover the stark reality behind South Korea's alarming drug crisis in this chilling docuseries.",
+      "starring": [],
+      "brief": "Drugs delivered on demand — and in just 30 minutes.",
+      "image": "data/current-events/posters/high-korea-442dfaac.jpg",
+      "tvmazeId": 96803
     },
     {
       "title": "Dolphins: My Close Encounter",
@@ -124,19 +127,21 @@
       "brief": "The Further Mis-Adventures of Cliff Booth is a 2026 American black comedy crime film directed by David Fincher."
     },
     {
+      "title": "Oz Pearlman: Magic of the Mind",
+      "type": "Stand-up special",
+      "date": "2026-12-22",
+      "synopsis": "",
+      "starring": [
+        "Oz Pearlman"
+      ],
+      "image": "data/current-events/posters/oz-pearlman-magic-of-the-mind-3131b28f.jpg"
+    },
+    {
       "title": "March of the Jaguars",
       "type": "Series",
       "date": "2026-12-22",
       "synopsis": "",
       "starring": []
-    },
-    {
-      "title": "Oz Pearlman: Magic of the Mind",
-      "type": "Special",
-      "date": "2026-12-22",
-      "synopsis": "",
-      "starring": [],
-      "image": "data/current-events/posters/oz-pearlman-magic-of-the-mind-3131b28f.jpg"
     },
     {
       "title": "Untold (Season 8)",
@@ -271,18 +276,6 @@
       ],
       "brief": "Ray Gunn is a 2026 American animated mystery science fiction film directed by Brad Bird and written by Bird.",
       "image": "data/current-events/posters/ray-gunn-aa166447.jpg"
-    },
-    {
-      "title": "Ilhados com a Sogra (Season 4)",
-      "type": "Reality",
-      "date": "2026-12-17",
-      "synopsis": "To win a life-changing prize, couples embark on a journey to an earthly paradise and confront challenges... with the assistance of their mothers-in-law.",
-      "starring": [
-        "Fernanda Souza"
-      ],
-      "brief": "To win a life-changing prize, couples embark on a journey to an earthly paradise and confront challenges...",
-      "image": "data/current-events/posters/ilhados-com-a-sogra-2db0cd56.jpg",
-      "tvmazeId": 71805
     },
     {
       "title": "Unaccustomed Earth",
@@ -542,30 +535,6 @@
       "image": "data/current-events/posters/permafrost-db7fa05a.png"
     },
     {
-      "title": "Midnight Diner: Tokyo Stories (Season 3)",
-      "type": "Series",
-      "date": "2026-12-09",
-      "synopsis": "In a back alley of a busy district sits a small eatery called Meshiya, referred to by its patrons as the Midnight Diner. The little joint, which the Master runs by himself, is open only from midnight to 7:00 AM. The menu consists only of a pork miso soup set, beer, saké and shochu, but the Master's policy is to make whatever his customers request. Tonight, like every other night, a menagerie of customers flock to the Midnight Diner, where the bonds among the Master, his food and the patrons set the stage for humorous and sometimes wistful episodes of human drama that feed both the belly and the soul.",
-      "starring": [
-        "Kaoru Kobayashi"
-      ],
-      "brief": "A late-night diner where customers find warmth, food and connection.",
-      "image": "data/current-events/posters/midnight-diner-tokyo-stories-1879621b.jpg",
-      "tvmazeId": 17725
-    },
-    {
-      "title": "Allegedly with Ellison Barber",
-      "type": "Series",
-      "date": "2026-12-09",
-      "synopsis": "Hosted weekly by journalist Ellison Barber, this gripping podcast digs into the most captivating and talked about true crime cases.",
-      "starring": [
-        "Ellison Barber"
-      ],
-      "brief": "This gripping podcast digs into the most captivating and talked about true crime cases.",
-      "image": "data/current-events/posters/allegedly-with-ellison-barber-bf4e7d39.jpg",
-      "tvmazeId": 94445
-    },
-    {
       "title": "Gabby's Dollhouse: Makers and Bakers Holiday",
       "type": "Series",
       "date": "2026-12-09",
@@ -653,7 +622,7 @@
         "Corey Graves",
         "Michael Coulthard",
         "Jackie Redmond",
-        "Roman Reigns"
+        "Byron Saxton"
       ],
       "brief": "WWE Monday Night RAW is World Wrestling Entertainment's (formerly the WWF and the WWWF before that) premiere.",
       "image": "data/current-events/posters/wwe-monday-night-raw-5fb0ff9d.jpg",
@@ -859,6 +828,15 @@
       "tvmazeId": 96265
     },
     {
+      "title": "Gianmarco Soresi: God Forbid",
+      "type": "Stand-up special",
+      "date": "2026-12-03",
+      "synopsis": "",
+      "starring": [
+        "Gianmarco Soresi"
+      ]
+    },
+    {
       "title": "A Filipino Christmas",
       "type": "Series",
       "date": "2026-12-03",
@@ -869,22 +847,12 @@
       "tvmazeId": 95988
     },
     {
-      "title": "Gianmarco Soresi: God Forbid",
-      "type": "Stand-up special",
-      "date": "2026-12-03",
-      "synopsis": "",
-      "starring": [
-        "Gianmarco Soresi"
-      ],
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/GianmarcoSoresi-byPhilipRomano2.jpg/500px-GianmarcoSoresi-byPhilipRomano2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-    },
-    {
       "title": "Jão: Tales from the Void",
       "type": "Documentary",
       "date": "2026-12-03",
       "synopsis": "",
       "starring": [],
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Billy_Dee_Williams_Joan_Plowright_A_Taste_of_Honey_Broadway_1960.jpg/500px-Billy_Dee_Williams_Joan_Plowright_A_Taste_of_Honey_Broadway_1960.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+      "image": "data/current-events/posters/j-o-tales-from-the-void-bbd3d615.jpg"
     },
     {
       "title": "My Crazy Feminist Girlfriend",
@@ -903,8 +871,50 @@
       "image": "data/current-events/posters/secrets-c08d58e9.jpg"
     },
     {
+      "title": "Midnight Diner: Tokyo Stories (Season 3)",
+      "type": "Series",
+      "date": "2026-12-02",
+      "synopsis": "In a back alley of a busy district sits a small eatery called Meshiya, referred to by its patrons as the Midnight Diner. The little joint, which the Master runs by himself, is open only from midnight to 7:00 AM. The menu consists only of a pork miso soup set, beer, saké and shochu, but the Master's policy is to make whatever his customers request. Tonight, like every other night, a menagerie of customers flock to the Midnight Diner, where the bonds among the Master, his food and the patrons set the stage for humorous and sometimes wistful episodes of human drama that feed both the belly and the soul.",
+      "starring": [
+        "Kaoru Kobayashi"
+      ],
+      "brief": "A late-night diner where customers find warmth, food and connection.",
+      "image": "data/current-events/posters/midnight-diner-tokyo-stories-1879621b.jpg",
+      "tvmazeId": 17725
+    },
+    {
+      "title": "Ilhados com a Sogra (Season 4)",
+      "type": "Reality",
+      "date": "2026-12-02",
+      "synopsis": "To win a life-changing prize, couples embark on a journey to an earthly paradise and confront challenges... with the assistance of their mothers-in-law.",
+      "starring": [
+        "Fernanda Souza"
+      ],
+      "brief": "To win a life-changing prize, couples embark on a journey to an earthly paradise and confront challenges...",
+      "image": "data/current-events/posters/ilhados-com-a-sogra-2db0cd56.jpg",
+      "tvmazeId": 71805
+    },
+    {
+      "title": "Il Capo Perfetto",
+      "type": "Series",
+      "date": "2026-12-02",
+      "synopsis": "In Italy's automotive heartland, the stubborn director of a steering-wheel factory struggles to keep control of the family business — and his own life.",
+      "starring": [
+        "Luca Zingaretti",
+        "Jessica Chastain",
+        "Carter Faith",
+        "Ross Lynch",
+        "John Hawkes",
+        "Garrett Hedlund"
+      ],
+      "brief": "A former country star returns to Nashville to search for her missing rising-star niece.",
+      "image": "data/current-events/posters/il-capo-perfetto-f430d280.jpg",
+      "tmdbId": "movie:1543469",
+      "tvmazeId": 81100
+    },
+    {
       "title": "Hot Ones: Extra Heat",
-      "type": "Special",
+      "type": "Series",
       "date": "2026-12-02",
       "synopsis": "Hot Ones: Extra Heat challenges celebrity guests to answer spicy questions while eating even spicier wings.",
       "starring": [
@@ -913,6 +923,28 @@
       "brief": "Hot Ones: Extra Heat challenges celebrity guests to answer spicy questions while eating even spicier wings.",
       "image": "data/current-events/posters/hot-ones-extra-heat-8291ec84.jpg",
       "tvmazeId": 92750
+    },
+    {
+      "title": "Allegedly with Ellison Barber",
+      "type": "Series",
+      "date": "2026-12-02",
+      "synopsis": "Hosted weekly by journalist Ellison Barber, this gripping podcast digs into the most captivating and talked about true crime cases.",
+      "starring": [
+        "Ellison Barber"
+      ],
+      "brief": "This gripping podcast digs into the most captivating and talked about true crime cases.",
+      "image": "data/current-events/posters/allegedly-with-ellison-barber-bf4e7d39.jpg",
+      "tvmazeId": 94445
+    },
+    {
+      "title": "World War II: Behind Enemy Lines",
+      "type": "Documentary",
+      "date": "2026-12-02",
+      "synopsis": "Witness one US Army unit's battles, bravery and covert missions from D-Day to V-E Day in never-before-seen restored footage and rare firsthand accounts.",
+      "starring": [],
+      "brief": "Witness one US Army unit's battles, bravery and covert missions from D-Day to V-E Day in never-before-seen.",
+      "image": "data/current-events/posters/world-war-ii-behind-enemy-lines-028a638e.jpg",
+      "tvmazeId": 96176
     },
     {
       "title": "In a Holidaze",
@@ -943,39 +975,23 @@
       "starring": []
     },
     {
-      "title": "The Good Boss",
+      "title": "Trinity",
       "type": "Series",
-      "date": "2026-12-02",
-      "synopsis": "In Italy's automotive heartland, the stubborn director of a steering-wheel factory struggles to keep control of the family business — and his own life.",
-      "starring": [
-        "Luca Zingaretti",
-        "Jessica Chastain",
-        "Carter Faith",
-        "Ross Lynch",
-        "John Hawkes",
-        "Garrett Hedlund"
-      ],
-      "brief": "A former country star returns to Nashville to search for her missing rising-star niece.",
-      "image": "data/current-events/posters/the-good-boss-f430d280.jpg",
-      "tmdbId": "movie:1543469",
-      "tvmazeId": 81100
-    },
-    {
-      "title": "World War II: Behind Enemy Lines",
-      "type": "Series",
-      "date": "2026-12-02",
-      "synopsis": "Witness one US Army unit's battles, bravery and covert missions from D-Day to V-E Day in never-before-seen restored footage and rare firsthand accounts.",
-      "starring": [],
-      "brief": "Witness one US Army unit's battles, bravery and covert missions from D-Day to V-E Day in never-before-seen.",
-      "image": "data/current-events/posters/world-war-ii-behind-enemy-lines-028a638e.jpg",
-      "tvmazeId": 96176
-    },
-    {
-      "title": "an open field",
-      "type": "Documentary",
       "date": "2026-12-01",
-      "synopsis": "",
-      "starring": []
+      "synopsis": "A heroic female naval officer becomes involved with the outwardly charismatic secretary of defense, only to discover he may be at the heart of a dangerous conspiracy.",
+      "starring": [
+        "Gugu Mbatha-Raw",
+        "Richard Madden",
+        "Marcia Gay Harden",
+        "J.D. Pardo",
+        "Bruce Greenwood",
+        "Robert Wisdom"
+      ],
+      "brief": "A heroic female naval officer becomes involved with the outwardly charismatic secretary of defense.",
+      "image": "data/current-events/posters/trinity-83251b48.jpg",
+      "tvmazeId": 85583,
+      "top10": true,
+      "top10Rank": 5
     },
     {
       "title": "Collect & Praise",
@@ -1001,23 +1017,11 @@
       "tvmazeId": 96171
     },
     {
-      "title": "Trinity",
-      "type": "Series",
+      "title": "an open field",
+      "type": "Documentary",
       "date": "2026-12-01",
-      "synopsis": "A heroic female naval officer becomes involved with the outwardly charismatic secretary of defense, only to discover he may be at the heart of a dangerous conspiracy.",
-      "starring": [
-        "Gugu Mbatha-Raw",
-        "Richard Madden",
-        "Marcia Gay Harden",
-        "J.D. Pardo",
-        "Bruce Greenwood",
-        "Robert Wisdom"
-      ],
-      "brief": "A heroic female naval officer becomes involved with the outwardly charismatic secretary of defense.",
-      "image": "data/current-events/posters/trinity-83251b48.jpg",
-      "tvmazeId": 85583,
-      "top10": true,
-      "top10Rank": 5
+      "synopsis": "",
+      "starring": []
     },
     {
       "title": "Mark Rober's CrunchLabs: Fireplace",
