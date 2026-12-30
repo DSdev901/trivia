@@ -1,9 +1,9 @@
 {
   "source": "ESPN",
-  "generatedAt": "2026-12-30T12:26:50.798Z",
+  "generatedAt": "2026-12-30T15:21:59.585Z",
   "retentionDays": 21,
-  "windowStart": "2026-12-09T12:26:50.798Z",
-  "windowEnd": "2026-12-30T12:26:50.798Z",
+  "windowStart": "2026-12-09T15:21:59.585Z",
+  "windowEnd": "2026-12-30T15:21:59.585Z",
   "snapshotIntervalHours": 3,
   "configuredLeagues": [
     "NFL",
@@ -21,8 +21,349 @@
     "Tennis",
     "MMA"
   ],
-  "count": 5784,
+  "count": 5778,
   "items": [
+    {
+      "key": "50920079",
+      "id": "50920079",
+      "headline": "Jordan Rodgers: Cowboys should hire Kirby Smart as head coach",
+      "summary": "Jordan Rodgers: Cowboys should hire Kirby Smart as head coach",
+      "url": "https://www.espn.com/video/clip/_/id/50920079/cowboys-hire-kirby-smart-head-coach",
+      "sport": "NFL",
+      "published": "2026-12-30T15:19:18.000Z",
+      "firstSeen": "2026-12-30T15:21:59.585Z",
+      "bestRank": 1
+    },
+    {
+      "key": "50028196",
+      "id": "50028196",
+      "headline": "NBA buzz: Latest on trades, news, roster moves and intel for the 2026-27 season",
+      "summary": "NBA basketball is back. The buzz never left. Bookmark this page for the latest news, rumblings and analysis from ESPN's insiders.",
+      "url": "https://www.espn.com/nba/story/_/id/50028196/2026-27-nba-buzz-latest-live-updates-news-intel-trades-deals",
+      "sport": "NBA",
+      "published": "2026-12-30T15:18:48.000Z",
+      "firstSeen": "2026-09-28T12:44:52.879Z",
+      "bestRank": 1
+    },
+    {
+      "key": "50909936",
+      "id": "50909936",
+      "headline": "NFL Week 17 latest intel, buzz questions, coaching carousel updates, news, more",
+      "summary": "Are things getting messier in Pittsburgh? How many coaching and QB1 changes will we see this offseason? And could we see any playoff race surprises?",
+      "url": "https://www.espn.com/nfl/story/_/id/50909936/week-17-buzz-predictions-coaching-graziano-fowler-2026",
+      "sport": "NFL",
+      "published": "2026-12-30T15:08:25.000Z",
+      "firstSeen": "2026-12-30T12:26:50.798Z",
+      "bestRank": 2
+    },
+    {
+      "key": "50920049",
+      "id": "50920049",
+      "headline": "Does Eli Manning deserve to be in the Hall of Fame?",
+      "summary": "Does Eli Manning deserve to be in the Hall of Fame?",
+      "url": "https://www.espn.com/video/clip/_/id/50920049/does-eli-manning-deserve-the-hall-fame",
+      "sport": "NFL",
+      "published": "2026-12-30T15:08:12.000Z",
+      "firstSeen": "2026-12-30T15:21:59.585Z",
+      "bestRank": 2
+    },
+    {
+      "key": "50919778",
+      "id": "50919778",
+      "headline": "Sources: Aaron Rodgers among contingency QBs considered by injury-plagued Giants",
+      "summary": "The New York Giants are considering all options in their pursuit to add another quarterback, with Aaron Rodgers among them, a sources told ESPN and NFL Network.",
+      "url": "https://www.espn.com/nfl/story/_/id/50919778/source-aaron-rodgers-qbs-considered-giants",
+      "sport": "NFL",
+      "published": "2026-12-30T15:06:59.000Z",
+      "firstSeen": "2026-12-30T15:21:59.585Z",
+      "bestRank": 5
+    },
+    {
+      "key": "50910582",
+      "id": "50910582",
+      "headline": "Fantasy football flex and superflex rankings for Week 17",
+      "summary": "Deciding between a couple of closely-ranked players at different positions this week? Eric Karabell's ranks are here to help.",
+      "url": "https://www.espn.com/fantasy/football/story/_/id/50910582/fantasy-football-superflex-rankings-2026-qb-rb-wr-te",
+      "sport": "NFL",
+      "published": "2026-12-30T15:02:37.000Z",
+      "firstSeen": "2026-12-29T18:26:03.425Z",
+      "bestRank": 3
+    },
+    {
+      "key": "50820621",
+      "id": "50820621",
+      "headline": "Tracking the best available players planning to transfer",
+      "summary": "The transfer portal opens in two weeks. We're tracking those that have announced their plans.",
+      "url": "https://www.espn.com/college-football/story/_/id/50820621/transfer-portal-best-available-players",
+      "sport": "College football",
+      "published": "2026-12-30T15:00:17.000Z",
+      "firstSeen": "2026-12-21T15:21:37.539Z",
+      "bestRank": 1
+    },
+    {
+      "key": "50911348",
+      "id": "50911348",
+      "headline": "NBA trade grades: Anthony Davis to Warriors, Draymond Green to Wizards",
+      "summary": "Breaking down the stunning blockbuster that sent Anthony Davis to the Warriors for Draymond Green, Kristaps Porzingis, Moses Moody and a 2032 first-rounder.",
+      "url": "https://www.espn.com/nba/story/_/id/50911348/nba-trade-grades-warriors-wizards-davis-green-porzingis",
+      "sport": "NBA",
+      "published": "2026-12-30T14:41:54.000Z",
+      "firstSeen": "2026-12-29T21:21:24.428Z",
+      "bestRank": 6
+    },
+    {
+      "key": "50919886",
+      "id": "50919886",
+      "headline": "Bobby Marks: CBA prevents Draymond from going back to Warriors this season",
+      "summary": "Bobby Marks: CBA prevents Draymond from going back to Warriors this season",
+      "url": "https://www.espn.com/video/clip/_/id/50919886/cba-prevents-draymond-going-back-warriors-season",
+      "sport": "NBA",
+      "published": "2026-12-30T14:41:10.000Z",
+      "firstSeen": "2026-12-30T15:21:59.585Z",
+      "bestRank": 2
+    },
+    {
+      "key": "50919824",
+      "id": "50919824",
+      "headline": "Who's most at blame for Vikings' offensive struggles?",
+      "summary": "Who's most at blame for Vikings' offensive struggles?",
+      "url": "https://www.espn.com/video/clip/_/id/50919824/most-blame-vikings-offensive-struggles",
+      "sport": "NFL",
+      "published": "2026-12-30T14:25:58.000Z",
+      "firstSeen": "2026-12-30T15:21:59.585Z",
+      "bestRank": 4
+    },
+    {
+      "key": "50901579",
+      "id": "50901579",
+      "headline": "Week 17 odds for every game: Bears early favorites over Lions",
+      "summary": "Odds, spreads, totals and FPI predictions for every NFL game in Week 17.",
+      "url": "https://www.espn.com/espn/betting/story/_/id/50901579/2026-nfl-week-17-schedule-odds-point-spreads-totals",
+      "sport": "NFL",
+      "published": "2026-12-30T14:22:43.000Z",
+      "firstSeen": "2026-12-28T21:21:33.158Z",
+      "bestRank": 3
+    },
+    {
+      "key": "50910878",
+      "id": "50910878",
+      "headline": "NHL Tonight: Divisional showdowns top Wednesday's five-game schedule",
+      "summary": "Find game previews, betting intel, broadcast information, stats and highlights here.",
+      "url": "https://www.espn.com/nhl/story/_/id/50910878/nhl-2026-27-today-games-schedule-matchups-stats-top-players-betting",
+      "sport": "NHL",
+      "published": "2026-12-30T14:21:23.000Z",
+      "firstSeen": "2026-12-30T12:26:50.798Z",
+      "bestRank": 1
+    },
+    {
+      "key": "50919785",
+      "id": "50919785",
+      "headline": "Can Darian Mensah carry Miami past Utah?",
+      "summary": "Can Darian Mensah carry Miami past Utah?",
+      "url": "https://www.espn.com/video/clip/_/id/50919785/can-darian-mensah-carry-miami-utah",
+      "sport": "College football",
+      "published": "2026-12-30T14:06:40.000Z",
+      "firstSeen": "2026-12-30T15:21:59.585Z",
+      "bestRank": 2
+    },
+    {
+      "key": "50913417",
+      "id": "50913417",
+      "headline": "5 ways Aaron Glenn has flipped the Jets' narrative, including one about his job security",
+      "summary": "The Jets have gone 4-1 since Week 11, including a thumping of the Patriots, as Aaron Glenn's future in New York appears stronger.",
+      "url": "https://www.espn.com/nfl/story/_/id/50913417/jets-turnaround-aaron-glenn-david-bailey",
+      "sport": "NFL",
+      "published": "2026-12-30T14:04:41.000Z",
+      "firstSeen": "2026-12-30T00:38:42.108Z",
+      "bestRank": 1
+    },
+    {
+      "key": "50913007",
+      "id": "50913007",
+      "headline": "NBA Power Rankings: Where all 30 teams stand entering 2027, with Spurs at No. 1",
+      "summary": "As the dust settles on the AD-Draymond Green blockbuster trade, here's where all 30 team stack up this week.",
+      "url": "https://www.espn.com/nba/story/_/id/50913007/nba-power-rankings-where-all-30-teams-stand-entering-2027",
+      "sport": "NBA",
+      "published": "2026-12-30T13:55:08.000Z",
+      "firstSeen": "2026-12-30T15:21:59.585Z",
+      "bestRank": 4
+    },
+    {
+      "key": "50919710",
+      "id": "50919710",
+      "headline": "Perk adamant Draymond didn't deserve better from Warriors",
+      "summary": "Perk adamant Draymond didn't deserve better from Warriors",
+      "url": "https://www.espn.com/video/clip/_/id/50919710/perk-adamant-draymond-deserve-better-warriors",
+      "sport": "NBA",
+      "published": "2026-12-30T13:52:25.000Z",
+      "firstSeen": "2026-12-30T15:21:59.585Z",
+      "bestRank": 3
+    },
+    {
+      "key": "50914950",
+      "id": "50914950",
+      "headline": "Kirk Cousins' 'critical errors' leave Vikings in tough spot",
+      "summary": "Cousins' bad plays at critical times are causing the Vikings to search for answers as the postseason nears.",
+      "url": "https://www.espn.com/nfl/story/_/id/50914950/vikings-quarterback-kirk-cousins-turnovers",
+      "sport": "NFL",
+      "published": "2026-12-30T13:40:56.000Z",
+      "firstSeen": "2026-12-30T12:26:50.798Z",
+      "bestRank": 3
+    },
+    {
+      "key": "50910184",
+      "id": "50910184",
+      "headline": "2026-27 NBA season: Biggest storylines, award predictions, projected standings",
+      "summary": "Our NBA experts catch you up on everything you missed in the first two months of the season, as well as All-Star projections, award races and the final projected standings.",
+      "url": "https://www.espn.com/nba/story/_/id/50910184/nba-2026-2027-season-storylines-awards-standings",
+      "sport": "NBA",
+      "published": "2026-12-30T13:19:30.000Z",
+      "firstSeen": "2026-12-30T15:21:59.585Z",
+      "bestRank": 5
+    },
+    {
+      "key": "50776311",
+      "id": "50776311",
+      "headline": "Ciryl Gane to become first active UFC champion to compete in RAF",
+      "summary": "Ciryl Gane will become the first active UFC champion to compete in an RAF match when he debuts against Cain Velasquez in February.",
+      "url": "https://www.espn.com/mma/story/_/id/50776311/ciryl-gane-first-active-ufc-champion-compete-raf",
+      "sport": "MMA",
+      "published": "2026-12-30T13:16:59.000Z",
+      "firstSeen": "2026-12-14T03:32:32.517Z",
+      "bestRank": 1
+    },
+    {
+      "key": "50902564",
+      "id": "50902564",
+      "headline": "Which fighters will hold the 11 UFC championships at the end of 2027?",
+      "summary": "Jeff Wagenheim makes his annual predictions on the UFC stars who will end 2027 wearing gold.",
+      "url": "https://www.espn.com/mma/story/_/id/50902564/predicting-11-ufc-champions-end-2027",
+      "sport": "MMA",
+      "published": "2026-12-30T13:14:12.000Z",
+      "firstSeen": "2026-12-30T15:21:59.585Z",
+      "bestRank": 1
+    },
+    {
+      "key": "50919515",
+      "id": "50919515",
+      "headline": "McCarty's near-perfect shooting leads No. 3 Houston past Texas A&M-Corpus Christi",
+      "summary": "— Chase McCarty scored a career-high 28 points, Corey Hadnot II added 13 and No. 3 Houston beat Texas A&M-Corpus Christi 95-58 on Tuesday.",
+      "url": "http://www.espn.com/ncb/recap?gameId=401925102",
+      "sport": "College basketball",
+      "published": "2026-12-30T13:06:35.000Z",
+      "firstSeen": "2026-12-30T15:21:59.585Z",
+      "bestRank": 1
+    },
+    {
+      "key": "50919438",
+      "id": "50919438",
+      "headline": "Chelsea ban players and staff from Fantasy Premier League - sources",
+      "summary": "Chelsea have banned players and staff from playing Fantasy Premier League (FPL) amid concerns over team news leaks, sources have told ESPN.",
+      "url": "https://www.espn.com/soccer/story/_/id/50919438/chelsea-ban-players-fpl-joao-pedro-morgan-rogers",
+      "sport": "Soccer",
+      "published": "2026-12-30T13:04:22.000Z",
+      "firstSeen": "2026-12-30T15:21:59.585Z",
+      "bestRank": 1
+    },
+    {
+      "key": "50859056",
+      "id": "50859056",
+      "headline": "ESPN ScoutCenter: Chelsea midfield targets for January transfer window",
+      "summary": "After Enzo Fernández's summer departure, Chelsea are looking for a new midfielder in January. What options are available, and who should the club target?",
+      "url": "https://www.espn.com/soccer/story/_/id/50859056/scoutcenter-chelsea-midfield-january-transfer-window",
+      "sport": "Soccer",
+      "published": "2026-12-30T13:03:45.000Z",
+      "firstSeen": "2026-12-30T09:23:02.168Z",
+      "bestRank": 2
+    },
+    {
+      "key": "50918357",
+      "id": "50918357",
+      "headline": "Luka Doncic returns to lineup in style, scores 40 as Lakers knock off Rockets",
+      "summary": "Luka Doncic, who said he \"didn't move for four days\" while sidelined, returned with 40 points and 10 assists in the Lakers' 131-113 win over the Rockets.",
+      "url": "https://www.espn.com/nba/story/_/id/50918357/luka-doncic-returns-style-drops-40-lakers-top-rockets",
+      "sport": "NBA",
+      "published": "2026-12-30T13:00:49.000Z",
+      "firstSeen": "2026-12-30T09:23:02.168Z",
+      "bestRank": 1
+    },
+    {
+      "key": "50913977",
+      "id": "50913977",
+      "headline": "Fantasy football matchup ranks: Burrow, Douglas in good spots; what about Hubbard?",
+      "summary": "The most and least favorable matchups in the NFL for this week's games at the four key fantasy positions.",
+      "url": "https://www.espn.com/fantasy/football/story/_/id/50913977/fantasy-football-rankings-start-sit-matchup-qb-rb-wr-te",
+      "sport": "NFL",
+      "published": "2026-12-30T12:52:23.000Z",
+      "firstSeen": "2026-12-30T15:21:59.585Z",
+      "bestRank": 6
+    },
+    {
+      "key": "50913665",
+      "id": "50913665",
+      "headline": "Which Big 12 teams could make the NCAA tournament?",
+      "summary": "The Big 12 is poised for double-digit NCAA tournament bids -- with a strong top and middle of the league.",
+      "url": "https://www.espn.com/mens-college-basketball/story/_/id/50913665/big-12-preview-march-madness-prediction-tiers",
+      "sport": "College basketball",
+      "published": "2026-12-30T12:42:03.000Z",
+      "firstSeen": "2026-12-30T15:21:59.585Z",
+      "bestRank": 2
+    },
+    {
+      "key": "50914723",
+      "id": "50914723",
+      "headline": "How the UConn women look to bounce back after challenging 10-5 start",
+      "summary": "Finally on the other side of a challenging schedule, the Huskies hope the lessons learned will help them win in March.",
+      "url": "https://www.espn.com/womens-college-basketball/story/_/id/50914723/uconn-huskies-10-5-start-bounce-back-sarah-strong",
+      "sport": "Women's college basketball",
+      "published": "2026-12-30T12:39:00.000Z",
+      "firstSeen": "2026-12-30T15:21:59.585Z",
+      "bestRank": 1
+    },
+    {
+      "key": "50912452",
+      "id": "50912452",
+      "headline": "Hornets PG White to miss at least 2 weeks with groin strain",
+      "summary": "Hornets point guard Coby White will miss at least two weeks with a left groin strain that occurred in last week's game against Orlando.",
+      "url": "https://www.espn.com/nba/story/_/id/50912452/hornets-pg-white-miss-least-2-weeks-groin-strain",
+      "sport": "NBA",
+      "published": "2026-12-30T12:37:44.000Z",
+      "firstSeen": "2026-12-29T21:21:24.428Z",
+      "bestRank": 3
+    },
+    {
+      "key": "50917713",
+      "id": "50917713",
+      "headline": "Damian Lillard scores 24 after missing time due to calf, blood clot concern",
+      "summary": "Damian Lillard scored 24 points in 26 minutes to lead the Trail Blazers to a 132-118 win over the Nets on Tuesday night after missing the last 14 games.",
+      "url": "https://www.espn.com/nba/story/_/id/50917713/blazers-damian-lillard-scores-24-points-missing-due-calf-blood-clot-concern",
+      "sport": "NBA",
+      "published": "2026-12-30T12:37:01.000Z",
+      "firstSeen": "2026-12-30T06:30:44.706Z",
+      "bestRank": 3
+    },
+    {
+      "key": "50919207",
+      "id": "50919207",
+      "headline": "Dougie Freedman leaves role in Saudi Arabia amid links to Man United job",
+      "summary": "Dougie Freedman, who has been linked with taking on the vacant director of football job at Manchester United, has left his role at a club in Saudi Arabia.",
+      "url": "https://www.espn.com/soccer/story/_/id/50919207/dougie-freedman-saudi-arabia-manchester-united-director-football",
+      "sport": "Soccer",
+      "published": "2026-12-30T12:31:15.000Z",
+      "firstSeen": "2026-12-30T12:26:50.798Z",
+      "bestRank": 2
+    },
+    {
+      "key": "50916901",
+      "id": "50916901",
+      "headline": "Cooper Flagg hurts arm, caps 39-point triple-double in Mavs' win over Heat",
+      "summary": "Cooper Flagg drew postgame raves from Heat coach Erik Spoelstra after using his injured right arm to set up a 3-pointer and complete a 39-point triple-double in the Mavericks' win.",
+      "url": "https://www.espn.com/nba/story/_/id/50916901/cooper-flagg-hurts-arm-caps-39-point-triple-double-mavs-win",
+      "sport": "NBA",
+      "published": "2026-12-30T12:31:10.000Z",
+      "firstSeen": "2026-12-30T06:30:44.706Z",
+      "bestRank": 10
+    },
     {
       "key": "50903752",
       "id": "50903752",
@@ -33,28 +374,6 @@
       "published": "2026-12-30T12:24:49.000Z",
       "firstSeen": "2026-12-30T12:26:50.798Z",
       "bestRank": 1
-    },
-    {
-      "key": "50909936",
-      "id": "50909936",
-      "headline": "NFL Week 17 latest intel, buzz questions, coaching carousel updates, news, more",
-      "summary": "Are things getting messier in Pittsburgh? How many coaching and QB1 changes will we see this offseason? And could we see any playoff race surprises?",
-      "url": "https://www.espn.com/nfl/story/_/id/50909936/week-17-buzz-predictions-coaching-graziano-fowler-2026",
-      "sport": "NFL",
-      "published": "2026-12-30T12:21:15.000Z",
-      "firstSeen": "2026-12-30T12:26:50.798Z",
-      "bestRank": 2
-    },
-    {
-      "key": "50919207",
-      "id": "50919207",
-      "headline": "Dougie Freedman leaves role in Saudi Arabia amid links to Man United job",
-      "summary": "Dougie Freedman, who has been linked with taking on the vacant director of football job at Manchester United, has left his role at a club in Saudi Arabia.",
-      "url": "https://www.espn.com/soccer/story/_/id/50919207/dougie-freedman-saudi-arabia-manchester-united-director-football",
-      "sport": "Soccer",
-      "published": "2026-12-30T12:20:39.000Z",
-      "firstSeen": "2026-12-30T12:26:50.798Z",
-      "bestRank": 2
     },
     {
       "key": "50914701",
@@ -156,17 +475,6 @@
       "bestRank": 1
     },
     {
-      "key": "50916901",
-      "id": "50916901",
-      "headline": "Cooper Flagg hurts arm, caps 39-point triple-double in Mavs' win over Heat",
-      "summary": "Cooper Flagg drew postgame raves from Heat coach Erik Spoelstra after using his injured right arm to set up a 3-pointer and complete a 39-point triple-double in the Mavericks' win.",
-      "url": "https://www.espn.com/nba/story/_/id/50916901/cooper-flagg-hurts-arm-caps-39-point-triple-double-mavs-win",
-      "sport": "NBA",
-      "published": "2026-12-30T11:30:22.000Z",
-      "firstSeen": "2026-12-30T06:30:44.706Z",
-      "bestRank": 10
-    },
-    {
       "key": "50502384",
       "id": "50502384",
       "headline": "The Connor McDavid Scoring Tracker: Can the Oilers' superstar break 200 points?",
@@ -175,17 +483,6 @@
       "sport": "NHL",
       "published": "2026-12-30T11:27:40.000Z",
       "firstSeen": "2026-11-17T15:21:19.629Z",
-      "bestRank": 1
-    },
-    {
-      "key": "50910878",
-      "id": "50910878",
-      "headline": "NHL Tonight: Divisional showdowns top Wednesday's five-game schedule",
-      "summary": "Find game previews, betting intel, broadcast information, stats and highlights here.",
-      "url": "https://www.espn.com/nhl/story/_/id/50910878/nhl-2026-27-today-games-schedule-matchups-stats-top-players-betting",
-      "sport": "NHL",
-      "published": "2026-12-30T11:27:14.000Z",
-      "firstSeen": "2026-12-30T12:26:50.798Z",
       "bestRank": 1
     },
     {
@@ -205,7 +502,7 @@
       "headline": "Miami QB Darian Mensah, projected top-10 pick, weighing 5th season vs. NFL draft",
       "summary": "Miami Hurricanes quarterback Darian Mensah said Tuesday he is still weighing whether to return to the Hurricanes for his fifth collegiate season or leave for the NFL.",
       "url": "https://www.espn.com/college-football/story/_/id/50913354/miami-qb-darian-mensah-undecided-5th-season-vs-nfl-draft",
-      "sport": "NFL",
+      "sport": "College football",
       "published": "2026-12-30T11:16:35.000Z",
       "firstSeen": "2026-12-30T00:38:42.108Z",
       "bestRank": 9
@@ -231,17 +528,6 @@
       "published": "2026-12-30T11:00:03.000Z",
       "firstSeen": "2026-12-30T12:26:50.798Z",
       "bestRank": 4
-    },
-    {
-      "key": "50914950",
-      "id": "50914950",
-      "headline": "Kirk Cousins' 'critical errors' leave Vikings in tough spot",
-      "summary": "Cousins' bad plays at critical times means the Vikings are searching for answers as the postseason nears.",
-      "url": "https://www.espn.com/nfl/story/_/id/50914950/vikings-quarterback-kirk-cousins-turnovers",
-      "sport": "NFL",
-      "published": "2026-12-30T11:00:00.000Z",
-      "firstSeen": "2026-12-30T12:26:50.798Z",
-      "bestRank": 3
     },
     {
       "key": "50643074",
@@ -838,17 +1124,6 @@
       "bestRank": 2
     },
     {
-      "key": "50918357",
-      "id": "50918357",
-      "headline": "Luka Doncic returns to lineup in style, scores 40 as Lakers knock off Rockets",
-      "summary": "Luka Doncic, who said he \"didn't move for four days\" while sidelined, returned with 40 points and 10 assists in the Lakers' 131-113 win over the Rockets.",
-      "url": "https://www.espn.com/nba/story/_/id/50918357/luka-doncic-returns-style-drops-40-lakers-top-rockets",
-      "sport": "NBA",
-      "published": "2026-12-30T08:37:48.000Z",
-      "firstSeen": "2026-12-30T09:23:02.168Z",
-      "bestRank": 1
-    },
-    {
       "key": "50918294",
       "id": "50918294",
       "headline": "Ayew and crew - African players leading the Championship charge to the Premier League",
@@ -880,17 +1155,6 @@
       "published": "2026-12-30T08:01:12.000Z",
       "firstSeen": "2026-12-30T09:23:02.168Z",
       "bestRank": 2
-    },
-    {
-      "key": "50859056",
-      "id": "50859056",
-      "headline": "ESPN ScoutCenter: Chelsea midfield targets for January transfer window",
-      "summary": "After Enzo Fernández's summer departure, Chelsea are looking for a new midfielder in January. What options are available, and who should the club target?",
-      "url": "https://www.espn.com/soccer/story/_/id/50859056/scoutcenter-chelsea-midfield-january-transfer-window",
-      "sport": "Soccer",
-      "published": "2026-12-30T07:58:35.000Z",
-      "firstSeen": "2026-12-30T09:23:02.168Z",
-      "bestRank": 3
     },
     {
       "key": "50918147",
@@ -1078,17 +1342,6 @@
       "published": "2026-12-30T06:35:32.000Z",
       "firstSeen": "2026-12-30T06:30:44.706Z",
       "bestRank": 1
-    },
-    {
-      "key": "50917713",
-      "id": "50917713",
-      "headline": "Damian Lillard scores 24 after missing time due to calf, blood clot concern",
-      "summary": "Damian Lillard scored 24 points in 26 minutes to lead the Trail Blazers to a 132-118 win over the Nets on Tuesday night after missing the last 14 games.",
-      "url": "https://www.espn.com/nba/story/_/id/50917713/blazers-damian-lillard-scores-24-points-missing-due-calf-blood-clot-concern",
-      "sport": "NBA",
-      "published": "2026-12-30T06:31:43.000Z",
-      "firstSeen": "2026-12-30T06:30:44.706Z",
-      "bestRank": 3
     },
     {
       "key": "50917800",
@@ -2235,17 +2488,6 @@
       "bestRank": 10
     },
     {
-      "key": "50028196",
-      "id": "50028196",
-      "headline": "NBA buzz: Latest on trades, news, roster moves and intel for the 2026-27 season",
-      "summary": "NBA basketball is back. The buzz never left. Bookmark this page for the latest news, rumblings and analysis from ESPN's insiders.",
-      "url": "https://www.espn.com/nba/story/_/id/50028196/2026-27-nba-buzz-latest-live-updates-news-intel-trades-deals",
-      "sport": "NBA",
-      "published": "2026-12-30T03:01:32.000Z",
-      "firstSeen": "2026-09-28T12:44:52.879Z",
-      "bestRank": 1
-    },
-    {
       "key": "50915966",
       "id": "50915966",
       "headline": "Evansville Purple Aces vs. UIC Flames: Game Highlights",
@@ -2321,17 +2563,6 @@
       "published": "2026-12-30T02:54:42.000Z",
       "firstSeen": "2026-12-30T03:24:25.679Z",
       "bestRank": 8
-    },
-    {
-      "key": "50911348",
-      "id": "50911348",
-      "headline": "NBA trade grades: Anthony Davis to Warriors, Draymond Green to Wizards",
-      "summary": "Breaking down the stunning blockbuster that sent Anthony Davis to the Warriors for Draymond Green, Kristaps Porzingis, Moses Moody and a 2032 first-rounder.",
-      "url": "https://www.espn.com/nba/story/_/id/50911348/nba-trade-grades-warriors-wizards-davis-green-porzingis",
-      "sport": "NBA",
-      "published": "2026-12-30T02:52:33.000Z",
-      "firstSeen": "2026-12-29T21:21:24.428Z",
-      "bestRank": 6
     },
     {
       "key": "50915907",
@@ -3181,17 +3412,6 @@
       "bestRank": 1
     },
     {
-      "key": "50913417",
-      "id": "50913417",
-      "headline": "5 ways Aaron Glenn has flipped the Jets' narrative, including one about his job security",
-      "summary": "The Jets have gone 4-1 since Week 11, including a thumping of the Patriots, as Aaron Glenn's future in New York appears stronger.",
-      "url": "https://www.espn.com/nfl/story/_/id/50913417/jets-turnaround-aaron-glenn-david-bailey",
-      "sport": "NFL",
-      "published": "2026-12-30T00:04:56.000Z",
-      "firstSeen": "2026-12-30T00:38:42.108Z",
-      "bestRank": 1
-    },
-    {
       "key": "50914109",
       "id": "50914109",
       "headline": "Sellers' record-setting day leads South Carolina to win over East Carolina in the Birmingham Bowl",
@@ -3212,17 +3432,6 @@
       "published": "2026-12-29T23:34:08.000Z",
       "firstSeen": "2026-12-30T00:38:42.108Z",
       "bestRank": 2
-    },
-    {
-      "key": "50820621",
-      "id": "50820621",
-      "headline": "Tracking the best available players planning to transfer",
-      "summary": "The transfer portal opens in two weeks. We're tracking those that have announced their plans.",
-      "url": "https://www.espn.com/college-football/story/_/id/50820621/transfer-portal-best-available-players",
-      "sport": "College football",
-      "published": "2026-12-29T23:32:02.000Z",
-      "firstSeen": "2026-12-21T15:21:37.539Z",
-      "bestRank": 1
     },
     {
       "key": "50913816",
@@ -3659,7 +3868,7 @@
       "headline": "Protect College Sports Act to be signed into law on Monday",
       "summary": "The Protect College Sports Act will be signed into law by President Donald Trump during a ceremony in the White House on Monday.",
       "url": "https://www.espn.com/college-sports/story/_/id/50912697/protect-college-sports-act-signed-law-monday",
-      "sport": "Women's college basketball",
+      "sport": "College football",
       "published": "2026-12-29T21:12:59.000Z",
       "firstSeen": "2026-12-29T21:21:24.428Z",
       "bestRank": 2
@@ -3850,17 +4059,6 @@
       "published": "2026-12-29T20:25:26.000Z",
       "firstSeen": "2026-12-29T21:21:24.428Z",
       "bestRank": 1
-    },
-    {
-      "key": "50912452",
-      "id": "50912452",
-      "headline": "Hornets PG White to miss at least 2 weeks with groin strain",
-      "summary": "Hornets point guard Coby White will miss at least two weeks with a left groin strain that occurred in last week's game against Orlando.",
-      "url": "https://www.espn.com/nba/story/_/id/50912452/hornets-pg-white-miss-least-2-weeks-groin-strain",
-      "sport": "NBA",
-      "published": "2026-12-29T20:24:29.000Z",
-      "firstSeen": "2026-12-29T21:21:24.428Z",
-      "bestRank": 3
     },
     {
       "key": "50912442",
@@ -4055,7 +4253,7 @@
       "headline": "Draymond Green latest among athletes to suit up far from where they became stars",
       "summary": "Draymond Green wearing a uniform other than the Warriors' doesn't feel quite right. It wouldn't be the first time.",
       "url": "https://www.espn.com/nfl/story/_/id/28925920/nba-nhl-nfl-wnba-stars-left-iconic-teams",
-      "sport": "Soccer",
+      "sport": "MLB",
       "published": "2026-12-29T19:44:49.000Z",
       "firstSeen": "2026-12-29T21:21:24.428Z",
       "bestRank": 1
@@ -4237,17 +4435,6 @@
       "bestRank": 1
     },
     {
-      "key": "50910582",
-      "id": "50910582",
-      "headline": "Fantasy football flex and superflex rankings for Week 17",
-      "summary": "Deciding between a couple of closely-ranked players at different positions this week? Eric Karabell's ranks are here to help.",
-      "url": "https://www.espn.com/fantasy/football/story/_/id/50910582/fantasy-football-superflex-rankings-2026-qb-rb-wr-te",
-      "sport": "NFL",
-      "published": "2026-12-29T17:29:40.000Z",
-      "firstSeen": "2026-12-29T18:26:03.425Z",
-      "bestRank": 3
-    },
-    {
       "key": "50902331",
       "id": "50902331",
       "headline": "CFP quarters' big spreads, Heisman finalists and more. Here's how they play out",
@@ -4286,7 +4473,7 @@
       "headline": "Tennessee DT Xavier Gilliam, a projected 1st-round pick, to declare for NFL draft",
       "summary": "Tennessee All-America DT Xavier Gilliam, the top interior defensive lineman in college football, will declare for the NFL draft, reports ESPN's Adam Schefter and Pete Thamel.",
       "url": "https://www.espn.com/college-football/story/_/id/50910559/vols-gilliam-espn-top-ranked-dt-declare-nfl-draft",
-      "sport": "NFL",
+      "sport": "College football",
       "published": "2026-12-29T16:58:55.000Z",
       "firstSeen": "2026-12-29T18:26:03.425Z",
       "bestRank": 1
@@ -4495,7 +4682,7 @@
       "headline": "The cities in which I've loved you",
       "summary": "UFOs, Touchdown Jesus and ghosts in the outfield. A son on the road and a father just out of reach.",
       "url": "https://www.espn.com/mlb/story/_/id/50900547/ufo-field-dreams-notre-dame-piedmont-missouri",
-      "sport": "MLB",
+      "sport": "College football",
       "published": "2026-12-29T15:26:27.000Z",
       "firstSeen": "2026-12-29T18:26:03.425Z",
       "bestRank": 1
@@ -4521,17 +4708,6 @@
       "published": "2026-12-29T15:19:36.000Z",
       "firstSeen": "2026-12-28T18:24:03.223Z",
       "bestRank": 4
-    },
-    {
-      "key": "50901579",
-      "id": "50901579",
-      "headline": "Week 17 odds for every game: Bears early favorites over Lions",
-      "summary": "Odds, spreads, totals and FPI predictions for every NFL game in Week 17.",
-      "url": "https://www.espn.com/espn/betting/story/_/id/50901579/2026-nfl-week-17-schedule-odds-point-spreads-totals",
-      "sport": "NFL",
-      "published": "2026-12-29T15:18:17.000Z",
-      "firstSeen": "2026-12-28T21:21:33.158Z",
-      "bestRank": 7
     },
     {
       "key": "50685952",
@@ -38161,17 +38337,6 @@
       "bestRank": 5
     },
     {
-      "key": "50776311",
-      "id": "50776311",
-      "headline": "Ciryl Gane to become first active UFC champion to compete in RAF",
-      "summary": "Ciryl Gane will become the first active UFC champion to compete in an RAF match when he debuts against Cain Velasquez in February.",
-      "url": "https://www.espn.com/mma/story/_/id/50776311/ciryl-gane-first-active-ufc-champion-compete-raf",
-      "sport": "MMA",
-      "published": "2026-12-17T11:13:18.000Z",
-      "firstSeen": "2026-12-14T03:32:32.517Z",
-      "bestRank": 1
-    },
-    {
       "key": "50796781",
       "id": "50796781",
       "headline": "ESPN ScoutCenter: Who could Bayern Munich sign to replace the injured Harry Kane?",
@@ -63415,237 +63580,6 @@
       "published": "2026-12-09T15:26:51.000Z",
       "firstSeen": "2026-12-09T00:40:37.548Z",
       "bestRank": 3
-    },
-    {
-      "key": "50731933",
-      "id": "50731933",
-      "headline": "Mike Gesicki's Week 14 fantasy preview",
-      "summary": "Mike Gesicki's Week 14 fantasy preview",
-      "url": "https://www.espn.com/video/clip/_/id/50731933/mike-gesicki-week-14-fantasy-preview",
-      "sport": "NFL",
-      "published": "2026-12-09T15:16:47.000Z",
-      "firstSeen": "2026-12-09T15:25:11.524Z",
-      "bestRank": 2
-    },
-    {
-      "key": "50731851",
-      "id": "50731851",
-      "headline": "Jaylen Waddle's Week 14 fantasy preview",
-      "summary": "Jaylen Waddle's Week 14 fantasy preview",
-      "url": "https://www.espn.com/video/clip/_/id/50731851/jaylen-waddle-week-14-fantasy-preview",
-      "sport": "NFL",
-      "published": "2026-12-09T15:01:14.000Z",
-      "firstSeen": "2026-12-09T15:25:11.524Z",
-      "bestRank": 3
-    },
-    {
-      "key": "50700348",
-      "id": "50700348",
-      "headline": "Those who played in Army-Navy after 9/11, then went to war",
-      "summary": "Ahead of the anniversary, ESPN talked to dozens of players about bonds built and lives transformed.",
-      "url": "https://www.espn.com/college-football/story/_/id/50700348/army-navy-september-11-25-anniversary",
-      "sport": "College football",
-      "published": "2026-12-09T14:50:48.000Z",
-      "firstSeen": "2026-12-09T12:33:14.198Z",
-      "bestRank": 1
-    },
-    {
-      "key": "50731748",
-      "id": "50731748",
-      "headline": "Trevor Lawrence's Week 14 fantasy preview",
-      "summary": "Trevor Lawrence's Week 14 fantasy preview",
-      "url": "https://www.espn.com/video/clip/_/id/50731748/trevor-lawrence-week-14-fantasy-preview",
-      "sport": "NFL",
-      "published": "2026-12-09T14:47:52.000Z",
-      "firstSeen": "2026-12-09T15:25:11.524Z",
-      "bestRank": 4
-    },
-    {
-      "key": "50492452",
-      "id": "50492452",
-      "headline": "Ranking men's college basketball All-American, player of the year candidates",
-      "summary": "Five weeks in, Andrej Stojakovic is the best player in America, while mid-major stars enter the conversation.",
-      "url": "https://www.espn.com/mens-college-basketball/story/_/id/50492452/ranking-all-american-player-year-candidates",
-      "sport": "College basketball",
-      "published": "2026-12-09T14:32:08.000Z",
-      "firstSeen": "2026-12-09T15:25:11.524Z",
-      "bestRank": 1
-    },
-    {
-      "key": "50731224",
-      "id": "50731224",
-      "headline": "Facts vs. Feelings: Six players who can help you win this week and two that won't",
-      "summary": "Fernando Mendoza, Carnell Tate and Kyle Monangai are ascendent, Jonathan Taylor might be back, Bijan Robinson is a concern and nobody should be trusting Jaylen Waddle anymore.",
-      "url": "https://www.espn.com/fantasy/football/story/_/id/50731224/facts-feelings-fantasy-advice-week-14",
-      "sport": "NFL",
-      "published": "2026-12-09T14:29:11.000Z",
-      "firstSeen": "2026-12-09T15:25:11.524Z",
-      "bestRank": 5
-    },
-    {
-      "key": "50714907",
-      "id": "50714907",
-      "headline": "Texas rises to No. 3, Notre Dame up to No. 9 in women's AP Top 25 poll",
-      "summary": "Texas is up to No. 3 in the latest Associated Press Top 25 women's basketball poll released Monday, trailing No. 1 South Carolina and No. 2 Michigan in the rankings.",
-      "url": "https://www.espn.com/womens-college-basketball/story/_/id/50714907/texas-no-3-notre-dame-no-9-women-ap-top-25-poll",
-      "sport": "Women's college basketball",
-      "published": "2026-12-09T14:19:18.000Z",
-      "firstSeen": "2026-12-07T18:25:23.350Z",
-      "bestRank": 1
-    },
-    {
-      "key": "50716737",
-      "id": "50716737",
-      "headline": "South Carolina, Michigan, LSU top NCAA's initial NET rankings",
-      "summary": "South Carolina is No. 1 and the Big Ten leads the way for conferences with seven teams in the top 16 of the first NET rankings of the 2026-2027 women's basketball season.",
-      "url": "https://www.espn.com/womens-college-basketball/story/_/id/50716737/south-carolina-michigan-top-ncaa-initial-net-rankings",
-      "sport": "Women's college basketball",
-      "published": "2026-12-09T14:18:47.000Z",
-      "firstSeen": "2026-12-08T00:40:05.323Z",
-      "bestRank": 1
-    },
-    {
-      "key": "50731619",
-      "id": "50731619",
-      "headline": "AJ Barner's Week 14 fantasy preview",
-      "summary": "AJ Barner's Week 14 fantasy preview",
-      "url": "https://www.espn.com/video/clip/_/id/50731619/aj-barner-week-14-fantasy-preview",
-      "sport": "NFL",
-      "published": "2026-12-09T14:17:04.000Z",
-      "firstSeen": "2026-12-09T15:25:11.524Z",
-      "bestRank": 6
-    },
-    {
-      "key": "50725390",
-      "id": "50725390",
-      "headline": "Women's Power Rankings: Irish break into top 10 ahead of UConn clash",
-      "summary": "Notre Dame moves up ahead of hosting UConn on Wednesday in the Jimmy V Women's Classic.",
-      "url": "https://www.espn.com/womens-college-basketball/story/_/id/50725390/womens-basketball-2026-2027-power-rankings-notre-dame",
-      "sport": "Women's college basketball",
-      "published": "2026-12-09T14:16:35.000Z",
-      "firstSeen": "2026-12-09T15:25:11.524Z",
-      "bestRank": 1
-    },
-    {
-      "key": "50731581",
-      "id": "50731581",
-      "headline": "Paul Finebaum: Jake Dickert-Michigan situation is not Lane Kiffin 2.0",
-      "summary": "Paul Finebaum: Jake Dickert-Michigan situation is not Lane Kiffin 2.0",
-      "url": "https://www.espn.com/video/clip/_/id/50731581/jake-dickert-michigan-situation-not-lane-kiffin-20",
-      "sport": "College football",
-      "published": "2026-12-09T14:14:25.000Z",
-      "firstSeen": "2026-12-09T15:25:11.524Z",
-      "bestRank": 3
-    },
-    {
-      "key": "50731560",
-      "id": "50731560",
-      "headline": "Jordan Rodgers: Belichick the only way Dak should stay on Cowboys",
-      "summary": "Jordan Rodgers: Belichick the only way Dak should stay on Cowboys",
-      "url": "https://www.espn.com/video/clip/_/id/50731560/belichick-only-way-dak-stay-cowboys",
-      "sport": "NFL",
-      "published": "2026-12-09T14:05:20.000Z",
-      "firstSeen": "2026-12-09T15:25:11.524Z",
-      "bestRank": 7
-    },
-    {
-      "key": "50726225",
-      "id": "50726225",
-      "headline": "Carson Beck or Kedon Slovis? Cardinals' QB saga continues",
-      "summary": "Having to utilize 5 QBs has created chaos for Arizona, so what should coach Mike LaFleur do?",
-      "url": "https://www.espn.com/nfl/story/_/id/50726225/cardinals-carson-beck-kedon-slovis",
-      "sport": "NFL",
-      "published": "2026-12-09T13:56:16.000Z",
-      "firstSeen": "2026-12-09T12:33:14.198Z",
-      "bestRank": 6
-    },
-    {
-      "key": "50731559",
-      "id": "50731559",
-      "headline": "Jonathan Taylor's Week 14 fantasy preview",
-      "summary": "Jonathan Taylor's Week 14 fantasy preview",
-      "url": "https://www.espn.com/video/clip/_/id/50731559/jonathan-taylor-week-14-fantasy-preview",
-      "sport": "NFL",
-      "published": "2026-12-09T13:54:57.000Z",
-      "firstSeen": "2026-12-09T15:25:11.524Z",
-      "bestRank": 8
-    },
-    {
-      "key": "50731341",
-      "id": "50731341",
-      "headline": "Rodgers: Cousins absolutely makes Vikings a legit Super Bowl contender",
-      "summary": "Rodgers: Cousins absolutely makes Vikings a legit Super Bowl contender",
-      "url": "https://www.espn.com/video/clip/_/id/50731341/cousins-absolutely-makes-vikings-legit-super-bowl-contender",
-      "sport": "NFL",
-      "published": "2026-12-09T13:40:19.000Z",
-      "firstSeen": "2026-12-09T15:25:11.524Z",
-      "bestRank": 10
-    },
-    {
-      "key": "50725312",
-      "id": "50725312",
-      "headline": "Bears cut ex-starting CB Tyrique Stevenson after recent decrease in playing time",
-      "summary": "The Bears waived veteran cornerback Tyrique Stevenson on Tuesday.",
-      "url": "https://www.espn.com/nfl/story/_/id/50725312/sources-bears-cutting-former-starting-cb-tyrique-stevenson",
-      "sport": "NFL",
-      "published": "2026-12-09T13:28:38.000Z",
-      "firstSeen": "2026-12-09T00:40:37.548Z",
-      "bestRank": 6
-    },
-    {
-      "key": "50731353",
-      "id": "50731353",
-      "headline": "Tyrique Stevenson waived by Bears",
-      "summary": "Tyrique Stevenson waived by Bears",
-      "url": "https://www.espn.com/video/clip/_/id/50731353/tyrique-stevenson-waived-bears",
-      "sport": "NFL",
-      "published": "2026-12-09T13:28:03.000Z",
-      "firstSeen": "2026-12-09T15:25:11.524Z",
-      "bestRank": 9
-    },
-    {
-      "key": "50726164",
-      "id": "50726164",
-      "headline": "Cockcroft loves the Bears defense for fantasy managers in Week 14",
-      "summary": "Cockcroft loves the Bears defense for fantasy managers in Week 14",
-      "url": "https://www.espn.com/video/clip/_/id/50726164/cockcroft-loves-bears-defense-fantasy-managers-week-14",
-      "sport": "NFL",
-      "published": "2026-12-09T13:13:31.000Z",
-      "firstSeen": "2026-12-09T00:40:37.548Z",
-      "bestRank": 2
-    },
-    {
-      "key": "50726223",
-      "id": "50726223",
-      "headline": "Cockcroft's standout players to go for in IDP leagues in Week 14",
-      "summary": "Cockcroft's standout players to go for in IDP leagues in Week 14",
-      "url": "https://www.espn.com/video/clip/_/id/50726223/cockcroft-standout-players-go-idp-leagues-week-14",
-      "sport": "NFL",
-      "published": "2026-12-09T13:13:00.000Z",
-      "firstSeen": "2026-12-09T00:40:37.548Z",
-      "bestRank": 1
-    },
-    {
-      "key": "50717440",
-      "id": "50717440",
-      "headline": "Top moments, highlights as Spurs, Celtics advance to NBA Cup final in Indianapolis",
-      "summary": "The San Antonio Spurs and Boston Celtics advanced after winning their respective NBA Cup semifinals on Tuesday.",
-      "url": "https://www.espn.com/nba/story/_/id/50717440/nba-cup-semifinals-live-updates-highlights",
-      "sport": "NBA",
-      "published": "2026-12-09T13:10:36.000Z",
-      "firstSeen": "2026-12-09T00:40:37.548Z",
-      "bestRank": 1
-    },
-    {
-      "key": "50683796",
-      "id": "50683796",
-      "headline": "Ranking 10 of Europe's top teams by depth: Who is No. 1 for each position?",
-      "summary": "Which positions are some of Europe's top clubs strongest and weakest in? We put that question to the test and explore why Arsenal struggle up front and Barcelona need more defensive quality.",
-      "url": "https://www.espn.com/soccer/story/_/id/50683796/ranking-european-team-squad-depth-transfers",
-      "sport": "Soccer",
-      "published": "2026-12-09T12:59:53.000Z",
-      "firstSeen": "2026-12-09T09:27:45.040Z",
-      "bestRank": 2
     }
   ]
 }
