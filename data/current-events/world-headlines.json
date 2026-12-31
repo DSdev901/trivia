@@ -1,12 +1,23 @@
 {
   "source": "Google News World/US/Science + Wikipedia Current Events",
-  "generatedAt": "2026-12-31T03:33:36.297Z",
+  "generatedAt": "2026-12-31T06:41:45.454Z",
   "retentionDays": 21,
   "windowStart": "2026-12-10",
   "windowEnd": "2026-12-31",
   "snapshotIntervalHours": 3,
-  "count": 3304,
+  "count": 3318,
   "items": [
+    {
+      "headline": "23 people are killed and 25 others are injured after a tour bus crashed and plunged down a cliff in Erzurum, Erzurum…",
+      "date": "2026-12-31",
+      "bucket": "Disaster",
+      "summary": "23 people are killed and 25 others are injured after a tour bus crashed and plunged down a cliff in Erzurum, Erzurum Province, Turkey.",
+      "url": "https://www.trthaber.com/haber/turkiye/erzurumda-sarampole-devrilen-otobusteki-23-kisi-oldu-968525.html",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-29T00:54:39.810Z"
+    },
     {
       "headline": "California's Rose Parade postponed for first time ever over relentless storm",
       "date": "2026-12-31",
@@ -16,6 +27,16 @@
       "firstSeen": "2026-12-31T00:42:17.809Z",
       "top": true,
       "bestRank": 3
+    },
+    {
+      "headline": "A penguin with a unique call and an insect 'resembling Taylor Swift': Such animals were unknown to science, b",
+      "date": "2026-12-31",
+      "bucket": "World",
+      "summary": "Reported by KMBC.",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1UWWZpRVlJWUFuSzFzWHowTHVHbGgzYVZFT2RFeEJxUVBkYUtVcFNxbkNLa0hxRGdJb214anhocVJlVm9tUG5wN0N3ZjYyN1k5MmUtWHVZelVJQzZTRFRXTU9YaVM4RHRVR2FXZURPUGZwbVk?oc=5",
+      "top": true,
+      "bestRank": 4,
+      "firstSeen": "2026-12-31T06:41:45.454Z"
     },
     {
       "headline": "Blizzard conditions and flooding hit Northern California while rain moves into southern areas",
@@ -34,8 +55,18 @@
       "summary": "Reported by The Washington Post.",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNbW45RG1LMmx4NkZkRmNoTWxndzRZWHlYX2hrUkNuQ2pjbmlGbjU2ZTlxckVmT3E1VlVEVF9qYUVFczZCaGRZV1NLVXlsYXhzcjlHT01vSmV3ai1PcjBpc2w3M0Q3MG1Pc3JMN0UteVV3cV9mXzhrZm41bFlWUTcwSUxCYnp3WUl0RE03M2xLdExRVDlpbDl3bGRadUZoLUg3ZWZjMXJRcGhtX3lnN0VJSzhObVpkUFpoSklPU2hQSFJQY0lh?oc=5",
       "top": true,
-      "bestRank": 11,
+      "bestRank": 8,
       "firstSeen": "2026-12-31T03:33:36.297Z"
+    },
+    {
+      "headline": "Judge allows planning commission meeting to move forward to approve Trump-supported projects",
+      "date": "2026-12-31",
+      "bucket": "Politics",
+      "summary": "Reported by AP News.",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPelpQZVhWX0ZzNENTa2RUZ09Cbm1MMy1wYTdDSm0yaUZUdTZkejJsMkVpaU9DMDdEZXlaLVBkcVlrUkxpbGg5bUFfYWpISDNhbmQ3U1c4SEZ4MjVDQ2tJV2tFLVlaNExjV2pjTDFkWEFabFNZTlFJSlY5bHFyNGVwZEV3WDExLW9sUF9rMGlNeXdxbjdnV2w0WXk4ZnRjOTZ2WHVOZnlYbnk?oc=5",
+      "top": true,
+      "bestRank": 13,
+      "firstSeen": "2026-12-31T06:41:45.454Z"
     },
     {
       "headline": "Trump reportedly mulling new attacks on Iran",
@@ -58,12 +89,32 @@
       "firstSeen": "2026-12-31T03:33:36.297Z"
     },
     {
+      "headline": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+      "date": "2026-12-31",
+      "bucket": "Conflict",
+      "summary": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
+      "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
+      "firstSeen": "2026-12-31T06:41:45.454Z",
+      "top": true,
+      "bestRank": 28
+    },
+    {
+      "headline": "Trump signs legislation to ban Chinese cars from US market",
+      "date": "2026-12-31",
+      "bucket": "World",
+      "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
+      "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+      "firstSeen": "2026-12-31T06:41:45.454Z"
+    },
+    {
       "headline": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
       "date": "2026-12-31",
       "bucket": "World",
       "summary": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
       "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
-      "firstSeen": "2026-12-31T03:33:36.297Z"
+      "firstSeen": "2026-12-31T03:33:36.297Z",
+      "top": false,
+      "bestRank": null
     },
     {
       "headline": "Donald Trump says US in ‘extremely good talks’ with Cuba",
@@ -236,6 +287,38 @@
       "firstSeen": "2026-12-31T03:33:36.297Z"
     },
     {
+      "headline": "Tiny Oregon Town Reels Under the Spotlight After a Police Shooting",
+      "date": "2026-12-30",
+      "bucket": "Politics",
+      "summary": "Reported by The New York Times.",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNODQ4cy01R1ViRkR1RUctR2hFVDFmN2JFdVA3S0NTQTl3TG9maklIQWpreS15LTcwc2k4X09aZjVaQXF3ZUJ2VVRrakxkN19UTlRmX1FoNnhHekVublU2RkhiMFNrOTBVdmlCdHJueFJ3QjFtaXBQSTlENXg0bURrVEIzWkVtdDg?oc=5",
+      "top": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-30T23:15:34.643Z"
+    },
+    {
+      "headline": "At least two people are killed and three others are injured when an Ecuadorian Air Force Beechcraft Super King Air…",
+      "date": "2026-12-30",
+      "bucket": "Disaster",
+      "summary": "At least two people are killed and three others are injured when an Ecuadorian Air Force Beechcraft Super King Air overshoots the runway and crashes into a building.",
+      "url": "https://gulfnews.com/world/americas/ecuador-military-plane-crashes-near-cuenca-airport-leaving-dead-and-injured-1.500801129",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-23T03:33:15.042Z"
+    },
+    {
+      "headline": "Three people are killed and five others are injured during unrest at a Seyi Vibez concert in Lagos, Nigeria",
+      "date": "2026-12-30",
+      "bucket": "Law",
+      "summary": "Three people are killed and five others are injured during unrest at a Seyi Vibez concert in Lagos, Nigeria. Police have launched a manhunt for the singer.",
+      "url": "https://punchng.com/police-launch-manhunt-for-seyi-vibez-after-three-die-at-lagos-concert/",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-31T06:41:45.454Z"
+    },
+    {
       "headline": "Fidel Castro's daughter, living in exile, says Cuba's government needs to be \"pushed out\"",
       "date": "2026-12-30",
       "bucket": "Politics",
@@ -279,8 +362,8 @@
       "headline": "California Storm Threatens Heavy Rain and Flooding Through New Year’s Day",
       "date": "2026-12-30",
       "bucket": "Politics",
-      "summary": "Reported by Los Angeles Times.",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORzJmdHA3Zjg1LTkxWDVvSkdFNHBfSU5TVlJxSlJYT1gtUlNXa1B1aXhPTXo0NktTaThMTjlHaUNKY3J1cVpEaC1CaUlDX1czbGNuTnZOQzdndlJOSTB6cFVUZENQbF96T1RaT2xvSGRrYVE5by0yLU5hczk0VWI2c2ItaTdpNUdUTlhpRm0yQW84V2hO?oc=5",
+      "summary": "Reported by San Francisco Chronicle.",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTVNBdEV5eVRkeGtoMmsybHY0QTlTdXVIV2szbDJIYTR4TUMxSnU2YUxXQkI2UkxONFRyTnFOc1RHbEgxVWhJSHoxOWVNRjhYdGY0dTJuTGhuTERBQkVYelQyUW96QVpjSEJkbEZ3UDNxOWFhZGk2N1NwbDVKclYzdUFYeUEzcGZKQkVZZ3VuYjZZRWc?oc=5",
       "top": true,
       "bestRank": 2,
       "firstSeen": "2026-12-28T15:33:02.161Z"
@@ -346,14 +429,24 @@
       "firstSeen": "2026-12-30T15:32:46.860Z"
     },
     {
-      "headline": "Tiny Oregon Town Reels Under the Spotlight After a Police Shooting",
+      "headline": "Institutional failure allowed for Epstein abuse at New Mexico ranch, new report shows",
       "date": "2026-12-30",
       "bucket": "Politics",
-      "summary": "Reported by The New York Times.",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNODQ4cy01R1ViRkR1RUctR2hFVDFmN2JFdVA3S0NTQTl3TG9maklIQWpreS15LTcwc2k4X09aZjVaQXF3ZUJ2VVRrakxkN19UTlRmX1FoNnhHekVublU2RkhiMFNrOTBVdmlCdHJueFJ3QjFtaXBQSTlENXg0bURrVEIzWkVtdDg?oc=5",
+      "summary": "Reported by NPR.",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZ0FjTGxUY2twT3hYbjRoVGVGblduZXBtX0tXcTNzRFJweFpsY0tHUDREaTFJa2RYODRIRnF6bEFkZkdHOVpWX1VvcHhGb1g0amZ4ekxGSXRWc1I0R3F0WGxVM0g4bExySFVIUkxKXzNWTlJPUUt3Yl9sVktHcU1CVw?oc=5",
       "top": true,
       "bestRank": 3,
-      "firstSeen": "2026-12-30T23:15:34.643Z"
+      "firstSeen": "2026-12-31T00:42:17.809Z"
+    },
+    {
+      "headline": "California Sierra blizzard could dump up to 11 feet of snow",
+      "date": "2026-12-30",
+      "bucket": "Politics",
+      "summary": "Reported by The Weather Channel.",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNeHhfQVNxYmtpNEJGYm9nc3BvNk5UZTM0aUl5MEE5eXNpS1JuUHZmWXpLRVFvUEloUDlFMzl4d1NGMkRqV25kNG1BV2hiUm55LVlweVIta1pJSTFacDFlYmxsN2wzRk0tNm82bnczVXBLektLMTJGN1BzaTFrUkVzVmtHYXhTZU5DRFJISQ?oc=5",
+      "top": true,
+      "bestRank": 3,
+      "firstSeen": "2026-12-27T15:32:41.202Z"
     },
     {
       "headline": "EXCLUSIVE: Trump was briefed on Israeli intelligence asserting a Cuba drone threat, sources say",
@@ -411,6 +504,26 @@
       "bucket": "World",
       "summary": "Reported by The Times of Israel.",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPa2x0XzVCUXpzbnItS3JBUzJXU1JqQkdwYWM2bzZGVVByV3ZVLS1mckYyU3c2SGJvbV9DbnZUamhETjR6bXd4OEFIMmx1NGV6Q25BdDJnaDhCRTFhY3pDNjNzdk5PVlZtV2RjNzRTOXUtOVJ2b0M4M29xYUlsS0xER1NMVlphbjdGXy1OR0RtOTZVZDhQMHR6dzNmUktLaEwtUDUzLWVjVDZiYkdiT3JBd2xqM09Ud9IBuwFBVV95cUxQNXVQUzRYRmtaR2FLN1pWV2g2ZHR6TzczVzYxTGtvTVR2N2VHd1BPcHNyNXdYd3QyOUw3Q28xZ2E2NmFBWXpOb2pnZkZUS1NDUTgwa3E2UkFVc3k1VW5PTjl3WUVzdkZ2NEp5RHVVc2lIbjdJTFJ5WmRYUENQSGhJS1ZBMU42ZThoQ0tTTXE1UVpqREtwOXVZVjQtdkRPeF9Td3BsU3hpVlE4Y2NBcGZEaUo5bTZjYl9qcjQ4?oc=5",
+      "top": true,
+      "bestRank": 4,
+      "firstSeen": "2026-12-31T03:33:36.297Z"
+    },
+    {
+      "headline": "Cardinal Sean O'Malley on Cuba's crisis and the church's pursuit of peace",
+      "date": "2026-12-30",
+      "bucket": "Politics",
+      "summary": "Reported by PBS.",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPOUdjWmx0TU51YWJZUjZOZ0hER3JqY2Ewa2ZhaGlPSmFWdHRGeC10aFpnY2lhZTJGb0twMDM4M2tFejBsNzBucXhsODJtVWxGbVFTeG9oOGIyTURzWUpkYWRQcjFRd3cxRFRERU1YZWZQWndaMHEzanpLQWFSaFhWZGFaZnBzT3JBSHpfQ0RDUTVDYXByV2J2aUdtNnFNSWYxZHpYa2NLM0w?oc=5",
+      "top": true,
+      "bestRank": 4,
+      "firstSeen": "2026-12-31T03:33:36.297Z"
+    },
+    {
+      "headline": "Mars Life Could Be a Sleepy Microbe Awake Only Four Days a Year",
+      "date": "2026-12-30",
+      "bucket": "Science",
+      "summary": "Reported by Phys.org.",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAtZHo2TTJhLXJrdXY4NTFpaVNpM19yZGwwdXEtNlhZTUZ2ZVdQS0gwYVlJcUYyMUs4YURDa195aC1wVXJOWTZldkRrdGJhWjNQYUFuT3RlZXpQRXZSV0RtNHlIdThiN2hNUFI5eFVGb1BPMnNMVTRCMg?oc=5",
       "top": true,
       "bestRank": 4,
       "firstSeen": "2026-12-31T03:33:36.297Z"
@@ -476,6 +589,26 @@
       "firstSeen": "2026-12-31T03:33:36.297Z"
     },
     {
+      "headline": "These are the best space images of 2026 captured by photographers from across the globe",
+      "date": "2026-12-30",
+      "bucket": "Science",
+      "summary": "Reported by BBC Sky at Night Magazine.",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQi11anN5ck5zend5TkxhSkNIdmlteElzM3VrMUtFc0tvTEdlaElhOHVna0FtbmJLZ2VhZlRnanVyZWpfcW5ncXluUFJNQ21QZ1VGNHNoanJveDVDLUhLaHBVSjFPTENpQmhmYmhYZFZSSS1hNzVWUXM2N1FVZnpHemlWNEdRZkU?oc=5",
+      "top": true,
+      "bestRank": 5,
+      "firstSeen": "2026-12-31T06:41:45.454Z"
+    },
+    {
+      "headline": "Bryan Kohberger’s Family Discussed Idaho Murders Before His Arrest",
+      "date": "2026-12-30",
+      "bucket": "Politics",
+      "summary": "Reported by The New York Times.",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE45bHhJeDcweENNU2pIYzJzVzU5VWRXcmVPZTFieHc1TWstbVNFTW01aVZJbVhDS1c3b2cwYmNQUFZVWC05X3VZZDF1Y0Z6NFo1N0ExellNTU0tNTNjUDhfVEp6YWJ6MUVPM21adU84a1B1Wlk5ZjlaRGFfZ1FBUQ?oc=5",
+      "top": true,
+      "bestRank": 5,
+      "firstSeen": "2026-12-31T06:41:45.454Z"
+    },
+    {
       "headline": "Jaguar spotted in Arizona, 3rd endangered cat seen in area over last 18 months",
       "date": "2026-12-30",
       "bucket": "Politics",
@@ -516,16 +649,6 @@
       "firstSeen": "2026-12-30T23:15:34.643Z"
     },
     {
-      "headline": "Cardinal Sean O'Malley on Cuba's crisis and the church's pursuit of peace",
-      "date": "2026-12-30",
-      "bucket": "Politics",
-      "summary": "Reported by PBS.",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPOUdjWmx0TU51YWJZUjZOZ0hER3JqY2Ewa2ZhaGlPSmFWdHRGeC10aFpnY2lhZTJGb0twMDM4M2tFejBsNzBucXhsODJtVWxGbVFTeG9oOGIyTURzWUpkYWRQcjFRd3cxRFRERU1YZWZQWndaMHEzanpLQWFSaFhWZGFaZnBzT3JBSHpfQ0RDUTVDYXByV2J2aUdtNnFNSWYxZHpYa2NLM0w?oc=5",
-      "top": true,
-      "bestRank": 6,
-      "firstSeen": "2026-12-31T03:33:36.297Z"
-    },
-    {
       "headline": "A woman put a sea turtle back in the water and it wouldn't stay. It was a tortoise, and hers was one of 7 kindnesses that can kill - A-Z Animals",
       "date": "2026-12-30",
       "bucket": "Science",
@@ -564,16 +687,6 @@
       "top": true,
       "bestRank": 7,
       "firstSeen": "2026-12-31T00:42:17.809Z"
-    },
-    {
-      "headline": "Mars Life Could Be a Sleepy Microbe Awake Only Four Days a Year",
-      "date": "2026-12-30",
-      "bucket": "Science",
-      "summary": "Reported by Phys.org.",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAtZHo2TTJhLXJrdXY4NTFpaVNpM19yZGwwdXEtNlhZTUZ2ZVdQS0gwYVlJcUYyMUs4YURDa195aC1wVXJOWTZldkRrdGJhWjNQYUFuT3RlZXpQRXZSV0RtNHlIdThiN2hNUFI5eFVGb1BPMnNMVTRCMg?oc=5",
-      "top": true,
-      "bestRank": 7,
-      "firstSeen": "2026-12-31T03:33:36.297Z"
     },
     {
       "headline": "Meet Seis, the newest documented Jaguar in Southern Arizona",
@@ -636,6 +749,16 @@
       "firstSeen": "2026-12-30T23:15:34.643Z"
     },
     {
+      "headline": "Black Holes Could Burrow Into The Bellies of Giant Stars And Form 'Black Hole Stars'",
+      "date": "2026-12-30",
+      "bucket": "Science",
+      "summary": "Reported by ScienceAlert.",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQaXJBYmdZaFZOS1NIaTBvMHVjdFRkTjNmam5FY1lVeW12ZU1ndTBVSmt2Vll6Sm5nWEZlREJhRnktZzBoUFgzekFOUTBsN1RPc3pVZXpidGFRdENwSWZUd0xESVBrbndvUUZPT3BTMERkLW1wNXE2SmxldktTcC1qX1BYN1Q0QTVrek1lYzlVOENtWEgwY0M2ZUk4eDBSNEptWHdaaG1uU084eHR0cWRRLQ?oc=5",
+      "top": true,
+      "bestRank": 8,
+      "firstSeen": "2026-12-30T23:15:34.643Z"
+    },
+    {
       "headline": "Operations Update: Wednesday, December 30 Mountain Closure",
       "date": "2026-12-30",
       "bucket": "Politics",
@@ -656,21 +779,21 @@
       "firstSeen": "2026-12-30T15:32:46.860Z"
     },
     {
-      "headline": "Black Holes Could Burrow Into The Bellies of Giant Stars And Form 'Black Hole Stars'",
-      "date": "2026-12-30",
-      "bucket": "Science",
-      "summary": "Reported by ScienceAlert.",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQaXJBYmdZaFZOS1NIaTBvMHVjdFRkTjNmam5FY1lVeW12ZU1ndTBVSmt2Vll6Sm5nWEZlREJhRnktZzBoUFgzekFOUTBsN1RPc3pVZXpidGFRdENwSWZUd0xESVBrbndvUUZPT3BTMERkLW1wNXE2SmxldktTcC1qX1BYN1Q0QTVrek1lYzlVOENtWEgwY0M2ZUk4eDBSNEptWHdaaG1uU084eHR0cWRRLQ?oc=5",
-      "top": true,
-      "bestRank": 9,
-      "firstSeen": "2026-12-30T23:15:34.643Z"
-    },
-    {
       "headline": "Ro Khanna and Andy Beshear plan to announce presidential runs in January",
       "date": "2026-12-30",
       "bucket": "Politics",
       "summary": "Reported by Politico.",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOLWVjZXlLYjhFVEhPQThCQTJ0U0s3eklmMEtBLWNhcEZHUkJfZWZVLThsZ0hsd2xBdEt5NHBDR3BUZXZMTFFZdTJONkJ5eHRWZlZtTlBUT2NOWW1oY3Uwd2hvRzgzcUJqWmFIU3RKdzBKOE10RXFRdnBfVHRNd3NQUDE2Y2JoVEh6b0FoLXpUZW8yaG41WWJr?oc=5",
+      "top": true,
+      "bestRank": 9,
+      "firstSeen": "2026-12-30T23:15:34.643Z"
+    },
+    {
+      "headline": "Scientists Spent Nearly 30 Years Chasing Dark Energy. It May Have Been Hiding in an Unlikely Place All Along.",
+      "date": "2026-12-30",
+      "bucket": "Science",
+      "summary": "Reported by Yahoo.",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdnFla1FaZ2QxbVpnLXl3aDhud2RsU29ueWFobjZtc3hnRDV0QlZ6bWc5dW5CVG9aRGxvcDAwazdLbDZkblJBV2FweGEtNExYMmhYcWZKUXZZOTZ1OGZEZWRoRDFHVDB0MXUyemVJcm1mYWRHb1VKVnRNOGZSUWV2NUdXcEZoS2RrZzhUbG5RdGZqcHpZSlE?oc=5",
       "top": true,
       "bestRank": 9,
       "firstSeen": "2026-12-30T23:15:34.643Z"
@@ -684,26 +807,6 @@
       "top": true,
       "bestRank": 10,
       "firstSeen": "2026-12-29T21:32:57.070Z"
-    },
-    {
-      "headline": "Scientists Spent Nearly 30 Years Chasing Dark Energy. It May Have Been Hiding in an Unlikely Place All Along.",
-      "date": "2026-12-30",
-      "bucket": "Science",
-      "summary": "Reported by Yahoo.",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdnFla1FaZ2QxbVpnLXl3aDhud2RsU29ueWFobjZtc3hnRDV0QlZ6bWc5dW5CVG9aRGxvcDAwazdLbDZkblJBV2FweGEtNExYMmhYcWZKUXZZOTZ1OGZEZWRoRDFHVDB0MXUyemVJcm1mYWRHb1VKVnRNOGZSUWV2NUdXcEZoS2RrZzhUbG5RdGZqcHpZSlE?oc=5",
-      "top": true,
-      "bestRank": 10,
-      "firstSeen": "2026-12-30T23:15:34.643Z"
-    },
-    {
-      "headline": "Institutional failure allowed for Epstein abuse at New Mexico ranch, new report shows",
-      "date": "2026-12-30",
-      "bucket": "Politics",
-      "summary": "Reported by NPR.",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZ0FjTGxUY2twT3hYbjRoVGVGblduZXBtX0tXcTNzRFJweFpsY0tHUDREaTFJa2RYODRIRnF6bEFkZkdHOVpWX1VvcHhGb1g0amZ4ekxGSXRWc1I0R3F0WGxVM0g4bExySFVIUkxKXzNWTlJPUUt3Yl9sVktHcU1CVw?oc=5",
-      "top": true,
-      "bestRank": 10,
-      "firstSeen": "2026-12-31T00:42:17.809Z"
     },
     {
       "headline": "DSA calls Cuba an ‘example of alternative’ to US imperialism in statement on strikes",
@@ -754,6 +857,16 @@
       "top": true,
       "bestRank": 11,
       "firstSeen": "2026-12-30T23:15:34.643Z"
+    },
+    {
+      "headline": "Trump Issues Surprise Vetoes in New Challenge to Congress",
+      "date": "2026-12-30",
+      "bucket": "Politics",
+      "summary": "Reported by WSJ.",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSlo0U1FSUVBSZlpaYk43dDBkYjFwdmJXNmxDSnRTNXlzeGppQ01aT2RCcUVLaER6Tm9kMDdwUjBmTTRlSEQzVE96dS11cl9taGVydFowcGxQSHI3WS1RcUJiOXd0WE91LW9RQ1l3TjNYdUVtQ2dLNFJaYWNXdURrNTlzU1QzcXNBWnZmR0U4U3lRTkpHVEtTTERYcTJHNHFlc2JXeg?oc=5",
+      "top": true,
+      "bestRank": 11,
+      "firstSeen": "2026-12-31T03:33:36.297Z"
     },
     {
       "headline": "Two F-16 fighter jets collide on tarmac at US airport in Arizona",
@@ -839,8 +952,8 @@
       "headline": "Snap Will Pay $350 Million and Change Snapchat App Over Social Media Addiction Claims",
       "date": "2026-12-30",
       "bucket": "Politics",
-      "summary": "Reported by CNBC.",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQM2pGa3RDejc4SzMzTTJoNGFyOTd1Y2t5c3J2dnZvRndSUnJqb3VwYnZLZzIyQ01Jc3ZnS1BwSDBnUHR4RF80UDdBM2JKc0pmTjlNaDdzbDFjeG15YjNBVDJkN3FseFdUUkpvTmJyemhJTDJ2SW5YWTNDVDJ3a2xfY0xhNmpJYmNYaHdQWk5lWUpfX1dfMTh2QVRmUmJGVDhZbzVmeDlB0gGrAUFVX3lxTE1oRlVfNHVORnVmWjBsTnYyWFZyOUdIVXg4TG1zTXJHMUFwTGVDQVdMR3g4QmYySElyaGh6aDBGRjF5UVdqbHg5WG9ldFotZVVYY0VoeHJCQlBYbjNvcG9DcWtnUklDUndkZ1RCRTlDWTFCMmFkNEd0cHRUNlZBV3JCZUh0aWVoZHlxNlplQ0dJSmRHSXVoWnV5aVlvVWFLbE5GMXpldi1WMXZrbw?oc=5",
+      "summary": "Reported by Los Angeles Times.",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPdVVncXFOM3dVY1FJUExmd3pPTExoRmJMVDBfTkxlZ1hHTlYtVmFPMHBqTGJEbXRndi0wZ1dVZUo5S2VaS2t0LWxBTGhyVUhQc2RyNDZWUFpfZGZNUVF5aUNEWjZKREZmbmJaZzFuUEgxQ2duTHRmaURwQTZaZTA1UmV0YVF2dC1Na1I5OFV0U28xSzBTSUhTTDZDSDJWNmV6UGFHZGprUW9ieURzYjVqaDBNTFYxM2dIcWFCU1p5OWR1Z1NjUkV5QVVUeGs5SXp6Tmk3T3dlMHc?oc=5",
       "top": true,
       "bestRank": 13,
       "firstSeen": "2026-12-30T23:15:34.643Z"
@@ -896,6 +1009,16 @@
       "firstSeen": "2026-12-30T15:32:46.860Z"
     },
     {
+      "headline": "‘Shame on you.’ Auditor Diana DiZoglio escorted from House chamber on Beacon Hill amid vote on public records law.",
+      "date": "2026-12-30",
+      "bucket": "Politics",
+      "summary": "Reported by WCVB.",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbDIwcGhmMkJNUUhjZmxLc2xYeWNwSmFTT0JtSmhIVGJLTUl6d2d3b3FQWkJEdElrNTNzU0o2YTJOZVFNNlRiWG53X1c3SENpdDBBVU10T1NQcUdUNldWY3BMcEx4QW5UVWNzeUYxOGVSbnFiajY1ZlFWWFE0RVJUY04xZGtqNjI2elBRSzgzUVNJN25HNWpuT2UzSVVMZw?oc=5",
+      "top": true,
+      "bestRank": 14,
+      "firstSeen": "2026-12-30T23:15:34.643Z"
+    },
+    {
       "headline": "Palisades Tahoe, including Alpine, closed Wednesday, December 30",
       "date": "2026-12-30",
       "bucket": "Politics",
@@ -946,14 +1069,14 @@
       "firstSeen": "2026-12-31T03:33:36.297Z"
     },
     {
-      "headline": "Trump Issues Surprise Vetoes in New Challenge to Congress",
+      "headline": "Tusk hunters found a blond mammoth in a Siberian cliff with deep scratches and a cut down his back. Someone had gotten to him first",
       "date": "2026-12-30",
-      "bucket": "Politics",
-      "summary": "Reported by WSJ.",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSlo0U1FSUVBSZlpaYk43dDBkYjFwdmJXNmxDSnRTNXlzeGppQ01aT2RCcUVLaER6Tm9kMDdwUjBmTTRlSEQzVE96dS11cl9taGVydFowcGxQSHI3WS1RcUJiOXd0WE91LW9RQ1l3TjNYdUVtQ2dLNFJaYWNXdURrNTlzU1QzcXNBWnZmR0U4U3lRTkpHVEtTTERYcTJHNHFlc2JXeg?oc=5",
+      "bucket": "Science",
+      "summary": "Reported by Yahoo.",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQ0dUSlhKV1NCeTNHTEg2cmtzdjNOLURwSUE0M3F1N0pNaXZJMHFfeXBBWV9wM2l1eXo1LTdSQTlIYnRydUFKXzI0S2t2dEZMV1otRFlRMHo1cU9KT29qMlljbG94cTg1VGIxZWctSWdJcnAyZm44bkoyRk0yNE5jU1E4QU1UcFZYRVVSTHJRRGJiNTdIUUE?oc=5",
       "top": true,
       "bestRank": 15,
-      "firstSeen": "2026-12-31T03:33:36.297Z"
+      "firstSeen": "2026-12-31T06:41:45.454Z"
     },
     {
       "headline": "Trump says US talking to Cuba 'on daily basis' after strikes",
@@ -971,16 +1094,6 @@
       "bucket": "Disaster",
       "summary": "Reported by KQED.",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcTF1N05faDNrOXdndGUwOXhNMjhXRWRCZVVuSmVDVVZWMTZSbGd4QVhRV2NmM1djVHpXdktlUG9ZdVZZSVJFSXViRFlaX2ExVThTVlhOZ3dyekhyRGFiMGhOUnBEWFpXVG1OaGpFVlpnRUM5TFdJUnVEeU8zQm9zUm9TaDgyTC1uTnUxQVNMYlR6X0lXVHhaY1J1ZC1uYXNHbkZTalJfUXI4bXFPNlRaVjhwSGVoclpoZlA5SUZtSGpzdw?oc=5",
-      "top": true,
-      "bestRank": 16,
-      "firstSeen": "2026-12-30T23:15:34.643Z"
-    },
-    {
-      "headline": "‘Shame on you.’ Auditor Diana DiZoglio escorted from House chamber on Beacon Hill amid vote on public records law.",
-      "date": "2026-12-30",
-      "bucket": "Politics",
-      "summary": "Reported by WCVB.",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbDIwcGhmMkJNUUhjZmxLc2xYeWNwSmFTT0JtSmhIVGJLTUl6d2d3b3FQWkJEdElrNTNzU0o2YTJOZVFNNlRiWG53X1c3SENpdDBBVU10T1NQcUdUNldWY3BMcEx4QW5UVWNzeUYxOGVSbnFiajY1ZlFWWFE0RVJUY04xZGtqNjI2elBRSzgzUVNJN25HNWpuT2UzSVVMZw?oc=5",
       "top": true,
       "bestRank": 16,
       "firstSeen": "2026-12-30T23:15:34.643Z"
@@ -1046,6 +1159,16 @@
       "firstSeen": "2026-12-31T00:42:17.809Z"
     },
     {
+      "headline": "NYC to deploy thousands of officers in preparation for New Year's Eve celebration",
+      "date": "2026-12-30",
+      "bucket": "Politics",
+      "summary": "Reported by ABC News - Breaking News, Latest News and Videos.",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcjJvUWNxNzVhRjRLYWR3d2J6ZDJRX0JpWnhsSjBTeWIxcEJ1dlZHUEE5R1h5OUJHVy1mYk1kazVXS0J6Y1VJdW9PRkMzY1k4eDdmQ211YjNLSF9rQ2JVbnB2SEc3Ri1aajhuV1pNMndRNjJLSHBBMW5USEVTOWQ5UWF6MTlMSkUtbmJrZlN0dC1aSUxVcEhPUnJQekdpd9IBowFBVV95cUxONXFzbnp1bTZoVXdHRi1oaThSSGY1QjFRbEd5VHQyTllMcHdKQVMwVmdzMmo2aWRQbmdKQlJnNThFWXRwNGNDSVdWSDVKRlB5MEJPWHhEUmFYbktUNHJaZEZTRWYyY1RKWHJ3SUxPbzg3NVk1Q2pwcU52T2NDcXlrVWs5OEJ3TWZuZUlOMmtRVlBnMzNuNFRxNGx3eGdNYmFpdkhN?oc=5",
+      "top": true,
+      "bestRank": 17,
+      "firstSeen": "2026-12-30T23:15:34.643Z"
+    },
+    {
       "headline": "U.S. Cites Cuba’s Ties to Russia and China, but Trump Befriends Their Leaders",
       "date": "2026-12-30",
       "bucket": "World",
@@ -1106,6 +1229,26 @@
       "firstSeen": "2026-12-31T03:33:36.297Z"
     },
     {
+      "headline": "French Premier Says Unprecedented Cyberattack Surge Hits Country",
+      "date": "2026-12-30",
+      "bucket": "World",
+      "summary": "Reported by Euronews.com.",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOU1VuR0szOHA5SEVWUnhRWDVvV2RWclpyZV90ZnE0MjFxbG1ZY2pBWDJpZDBpelpfOGNRd20zaHl5ck9CMTZSSEVlcFhPMnF6WG1hc1o3TkxKT21tOGxNUWJJN0xEa3VWQXVXV1c1SFBEdU1JclpUY2tRcTNFXzBkY2NubU1nQnNHZGsxdzBjblZBMjdtRVcwVU05TS1zbTZQS3N6WWcxVEg5VTljZnlyUk9menBzT0x0cW9SZm41aHE?oc=5",
+      "top": true,
+      "bestRank": 18,
+      "firstSeen": "2026-12-30T23:15:34.643Z"
+    },
+    {
+      "headline": "West Hollywood and Santa Monica Pier attacks appear connected, authorities say",
+      "date": "2026-12-30",
+      "bucket": "Politics",
+      "summary": "Reported by NBC Los Angeles.",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNkZpT1VnWUF6NC10dDBXZW05bjd1ckcxVTA1YTM2TjM0WEdCWVRPaUFXaUdWSU1pSGtNUU5SYmxEMnNidXppS2NhZGNJOTROd0E2NGFQcGt1NXJYTEJsWUVpb2ZDSExQMVZQOGRMSFlWNGZzUFFhbUJZSFpjQkF3cDBQZzF1THBjc0xMQkF5N3piR18za3NjYzk0V3Vtc2dfcG8xUk0yem9Hd9IBsgFBVV95cUxPNzJnU2lsTlpiRFZJb3pPcXhVQ2RYeHpUa181VkQxMDhIVGxRdERSZS1ob2d4S0RmQmp0LWdaRWNuNHJmVk9CaV9GSHlOS1lwdU4yRHF1S2U5RzBVb0c3MmJncllyTGQ3dkYyZU9WaDNhbFl6djFsMDA3VVJMNXhxWVMtMldNbzZhbWJrd1pPaWJBamh1dXo3MDVfV0xwY2NKRVFqZjZkSUtsajZPdlFPb1RR?oc=5",
+      "top": true,
+      "bestRank": 18,
+      "firstSeen": "2026-12-31T03:33:36.297Z"
+    },
+    {
       "headline": "How a Far-Right President in France Would Deliver a New Kind of Shock to Europe",
       "date": "2026-12-30",
       "bucket": "Politics",
@@ -1134,6 +1277,16 @@
       "top": true,
       "bestRank": 19,
       "firstSeen": "2026-12-29T21:32:57.070Z"
+    },
+    {
+      "headline": "Judge Orders Release of Nurse Ann Lawani From ICE Detention",
+      "date": "2026-12-30",
+      "bucket": "Politics",
+      "summary": "Reported by The New York Times.",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQeHdEb3BIaW42Rk9jNnozSzU0ek9SZFY5VW9jTDJUUXlHRlphX3ZJdEswQVNFWURSWVJrNC15OFIwSTBoNHhQRE82MWliQlY3UEdXZUlmN0VKYVJfTUFkRThhWjNSM3EwYmplNkM4cDExX2QtUUJBSzY0NE9jQW1HNw?oc=5",
+      "top": true,
+      "bestRank": 19,
+      "firstSeen": "2026-12-31T06:41:45.454Z"
     },
     {
       "headline": "Bay Area Braces for Heavy Rains, Strong Winds, Flash Floods",
@@ -1186,14 +1339,14 @@
       "firstSeen": "2026-12-31T00:42:17.809Z"
     },
     {
-      "headline": "French Premier Says Unprecedented Cyberattack Surge Hits Country",
+      "headline": "Macon's Ocmulgee Mounds becomes Georgia's 1st national park after Trump signs bill",
       "date": "2026-12-30",
-      "bucket": "World",
-      "summary": "Reported by Euronews.com.",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOU1VuR0szOHA5SEVWUnhRWDVvV2RWclpyZV90ZnE0MjFxbG1ZY2pBWDJpZDBpelpfOGNRd20zaHl5ck9CMTZSSEVlcFhPMnF6WG1hc1o3TkxKT21tOGxNUWJJN0xEa3VWQXVXV1c1SFBEdU1JclpUY2tRcTNFXzBkY2NubU1nQnNHZGsxdzBjblZBMjdtRVcwVU05TS1zbTZQS3N6WWcxVEg5VTljZnlyUk9menBzT0x0cW9SZm41aHE?oc=5",
+      "bucket": "Politics",
+      "summary": "Reported by Georgia Public Broadcasting.",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcXJwMWpsTG1seUdOTDBYcnRaREFtSWtlb0R2TkYxRWNOc3RzdVBNTzJHYTVrdi1MTjF6U1pYajQ4TlMyRTIzWDZGdlpLTXJWblZMSTc1MENDXzlKaFVjR0RJZEJQUUthY1JDVm9yakNFYjBmYWQ1MnpaMWg2TEdMbl9lejNGSXlha21CWmJqQnZ1REV5b1E2TkhxTHRFUkwwUjhMcDB3?oc=5",
       "top": true,
       "bestRank": 20,
-      "firstSeen": "2026-12-30T23:15:34.643Z"
+      "firstSeen": "2026-12-31T06:41:45.454Z"
     },
     {
       "headline": "Turkey Ships Out Russian Missile System That Blocked It From Buying F-35s",
@@ -1266,16 +1419,6 @@
       "firstSeen": "2026-12-31T03:33:36.297Z"
     },
     {
-      "headline": "West Hollywood and Santa Monica Pier attacks appear connected, authorities say",
-      "date": "2026-12-30",
-      "bucket": "Politics",
-      "summary": "Reported by NBC Los Angeles.",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNkZpT1VnWUF6NC10dDBXZW05bjd1ckcxVTA1YTM2TjM0WEdCWVRPaUFXaUdWSU1pSGtNUU5SYmxEMnNidXppS2NhZGNJOTROd0E2NGFQcGt1NXJYTEJsWUVpb2ZDSExQMVZQOGRMSFlWNGZzUFFhbUJZSFpjQkF3cDBQZzF1THBjc0xMQkF5N3piR18za3NjYzk0V3Vtc2dfcG8xUk0yem9Hd9IBsgFBVV95cUxPNzJnU2lsTlpiRFZJb3pPcXhVQ2RYeHpUa181VkQxMDhIVGxRdERSZS1ob2d4S0RmQmp0LWdaRWNuNHJmVk9CaV9GSHlOS1lwdU4yRHF1S2U5RzBVb0c3MmJncllyTGQ3dkYyZU9WaDNhbFl6djFsMDA3VVJMNXhxWVMtMldNbzZhbWJrd1pPaWJBamh1dXo3MDVfV0xwY2NKRVFqZjZkSUtsajZPdlFPb1RR?oc=5",
-      "top": true,
-      "bestRank": 23,
-      "firstSeen": "2026-12-31T03:33:36.297Z"
-    },
-    {
       "headline": "2026 Explored: Immigrants in the Adirondacks",
       "date": "2026-12-30",
       "bucket": "Politics",
@@ -1304,16 +1447,6 @@
       "top": true,
       "bestRank": 25,
       "firstSeen": "2026-12-30T12:35:55.942Z"
-    },
-    {
-      "headline": "NYC to deploy thousands of officers in preparation for New Year's Eve celebration",
-      "date": "2026-12-30",
-      "bucket": "Politics",
-      "summary": "Reported by ABC News - Breaking News, Latest News and Videos.",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcjJvUWNxNzVhRjRLYWR3d2J6ZDJRX0JpWnhsSjBTeWIxcEJ1dlZHUEE5R1h5OUJHVy1mYk1kazVXS0J6Y1VJdW9PRkMzY1k4eDdmQ211YjNLSF9rQ2JVbnB2SEc3Ri1aajhuV1pNMndRNjJLSHBBMW5USEVTOWQ5UWF6MTlMSkUtbmJrZlN0dC1aSUxVcEhPUnJQekdpd9IBowFBVV95cUxONXFzbnp1bTZoVXdHRi1oaThSSGY1QjFRbEd5VHQyTllMcHdKQVMwVmdzMmo2aWRQbmdKQlJnNThFWXRwNGNDSVdWSDVKRlB5MEJPWHhEUmFYbktUNHJaZEZTRWYyY1RKWHJ3SUxPbzg3NVk1Q2pwcU52T2NDcXlrVWs5OEJ3TWZuZUlOMmtRVlBnMzNuNFRxNGx3eGdNYmFpdkhN?oc=5",
-      "top": true,
-      "bestRank": 25,
-      "firstSeen": "2026-12-30T23:15:34.643Z"
     },
     {
       "headline": "Oregon will see a slate of new laws in 2027. Here’s what to know",
@@ -1364,6 +1497,16 @@
       "top": true,
       "bestRank": 28,
       "firstSeen": "2026-12-30T12:35:55.942Z"
+    },
+    {
+      "headline": "Japan Yttrium Oxide Imports From China Explained",
+      "date": "2026-12-30",
+      "bucket": "World",
+      "summary": "Reported by South China Morning Post.",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQSUJCcWlMQlhkUUNYamM2eVdsQmpHQU1pMldMT0lsR1NfMTV1QVpRTmhBcm9qQTB3T0s3cFZCWWRBb2o4RDdHWE1Mbnd4U3FHMl9BYndyYnBmSWdsMi1MOHlOU1diaVlva2pzU0FnY1RmNFk2eXh4SXZoellUSlU1LS1Ibjh3VFVWYmtzU0VjOWZkNjUwNnJRNGdEeEpfZTBTRUhjaW16djNjYlFka2pTNVg1TEw0TVpyVmxPdFFHXzVNZmZGWUHSAcYBQVVfeXFMTjVXbm43X2dzeXhneXV5TlIzbE90QnBJNFhwMlc0YVlqcGllUml6cU9hN2wxb3ZIMEU4X2pSZFNhSXREWUdoeEdWOVZBMS1fVjAyVW9SVzIxNXBnNG9UQ0Jvd1l0cDI1R1J4MmJXTktUZ3U3NjM2US00bklUT0FaR0wxQ3duc2FGNEVENDF2NW16QUxJblBqMFM4Skt0Z1l0T1hxQ3RGMENRTHVSNDM4X2p6bVNZZkVhazUtb3lJSm9GTG92ZnFR?oc=5",
+      "top": true,
+      "bestRank": 29,
+      "firstSeen": "2026-12-31T06:41:45.454Z"
     },
     {
       "headline": "Global temperatures rise again as record-breaking El Niño wreaks havoc",
@@ -1426,6 +1569,16 @@
       "firstSeen": "2026-12-30T23:15:34.643Z"
     },
     {
+      "headline": "Netanyahu knows how this ends",
+      "date": "2026-12-30",
+      "bucket": "World",
+      "summary": "Reported by The Times of Israel.",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB2TkdxZ0hVR2FaUVNPb1prRE9WMTM2Y0ZrMWxXZU9XWlhkblY5MVJ3NjNhazUwcE4wSUgwajREZjZlWXB1Mk5saXRVVm90Ry1rVXd2cHBQbXhyd0x0SnpsUW9OSTZSY3JYQjRoNtIBckFVX3lxTFBsbkxaSXhhR2ZfcjkteVloWjk3aDE5ZVNBRmxjY2FEaTRZaENUd1FQc0lSeTFDdE40NVY3YmkyRFNON1dWQlQ5Q2NmaXRWdmVpMm1pREJ4ektFYlVNcFc4Tnl3aXVwUkhaMGtfMWRMQVZDZw?oc=5",
+      "top": true,
+      "bestRank": 32,
+      "firstSeen": "2026-12-31T06:41:45.454Z"
+    },
+    {
       "headline": "UNICEF Responds to El Niño-Fueled Flood Emergency in Ecuador",
       "date": "2026-12-30",
       "bucket": "Disaster",
@@ -1444,6 +1597,16 @@
       "top": true,
       "bestRank": 33,
       "firstSeen": "2026-12-31T03:33:36.297Z"
+    },
+    {
+      "headline": "Russian strikes leave 223 miners trapped underground ahead of New Year truce",
+      "date": "2026-12-30",
+      "bucket": "World",
+      "summary": "Reported by TVP World.",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbWFQTlJyUm9Gb2MzUmdkZ1Z4VzlrTVFxUElYaTgtLVZhVDg4Um52UU9VNnVaNVFhOHhPcXk0c1hNVjR0dGhVUkktZFFDMWk1X1NYRENvQXU3SThUcjQ3bUthakEtM3ZpamdvY3FDQTM5UFdJczBkR3A4NTc3dEJ3b2JqeXFmaE51d2VzVnJTQTc4VVBVVi0yWnhOaEItZzRH?oc=5",
+      "top": true,
+      "bestRank": 34,
+      "firstSeen": "2026-12-31T06:41:45.454Z"
     },
     {
       "headline": "France Opens Door to Shooting Down Russian Missiles Over Ukraine",
@@ -1522,12 +1685,12 @@
       "bestRank": null
     },
     {
-      "headline": "Experts challenge Trump's claims about Cuba's drone program after U.S. strike",
+      "headline": "'Rig and die': Nigeria's controversial campaign against voter fraud",
       "date": "2026-12-30",
       "bucket": "Politics",
-      "summary": "President Trump pointed to Cuba's evolving drone capabilities as justification for strikes but experts cast doubt.",
-      "url": "https://www.npr.org/2026/12/30/nx-s1-6095287/experts-challenge-trumps-claims-about-cubas-drone-program-after-u-s-strike",
-      "firstSeen": "2026-12-31T00:42:17.809Z",
+      "summary": "A slogan aimed at warning about possible vote-rigging could instead be interpreted as a threat.",
+      "url": "https://www.bbc.co.uk/news/articles/cq999vg4y8lpo?at_medium=RSS&at_campaign=rss",
+      "firstSeen": "2026-12-30T06:40:43.965Z",
       "top": false,
       "bestRank": null
     },
@@ -1737,16 +1900,6 @@
       "bucket": "Science",
       "summary": "Luca Parmitano is training as the pilot for Nasa's next Artemis launch in 2027.",
       "url": "https://www.bbc.co.uk/news/articles/c95yy5vpmmnlo?at_medium=RSS&at_campaign=rss",
-      "firstSeen": "2026-12-30T06:40:43.965Z",
-      "top": false,
-      "bestRank": null
-    },
-    {
-      "headline": "'Rig and die': Nigeria's controversial campaign against voter fraud",
-      "date": "2026-12-30",
-      "bucket": "Politics",
-      "summary": "A slogan aimed at warning about possible vote-rigging could instead be interpreted as a threat.",
-      "url": "https://www.bbc.co.uk/news/articles/cq999vg4y8lpo?at_medium=RSS&at_campaign=rss",
       "firstSeen": "2026-12-30T06:40:43.965Z",
       "top": false,
       "bestRank": null
@@ -2068,6 +2221,16 @@
       "firstSeen": "2026-12-30T23:15:34.643Z"
     },
     {
+      "headline": "Environment Indoor Critters",
+      "date": "2026-12-29",
+      "bucket": "Science",
+      "summary": "Reported by AP News.",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMkx5SlFNYVh4RDlIemZOYXJCQUp0T2xtc093ZnVVeEJ1c3hFdW9zNkVjYUpvdmg0ZkV6dzZ0cUR5eHd2U0h4QTAxNmJ3WFpWRkpub2ZNUU5lN0tpaW5ZX0FocHR2YkVvcTk1UEhEek5yemFQMjY5VGQwMnlJN1VDU0l6NjY4WllGSzYxMExjWVFHYTM2RzEtMWVEbUU5WFpROWotQjhybnRXVi1xT2c?oc=5",
+      "top": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-30T03:33:54.009Z"
+    },
+    {
       "headline": "Oregon State Police Release New Information on Deadly Dec. 15th Officer-Involved Shooting in Burns",
       "date": "2026-12-29",
       "bucket": "Politics",
@@ -2128,16 +2291,6 @@
       "firstSeen": "2026-12-30T09:33:03.409Z"
     },
     {
-      "headline": "Environment Indoor Critters",
-      "date": "2026-12-29",
-      "bucket": "Science",
-      "summary": "Reported by AP News.",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMkx5SlFNYVh4RDlIemZOYXJCQUp0T2xtc093ZnVVeEJ1c3hFdW9zNkVjYUpvdmg0ZkV6dzZ0cUR5eHd2U0h4QTAxNmJ3WFpWRkpub2ZNUU5lN0tpaW5ZX0FocHR2YkVvcTk1UEhEek5yemFQMjY5VGQwMnlJN1VDU0l6NjY4WllGSzYxMExjWVFHYTM2RzEtMWVEbUU5WFpROWotQjhybnRXVi1xT2c?oc=5",
-      "top": true,
-      "bestRank": 2,
-      "firstSeen": "2026-12-30T03:33:54.009Z"
-    },
-    {
       "headline": "Can the Media Cover Trump’s War in Cuba Without Taking Dictation?",
       "date": "2026-12-29",
       "bucket": "Conflict",
@@ -2146,6 +2299,16 @@
       "top": true,
       "bestRank": 2,
       "firstSeen": "2026-12-29T12:35:38.464Z"
+    },
+    {
+      "headline": "Luca Parmitano says Artemis III mission next step in moon landing",
+      "date": "2026-12-29",
+      "bucket": "Science",
+      "summary": "Reported by Space.",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSlgyY3ZSX0pLclIzaFhpcmp2STc1Z1NQZ2M5c1J0V0p4Sy1QazFrVzhkdzRsQlFzcUhrYnVJejRHM3hoQWx1Snl1dmJraS1nTGtvQ05jRkJZS25saHNIaWdwcUFBc2MtOGFxV3FSODhsVGhSc01ieHZVclZ5RV9ncGVzSWJvVG5CSjNQTGZZd1FONlN3VE50aFo0TjFOUElvaDhpMWlfeDNzREQtUUxQVUVvTGRvZw?oc=5",
+      "top": true,
+      "bestRank": 2,
+      "firstSeen": "2026-12-30T12:35:55.942Z"
     },
     {
       "headline": "Democrats push war powers measure after Trump's strikes on Cuba",
@@ -2218,16 +2381,6 @@
       "firstSeen": "2026-12-29T06:40:38.866Z"
     },
     {
-      "headline": "Luca Parmitano says Artemis III mission next step in moon landing",
-      "date": "2026-12-29",
-      "bucket": "Science",
-      "summary": "Reported by Space.",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSlgyY3ZSX0pLclIzaFhpcmp2STc1Z1NQZ2M5c1J0V0p4Sy1QazFrVzhkdzRsQlFzcUhrYnVJejRHM3hoQWx1Snl1dmJraS1nTGtvQ05jRkJZS25saHNIaWdwcUFBc2MtOGFxV3FSODhsVGhSc01ieHZVclZ5RV9ncGVzSWJvVG5CSjNQTGZZd1FONlN3VE50aFo0TjFOUElvaDhpMWlfeDNzREQtUUxQVUVvTGRvZw?oc=5",
-      "top": true,
-      "bestRank": 3,
-      "firstSeen": "2026-12-30T12:35:55.942Z"
-    },
-    {
       "headline": "'All on us': Canadian astronaut Joshua Kutryk recounts high-stakes emergency repair job on ISS | CBC News",
       "date": "2026-12-29",
       "bucket": "Science",
@@ -2244,7 +2397,7 @@
       "summary": "Reported by The New York Times.",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBRS2hLNHFobzJLYXY0WUplR0dyOWFHZ2tSQkFMWDY0eUd0azNMMTBPWjREOUtiTV80NFQ0ak9mMVJiSkdwRkVFelVOSzhsbXY3bDduMmZKYkwxYjRnOG1kaTNZSTkxZGRjb1oyc19NeDNnU2ZkdGZISEJ5d2tJUm8?oc=5",
       "top": true,
-      "bestRank": 4,
+      "bestRank": 3,
       "firstSeen": "2026-12-29T09:32:50.034Z"
     },
     {
@@ -2698,6 +2851,16 @@
       "firstSeen": "2026-12-30T09:33:03.409Z"
     },
     {
+      "headline": "Aircraft emissions leave a growing sulfur and aerosol footprint in the stratosphere",
+      "date": "2026-12-29",
+      "bucket": "Science",
+      "summary": "Reported by Phys.org.",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdkZuaHV6ak9qNHdUbmhyODVMbjB2NDBOQ1RsWXh5ei03LWdOMHdRRFhPTWVBbkRES0pZcFZBYXlqLXlMR1ROMG1FSm5NSEppYnV5VHJreVBXVUZOdHhMR0tEX2tUZjFpWGZHdHBUeDkzR2RMcGVleG5iVWcwNGtmU3lMNFg?oc=5",
+      "top": true,
+      "bestRank": 11,
+      "firstSeen": "2026-12-30T12:35:55.942Z"
+    },
+    {
       "headline": "Germany news: Rescue efforts continue after deadly apartment collapse in Leverkusen",
       "date": "2026-12-29",
       "bucket": "World",
@@ -2878,16 +3041,6 @@
       "firstSeen": "2026-12-29T21:32:57.070Z"
     },
     {
-      "headline": "Aircraft emissions leave a growing sulfur and aerosol footprint in the stratosphere",
-      "date": "2026-12-29",
-      "bucket": "Science",
-      "summary": "Reported by Phys.org.",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdkZuaHV6ak9qNHdUbmhyODVMbjB2NDBOQ1RsWXh5ei03LWdOMHdRRFhPTWVBbkRES0pZcFZBYXlqLXlMR1ROMG1FSm5NSEppYnV5VHJreVBXVUZOdHhMR0tEX2tUZjFpWGZHdHBUeDkzR2RMcGVleG5iVWcwNGtmU3lMNFg?oc=5",
-      "top": true,
-      "bestRank": 15,
-      "firstSeen": "2026-12-30T12:35:55.942Z"
-    },
-    {
       "headline": "Newsom Ally Joins California’s Top Court as It Weighs Mass Commutations",
       "date": "2026-12-29",
       "bucket": "Politics",
@@ -2936,6 +3089,16 @@
       "top": true,
       "bestRank": 16,
       "firstSeen": "2026-12-30T15:32:46.860Z"
+    },
+    {
+      "headline": "Scientists Solve 'Impossible' Light Mystery in Breakthrough That Could Help Detect Cancer Deep Inside the Body",
+      "date": "2026-12-29",
+      "bucket": "Science",
+      "summary": "Reported by Science Daily.",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9Jb24tMnRfQnQ0aGViOEVVeVozTHNyVy1VT2RiOWxTVEhDeDJRMGVRUlZGVWdpMDFSZW1ocEpkUDFNWnV0d1JnVHBtLXlYWUZidUMxMkpXYW1CVzhXTHVwaF9IQmdXc0t1R3ZsQTF3SQ?oc=5",
+      "top": true,
+      "bestRank": 16,
+      "firstSeen": "2026-12-31T06:41:45.454Z"
     },
     {
       "headline": "Why well-timed Polymarket trades on Cuban strikes raise suspicion of insider trading",
@@ -3186,6 +3349,16 @@
       "firstSeen": "2026-12-29T18:12:53.279Z",
       "top": true,
       "bestRank": 23
+    },
+    {
+      "headline": "Pope Leo XIV remembers contributions of Cardinals Herranz, Arizmendi after prelates die on same day",
+      "date": "2026-12-29",
+      "bucket": "Politics",
+      "summary": "Reported by Vatican News.",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQalFXOEJpdEYzcFFsMVFVNWlQMWxNcExJbGFiQzduSWV1YzNpR2FNaHFybnd5ZkNTVjNlMXZZMW9LQmd1RTY2c3o2V3ZIWkd4LU9qMVhYTG9OdVVRb3kwY0NXVUlkMFF3RUs3QVhjbzJQcTF0bkwtYXAyXzdvbzdnUzIya2l5Y25PclFoaGMwR3hFdkh0REZ0eV9HX1luSkx4cjk4SmRYdjg?oc=5",
+      "top": true,
+      "bestRank": 23,
+      "firstSeen": "2026-12-31T06:41:45.454Z"
     },
     {
       "headline": "We asked military experts what to expect from Russia's war in Ukraine in 2027",
@@ -3606,6 +3779,16 @@
       "bestRank": null
     },
     {
+      "headline": "Trump says U.S. launched 'precision strike' against Cuba, Cuba calls the attack 'unjustified'",
+      "date": "2026-12-28",
+      "bucket": "Conflict",
+      "summary": "Trump said the U.S. struck the military facility in Havana to \"eliminate its offensive drone and missile program.\" Cuba's President says it seeks to avoid military escalation, but vowed to defend it.",
+      "url": "https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike",
+      "firstSeen": "2026-12-31T00:42:17.809Z",
+      "top": true,
+      "bestRank": 1
+    },
+    {
       "headline": "The United States launches a military strike on the Havana Harbor in Havana, Cuba, with U.S",
       "date": "2026-12-28",
       "bucket": "Conflict",
@@ -3615,16 +3798,6 @@
       "wikiCurated": true,
       "bestRank": 1,
       "firstSeen": "2026-12-31T00:42:17.809Z"
-    },
-    {
-      "headline": "Trump says U.S. launched 'precision strike' against Cuba, Cuba calls the attack 'unjustified'",
-      "date": "2026-12-28",
-      "bucket": "Conflict",
-      "summary": "Trump said the U.S. struck the military facility in Havana to \"eliminate its offensive drone and missile program.\" Cuba's President says it seeks to avoid military escalation, but vowed to defend it.",
-      "url": "https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike",
-      "firstSeen": "2026-12-30T23:15:34.643Z",
-      "top": true,
-      "bestRank": 1
     },
     {
       "headline": "Israel’s Eisenkot vows ‘firm hand’ after violent anti-government protests",
@@ -4482,6 +4655,16 @@
       "top": true,
       "bestRank": 7,
       "firstSeen": "2026-12-30T12:35:55.942Z"
+    },
+    {
+      "headline": "'Fireball' meteor shower to end the year and start 2027",
+      "date": "2026-12-28",
+      "bucket": "Science",
+      "summary": "Reported by BBC.",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1rYkZ2WjlUNVBnY0x5RjRabEdOM0liTm9oeWRoUEFuNmNMN05KYTZoUjI0RDFTczNHemYyM0R5Szk5NUIzTHFuQjA2bUJlSU4zd2dWSEktcE5FZk96ZjI4?oc=5",
+      "top": true,
+      "bestRank": 7,
+      "firstSeen": "2026-12-31T06:41:45.454Z"
     },
     {
       "headline": "Trump seeks to ban remittances from US to Somalia",
@@ -5958,17 +6141,6 @@
       "firstSeen": "2026-12-29T00:54:39.810Z"
     },
     {
-      "headline": "Ten people are killed and two children are injured when a van crashes into a median strip on the National Highway 275 in…",
-      "date": "2026-12-27",
-      "bucket": "Disaster",
-      "summary": "Ten people are killed and two children are injured when a van crashes into a median strip on the National Highway 275 in Bidadi, Karnataka, India.",
-      "url": "https://www.democrata.es/en/international/ten-dead-and-two-children-injured-in-a-crash-of-an-suv-in-southern-india/",
-      "top": true,
-      "wikiCurated": true,
-      "bestRank": 1,
-      "firstSeen": "2026-12-31T03:33:36.297Z"
-    },
-    {
       "headline": "Clashes Erupt at Major Pro-Netanyahu Rally Against Israel’s New Government",
       "date": "2026-12-27",
       "bucket": "World",
@@ -6439,6 +6611,16 @@
       "firstSeen": "2026-12-28T06:48:20.050Z"
     },
     {
+      "headline": "Drive a Rover Around NASA’s Planned Moon Base in Your Browser",
+      "date": "2026-12-27",
+      "bucket": "Science",
+      "summary": "Reported by Futurism.",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA0SzlQa0JpSlQyb0hHR2hZYmxMdkh3UVBKYnZVTzVuSnVKZ2dzSV9MY0dYQ3JaWW9oVGdIVF9XTjBtR1Q4WTBGUTUtaXBtck9DY3dkYk5EdWg5OVNick9oVF9pMm05U0xkSUVLazN3?oc=5",
+      "top": true,
+      "bestRank": 10,
+      "firstSeen": "2026-12-30T23:15:34.643Z"
+    },
+    {
       "headline": "Secret Air Force study finds US vulnerable to a China war and unprepared for Trump’s Iran foray: report",
       "date": "2026-12-27",
       "bucket": "Conflict",
@@ -6527,16 +6709,6 @@
       "top": true,
       "bestRank": 12,
       "firstSeen": "2026-12-28T09:34:22.456Z"
-    },
-    {
-      "headline": "Drive a Rover Around NASA’s Planned Moon Base in Your Browser",
-      "date": "2026-12-27",
-      "bucket": "Science",
-      "summary": "Reported by Futurism.",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA0SzlQa0JpSlQyb0hHR2hZYmxMdkh3UVBKYnZVTzVuSnVKZ2dzSV9MY0dYQ3JaWW9oVGdIVF9XTjBtR1Q4WTBGUTUtaXBtck9DY3dkYk5EdWg5OVNick9oVF9pMm05U0xkSUVLazN3?oc=5",
-      "top": true,
-      "bestRank": 12,
-      "firstSeen": "2026-12-30T23:15:34.643Z"
     },
     {
       "headline": "Minnetonka Police identify person wanted in possible road rage death of Zumbrota teenager",
@@ -7447,7 +7619,7 @@
       "top": true,
       "wikiCurated": true,
       "bestRank": 1,
-      "firstSeen": "2026-12-30T23:15:34.643Z"
+      "firstSeen": "2026-12-31T03:33:36.297Z"
     },
     {
       "headline": "Around 15,000 Awami League (BAL) supporters stage rallies and block major highways across Khulna and Barisal divisions in…",
@@ -7772,16 +7944,6 @@
       "top": true,
       "bestRank": 3,
       "firstSeen": "2026-12-27T09:32:52.937Z"
-    },
-    {
-      "headline": "Epic 10 feet of snow could fall on California’s Sierra as big storms pound state",
-      "date": "2026-12-26",
-      "bucket": "Politics",
-      "summary": "Reported by Los Angeles Times.",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOYk5TcEJlLUZYeG9HNkY3R2Zpc0Z4bFJmZmlEUFNyX1JsZktfdlhuZmxxYWpuV2hzLWx1Nm5EZFJLaTZoNDJDZmtVUnZoMGU5T2g0RnpVV0lKM2tJRjNwdHhiRFpUUkZ5eUloRXRLWDBTdW5WQThJQThHNThZRTUtTVp1djVMTjFvNzVmVDQzZW9XZ3lSQ3VaUmU4clJ6VWs?oc=5",
-      "top": true,
-      "bestRank": 3,
-      "firstSeen": "2026-12-27T15:32:41.202Z"
     },
     {
       "headline": "Kilauea Eruption, Running for 2 Years, Dazzles Lava Lovers",
@@ -9198,17 +9360,6 @@
       "wikiCurated": true,
       "bestRank": 1,
       "firstSeen": "2026-12-26T06:38:01.337Z"
-    },
-    {
-      "headline": "Fifteen people are killed when an air ambulance helicopter of the South Sudan Air Force crashes in Tonj East County,…",
-      "date": "2026-12-25",
-      "bucket": "Disaster",
-      "summary": "Fifteen people are killed when an air ambulance helicopter of the South Sudan Air Force crashes in Tonj East County, Warrap State, South Sudan.",
-      "url": "https://aviation-safety.net/wikibase/589119",
-      "top": true,
-      "wikiCurated": true,
-      "bestRank": 1,
-      "firstSeen": "2026-12-23T03:33:15.042Z"
     },
     {
       "headline": "Lilliputia: Tiny Eocene Hoofed Mammal Found in India",
@@ -12690,6 +12841,17 @@
       "wikiCurated": true,
       "bestRank": 1,
       "firstSeen": "2026-12-29T00:54:39.810Z"
+    },
+    {
+      "headline": "United States president Donald Trump announces that China and the U.S",
+      "date": "2026-12-23",
+      "bucket": "Economy",
+      "summary": "China–United States trade war: United States president Donald Trump announces that China and the U.S. have agreed to extend their trade truce under the Busan Agreement for six months, maintaining existing tariff rates until July 10, 2027.",
+      "url": "https://www.afp.com/en/us-says-china-trade-truce-extended-until-july-10",
+      "top": true,
+      "wikiCurated": true,
+      "bestRank": 1,
+      "firstSeen": "2026-12-31T03:33:36.297Z"
     },
     {
       "headline": "Inside DeSantis’ Mar-a-Lago AI warnings over crab cocktail",
@@ -16505,17 +16667,6 @@
       "bucket": "Disaster",
       "summary": "Nineteen people, including five children, are killed in weekend floods in San Vicente, Manabí Province, Ecuador.",
       "url": "https://www.bbc.com/news/articles/c8y5542lpp35o",
-      "top": true,
-      "wikiCurated": true,
-      "bestRank": 1,
-      "firstSeen": "2026-12-29T00:54:39.810Z"
-    },
-    {
-      "headline": "Five people are killed and 22 others are injured when a bus overturns on the N1 in Kroonstad, Free State, South Africa",
-      "date": "2026-12-21",
-      "bucket": "Disaster",
-      "summary": "Five people are killed and 22 others are injured when a bus overturns on the N1 in Kroonstad, Free State, South Africa.",
-      "url": "https://www.sabcnews.com/sabcnews/free-state-govt-saddened-by-bus-crash-that-claimed-five-lives/",
       "top": true,
       "wikiCurated": true,
       "bestRank": 1,
@@ -23645,17 +23796,6 @@
       "top": true,
       "bestRank": 1,
       "firstSeen": "2026-12-18T00:42:27.771Z"
-    },
-    {
-      "headline": "The United States Congress votes to override president Donald Trump's veto of the Epstein Files Transparency Act II",
-      "date": "2026-12-17",
-      "bucket": "Law",
-      "summary": "Relationship of Donald Trump and Jeffrey Epstein: The United States Congress votes to override president Donald Trump's veto of the Epstein Files Transparency Act II.",
-      "url": "https://www.bbc.com/news/articles/cqj9mmre7v1mo",
-      "top": true,
-      "wikiCurated": true,
-      "bestRank": 1,
-      "firstSeen": "2026-12-31T03:33:36.297Z"
     },
     {
       "headline": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
